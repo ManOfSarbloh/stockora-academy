@@ -18,6 +18,7 @@ import * as seo from '@/lib/seo';
 import { getCollection } from 'astro:content';
 import MarketWidget from '@/components/times/MarketWidget';
 import type { Exchange } from '@/lib/market-hours';
+import { localizedExchanges } from '@/lib/translations';
 
 // The welcome page explains what the site is. The full learning path lives on /learn.
 // Every count is taken from the content at build time, so the page never goes out of date.
@@ -69,10 +70,12 @@ const promiseIs: UiKey[] = ['home.w.is1', 'home.w.is2', 'home.w.is3'];
 const promiseNot: UiKey[] = ['home.w.not1', 'home.w.not2', 'home.w.not3'];
 
 const widgetIds = ['wiener-boerse', 'xetra', 'lse', 'nyse', 'jpx'];
-const widgetExchanges = (await getCollection('exchanges'))
-  .map((e) => e.data as unknown as Exchange)
-  .filter((e) => widgetIds.includes(e.id))
-  .sort((a, b) => widgetIds.indexOf(a.id) - widgetIds.indexOf(b.id));
+const widgetExchanges = localizedExchanges(
+  (await getCollection('exchanges'))
+    .map((e) => e.data as unknown as Exchange)
+    .filter((e) => widgetIds.includes(e.id))
+    .sort((a, b) => widgetIds.indexOf(a.id) - widgetIds.indexOf(b.id)),
+);
 ---
 
 <BaseLayout

@@ -6,14 +6,15 @@ import { useEffect, useId, useMemo, useState } from 'react';
 import { t } from '@/i18n';
 import { readJSON, writeJSON } from '@/lib/storage';
 import { zonedTime, type Exchange } from '@/lib/market-hours';
-import { COMMON_ZONES, DEFAULT_ZONE, allZones, deviceZone, fmtDay, useNow, zoneLabel } from './shared';
+import { COMMON_ZONES, DEFAULT_ZONE, allZones, deviceZone, fmtDay, setZoneNames, useNow, zoneLabel } from './shared';
 import StatusGrid from './StatusGrid';
 import Timeline from './Timeline';
 import { Converter, DstExplainer, Holidays, TradeHelper } from './Tools';
 
 const SECTIONS = ['status', 'timeline', 'helper', 'convert', 'holidays', 'dst'] as const;
 
-export default function TradingTimes({ exchanges, asOf }: { exchanges: Exchange[]; asOf: string }) {
+export default function TradingTimes({ exchanges, zoneNames = {}, asOf }: { exchanges: Exchange[]; zoneNames?: Record<string, string>; asOf: string }) {
+  setZoneNames(zoneNames);
   const now = useNow(15000);
   const selectId = useId();
   const [zone, setZone] = useState(DEFAULT_ZONE);

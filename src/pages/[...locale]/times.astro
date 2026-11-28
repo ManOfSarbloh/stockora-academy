@@ -13,13 +13,14 @@ import TradingTimes from '@/components/times/TradingTimes';
 import { t } from '@/i18n';
 import { url } from '@/lib/url';
 import type { Exchange } from '@/lib/market-hours';
+import { exchangeZoneNames, localizedExchanges } from '@/lib/translations';
 import exchangeOrder from '../../../content/exchanges.json';
 
 // Keep the editorial order of content/exchanges.json (roughly west to east within each region).
 const order = (exchangeOrder as { id: string }[]).map((e) => e.id);
-const exchanges = (await getCollection('exchanges'))
-  .map((e) => e.data as unknown as Exchange)
-  .sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
+const english = (await getCollection('exchanges')).map((e) => e.data as unknown as Exchange).sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
+const exchanges = localizedExchanges(english);
+const zoneNames = exchangeZoneNames(english);
 const asOf = exchanges.map((e) => e.asOf).sort()[0];
 
 const planned = [
@@ -37,7 +38,7 @@ const planned = [
   </PageHeader>
 
   <div class="container-page py-8" data-pagefind-ignore>
-    <TradingTimes client:only="react" exchanges={exchanges} asOf={asOf}>
+    <TradingTimes client:only="react" exchanges={exchanges} zoneNames={zoneNames} asOf={asOf}>
       <div slot="fallback" class="island-fallback h-[1000px]"></div>
     </TradingTimes>
     <noscript>

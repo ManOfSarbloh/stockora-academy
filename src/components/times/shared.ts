@@ -43,8 +43,14 @@ export function deviceZone(): string | undefined {
   }
 }
 
-/** "Europe/Vienna" → "Vienna" */
-export const zoneLabel = (z: string) => z.split('/').pop()!.replace(/_/g, ' ');
+/** City names in the page's language for zones named after one of our exchange cities ("Europe/Vienna" → "Wien"); set by TradingTimes. */
+let zoneNames: Record<string, string> = {};
+export const setZoneNames = (names: Record<string, string>) => {
+  zoneNames = names;
+};
+
+/** "Europe/Vienna" → "Vienna" (or the city in the page's language, see setZoneNames) */
+export const zoneLabel = (z: string) => zoneNames[z] ?? z.split('/').pop()!.replace(/_/g, ' ');
 
 /** Re-render on a timer so live status and countdowns stay current. */
 export function useNow(intervalMs = 15000): Date {

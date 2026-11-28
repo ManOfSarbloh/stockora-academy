@@ -416,6 +416,21 @@ if (existsSync('content/i18n')) {
           if (years(v.date) !== years(h.date)) errors.push(`${where} ${id}: date "${v.date}" must keep the years of "${h.date}"`);
         }
         status.push(`history ${Object.keys(data).filter((id) => en.has(id)).length}/${en.size}`);
+      } else if (f === 'exchanges.json') {
+        // Exchange names only; hours, holidays and sources stay in content/exchanges.json.
+        const en = new Map(exchangeList.map((e) => [e.id, e]));
+        for (const [id, v] of Object.entries(data)) {
+          const e = en.get(id);
+          if (!e) {
+            errors.push(`${where}: unknown exchange "${id}"`);
+            continue;
+          }
+          for (const k of ['name', 'shortName', 'city']) if (typeof v[k] !== 'string' || !v[k].trim()) errors.push(`${where} ${id}: needs ${k}`);
+          // Abbreviations in brackets, such as "(LSE)", are the same in every language.
+          const abbr = e.shortName.match(/\(([A-Z0-9]+)\)/);
+          if (abbr && !String(v.shortName).includes(abbr[0])) errors.push(`${where} ${id}: shortName must keep "${abbr[0]}"`);
+        }
+        status.push(`exchanges ${Object.keys(data).filter((id) => en.has(id)).length}/${en.size}`);
       } else errors.push(`${where}: unknown translation file`);
     }
     translationStatus.push(`${loc}: ${status.join(', ') || 'no data files'}`);

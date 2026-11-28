@@ -66,3 +66,33 @@ export function localizedHistory<T extends { id: string; links: { title: string;
     return { ...e, ...text, ...(e.myth && myth ? { myth } : {}), links: e.links.map((l, i) => ({ ...l, title: links[i] ?? l.title })) };
   });
 }
+
+/** content/i18n/<locale>/exchanges.json: the names of each exchange, keyed by id (hours, holidays and sources stay in English). */
+export interface ExchangeText {
+  name: string;
+  shortName: string;
+  city: string;
+}
+
+export function localizedExchanges<T extends { id: string }>(exchanges: T[], locale: Locale = getLocale()): T[] {
+  const tr = translationFile<Record<string, ExchangeText>>('exchanges', locale);
+  if (!tr) return exchanges;
+  return exchanges.map((e) => (tr[e.id] ? { ...e, ...tr[e.id] } : e));
+}
+
+/**
+ * Time-zone labels in the page's language, for zones named after an exchange's own city
+ * ("Europe/Vienna" → "Wien"; "Europe/Berlin" is Xetra's zone but not Frankfurt, so it keeps its own name).
+ * Takes the English exchanges.
+ */
+export function exchangeZoneNames(exchanges: { id: string; timeZone: string; city: string }[], locale: Locale = getLocale()): Record<string, string> {
+  const tr = translationFile<Record<string, ExchangeText>>('exchanges', locale);
+  if (!tr) return {};
+  const plain = (s: string) =>
+    s
+      .normalize('NFD')
+      .replace(/[̀-ͯ]/g, '')
+      .replace(/_/g, ' ')
+      .toLowerCase();
+  return Object.fromEntries(exchanges.filter((e) => tr[e.id] && plain(e.timeZone.split('/').pop()!) === plain(e.city)).map((e) => [e.timeZone, tr[e.id].city]));
+}

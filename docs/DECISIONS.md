@@ -531,6 +531,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Returning learners | Unchanged rule: the dashboard moves right under the hero |
 | Texts | Keys home.w.* in all languages (Russian too, since ru.ts must have every key for astro check; Russian counts are written as "Уроков: 196" to avoid plural forms). Removed home.hero.*, home.pie.*, home.path.*, home.trust.* and home.categories.title |
 
+## Exchange names in every language (2026-11-28)
+
+| Decision | Detail |
+|---|---|
+| What | content/i18n/<lang>/exchanges.json gives each exchange's name, shortName and city in de, es, fr and it; localizedExchanges() applies them on Trading Times and the home market box. Before, "Vienna" and "Tokyo" showed on every language version |
+| Names | Official exchange names stay as the exchanges write them (London Stock Exchange, Euronext Paris, SIX Swiss Exchange); a description in the page's language is added in brackets where helpful ("Bourse de Vienne"). Cities follow the spellings already used on the site: de Wien/Tokio/Hongkong/Mumbai, es Viena/Bombay/Sídney/Shanghái, fr Vienne/Bombay/Tel-Aviv, it Vienna/San Paolo/Mumbai |
+| Time zone label | "Now in Vienna" and the helper's "From (Vienna)" use the translated city when the time zone is named after an exchange's own city (exchangeZoneNames(); Europe/Berlin stays Berlin, Asia/Kolkata stays Kolkata). The zone picker keeps the technical IANA names |
+| Check | The validator requires all three names and keeps abbreviations in brackets, e.g. "(LSE)" |
+| Still English | The notes under each exchange (about 6,000 characters), session labels such as "Trading at last" and the 130 holiday names. Possible next step |
+
 ## Open items
 
 - January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors) and NSE's 2027 Muhurat date (usually announced in October).

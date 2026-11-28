@@ -1,0 +1,82 @@
+{
+  "wiener-boerse": {
+    "name": "Wiener Börse",
+    "shortName": "Wien",
+    "city": "Wien"
+  },
+  "xetra": {
+    "name": "Xetra (Deutsche Börse, Frankfurt)",
+    "shortName": "Frankfurt (Xetra)",
+    "city": "Frankfurt"
+  },
+  "six": {
+    "name": "SIX Swiss Exchange",
+    "shortName": "Zürich (SIX)",
+    "city": "Zürich"
+  },
+  "lse": {
+    "name": "London Stock Exchange",
+    "shortName": "London (LSE)",
+    "city": "London"
+  },
+  "euronext-paris": {
+    "name": "Euronext Paris",
+    "shortName": "Paris (Euronext)",
+    "city": "Paris"
+  },
+  "nyse": {
+    "name": "New York Stock Exchange (NYSE)",
+    "shortName": "New York (NYSE)",
+    "city": "New York"
+  },
+  "tsx": {
+    "name": "Toronto Stock Exchange (TSX)",
+    "shortName": "Toronto (TSX)",
+    "city": "Toronto"
+  },
+  "b3": {
+    "name": "B3 (Brasil Bolsa Balcão)",
+    "shortName": "São Paulo (B3)",
+    "city": "São Paulo"
+  },
+  "jpx": {
+    "name": "Tokioter Börse (Japan Exchange Group)",
+    "shortName": "Tokio",
+    "city": "Tokio"
+  },
+  "china": {
+    "name": "Börsen Shanghai und Shenzhen",
+    "shortName": "Shanghai / Shenzhen",
+    "city": "Shanghai"
+  },
+  "hkex": {
+    "name": "Hong Kong Exchanges and Clearing (HKEX)",
+    "shortName": "Hongkong",
+    "city": "Hongkong"
+  },
+  "krx": {
+    "name": "Korea Exchange (KRX)",
+    "shortName": "Seoul (KRX)",
+    "city": "Seoul"
+  },
+  "sgx": {
+    "name": "Singapore Exchange (SGX)",
+    "shortName": "Singapur (SGX)",
+    "city": "Singapur"
+  },
+  "nse": {
+    "name": "National Stock Exchange of India (NSE)",
+    "shortName": "Mumbai (NSE)",
+    "city": "Mumbai"
+  },
+  "asx": {
+    "name": "Australian Securities Exchange (ASX)",
+    "shortName": "Sydney (ASX)",
+    "city": "Sydney"
+  },
+  "tase": {
+    "name": "Tel Aviv Stock Exchange (TASE)",
+    "shortName": "Tel Aviv (TASE)",
+    "city": "Tel Aviv"
+  }
+}

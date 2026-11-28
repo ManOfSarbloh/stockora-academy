@@ -1,0 +1,82 @@
+{
+  "wiener-boerse": {
+    "name": "Wiener Börse (Bolsa de Viena)",
+    "shortName": "Viena",
+    "city": "Viena"
+  },
+  "xetra": {
+    "name": "Xetra (Deutsche Börse, Fráncfort)",
+    "shortName": "Fráncfort (Xetra)",
+    "city": "Fráncfort"
+  },
+  "six": {
+    "name": "SIX Swiss Exchange",
+    "shortName": "Zúrich (SIX)",
+    "city": "Zúrich"
+  },
+  "lse": {
+    "name": "London Stock Exchange (Bolsa de Londres)",
+    "shortName": "Londres (LSE)",
+    "city": "Londres"
+  },
+  "euronext-paris": {
+    "name": "Euronext Paris",
+    "shortName": "París (Euronext)",
+    "city": "París"
+  },
+  "nyse": {
+    "name": "New York Stock Exchange (NYSE, Bolsa de Nueva York)",
+    "shortName": "Nueva York (NYSE)",
+    "city": "Nueva York"
+  },
+  "tsx": {
+    "name": "Toronto Stock Exchange (TSX, Bolsa de Toronto)",
+    "shortName": "Toronto (TSX)",
+    "city": "Toronto"
+  },
+  "b3": {
+    "name": "B3 (Brasil Bolsa Balcão)",
+    "shortName": "São Paulo (B3)",
+    "city": "São Paulo"
+  },
+  "jpx": {
+    "name": "Bolsa de Tokio (Japan Exchange Group)",
+    "shortName": "Tokio",
+    "city": "Tokio"
+  },
+  "china": {
+    "name": "Bolsas de Shanghái y Shenzhen",
+    "shortName": "Shanghái / Shenzhen",
+    "city": "Shanghái"
+  },
+  "hkex": {
+    "name": "Hong Kong Exchanges and Clearing (HKEX)",
+    "shortName": "Hong Kong",
+    "city": "Hong Kong"
+  },
+  "krx": {
+    "name": "Korea Exchange (KRX, Bolsa de Corea)",
+    "shortName": "Seúl (KRX)",
+    "city": "Seúl"
+  },
+  "sgx": {
+    "name": "Singapore Exchange (SGX, Bolsa de Singapur)",
+    "shortName": "Singapur (SGX)",
+    "city": "Singapur"
+  },
+  "nse": {
+    "name": "National Stock Exchange of India (NSE)",
+    "shortName": "Bombay (NSE)",
+    "city": "Bombay"
+  },
+  "asx": {
+    "name": "Australian Securities Exchange (ASX)",
+    "shortName": "Sídney (ASX)",
+    "city": "Sídney"
+  },
+  "tase": {
+    "name": "Tel Aviv Stock Exchange (TASE, Bolsa de Tel Aviv)",
+    "shortName": "Tel Aviv (TASE)",
+    "city": "Tel Aviv"
+  }
+}
