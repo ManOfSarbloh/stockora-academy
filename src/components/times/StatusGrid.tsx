@@ -12,7 +12,7 @@ function stateLabel(s: Status): string {
   return t(`tt.state.${s.state}`);
 }
 
-function nextLabel(s: Status, now: Date, zone: string): string | null {
+export function nextLabel(s: Status, now: Date, zone: string): string | null {
   if (!s.nextChange || !s.nextState) return null;
   const ms = s.nextChange.getTime() - now.getTime();
   const what = s.nextState === 'closed' ? t('tt.what.closed') : t(`tt.what.${s.nextState}`);

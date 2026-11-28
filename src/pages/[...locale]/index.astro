@@ -4,13 +4,12 @@ import { localeParams, ACTIVE_LOCALES } from '@/i18n/pages';
 export const getStaticPaths = () => localeParams();
 import DailyQuizWidget from '@/components/quiz/DailyQuizWidget.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import HeroArt from '@/components/art/HeroArt.astro';
 import Icon from '@/components/art/Icon.astro';
 import type { IconName } from '@/components/art/icons';
 import HomeProgress from '@/components/HomeProgress.astro';
+import MarketStrip from '@/components/home/MarketStrip';
 import { getLessonSequence } from '@/lib/lessons';
-import { getCategories } from '@/lib/categories';
-import { TOOLS } from '@/config/tools';
+import { getCategories, STAGES } from '@/lib/categories';
 import { getLocale, intlLocale, t } from '@/i18n';
 import type { UiKey } from '@/i18n';
 import { absoluteUrl, url } from '@/lib/url';
@@ -20,61 +19,69 @@ import MarketWidget from '@/components/times/MarketWidget';
 import type { Exchange } from '@/lib/market-hours';
 import { localizedExchanges } from '@/lib/translations';
 
-// The welcome page explains what the site is. The full learning path lives on /learn.
-// Every count is taken from the content at build time, so the page never goes out of date.
-const [categories, lessons, questions, countries, terms] = await Promise.all([
+/*
+ * Home page. Colour rule (owner, 2026-11-28): blue and snow white (black in dark mode) carry the page;
+ * red is the "breakthrough" and is kept for the moments that matter: the main buttons, the journey
+ * timeline and your slice of the company. Blue bands melt into the page (band-hero, band-blend).
+ * Every count is taken from the content at build time.
+ */
+const [categories, lessons, questions, countries, allExchanges] = await Promise.all([
   getCategories(),
   getLessonSequence(),
   getCollection('quizzes'),
   getCollection('countries'),
-  getCollection('glossary'),
+  getCollection('exchanges'),
 ]);
-const nf = new Intl.NumberFormat(intlLocale[getLocale()]);
-const n = {
-  lessons: nf.format(lessons.length),
-  topics: nf.format(categories.length),
-  questions: nf.format(questions.length),
-  tools: nf.format(TOOLS.length),
-  countries: nf.format(countries.length),
-  terms: nf.format(terms.length),
-  languages: nf.format(ACTIVE_LOCALES.length),
-};
+const locale = getLocale();
+const nf = new Intl.NumberFormat(intlLocale[locale]);
+const pct = (x: number) => new Intl.NumberFormat(intlLocale[locale], { style: 'percent' }).format(x);
 const firstLesson = lessons[0];
 
-const who: [IconName, UiKey][] = [
-  ['sprout', 'home.w.who.new'],
-  ['scales', 'home.w.who.before'],
-  ['news', 'home.w.who.news'],
-];
-const pillars: [UiKey, UiKey][] = [
-  ['home.w.free', 'home.w.freeBody'],
-  ['home.w.private', 'home.w.privateBody'],
-  ['home.w.sources', 'home.w.sourcesBody'],
-];
-const features: { icon: IconName; title: string; body: string; href: string }[] = [
-  { icon: 'learn', title: t('home.w.lessons'), body: t('home.w.lessonsBody', n), href: '/learn' },
-  { icon: 'quiz', title: t('nav.quizzes'), body: t('home.w.quizzesBody', n), href: '/quizzes' },
-  { icon: 'calculator', title: t('nav.tools'), body: t('home.w.toolsBody', n), href: '/tools' },
-  { icon: 'coins', title: t('tools.t.paper-trading'), body: t('home.w.paperBody'), href: '/tools/paper-trading' },
-  { icon: 'candles', title: t('nav.charts'), body: t('home.w.chartsBody'), href: '/charts' },
-  { icon: 'clock', title: t('nav.times'), body: t('home.w.timesBody'), href: '/times' },
-  { icon: 'globe', title: t('nav.world'), body: t('home.w.worldBody', n), href: '/world' },
-  { icon: 'shield', title: t('nav.scams'), body: t('home.w.scamsBody'), href: '/scams' },
-];
-const steps: [UiKey, UiKey][] = [
-  ['home.w.step1', 'home.w.step1Body'],
-  ['home.w.step2', 'home.w.step2Body'],
-  ['home.w.step3', 'home.w.step3Body'],
-];
-const promiseIs: UiKey[] = ['home.w.is1', 'home.w.is2', 'home.w.is3'];
-const promiseNot: UiKey[] = ['home.w.not1', 'home.w.not2', 'home.w.not3'];
+const stageIcons: Record<(typeof STAGES)[number], IconName> = { basics: 'sprout', markets: 'exchange', risk: 'shield', rules: 'globe' };
+const stages = STAGES.map((s) => ({ id: s, icon: stageIcons[s], topics: categories.filter((c) => c.pathStage === s).length }));
 
-const widgetIds = ['wiener-boerse', 'xetra', 'lse', 'nyse', 'jpx'];
-const widgetExchanges = localizedExchanges(
-  (await getCollection('exchanges'))
+const tiles: { icon: IconName; title: string; body: string; href: string; deep: boolean }[] = [
+  { icon: 'coins', title: t('home.play.paper'), body: t('home.play.paperBody'), href: '/tools/paper-trading', deep: true },
+  { icon: 'candles', title: t('nav.charts'), body: t('home.play.chartsBody'), href: '/charts', deep: false },
+  { icon: 'shield', title: t('nav.scams'), body: t('home.play.scamsBody'), href: '/scams', deep: false },
+  { icon: 'clock', title: t('home.play.times'), body: t('home.play.timesBody', { n: nf.format(allExchanges.length) }), href: '/times', deep: true },
+];
+const more: [string, UiKey][] = [
+  ['/quizzes', 'nav.quizzes'],
+  ['/tools', 'nav.tools'],
+  ['/glossary', 'nav.glossary'],
+  ['/world', 'nav.world'],
+  ['/videos', 'nav.videos'],
+  ['/history', 'nav.history'],
+];
+const trust: string[] = [
+  t('home.trust.free'),
+  t('home.trust.noAds'),
+  t('home.trust.noTracking'),
+  t('home.trust.sources'),
+  t('home.trust.languages', { n: nf.format(ACTIVE_LOCALES.length) }),
+  t('home.trust.education'),
+];
+
+// Hero chart: a made-up rising price path (decorative). Filled candles closed higher, hollow ones lower.
+const moves = [10, -6, 14, -4, 16, -8, 12, 18, -6, 14, 10, -5, 12];
+const candles: { x: number; top: number; h: number; wickTop: number; wickBottom: number; up: boolean }[] = [];
+let price = 140;
+moves.forEach((m, i) => {
+  const open = price;
+  const close = price - m;
+  const top = Math.min(open, close);
+  candles.push({ x: 22 + i * 21, top, h: Math.max(3, Math.abs(m)), wickTop: top - 7, wickBottom: top + Math.abs(m) + 7, up: close < open });
+  price = close;
+});
+const trend = candles.map((c) => `${c.x},${c.up ? c.top : c.top + c.h}`).join(' ');
+
+const stripIds = ['wiener-boerse', 'xetra', 'lse', 'nyse', 'jpx'];
+const stripExchanges = localizedExchanges(
+  allExchanges
     .map((e) => e.data as unknown as Exchange)
-    .filter((e) => widgetIds.includes(e.id))
-    .sort((a, b) => widgetIds.indexOf(a.id) - widgetIds.indexOf(b.id)),
+    .filter((e) => stripIds.includes(e.id))
+    .sort((a, b) => stripIds.indexOf(a.id) - stripIds.indexOf(b.id)),
 );
 ---
 
@@ -87,164 +94,457 @@ const widgetExchanges = localizedExchanges(
   })}
 >
   <section class="band-hero">
-    <div class="container-page pt-12 pb-24 sm:pt-16 sm:pb-28 md:flex md:items-center md:justify-between md:gap-10">
-      <div class="min-w-0">
-        <p class="inline-block rounded-full bg-cta px-3 py-1 text-xs font-bold tracking-wide text-on-cta uppercase">{t('home.w.kicker')}</p>
-        <h1 class="mt-3 max-w-2xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">{t('home.w.title')}</h1>
-        <p class="mt-4 max-w-xl text-lg text-muted">{t('home.w.lead')}</p>
-        <div class="mt-7 flex flex-wrap gap-3">
-          <a href={url(firstLesson.href)} class="btn btn-primary">{t('me.startFirst')}</a>
-          <a href="#home-what" class="btn btn-ghost">{t('home.w.tour')} <span aria-hidden="true">↓</span></a>
+    <div class="container-page pt-12 pb-24 sm:pt-16 sm:pb-28">
+      <div class="grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
+        <div>
+          <p class="hero-badge">{t('home.badge')}</p>
+          <h1 class="mt-4 max-w-2xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">{t('home.title')}</h1>
+          <p class="mt-4 max-w-xl text-lg text-muted">{t('home.lead')}</p>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a href={url(firstLesson.href)} class="btn btn-primary">{t('home.start')}</a>
+            <a href="#home-try" class="btn btn-ghost">{t('home.tryIt')} <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="relative mx-auto w-full max-w-md px-2 pt-4 pb-6">
+          <div class="card on-surface p-3">
+            <svg viewBox="0 0 300 190" class="block h-auto w-full" aria-hidden="true" focusable="false">
+              <g stroke="var(--border)" stroke-width="1">
+                <line x1="10" y1="50" x2="290" y2="50"></line>
+                <line x1="10" y1="100" x2="290" y2="100"></line>
+                <line x1="10" y1="150" x2="290" y2="150"></line>
+              </g>
+              <polyline points={trend} fill="none" stroke="var(--candle)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".35"></polyline>
+              {
+                candles.map((c, i) => (
+                  <g class="hero-candle" style={`animation-delay:${i * 0.09}s`}>
+                    <line x1={c.x} y1={c.wickTop} x2={c.x} y2={c.wickBottom} stroke="var(--candle)" stroke-width="1.5" />
+                    <rect x={c.x - 6} y={c.top} width="12" height={c.h} rx="2" fill={c.up ? 'var(--candle)' : 'var(--surface)'} stroke="var(--candle)" stroke-width="1.5" />
+                  </g>
+                ))
+              }
+            </svg>
+          </div>
+          <ul class="hero-chips">
+            <li class="card on-surface hero-chip" style="left:-0.25rem;bottom:0">📚 {t('learn.lessonCount', { n: nf.format(lessons.length) })}</li>
+            <li class="card on-surface hero-chip" style="right:-0.25rem;top:0;animation-delay:.8s">🧠 {t('home.chip.questions', { n: nf.format(questions.length) })}</li>
+            <li class="card on-surface hero-chip max-sm:hidden" style="right:1.5rem;bottom:-0.5rem;animation-delay:1.6s">🌍 {t('home.chip.countries', { n: nf.format(countries.length) })}</li>
+          </ul>
         </div>
       </div>
-      <HeroArt name="learn" class="hidden h-44 w-auto shrink-0 md:block lg:h-52" />
+
+      <div class="mt-10">
+        <MarketStrip client:only="react" exchanges={stripExchanges} href={url('/times')}><div slot="fallback" class="market-strip h-11"></div></MarketStrip>
+      </div>
     </div>
   </section>
 
-  <section id="home-what" class="container-page scroll-mt-24 py-10" aria-labelledby="what-title">
-    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.what.kicker')}</p>
-    <h2 id="what-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.what.title')}</h2>
-    <p class="mt-4 max-w-3xl text-lg leading-relaxed">{t('home.w.what.body')}</p>
-    <ul class="mt-6 grid gap-3 sm:grid-cols-3 sm:gap-4">
-      {
-        pillars.map(([title, body]) => (
-          <li class="card flex gap-3 p-4">
-            <span class="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-cta text-xs font-bold text-on-cta" aria-hidden="true">✓</span>
-            <span>
-              <span class="block font-semibold">{t(title)}</span>
-              <span class="mt-0.5 block text-sm text-muted">{t(body)}</span>
-            </span>
-          </li>
-        ))
-      }
-    </ul>
+  <section id="home-try" class="container-page scroll-mt-24 py-10" aria-labelledby="try-title">
+    <p class="kicker">{t('home.try.kicker')}</p>
+    <h2 id="try-title" class="mt-1 text-2xl font-bold tracking-tight">{t('home.try.title')}</h2>
+    <p class="mt-2 text-muted">{t('home.try.lead')}</p>
+    <div class="mt-6 grid gap-4 md:grid-cols-2">
+      <div class="card p-5" data-home-quiz>
+        <p class="text-sm text-muted">{t('home.q.label')}</p>
+        <p id="home-q" class="mt-1 font-semibold">{t('home.q.text')}</p>
+        <div class="mt-4 grid gap-2" role="group" aria-labelledby="home-q">
+          {
+            [0.01, 0.1, 1].map((x) => (
+              <button type="button" class="quiz-option" data-correct={x === 0.1 ? 'true' : undefined}>
+                <span class="mark" aria-hidden="true" /> {pct(x)}
+              </button>
+            ))
+          }
+        </div>
+        <p class="feedback mt-3 min-h-6 text-sm" aria-live="polite" data-right={t('home.q.right')} data-wrong={t('home.q.wrong')}></p>
+        <a href={url(firstLesson.href)} class="more mt-1 inline-block text-sm font-semibold" hidden>{t('home.q.more')} →</a>
+      </div>
+
+      <div class="card p-5" data-home-slice data-locale={intlLocale[locale]} data-shares={t('home.slice.shares')} data-result={t('home.slice.result')}>
+        <p class="text-sm text-muted">{t('home.slice.label')}</p>
+        <div class="mt-3 flex items-center gap-5">
+          <svg viewBox="0 0 100 100" class="h-28 w-28 shrink-0" aria-hidden="true" focusable="false">
+            <circle cx="50" cy="50" r="44" fill="var(--surface-2)" stroke="var(--border)" stroke-width="1.5"></circle>
+            <path class="slice" fill="var(--accent)"></path>
+          </svg>
+          <div class="min-w-0 flex-1">
+            <label for="home-slice" class="sr-only">{t('home.slice.input')}</label>
+            <input id="home-slice" type="range" min="10" max="1000" step="10" value="250" class="w-full accent-[var(--link)]" />
+            <p class="out mt-2 text-sm" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section class="container-page py-10" aria-labelledby="who-title">
-    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.who.kicker')}</p>
-    <h2 id="who-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.who.title')}</h2>
-    <ul class="mt-6 grid gap-3 sm:grid-cols-3 sm:gap-4">
-      {
-        who.map(([icon, key]) => (
-          <li class="card flex gap-3 p-4">
-            <span class="text-link"><Icon name={icon} size={30} /></span>
-            <span>{t(key)}</span>
-          </li>
-        ))
-      }
-    </ul>
-    <p class="mt-4 max-w-3xl text-muted">{t('home.w.who.note')}</p>
+  <section class="band-soft py-14" aria-labelledby="journey-title">
+    <div class="container-page">
+      <p class="kicker">{t('home.journey.kicker')}</p>
+      <h2 id="journey-title" class="mt-1 text-2xl font-bold tracking-tight">{t('home.journey.title')}</h2>
+      <p class="mt-2 text-muted">{t('home.journey.lead')}</p>
+      <ol class="journey mt-8">
+        {
+          stages.map((s, i) => (
+            <li>
+              <a href={url(i === 0 ? `/learn/${categories[0].slug}` : `/learn#stage-${s.id}`)} class="journey-link">
+                <span class:list={['journey-dot', i === 0 && 'is-start']}>
+                  <Icon name={s.icon} size={22} strokeWidth={3} />
+                </span>
+                <span class="journey-text">
+                  <span class="font-semibold">{t(`stage.${s.id}`)}</span>
+                  <span class="text-sm text-muted">{t('home.journey.topics', { n: nf.format(s.topics) })}</span>
+                  {i === 0 && <span class="text-sm font-semibold text-accent">{t('home.journey.start')}</span>}
+                </span>
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
   </section>
 
-  <section class="container-page py-10" aria-labelledby="inside-title">
-    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.inside.kicker')}</p>
-    <h2 id="inside-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.inside.title')}</h2>
+  <section class="container-page py-12" aria-labelledby="play-title">
+    <p class="kicker">{t('home.play.kicker')}</p>
+    <h2 id="play-title" class="mt-1 text-2xl font-bold tracking-tight">{t('home.play.title')}</h2>
     <ul class="mt-6 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
       {
-        features.map((f) => (
+        tiles.map((tile) => (
           <li>
-            <a href={url(f.href)} class="card group flex h-full gap-4 p-4 text-text no-underline transition-colors hover:border-accent-bar">
-              <span class="icon-tile">
-                <Icon name={f.icon} size={28} />
-              </span>
-              <span class="min-w-0">
-                <span class="block font-semibold group-hover:text-link">{f.title}</span>
-                <span class="mt-1 block text-sm text-muted">{f.body}</span>
-              </span>
+            <a href={url(tile.href)} class:list={['play-tile', tile.deep ? 'is-deep' : 'is-soft']}>
+              <Icon name={tile.icon} size={30} />
+              <span class="mt-3 block text-lg font-semibold">{tile.title}</span>
+              <span class="tile-body mt-1 block text-sm">{tile.body}</span>
             </a>
           </li>
         ))
       }
     </ul>
-    <p class="mt-4 text-muted">
-      {t('home.w.also')}
-      <a href={url('/glossary')}>{t('home.w.glossary', n)}</a> ·
-      <a href={url('/videos')}>{t('nav.videos')}</a> ·
-      <a href={url('/history')}>{t('nav.history')}</a>
+    <p class="mt-5 text-sm text-muted">
+      {t('home.more')}
+      {
+        more.map(([href, key], i) => (
+          <>
+            {i > 0 && ' · '}
+            <a href={url(href)}>{t(key)}</a>
+          </>
+        ))
+      }
     </p>
   </section>
 
-  <section id="home-how" class="container-page py-10" aria-labelledby="how-title">
-    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.how.kicker')}</p>
-    <h2 id="how-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.how.title')}</h2>
-    <ol class="mt-6 grid gap-5 sm:grid-cols-3">
-      {
-        steps.map(([title, body], i) => (
-          <li class="flex gap-3">
-            <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cta text-sm font-bold text-on-cta" aria-hidden="true">{i + 1}</span>
-            <span>
-              <span class="block font-semibold">{t(title)}</span>
-              <span class="mt-0.5 block text-muted">{t(body)}</span>
-            </span>
-          </li>
-        ))
-      }
-    </ol>
-    <p class="mt-6 flex gap-2 text-sm text-muted"><span aria-hidden="true">🔒</span>{t('home.w.how.private')}</p>
-  </section>
-
-  <section id="home-widgets" class="band-blend mt-6 py-20" aria-labelledby="widgets-title">
+  <section id="home-widgets" class="band-blend py-20" aria-labelledby="widgets-title">
     <div class="container-page">
       <h2 id="widgets-title" class="text-2xl font-bold tracking-tight">{t('home.widgets.title')}</h2>
       <ul class="mt-5 grid gap-4 sm:grid-cols-3">
         <li><HomeProgress /></li>
-        <li><MarketWidget client:only="react" exchanges={widgetExchanges} href={url('/times')}><div slot="fallback" class="island-fallback h-[250px]"></div></MarketWidget></li>
+        <li><MarketWidget client:only="react" exchanges={stripExchanges} href={url('/times')}><div slot="fallback" class="island-fallback h-[250px]"></div></MarketWidget></li>
         <li><DailyQuizWidget /></li>
       </ul>
     </div>
   </section>
   <script is:inline>
-    // Returning learners (flag set before paint in BaseLayout) get their dashboard right under the welcome.
+    // Returning learners (flag set before paint in BaseLayout) get their dashboard right under the hero.
     // Moved in the document itself, so reading and keyboard order match what is shown.
     if (document.documentElement.hasAttribute('data-returning')) {
       var w = document.getElementById('home-widgets');
-      var p = document.getElementById('home-what');
+      var p = document.getElementById('home-try');
       if (w && p) {
         p.parentNode.insertBefore(w, p);
-        w.classList.remove('mt-6');
         w.classList.replace('py-20', 'pb-16');
       }
     }
   </script>
 
-  <section class="container-page py-10" aria-labelledby="promise-title">
-    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.promise.kicker')}</p>
-    <h2 id="promise-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.promise.title')}</h2>
-    <div class="card mt-6 grid gap-x-8 gap-y-3 p-6 sm:grid-cols-2">
-      <ul class="space-y-3">
-        {
-          promiseIs.map((k) => (
-            <li class="flex gap-3">
-              <span class="font-bold text-accent" aria-hidden="true">✓</span>
-              <span>{t(k, n)}</span>
-            </li>
-          ))
-        }
-      </ul>
-      <ul class="space-y-3">
-        {
-          promiseNot.map((k) => (
-            <li class="flex gap-3">
-              <span class="font-bold text-muted" aria-hidden="true">✕</span>
-              <span>{t(k)}</span>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-    <p class="mt-3 text-sm text-muted">
+  <section class="container-page py-8">
+    <ul class="trust-row">
+      {trust.map((x) => <li>{x}</li>)}
+    </ul>
+    <p class="mt-3 text-center text-sm text-muted">
       <a href={url('/about')}>{t('footer.about')}</a> · <a href={url('/disclaimer')}>{t('footer.disclaimer')}</a>
     </p>
   </section>
 
-  <section class="container-page pt-6 pb-4" aria-labelledby="end-title">
-    <div class="card on-surface px-6 py-10 text-center">
-      <h2 id="end-title" class="text-2xl font-bold tracking-tight text-balance">{t('home.w.end.title')}</h2>
-      <p class="mt-2 text-muted">{t('home.w.end.lesson', { title: firstLesson.title })}</p>
+  <section class="py-14 text-center" aria-labelledby="end-title">
+    <div class="container-page">
+      <h2 id="end-title" class="text-3xl font-bold tracking-tight text-balance">{t('home.end.title')}</h2>
+      <p class="mt-2 text-muted">{t('home.end.lesson', { title: firstLesson.title })}</p>
       <div class="mt-6 flex flex-wrap justify-center gap-3">
-        <a href={url(firstLesson.href)} class="btn btn-primary">{t('home.w.end.start')}</a>
-        <a href={url('/learn')} class="btn btn-ghost">{t('home.w.end.browse', n)}</a>
+        <a href={url(firstLesson.href)} class="btn btn-primary">{t('home.end.start')}</a>
+        <a href={url('/learn')} class="btn btn-ghost">{t('home.end.browse', { n: nf.format(categories.length) })}</a>
       </div>
     </div>
   </section>
 </BaseLayout>
+
+<script>
+  // "Try it": one quiz question and the share slider. Both work without any storage.
+  for (const box of document.querySelectorAll<HTMLElement>('[data-home-quiz]')) {
+    const feedback = box.querySelector<HTMLElement>('.feedback')!;
+    const more = box.querySelector<HTMLElement>('.more')!;
+    const options = [...box.querySelectorAll<HTMLButtonElement>('.quiz-option')];
+    for (const b of options) {
+      b.addEventListener('click', () => {
+        const right = b.dataset.correct === 'true';
+        for (const o of options) o.disabled = true;
+        b.dataset.state = right ? 'right' : 'wrong';
+        b.querySelector('.mark')!.textContent = right ? '✓' : '✕';
+        if (!right) {
+          const c = options.find((o) => o.dataset.correct === 'true')!;
+          c.dataset.state = 'right';
+          c.querySelector('.mark')!.textContent = '✓';
+        }
+        feedback.textContent = (right ? feedback.dataset.right : feedback.dataset.wrong) ?? '';
+        feedback.dataset.state = right ? 'right' : 'wrong';
+        more.hidden = false;
+      });
+    }
+  }
+
+  for (const box of document.querySelectorAll<HTMLElement>('[data-home-slice]')) {
+    const input = box.querySelector<HTMLInputElement>('input')!;
+    const out = box.querySelector<HTMLElement>('.out')!;
+    const slice = box.querySelector<SVGPathElement>('.slice')!;
+    const locale = box.dataset.locale ?? 'en-GB';
+    const num = new Intl.NumberFormat(locale);
+    const pct = new Intl.NumberFormat(locale, { style: 'percent', maximumFractionDigits: 0 });
+    const render = () => {
+      const n = Number(input.value);
+      const f = n / 1000;
+      const shares = (box.dataset.shares ?? '').replace('{n}', num.format(n)).replace('{total}', num.format(1000));
+      const result = (box.dataset.result ?? '').replaceAll('{pct}', pct.format(f));
+      out.replaceChildren(Object.assign(document.createElement('strong'), { textContent: shares }), document.createElement('br'), result);
+      if (f >= 1) {
+        slice.setAttribute('d', 'M50 6 A44 44 0 1 1 49.99 6 Z');
+        return;
+      }
+      const a = f * 2 * Math.PI;
+      const x = 50 + 44 * Math.sin(a);
+      const y = 50 - 44 * Math.cos(a);
+      slice.setAttribute('d', `M50 50 L50 6 A44 44 0 ${f > 0.5 ? 1 : 0} 1 ${x.toFixed(2)} ${y.toFixed(2)} Z`);
+    };
+    input.addEventListener('input', render);
+    render();
+  }
+</script>
+
+<style>
+  /* Candles are the brand's sky blue in both modes. */
+  .band-hero {
+    --candle: #0096fa;
+  }
+  .hero-badge {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 0.3rem 0.85rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: var(--c-surface);
+    color: var(--c-text);
+  }
+  .hero-candle {
+    transform-box: fill-box;
+    transform-origin: bottom;
+    animation: candle-rise 0.5s ease-out both;
+  }
+  @keyframes candle-rise {
+    from {
+      transform: scaleY(0);
+      opacity: 0;
+    }
+    to {
+      transform: scaleY(1);
+      opacity: 1;
+    }
+  }
+  .hero-chips {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .hero-chip {
+    position: absolute;
+    padding: 0.35rem 0.7rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+    animation: chip-float 3.2s ease-in-out infinite;
+  }
+  @keyframes chip-float {
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+  /* Live markets: a navy bar inside the hero, so the blue still melts into the page below it. */
+  :global(.market-strip) {
+    border-radius: 0.875rem;
+    background: var(--navy);
+    color: #fff;
+    padding: 0.6rem 1rem;
+  }
+  :global(.market-strip a) {
+    color: #fff;
+  }
+  :global(.market-strip .strip-muted) {
+    color: #cfe3f5;
+  }
+  .kicker {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--link);
+  }
+  .quiz-option {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 0.625rem;
+    background: var(--surface);
+    padding: 0.6rem 0.9rem;
+    text-align: left;
+    font-weight: 600;
+    transition: border-color 0.15s;
+  }
+  .quiz-option:not(:disabled):hover {
+    border-color: var(--link);
+  }
+  .quiz-option .mark {
+    display: inline-block;
+    width: 1rem;
+  }
+  .quiz-option[data-state='right'] {
+    border-color: var(--link);
+    background: var(--surface-2);
+  }
+  .quiz-option[data-state='wrong'] {
+    color: var(--muted);
+  }
+  .feedback[data-state='right'] {
+    color: var(--link);
+    font-weight: 600;
+  }
+  /* A soft blue section that melts into the page at both ends (light: faint blue, dark: lifted black). */
+  .band-soft {
+    background: linear-gradient(to bottom, var(--bg) 0, var(--surface-2) 3rem, var(--surface-2) calc(100% - 3rem), var(--bg) 100%);
+  }
+  /* The journey: the red "breakthrough" line, vertical on phones and horizontal from 640px. */
+  .journey {
+    position: relative;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .journey::before {
+    content: '';
+    position: absolute;
+    top: 1.5rem;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    width: 3px;
+    transform: translateX(-50%);
+    border-radius: 2px;
+    background: var(--accent);
+  }
+  .journey-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .journey-dot {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    border: 3px solid var(--accent);
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--accent);
+    /* The icons' second colour follows the dot, so the whole timeline is red. */
+    --teal: currentColor;
+    transition: transform 0.15s;
+  }
+  .journey-dot.is-start {
+    background: var(--accent);
+    color: #fff;
+  }
+  .journey-link:hover .journey-dot {
+    transform: scale(1.08);
+  }
+  .journey-text {
+    display: flex;
+    flex-direction: column;
+  }
+  @media (min-width: 640px) {
+    .journey {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .journey::before {
+      top: 1.5rem;
+      bottom: auto;
+      left: 12.5%;
+      right: 12.5%;
+      width: auto;
+      height: 3px;
+      transform: translateY(-50%);
+    }
+    .journey-link {
+      flex-direction: column;
+      gap: 0.6rem;
+      text-align: center;
+    }
+    .journey-text {
+      align-items: center;
+    }
+  }
+  .play-tile {
+    display: block;
+    height: 100%;
+    border-radius: 0.875rem;
+    padding: 1.25rem;
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .play-tile:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 0 2px var(--link);
+  }
+  .play-tile.is-deep {
+    background: var(--navy);
+    color: #fff;
+  }
+  .play-tile.is-deep .tile-body {
+    color: #cfe3f5;
+  }
+  :global(.dark) .play-tile.is-deep {
+    background: var(--sky);
+  }
+  .play-tile.is-soft {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+  }
+  .play-tile.is-soft :global(svg) {
+    color: var(--link);
+  }
+  .play-tile.is-soft .tile-body {
+    color: var(--muted);
+  }
+  .trust-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+    font-size: 0.95rem;
+  }
+  .trust-row li::before {
+    content: '✓ ';
+    color: var(--link);
+    font-weight: 700;
+  }
+</style>

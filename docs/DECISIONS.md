@@ -521,15 +521,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Rules | No broker names, no defaults taken from real brokers, no recommendation: the defaults are the made-up example from the lesson "Choosing a broker" (€3,000 of a US share: €16 vs €12), which now links to the tool. The tool says that only buying is counted (selling costs again), that spreads, exchange fees and taxes are not included, and that the figures must come from the official price list of an authorised firm |
 | Code | brokerCost() in src/lib/calc.ts with tests (lesson example, minimum fee, custody fee, foreign share); BrokerCostCalculator in Calculators.tsx; keys calc.bc.* and calc.f.bc1–3 in all languages |
 
-## Welcome home page (2026-11-28)
+## New home page and one colour system for light and dark (2026-11-29)
 
 | Decision | Detail |
 |---|---|
-| Why | The owner wanted the home page to welcome people and explain what the site is, instead of sending them straight into the 23 topic cards. Chosen from a mockup on 2026-11-27 |
-| Sections | Welcome hero (start the first lesson / "Show me around") → What is this website (plus free / no ads or tracking / sources and review dates) → Who is it for → What you'll find here (lessons, quizzes, tools, paper trading, Chart School, Trading Times, World Markets, Scam Shield; glossary, videos, history) → How it works (3 steps; progress stays in the browser) → dashboard → Our promise (is / is not) → start lesson 1 or browse all topics. The learning path itself is on /learn only |
-| Facts | Every claim comes from the About and Privacy pages. All counts (lessons, topics, quiz questions, tools, countries, glossary terms, languages) are counted from the content at build time, so they never go stale |
-| Returning learners | Unchanged rule: the dashboard moves right under the hero |
-| Texts | Keys home.w.* in all languages (Russian too, since ru.ts must have every key for astro check; Russian counts are written as "Уроков: 196" to avoid plural forms). Removed home.hero.*, home.pie.*, home.path.*, home.trust.* and home.categories.title |
+| Why | The owner wanted a welcoming, exciting front page instead of sending visitors straight into the topic cards. A first, text-heavy welcome version (2026-11-28) was replaced before publishing by this livelier one, chosen from mockups |
+| Colour rule (owner) | Blue and snow white are the primary colours (black instead of snow white in dark mode). Red is "the breakthrough" that makes the site come alive: it is kept for the moments that matter (main buttons, the header line, progress, the learning-journey timeline, your slice of the company) and never means "wrong" or "loss". The soft blends where the blue bands melt into the page stay in both modes |
+| Dark mode | Same website with the lights off: the red is now the same red as in light mode (was wine #8c1c2e and pink #ff7a7a); small red text is a touch brighter (#ff4a33, 5.8:1 on the dark background). Blue bands, black background and surfaces are unchanged |
+| Sections | Hero (badge, title, two buttons, animated candle chart with floating counts) with a live "Markets right now" strip (MarketStrip island, same statusAt() logic as Trading Times) → Try it in 10 seconds (one quiz question with instant feedback, and the share slider: your slice of 1,000 shares) → Your journey (the four learning-path stages on a red timeline, vertical on phones) → Play, practise, explore (paper trading, Chart School, Scam Shield, Trading Times) → dashboard (moves up for returning learners) → trust line → first lesson. The full learning path is on /learn |
+| Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
+| Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
 ## Exchange names in every language (2026-11-28)
 

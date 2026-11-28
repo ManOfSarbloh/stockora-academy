@@ -93,10 +93,12 @@
   --teal: #0099ff;
   --on-navy: #ffffff;
   --red: #fa2406;
-  --cta: #8c1c2e;
-  --cta-ring: rgb(255 150 170 / 0.35);
-  --accent-text: #ff7a7a;
-  --accent: #ff7a7a;
+  /* Red is the same "breakthrough" red as in light mode (buttons, the header line, progress, the
+   * journey timeline); only small red text is a touch brighter so it stays readable on black (5.8:1). */
+  --cta: #e0230a;
+  --cta-ring: transparent;
+  --accent-text: #ff4a33;
+  --accent: #fa2406;
   --on-cta: #ffffff;
   --warn-bg: #2b2210;
   --warn-border: #b7862e;
