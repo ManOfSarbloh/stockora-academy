@@ -521,6 +521,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Rules | No broker names, no defaults taken from real brokers, no recommendation: the defaults are the made-up example from the lesson "Choosing a broker" (€3,000 of a US share: €16 vs €12), which now links to the tool. The tool says that only buying is counted (selling costs again), that spreads, exchange fees and taxes are not included, and that the figures must come from the official price list of an authorised firm |
 | Code | brokerCost() in src/lib/calc.ts with tests (lesson example, minimum fee, custody fee, foreign share); BrokerCostCalculator in Calculators.tsx; keys calc.bc.* and calc.f.bc1–3 in all languages |
 
+## Welcome home page (2026-11-28)
+
+| Decision | Detail |
+|---|---|
+| Why | The owner wanted the home page to welcome people and explain what the site is, instead of sending them straight into the 23 topic cards. Chosen from a mockup on 2026-11-27 |
+| Sections | Welcome hero (start the first lesson / "Show me around") → What is this website (plus free / no ads or tracking / sources and review dates) → Who is it for → What you'll find here (lessons, quizzes, tools, paper trading, Chart School, Trading Times, World Markets, Scam Shield; glossary, videos, history) → How it works (3 steps; progress stays in the browser) → dashboard → Our promise (is / is not) → start lesson 1 or browse all topics. The learning path itself is on /learn only |
+| Facts | Every claim comes from the About and Privacy pages. All counts (lessons, topics, quiz questions, tools, countries, glossary terms, languages) are counted from the content at build time, so they never go stale |
+| Returning learners | Unchanged rule: the dashboard moves right under the hero |
+| Texts | Keys home.w.* in all languages (Russian too, since ru.ts must have every key for astro check; Russian counts are written as "Уроков: 196" to avoid plural forms). Removed home.hero.*, home.pie.*, home.path.*, home.trust.* and home.categories.title |
+
 ## Open items
 
 - January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors) and NSE's 2027 Muhurat date (usually announced in October).

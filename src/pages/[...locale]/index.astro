@@ -1,34 +1,72 @@
 ---
-import { localeParams } from '@/i18n/pages';
+import { localeParams, ACTIVE_LOCALES } from '@/i18n/pages';
 
 export const getStaticPaths = () => localeParams();
 import DailyQuizWidget from '@/components/quiz/DailyQuizWidget.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import CategoryCard from '@/components/CategoryCard.astro';
+import HeroArt from '@/components/art/HeroArt.astro';
+import Icon from '@/components/art/Icon.astro';
+import type { IconName } from '@/components/art/icons';
 import HomeProgress from '@/components/HomeProgress.astro';
-import ProgressScript from '@/components/ProgressScript.astro';
-import { getLessonKeysByCategory } from '@/lib/lessons';
-import { getCategories, STAGES } from '@/lib/categories';
-import { t } from '@/i18n';
+import { getLessonSequence } from '@/lib/lessons';
+import { getCategories } from '@/lib/categories';
+import { TOOLS } from '@/config/tools';
+import { getLocale, intlLocale, t } from '@/i18n';
+import type { UiKey } from '@/i18n';
 import { absoluteUrl, url } from '@/lib/url';
 import * as seo from '@/lib/seo';
 import { getCollection } from 'astro:content';
 import MarketWidget from '@/components/times/MarketWidget';
 import type { Exchange } from '@/lib/market-hours';
 
-const categories = await getCategories();
-const keys = await getLessonKeysByCategory();
-const first = categories[0];
+// The welcome page explains what the site is. The full learning path lives on /learn.
+// Every count is taken from the content at build time, so the page never goes out of date.
+const [categories, lessons, questions, countries, terms] = await Promise.all([
+  getCategories(),
+  getLessonSequence(),
+  getCollection('quizzes'),
+  getCollection('countries'),
+  getCollection('glossary'),
+]);
+const nf = new Intl.NumberFormat(intlLocale[getLocale()]);
+const n = {
+  lessons: nf.format(lessons.length),
+  topics: nf.format(categories.length),
+  questions: nf.format(questions.length),
+  tools: nf.format(TOOLS.length),
+  countries: nf.format(countries.length),
+  terms: nf.format(terms.length),
+  languages: nf.format(ACTIVE_LOCALES.length),
+};
+const firstLesson = lessons[0];
 
-// Ownership example for the hero: 100 of 1,000 shares = 10 %.
-const owned = 0.1;
-const angle = owned * 2 * Math.PI;
-const r = 70;
-const cx = 90;
-const cy = 90;
-const x = cx + r * Math.sin(angle);
-const y = cy - r * Math.cos(angle);
-const lift = { dx: 6 * Math.sin(angle / 2), dy: -6 * Math.cos(angle / 2) };
+const who: [IconName, UiKey][] = [
+  ['sprout', 'home.w.who.new'],
+  ['scales', 'home.w.who.before'],
+  ['news', 'home.w.who.news'],
+];
+const pillars: [UiKey, UiKey][] = [
+  ['home.w.free', 'home.w.freeBody'],
+  ['home.w.private', 'home.w.privateBody'],
+  ['home.w.sources', 'home.w.sourcesBody'],
+];
+const features: { icon: IconName; title: string; body: string; href: string }[] = [
+  { icon: 'learn', title: t('home.w.lessons'), body: t('home.w.lessonsBody', n), href: '/learn' },
+  { icon: 'quiz', title: t('nav.quizzes'), body: t('home.w.quizzesBody', n), href: '/quizzes' },
+  { icon: 'calculator', title: t('nav.tools'), body: t('home.w.toolsBody', n), href: '/tools' },
+  { icon: 'coins', title: t('tools.t.paper-trading'), body: t('home.w.paperBody'), href: '/tools/paper-trading' },
+  { icon: 'candles', title: t('nav.charts'), body: t('home.w.chartsBody'), href: '/charts' },
+  { icon: 'clock', title: t('nav.times'), body: t('home.w.timesBody'), href: '/times' },
+  { icon: 'globe', title: t('nav.world'), body: t('home.w.worldBody', n), href: '/world' },
+  { icon: 'shield', title: t('nav.scams'), body: t('home.w.scamsBody'), href: '/scams' },
+];
+const steps: [UiKey, UiKey][] = [
+  ['home.w.step1', 'home.w.step1Body'],
+  ['home.w.step2', 'home.w.step2Body'],
+  ['home.w.step3', 'home.w.step3Body'],
+];
+const promiseIs: UiKey[] = ['home.w.is1', 'home.w.is2', 'home.w.is3'];
+const promiseNot: UiKey[] = ['home.w.not1', 'home.w.not2', 'home.w.not3'];
 
 const widgetIds = ['wiener-boerse', 'xetra', 'lse', 'nyse', 'jpx'];
 const widgetExchanges = (await getCollection('exchanges'))
@@ -46,97 +84,164 @@ const widgetExchanges = (await getCollection('exchanges'))
   })}
 >
   <section class="band-hero">
-    <div class="container-page grid items-center gap-10 pt-12 pb-24 sm:pt-16 sm:pb-28 lg:grid-cols-[1.25fr_1fr]">
-      <div>
-        <h1 class="text-4xl font-bold tracking-tight text-balance sm:text-5xl">{t('home.hero.title')}</h1>
-        <p class="mt-4 max-w-xl text-lg text-muted">{t('home.hero.lead')}</p>
+    <div class="container-page pt-12 pb-24 sm:pt-16 sm:pb-28 md:flex md:items-center md:justify-between md:gap-10">
+      <div class="min-w-0">
+        <p class="inline-block rounded-full bg-cta px-3 py-1 text-xs font-bold tracking-wide text-on-cta uppercase">{t('home.w.kicker')}</p>
+        <h1 class="mt-3 max-w-2xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">{t('home.w.title')}</h1>
+        <p class="mt-4 max-w-xl text-lg text-muted">{t('home.w.lead')}</p>
         <div class="mt-7 flex flex-wrap gap-3">
-          <a href={url(`/learn/${first.slug}`)} class="btn btn-primary">{t('home.hero.start')}</a>
-          <a href={url('/learn')} class="btn btn-ghost">{t('home.hero.browse')}</a>
+          <a href={url(firstLesson.href)} class="btn btn-primary">{t('me.startFirst')}</a>
+          <a href="#home-what" class="btn btn-ghost">{t('home.w.tour')} <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-
-      <figure class="card mx-auto w-full max-w-sm p-6">
-        <svg viewBox="0 0 180 180" class="mx-auto h-44 w-44" role="img" aria-labelledby="pie-title">
-          <title id="pie-title">{t('home.pie.title')}</title>
-          <path
-            d={`M${cx} ${cy} L${x} ${y} A${r} ${r} 0 1 1 ${cx} ${cy - r} Z`}
-            fill="var(--surface-2)"
-            stroke="var(--border)"
-            stroke-width="1.5"></path>
-          <path
-            d={`M${cx + lift.dx} ${cy + lift.dy} L${cx + lift.dx} ${cy - r + lift.dy} A${r} ${r} 0 0 1 ${x + lift.dx} ${y + lift.dy} Z`}
-            fill="var(--accent)"></path>
-        </svg>
-        <figcaption class="mt-4 text-center">
-          <p class="font-semibold">{t('home.pie.caption')}</p>
-          <p class="mt-1 text-sm text-muted">{t('home.pie.body')}</p>
-        </figcaption>
-      </figure>
+      <HeroArt name="learn" class="hidden h-44 w-auto shrink-0 md:block lg:h-52" />
     </div>
   </section>
 
-  <section id="home-path" class="container-page py-12" aria-labelledby="path-title">
-    <h2 id="path-title" class="title-accent text-2xl font-bold tracking-tight">{t('home.path.title')}</h2>
-    <p class="mt-2 max-w-2xl text-muted">{t('home.path.lead')}</p>
-
-    {
-      STAGES.map((stage, i) => (
-        <div class="mt-10">
-          <h3 class="flex items-center gap-3 text-lg font-bold">
-            <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-cta text-xs font-bold text-on-cta">{i + 1}</span>
-            {t(`stage.${stage}`)}
-          </h3>
-          <p class="mt-1 text-sm text-muted">{t(`stage.${stage}.lead`)}</p>
-          <ul class="mt-4 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
-            {categories
-              .filter((c) => c.pathStage === stage)
-              .map((c) => (
-                <li>
-                  <CategoryCard category={c} step={c.pathOrder} lessonKeys={keys[c.id]} compact />
-                </li>
-              ))}
-          </ul>
-        </div>
-      ))
-    }
+  <section id="home-what" class="container-page scroll-mt-24 py-10" aria-labelledby="what-title">
+    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.what.kicker')}</p>
+    <h2 id="what-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.what.title')}</h2>
+    <p class="mt-4 max-w-3xl text-lg leading-relaxed">{t('home.w.what.body')}</p>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-3 sm:gap-4">
+      {
+        pillars.map(([title, body]) => (
+          <li class="card flex gap-3 p-4">
+            <span class="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-cta text-xs font-bold text-on-cta" aria-hidden="true">✓</span>
+            <span>
+              <span class="block font-semibold">{t(title)}</span>
+              <span class="mt-0.5 block text-sm text-muted">{t(body)}</span>
+            </span>
+          </li>
+        ))
+      }
+    </ul>
   </section>
 
-  <section id="home-widgets" class="band-blend mt-12 py-20" aria-labelledby="widgets-title">
-    <div class="container-page">
-    <h2 id="widgets-title" class="text-2xl font-bold tracking-tight">{t('home.widgets.title')}</h2>
-    <ul class="mt-5 grid gap-4 sm:grid-cols-3">
-      <li><HomeProgress /></li>
-      <li><MarketWidget client:only="react" exchanges={widgetExchanges} href={url('/times')}><div slot="fallback" class="island-fallback h-[250px]"></div></MarketWidget></li>
-      <li><DailyQuizWidget /></li>
+  <section class="container-page py-10" aria-labelledby="who-title">
+    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.who.kicker')}</p>
+    <h2 id="who-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.who.title')}</h2>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-3 sm:gap-4">
+      {
+        who.map(([icon, key]) => (
+          <li class="card flex gap-3 p-4">
+            <span class="text-link"><Icon name={icon} size={30} /></span>
+            <span>{t(key)}</span>
+          </li>
+        ))
+      }
     </ul>
+    <p class="mt-4 max-w-3xl text-muted">{t('home.w.who.note')}</p>
+  </section>
+
+  <section class="container-page py-10" aria-labelledby="inside-title">
+    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.inside.kicker')}</p>
+    <h2 id="inside-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.inside.title')}</h2>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
+      {
+        features.map((f) => (
+          <li>
+            <a href={url(f.href)} class="card group flex h-full gap-4 p-4 text-text no-underline transition-colors hover:border-accent-bar">
+              <span class="icon-tile">
+                <Icon name={f.icon} size={28} />
+              </span>
+              <span class="min-w-0">
+                <span class="block font-semibold group-hover:text-link">{f.title}</span>
+                <span class="mt-1 block text-sm text-muted">{f.body}</span>
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-4 text-muted">
+      {t('home.w.also')}
+      <a href={url('/glossary')}>{t('home.w.glossary', n)}</a> ·
+      <a href={url('/videos')}>{t('nav.videos')}</a> ·
+      <a href={url('/history')}>{t('nav.history')}</a>
+    </p>
+  </section>
+
+  <section id="home-how" class="container-page py-10" aria-labelledby="how-title">
+    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.how.kicker')}</p>
+    <h2 id="how-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.how.title')}</h2>
+    <ol class="mt-6 grid gap-5 sm:grid-cols-3">
+      {
+        steps.map(([title, body], i) => (
+          <li class="flex gap-3">
+            <span class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cta text-sm font-bold text-on-cta" aria-hidden="true">{i + 1}</span>
+            <span>
+              <span class="block font-semibold">{t(title)}</span>
+              <span class="mt-0.5 block text-muted">{t(body)}</span>
+            </span>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="mt-6 flex gap-2 text-sm text-muted"><span aria-hidden="true">🔒</span>{t('home.w.how.private')}</p>
+  </section>
+
+  <section id="home-widgets" class="band-blend mt-6 py-20" aria-labelledby="widgets-title">
+    <div class="container-page">
+      <h2 id="widgets-title" class="text-2xl font-bold tracking-tight">{t('home.widgets.title')}</h2>
+      <ul class="mt-5 grid gap-4 sm:grid-cols-3">
+        <li><HomeProgress /></li>
+        <li><MarketWidget client:only="react" exchanges={widgetExchanges} href={url('/times')}><div slot="fallback" class="island-fallback h-[250px]"></div></MarketWidget></li>
+        <li><DailyQuizWidget /></li>
+      </ul>
     </div>
   </section>
   <script is:inline>
-    // Returning learners (flag set before paint in BaseLayout) get their dashboard above the learning path.
+    // Returning learners (flag set before paint in BaseLayout) get their dashboard right under the welcome.
     // Moved in the document itself, so reading and keyboard order match what is shown.
     if (document.documentElement.hasAttribute('data-returning')) {
       var w = document.getElementById('home-widgets');
-      var p = document.getElementById('home-path');
+      var p = document.getElementById('home-what');
       if (w && p) {
         p.parentNode.insertBefore(w, p);
-        w.classList.remove('mt-12');
+        w.classList.remove('mt-6');
+        w.classList.replace('py-20', 'pb-16');
       }
     }
   </script>
 
-  <section class="container-page mt-4" aria-labelledby="trust-title">
-    <div class="card grid gap-6 p-6 sm:grid-cols-2">
-      <h2 id="trust-title" class="text-xl font-bold sm:col-span-2">{t('home.trust.title')}</h2>
-      <p class="flex gap-3">
-        <span class="font-bold text-accent" aria-hidden="true">✓</span>
-        <span>{t('home.trust.is')}</span>
-      </p>
-      <p class="flex gap-3">
-        <span class="font-bold text-muted" aria-hidden="true">✕</span>
-        <span>{t('home.trust.isNot')}</span>
-      </p>
+  <section class="container-page py-10" aria-labelledby="promise-title">
+    <p class="text-xs font-bold tracking-wide text-accent uppercase">{t('home.w.promise.kicker')}</p>
+    <h2 id="promise-title" class="title-accent mt-1 text-2xl font-bold tracking-tight">{t('home.w.promise.title')}</h2>
+    <div class="card mt-6 grid gap-x-8 gap-y-3 p-6 sm:grid-cols-2">
+      <ul class="space-y-3">
+        {
+          promiseIs.map((k) => (
+            <li class="flex gap-3">
+              <span class="font-bold text-accent" aria-hidden="true">✓</span>
+              <span>{t(k, n)}</span>
+            </li>
+          ))
+        }
+      </ul>
+      <ul class="space-y-3">
+        {
+          promiseNot.map((k) => (
+            <li class="flex gap-3">
+              <span class="font-bold text-muted" aria-hidden="true">✕</span>
+              <span>{t(k)}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+    <p class="mt-3 text-sm text-muted">
+      <a href={url('/about')}>{t('footer.about')}</a> · <a href={url('/disclaimer')}>{t('footer.disclaimer')}</a>
+    </p>
+  </section>
+
+  <section class="container-page pt-6 pb-4" aria-labelledby="end-title">
+    <div class="card on-surface px-6 py-10 text-center">
+      <h2 id="end-title" class="text-2xl font-bold tracking-tight text-balance">{t('home.w.end.title')}</h2>
+      <p class="mt-2 text-muted">{t('home.w.end.lesson', { title: firstLesson.title })}</p>
+      <div class="mt-6 flex flex-wrap justify-center gap-3">
+        <a href={url(firstLesson.href)} class="btn btn-primary">{t('home.w.end.start')}</a>
+        <a href={url('/learn')} class="btn btn-ghost">{t('home.w.end.browse', n)}</a>
+      </div>
     </div>
   </section>
-  <ProgressScript />
 </BaseLayout>
