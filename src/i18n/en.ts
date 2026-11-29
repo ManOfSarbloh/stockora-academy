@@ -3,7 +3,7 @@ export const en = {
   'site.name': 'Stockora Academy',
   'site.shortName': 'Stockora',
   'site.tagline': 'Learn how the stock market really works.',
-  'site.ogImageAlt': 'Stockora Academy logo with the line "Learn how the stock market really works."',
+  'site.ogImageAlt': 'Stockora Academy logo with the line “{title}”',
   'site.description':
     'A free, beginner-friendly learning site about stocks, trading and stock markets around the world. Education only, no investment advice.',
 

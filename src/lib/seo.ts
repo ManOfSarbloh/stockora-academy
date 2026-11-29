@@ -77,3 +77,6 @@ export function lesson(opts: {
 export function toScript(data: JsonLd | JsonLd[]): string {
   return JSON.stringify(data).replace(/</g, '\\u003c');
 }
+
+/** The share image for a page language (scripts/build-og-image.mjs makes one per site language). */
+export const ogImagePath = (locale: string) => (locale === 'en' ? '/og-default.png' : `/og-${locale}.png`);

@@ -5,7 +5,7 @@ export const fr: Dictionary = {
   'site.name': "Stockora Academy",
   'site.shortName': "Stockora",
   'site.tagline': "Comprenez vraiment comment fonctionne la Bourse.",
-  'site.ogImageAlt': "Logo de Stockora Academy avec la phrase « Learn how the stock market really works. »",
+  'site.ogImageAlt': "Logo de Stockora Academy avec la phrase « {title} »",
   'site.description': "Un site gratuit et accessible aux débutants sur les actions, le trading et les Bourses du monde entier. À visée purement éducative, sans conseil en investissement.",
   'fmt.eurMillion': "{n} millions €",
   'fmt.eurBillion': "{n} milliards €",

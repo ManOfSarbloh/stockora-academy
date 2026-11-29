@@ -72,7 +72,7 @@ const jsonLd = [
     topic: category.title,
     siteUrl,
     siteName: t('site.name'),
-    image: absoluteUrl('/og-default.png', Astro.site),
+    image: absoluteUrl(seo.ogImagePath(locale), Astro.site),
   }),
   seo.breadcrumbs([
     { name: t('learn.title'), url: absoluteUrl('/learn', Astro.site) },

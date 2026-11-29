@@ -9,7 +9,7 @@ import { getLocale, intlLocale, t, type Locale } from '@/i18n';
 import { ACTIVE_LOCALES } from '@/i18n/pages';
 import { isEnglishOnly, stripLocale } from '@/i18n/routes';
 import { absoluteUrl, joinBase, stripBase, url } from '@/lib/url';
-import { toScript, type JsonLd } from '@/lib/seo';
+import { ogImagePath, toScript, type JsonLd } from '@/lib/seo';
 import { pageType } from '@/lib/search';
 
 interface Props {
@@ -49,7 +49,7 @@ const languages: Locale[] = availableIn ?? (isEnglishOnly(route) ? ['en'] : ACTI
 const englishOnly = !languages.includes(locale);
 const canonical = englishOnly ? absoluteUrl(route, Astro.site, 'en') : new URL(Astro.url.pathname, Astro.site).href;
 const alternates = englishOnly || noindex || !localized || languages.length < 2 ? [] : languages.map((l) => ({ lang: l, href: absoluteUrl(route, Astro.site, l) }));
-const ogImage = new URL(url('/og-default.png'), Astro.site);
+const ogImage = new URL(url(ogImagePath(locale)), Astro.site);
 ---
 
 <!doctype html>
@@ -73,7 +73,7 @@ const ogImage = new URL(url('/og-default.png'), Astro.site);
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={t('site.ogImageAlt')} />
+    <meta property="og:image:alt" content={t('site.ogImageAlt', { title: t('home.title') })} />
     {ogType === 'article' && modified && <meta property="article:modified_time" content={modified} />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#0096fa" />

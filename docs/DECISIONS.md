@@ -532,6 +532,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## Share picture in the new look (2026-11-29)
+
+| Decision | Detail |
+|---|---|
+| What | The preview picture shown when a page is shared (1200×630) now matches the site: sky blue melting into snow white, the red header line, the logo, the home badge and title in Bricolage Grotesque, and the white chart card with blue candles (filled when the price rose, hollow when it fell; decorative, not market data) |
+| Per language | scripts/build-og-image.mjs reads each language's home.title, home.badge and home.trust.education from the UI dictionaries and writes public/og-default.png (English) and public/og-<lang>.png; pages use the picture of their interface language (ogImagePath() in src/lib/seo.ts), lessons' structured data too. The image description (og:image:alt) quotes the same title |
+| Rebuild | Run the script again after changing those texts, the logo or the brand colours (CHROME_PATH must point to a Chromium-based browser), and commit the PNGs |
+
 ## Other pages in the new style (2026-11-29)
 
 | Decision | Detail |
