@@ -62,7 +62,7 @@ export default function TradingTimes({ exchanges, zoneNames = {}, asOf }: { exch
         </div>
         <nav aria-label={t('tt.title')} className="mt-2 flex gap-x-4 gap-y-1 overflow-x-auto text-sm whitespace-nowrap">
           {SECTIONS.map((s) => (
-            <a key={s} href={`#tt-${s}`}>
+            <a key={s} href={`#tt-${s}`} className="tap">
               {t(`tt.nav.${s}`)}
             </a>
           ))}

@@ -64,10 +64,10 @@ export default function StatusGrid({ exchanges, now, zone }: { exchanges: Exchan
                       </p>
                     ))}
                     <p className="mt-auto flex flex-wrap gap-x-3 text-xs">
-                      <a href={ex.hoursSource} rel="noopener">
+                      <a href={ex.hoursSource} rel="noopener" className="tap">
                         {t('tt.sources')}
                       </a>
-                      <a href={ex.holidaysSource} rel="noopener">
+                      <a href={ex.holidaysSource} rel="noopener" className="tap">
                         {t('tt.holidaySource')}
                       </a>
                     </p>

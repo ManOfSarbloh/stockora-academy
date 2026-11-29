@@ -175,7 +175,7 @@ export default function Timeline({ exchanges, now, zone }: { exchanges: Exchange
 
       {/* ---- Table view ---- */}
       <details className="mt-4">
-        <summary className="cursor-pointer text-sm font-semibold">{t('tt.timeline.table')}</summary>
+        <summary className="cursor-pointer py-0.5 text-sm font-semibold">{t('tt.timeline.table')}</summary>
         <div className="mt-2 overflow-x-auto">
           <table className="w-full min-w-[32rem] text-sm tabular-nums">
             <caption className="sr-only">

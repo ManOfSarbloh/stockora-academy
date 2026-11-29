@@ -532,6 +532,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## Check of the new design (2026-11-29)
+
+| Decision | Detail |
+|---|---|
+| Method | Live site, fresh browser per page, phone screen (375 px). Speed with slow 4G (150 ms, 1.6 Mbit/s) and 4x CPU slowdown; in light and dark mode: contrast of every visible text against its real background (gradient bands included), images without alt text, buttons/links without names, unlabelled fields, duplicate ids, heading order, one h1, page language, tap targets under 24 px. Pages: home, Learn, a topic, a lesson, Trading Times (English and German) |
+| Speed | First and largest paint 0.25–0.54 s, no long main-thread blocking, layout shift at most 0.036, 66–218 KB transferred |
+| Contrast | No failures in either mode (130–375 texts checked per page). Weakest: the large white headings on sky blue at 3.11:1 (large text needs 3:1); in dark mode 4.76:1 |
+| Fixed | Stand-alone text links that were 16–20 px tall now have a 24 px tap area (.tap: market strip link, Trading Times section links and status-card source links, dashboard continue/review links, topic back and next/previous links); the share slider and "Show as a table" are 24 px. They already passed WCAG 2.5.8 through its spacing exception, but are easier to hit on phones now |
+| Not an issue | Quiz radio buttons (13 px) sit inside the answer box, which is the tap target |
+
 ## Learn page as a journey (2026-11-29)
 
 | Decision | Detail |

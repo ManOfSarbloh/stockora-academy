@@ -736,6 +736,15 @@ html[data-read-width='narrow'] .prose {
 .lesson-path > li.is-here > .lesson-dot {
   box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 25%, transparent);
 }
+/* Stand-alone text links get a 24 px tall tap area (WCAG 2.2 target size, comfortable on phones).
+ * In the components layer, so utilities such as `flex` and the [hidden] rule still win. */
+@layer components {
+  .tap {
+    display: inline-flex;
+    align-items: center;
+    min-height: 1.5rem;
+  }
+}
 /* Finishing a lesson is a big moment: "Done" turns red. */
 [data-lesson-actions] [data-action='done'][aria-pressed='true'] {
   border-color: var(--cta);

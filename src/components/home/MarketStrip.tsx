@@ -10,7 +10,7 @@ export default function MarketStrip({ exchanges, href }: { exchanges: Exchange[]
   return (
     <div className="market-strip">
       <div className="flex flex-wrap items-center gap-x-5 gap-y-1.5 text-sm">
-        <a href={href} className="font-semibold">
+        <a href={href} className="tap font-semibold">
           {t('home.strip.title')} →
         </a>
         {exchanges.map((ex) => {

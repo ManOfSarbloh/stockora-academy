@@ -19,12 +19,12 @@ const lessons = seq.map((l) => ({ key: l.key, title: l.title, href: url(l.href) 
           <div class="progress-bar h-full w-0 rounded-full bg-accent-bar transition-[width] duration-500"></div>
         </div>
         <p class="progress-summary mt-2 text-sm text-muted" data-label={t('learn.progressLabel')}>{t('learn.progressLabel', { done: 0, total: lessons.length })}</p>
-        <a href={lessons[0].href} class="continue-link mt-3 inline-block text-sm font-semibold" data-label-continue={t('me.continue')}>
+        <a href={lessons[0].href} class="continue-link tap mt-3 text-sm font-semibold" data-label-continue={t('me.continue')}>
           {t('me.startFirst')} →
         </a>
         <a
           href={`${url('/quizzes/play')}?kind=review`}
-          class="review-link mt-2 block text-sm font-semibold"
+          class="review-link tap mt-2 flex text-sm font-semibold"
           data-one={t('qh.review.dueOne')}
           data-many={t('qh.review.due', { n: '{n}' })}
           hidden

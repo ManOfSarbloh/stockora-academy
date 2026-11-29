@@ -85,7 +85,7 @@ const nf = new Intl.NumberFormat(intlLocale[locale]);
           </a>
         )
       }
-      <a href={url('/learn')} class="text-sm font-medium">← {t('learn.backToTopics')}</a>
+      <a href={url('/learn')} class="tap text-sm font-medium">← {t('learn.backToTopics')}</a>
     </div>
   </PageHeader>
 
@@ -143,8 +143,8 @@ const nf = new Intl.NumberFormat(intlLocale[locale]);
     </div>
 
     <nav class="mt-12 flex flex-wrap justify-between gap-4 border-t border-border pt-6 text-sm" aria-label={t('a11y.topicNav')}>
-      {prevCat ? <a href={url(`/learn/${prevCat.slug}`)}>← {prevCat.id}. {prevCat.title}</a> : <span></span>}
-      {nextCat && <a href={url(`/learn/${nextCat.slug}`)}>{nextCat.id}. {nextCat.title} →</a>}
+      {prevCat ? <a href={url(`/learn/${prevCat.slug}`)} class="tap">← {prevCat.id}. {prevCat.title}</a> : <span></span>}
+      {nextCat && <a href={url(`/learn/${nextCat.slug}`)} class="tap">{nextCat.id}. {nextCat.title} →</a>}
     </nav>
   </div>
   <ProgressScript />
