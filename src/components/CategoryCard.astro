@@ -45,7 +45,7 @@ const C = +(2 * Math.PI * R).toFixed(2);
     <span class="absolute inset-0 flex items-center justify-center text-text group-hover:text-link"><Icon name={topicIcon(c.id)} size={26} strokeWidth={2.8} /></span>
   </span>
   <span class="min-w-0">
-    {step && <span class="block text-xs font-bold tracking-wide text-accent uppercase">{t('learn.pathStep')} {step}</span>}
+    {step && <span class="block text-xs font-bold tracking-wide text-link uppercase">{t('learn.pathStep')} {step}</span>}
     <span class="block font-semibold group-hover:text-link">{c.title}</span>
     <span class:list={['mt-1 block text-sm text-muted', compact && 'max-sm:hidden']}>{c.summary}</span>
     <span class:list={['flex flex-wrap items-center gap-1.5', compact ? 'mt-1 sm:mt-2' : 'mt-2']}>

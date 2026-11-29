@@ -5,38 +5,214 @@ export const getStaticPaths = () => localeParams();
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHeader from '@/components/PageHeader.astro';
 import CategoryCard from '@/components/CategoryCard.astro';
+import HomeProgress from '@/components/HomeProgress.astro';
 import ProgressScript from '@/components/ProgressScript.astro';
-import { getCategories, STAGES } from '@/lib/categories';
+import Icon from '@/components/art/Icon.astro';
+import { getCategories, STAGES, STAGE_ICONS } from '@/lib/categories';
 import { getLessonKeysByCategory } from '@/lib/lessons';
-import { t } from '@/i18n';
+import { getLocale, intlLocale, t } from '@/i18n';
 
+/*
+ * The learning path as one journey: a red line through the four stages (big stops) and their topics
+ * (small stops). Finished topics get a filled dot; the first unfinished topic is "You are here"
+ * ("You start here" before any lesson is done). Progress is read from the browser only.
+ */
 const categories = await getCategories();
 const keys = await getLessonKeysByCategory();
+const nf = new Intl.NumberFormat(intlLocale[getLocale()]);
+const stages = STAGES.map((id) => {
+  const topics = categories.filter((c) => c.pathStage === id);
+  return { id, topics, lessonKeys: topics.flatMap((c) => keys[c.id] ?? []) };
+});
 ---
 
 <BaseLayout title={t('learn.title')} description={t('learn.lead')}>
   <PageHeader art="learn" title={t('learn.title')} lead={t('learn.lead')} />
-  <div class="container-page py-4">
-    {
-      STAGES.map((stage, i) => (
-        <section class="mt-10" aria-labelledby={`stage-${stage}`}>
-          <h2 id={`stage-${stage}`} class="flex items-center gap-3 text-xl font-bold">
-            <span class="inline-flex h-6 w-6 items-center justify-center rounded-full bg-cta text-xs font-bold text-on-cta">{i + 1}</span>
-            {t(`stage.${stage}`)}
-          </h2>
-          <p class="mt-1 text-sm text-muted">{t(`stage.${stage}.lead`)}</p>
-          <ul class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {categories
-              .filter((c) => c.pathStage === stage)
-              .map((c) => (
-                <li>
+  <div class="container-page grid gap-10 py-6 lg:grid-cols-[minmax(0,1fr)_18rem]">
+    <div class="learn-journey" data-journey data-label-start={t('home.journey.start')} data-label-here={t('learn.journey.here')}>
+      {
+        stages.map((stage, i) => (
+          <section class="journey-stage" aria-labelledby={`stage-${stage.id}`}>
+            <div class="stage-head">
+              <span class="stage-dot" aria-hidden="true">
+                <Icon name={STAGE_ICONS[stage.id]} size={24} strokeWidth={3} />
+              </span>
+              <div class="min-w-0 pt-0.5">
+                <p class="text-xs font-bold tracking-wide text-link uppercase">{t('learn.journey.stop', { n: i + 1, total: STAGES.length })}</p>
+                <h2 id={`stage-${stage.id}`} class="scroll-mt-24 text-2xl font-bold tracking-tight">
+                  {t(`stage.${stage.id}`)}
+                </h2>
+                <p class="mt-1 text-muted">{t(`stage.${stage.id}.lead`)}</p>
+                <p class="mt-1 text-sm font-medium" data-progress-keys={stage.lessonKeys.join(' ')}>
+                  <span class="progress-text" data-label={t('learn.progressLabel')}>
+                    {t('learn.lessonCount', { n: nf.format(stage.lessonKeys.length) })}
+                  </span>
+                </p>
+              </div>
+            </div>
+            <ol class="stage-topics">
+              {stage.topics.map((c) => (
+                <li class="topic-stop" data-topic-keys={(keys[c.id] ?? []).join(' ')}>
+                  <span class="topic-dot" aria-hidden="true" />
+                  <p class="here-label" hidden />
                   <CategoryCard category={c} step={c.pathOrder} lessonKeys={keys[c.id]} />
                 </li>
               ))}
-          </ul>
-        </section>
-      ))
-    }
+            </ol>
+          </section>
+        ))
+      }
+    </div>
+
+    <aside class="hidden lg:block">
+      <div class="sticky top-24 space-y-4">
+        <HomeProgress />
+        <nav class="card p-5" aria-label={t('learn.journey.jump')}>
+          <p class="font-semibold">{t('learn.journey.jump')}</p>
+          <ol class="mt-3 space-y-2 text-sm">
+            {
+              stages.map((s, i) => (
+                <li>
+                  <a href={`#stage-${s.id}`}>
+                    {i + 1}. {t(`stage.${s.id}`)}
+                  </a>
+                </li>
+              ))
+            }
+          </ol>
+        </nav>
+      </div>
+    </aside>
   </div>
   <ProgressScript />
 </BaseLayout>
+
+<script>
+  import { CHANGE_EVENT, countDone, loadProgress } from '@/lib/progress';
+
+  const root = document.querySelector<HTMLElement>('[data-journey]');
+  function mark() {
+    if (!root) return;
+    const state = loadProgress();
+    const stops = [...root.querySelectorAll<HTMLElement>('[data-topic-keys]')];
+    let anyDone = false;
+    let here: HTMLElement | undefined;
+    for (const li of stops) {
+      const keys = (li.dataset.topicKeys ?? '').split(' ').filter(Boolean);
+      const done = countDone(state, keys);
+      if (done > 0) anyDone = true;
+      li.classList.toggle('is-done', keys.length > 0 && done === keys.length);
+      li.classList.remove('is-here');
+      li.querySelector<HTMLElement>('.here-label')!.hidden = true;
+      if (!here && done < keys.length) here = li;
+    }
+    for (const s of root.querySelectorAll('.journey-stage')) s.classList.toggle('is-current', !!here && s.contains(here));
+    if (here) {
+      here.classList.add('is-here');
+      const label = here.querySelector<HTMLElement>('.here-label')!;
+      label.textContent = `📍 ${(anyDone ? root.dataset.labelHere : root.dataset.labelStart) ?? ''}`;
+      label.hidden = false;
+    }
+  }
+  mark();
+  window.addEventListener(CHANGE_EVENT, mark);
+  window.addEventListener('storage', mark);
+</script>
+
+<style>
+  /* One red line through the whole path (the owner's "breakthrough" colour). */
+  .learn-journey {
+    --rail: 1.25rem;
+    --indent: 3rem;
+    position: relative;
+  }
+  .learn-journey::before {
+    content: '';
+    position: absolute;
+    top: 1.5rem;
+    bottom: 3rem;
+    left: var(--rail);
+    width: 3px;
+    transform: translateX(-50%);
+    border-radius: 2px;
+    background: var(--accent);
+  }
+  .journey-stage + .journey-stage {
+    margin-top: 3rem;
+  }
+  .stage-head {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .stage-dot {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 3px solid var(--accent);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--accent);
+    --teal: currentColor;
+  }
+  .journey-stage.is-current .stage-dot {
+    background: var(--accent);
+    color: #fff;
+  }
+  .stage-topics {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1.25rem;
+    padding-left: var(--indent);
+  }
+  .topic-stop {
+    position: relative;
+  }
+  /* Topic cards fill their grid cell elsewhere; here the label above a card must not stretch it. */
+  .topic-stop :global(.card) {
+    height: auto;
+  }
+  .topic-dot {
+    position: absolute;
+    top: 50%;
+    left: calc(var(--rail) - var(--indent));
+    z-index: 1;
+    width: 1rem;
+    height: 1rem;
+    transform: translate(-50%, -50%);
+    border: 3px solid var(--accent);
+    border-radius: 999px;
+    background: var(--bg);
+  }
+  .topic-stop.is-done .topic-dot {
+    background: var(--accent);
+  }
+  .topic-stop.is-here .topic-dot {
+    width: 1.35rem;
+    height: 1.35rem;
+    background: var(--accent);
+    box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 25%, transparent);
+  }
+  .here-label {
+    margin-bottom: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--accent-text);
+  }
+  @media (min-width: 640px) {
+    .learn-journey {
+      --rail: 1.5rem;
+      --indent: 4.5rem;
+    }
+    .stage-dot {
+      width: 3rem;
+      height: 3rem;
+    }
+  }
+</style>

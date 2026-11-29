@@ -9,7 +9,7 @@ import type { IconName } from '@/components/art/icons';
 import HomeProgress from '@/components/HomeProgress.astro';
 import MarketStrip from '@/components/home/MarketStrip';
 import { getLessonSequence } from '@/lib/lessons';
-import { getCategories, STAGES } from '@/lib/categories';
+import { getCategories, STAGES, STAGE_ICONS } from '@/lib/categories';
 import { getLocale, intlLocale, t } from '@/i18n';
 import type { UiKey } from '@/i18n';
 import { absoluteUrl, url } from '@/lib/url';
@@ -37,8 +37,7 @@ const nf = new Intl.NumberFormat(intlLocale[locale]);
 const pct = (x: number) => new Intl.NumberFormat(intlLocale[locale], { style: 'percent' }).format(x);
 const firstLesson = lessons[0];
 
-const stageIcons: Record<(typeof STAGES)[number], IconName> = { basics: 'sprout', markets: 'exchange', risk: 'shield', rules: 'globe' };
-const stages = STAGES.map((s) => ({ id: s, icon: stageIcons[s], topics: categories.filter((c) => c.pathStage === s).length }));
+const stages = STAGES.map((s) => ({ id: s, icon: STAGE_ICONS[s], topics: categories.filter((c) => c.pathStage === s).length }));
 
 const tiles: { icon: IconName; title: string; body: string; href: string; deep: boolean }[] = [
   { icon: 'coins', title: t('home.play.paper'), body: t('home.play.paperBody'), href: '/tools/paper-trading', deep: true },

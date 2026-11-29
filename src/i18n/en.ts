@@ -152,6 +152,9 @@ export const en = {
   'learn.lessonCount': '{n} lessons',
   'learn.lessonCountOne': '1 lesson',
   'learn.progressLabel': '{done} of {total} lessons done',
+  'learn.journey.stop': 'Stop {n} of {total}',
+  'learn.journey.here': 'You are here',
+  'learn.journey.jump': 'Jump to a stop',
   'learn.startTopic': 'Start this topic',
 
   'lesson.onThisPage': 'On this page',

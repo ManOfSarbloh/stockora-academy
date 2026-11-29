@@ -3,6 +3,8 @@ import { translationFile, type CategoryText } from '@/lib/translations';
 
 export type Category = CollectionEntry<'categories'>['data'];
 export const STAGES = ['basics', 'markets', 'risk', 'rules'] as const;
+/** Icon of each learning-path stage (home journey and the Learn page). */
+export const STAGE_ICONS = { basics: 'sprout', markets: 'exchange', risk: 'shield', rules: 'globe' } as const;
 
 /** All categories in learning-path order, with titles and summaries in the page's language. */
 export async function getCategories(): Promise<Category[]> {
