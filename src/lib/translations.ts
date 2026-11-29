@@ -67,17 +67,37 @@ export function localizedHistory<T extends { id: string; links: { title: string;
   });
 }
 
-/** content/i18n/<locale>/exchanges.json: the names of each exchange, keyed by id (hours, holidays and sources stay in English). */
+/** content/i18n/<locale>/exchanges.json: the names and the note of each exchange, keyed by id (hours, holidays and sources stay in English). */
 export interface ExchangeText {
   name: string;
   shortName: string;
   city: string;
+  notes?: string;
+}
+/** content/i18n/<locale>/exchange-terms.json: holiday names and session labels, keyed by the English text. */
+export interface ExchangeTerms {
+  holidays: Record<string, string>;
+  sessions: Record<string, string>;
 }
 
-export function localizedExchanges<T extends { id: string }>(exchanges: T[], locale: Locale = getLocale()): T[] {
+type Labelled = { label?: string };
+type ExchangeLike = { id: string; holidays?: { name: string }[]; sessions?: Labelled[]; weekdaySessions?: Record<string, Labelled[]> };
+
+/** Exchanges with their names, notes, holiday names and session labels in the page's language (English where a text is missing). */
+export function localizedExchanges<T extends ExchangeLike>(exchanges: T[], locale: Locale = getLocale()): T[] {
   const tr = translationFile<Record<string, ExchangeText>>('exchanges', locale);
-  if (!tr) return exchanges;
-  return exchanges.map((e) => (tr[e.id] ? { ...e, ...tr[e.id] } : e));
+  const terms = translationFile<ExchangeTerms>('exchange-terms', locale);
+  if (!tr && !terms) return exchanges;
+  const label = <S extends Labelled>(x: S): S => (x.label && terms?.sessions[x.label] ? { ...x, label: terms.sessions[x.label] } : x);
+  return exchanges.map((e) => {
+    const out: T = { ...e, ...(tr?.[e.id] ?? {}) };
+    if (terms) {
+      if (e.holidays) out.holidays = e.holidays.map((h) => ({ ...h, name: terms.holidays[h.name] ?? h.name }));
+      if (e.sessions) out.sessions = e.sessions.map(label);
+      if (e.weekdaySessions) out.weekdaySessions = Object.fromEntries(Object.entries(e.weekdaySessions).map(([d, list]) => [d, list.map(label)]));
+    }
+    return out;
+  });
 }
 
 /**

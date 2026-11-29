@@ -2,81 +2,97 @@
   "wiener-boerse": {
     "name": "Wiener Börse (Bolsa de Viena)",
     "shortName": "Viena",
-    "city": "Viena"
+    "city": "Viena",
+    "notes": "Horario de las acciones del ATX (prime market, negociación continua). Hay una breve subasta intradía de 12:00 a 12:03. Las acciones menos líquidas pueden negociarse solo en subastas. Viena abre en varios festivos austriacos, por ejemplo Epifanía, Ascensión, Lunes de Pentecostés y Corpus Christi."
   },
   "xetra": {
     "name": "Xetra (Deutsche Börse, Fráncfort)",
     "shortName": "Fráncfort (Xetra)",
-    "city": "Fráncfort"
+    "city": "Fráncfort",
+    "notes": "Negociación continua en Xetra de 09:00 a 17:30, con subastas de apertura y de cierre (véase el calendario de subastas). El parqué de Fráncfort (Börse Frankfurt) suele negociar de 08:00 a 22:00. Deutsche Börse indica que el horario puede variar el 30 de diciembre de 2026."
   },
   "six": {
     "name": "SIX Swiss Exchange",
     "shortName": "Zúrich (SIX)",
-    "city": "Zúrich"
+    "city": "Zúrich",
+    "notes": "Horario de las acciones: subasta de apertura a las 09:00, negociación continua hasta las 17:20, subasta de cierre de 17:20 a 17:30 y después Trading-At-Last al precio de cierre hasta las 17:40 para blue chips y valores de mediana y pequeña capitalización."
   },
   "lse": {
     "name": "London Stock Exchange (Bolsa de Londres)",
     "shortName": "Londres (LSE)",
-    "city": "Londres"
+    "city": "Londres",
+    "notes": "Horario de SETS, el libro de órdenes de las acciones más líquidas: subasta de apertura de 07:50 a 08:00, negociación continua de 08:00 a 16:30 y subasta de cierre de 16:30 a 16:35. En las medias sesiones la negociación continua termina a las 12:30. La London Stock Exchange sigue los festivos oficiales y bancarios de Inglaterra y Gales; los anteriores a septiembre de 2026 proceden de GOV.UK."
   },
   "euronext-paris": {
     "name": "Euronext Paris",
     "shortName": "París (Euronext)",
-    "city": "París"
+    "city": "París",
+    "notes": "Horario de las acciones del CAC 40: negociación continua de 09:00 a 17:30 tras la subasta de apertura, subasta de cierre hasta las 17:35 y después negociación al precio de cierre hasta las 17:40. Ámsterdam, Bruselas y Lisboa tienen los mismos días de cierre y medias sesiones en 2026 y 2027. En 2027, el 1 de mayo y el 25 de diciembre caen en sábado. Euronext aún no había publicado el horario exacto de las medias sesiones del 24 y el 31 de diciembre de 2026 (comprobado el 11 de noviembre de 2026)."
   },
   "nyse": {
     "name": "New York Stock Exchange (NYSE, Bolsa de Nueva York)",
     "shortName": "Nueva York (NYSE)",
-    "city": "Nueva York"
+    "city": "Nueva York",
+    "notes": "Sesión principal de 9:30 a 16:00, hora de Nueva York (ET), con subastas de apertura y de cierre. El horario ampliado que se muestra corresponde a las sesiones temprana (4:00–9:30) y tardía (16:00–20:00) de NYSE Arca; otros mercados y brókeres tienen otros horarios ampliados. Nasdaq publica los mismos festivos y cierres anticipados para 2026."
   },
   "tsx": {
     "name": "Toronto Stock Exchange (TSX, Bolsa de Toronto)",
     "shortName": "Toronto (TSX)",
-    "city": "Toronto"
+    "city": "Toronto",
+    "notes": "Apertura (Market on Open) a las 9:30 ET, negociación continua hasta las 16:00 con la fase Market on Close desde las 15:50, y una sesión ampliada de 16:15 a 17:00 solo al último precio. En 2027 Navidad y el Boxing Day caen en fin de semana, así que la TSX cierra en su lugar el lunes 27 y el martes 28 de diciembre."
   },
   "b3": {
     "name": "B3 (Brasil Bolsa Balcão)",
     "shortName": "São Paulo (B3)",
-    "city": "São Paulo"
+    "city": "São Paulo",
+    "notes": "Renta variable al contado: preapertura de 9:45 a 10:00, negociación de 10:00 a 17:55 y subasta de cierre de 17:55 a 18:00 (hora de São Paulo), según la página de horarios de B3 del 11 de noviembre de 2026, tras el fin del horario de verano en EE. UU. B3 mueve su horario una hora cuando empieza y termina el horario de verano de EE. UU. (desde el 9 de marzo de 2026 se negoció de 10:00 a 16:55), por eso este horario se muestra hasta el 12 de marzo de 2027. El calendario no incluye negociación after-market para la renta variable al contado, solo una fase de cancelación de órdenes de 18:25 a 18:45. El Miércoles de Ceniza la negociación empieza a las 13:00. B3 abre en los festivos de la ciudad y del estado de São Paulo (25 de enero, 9 de julio). En 2027, el Día del Trabajo, el Día de la Conciencia Negra y Navidad caen en sábado, así que hay 12 días laborables sin negociación. Brasil no tiene horario de verano."
   },
   "jpx": {
     "name": "Bolsa de Tokio (Japan Exchange Group)",
     "shortName": "Tokio",
-    "city": "Tokio"
+    "city": "Tokio",
+    "notes": "Sesión de mañana de 9:00 a 11:30 y sesión de tarde de 12:30 a 15:30 (el cierre pasó de las 15:00 a las 15:30 en noviembre de 2024). Japón no tiene horario de verano."
   },
   "china": {
     "name": "Bolsas de Shanghái y Shenzhen",
     "shortName": "Shanghái / Shenzhen",
-    "city": "Shanghái"
+    "city": "Shanghái",
+    "notes": "Acciones del mercado principal: subasta de apertura de 9:15 a 9:25, negociación continua de 9:30 a 11:30 y de 13:00 a 14:57, y subasta de cierre de 14:57 a 15:00 (igual en las dos bolsas). Las fechas de los festivos son el calendario de 2026 publicado por la Bolsa de Shenzhen; la página en inglés de la Bolsa de Shanghái aún no incluía 2026. China no tiene horario de verano."
   },
   "hkex": {
     "name": "Hong Kong Exchanges and Clearing (HKEX)",
     "shortName": "Hong Kong",
-    "city": "Hong Kong"
+    "city": "Hong Kong",
+    "notes": "Subasta de preapertura de 9:00 a 9:30, sesión de mañana de 9:30 a 12:00, pausa del mediodía de 12:00 a 13:00, sesión de tarde de 13:00 a 16:00 y después una subasta de cierre que termina en un momento aleatorio entre las 16:08 y las 16:10. HKEX negocia de lunes a viernes salvo en los festivos de Hong Kong (fechas de GovHK). En las vísperas de Navidad, Año Nuevo y Año Nuevo lunar solo hay sesión de mañana, seguida de una subasta de cierre desde las 12:00."
   },
   "krx": {
     "name": "Korea Exchange (KRX, Bolsa de Corea)",
     "shortName": "Seúl (KRX)",
-    "city": "Seúl"
+    "city": "Seúl",
+    "notes": "Sesión regular de 09:00 a 15:30: negociación continua hasta las 15:20 y después una subasta de cierre hasta las 15:30. KRX también tiene sesiones antes y después del horario regular; consulta en KRX su horario actual. Los festivos proceden de la lista de días de cierre del mercado de KRX (comprobada el 11 de noviembre de 2026); KRX no indica el motivo del cierre del 17 de julio de 2026. El mercado también cierra el último día hábil del año. Corea no tiene horario de verano."
   },
   "sgx": {
     "name": "Singapore Exchange (SGX, Bolsa de Singapur)",
     "shortName": "Singapur (SGX)",
-    "city": "Singapur"
+    "city": "Singapur",
+    "notes": "Reglamento de SGX: fase de apertura de 08:30 a 09:00, negociación de 09:00 a 12:00, pausa del mediodía de 12:00 a 13:00 (con su propia preapertura), negociación de 13:00 a 17:00, fase de cierre hasta las 17:06 y negociación al precio de cierre hasta las 17:16. En las medias sesiones (vísperas del Año Nuevo chino, Navidad y Año Nuevo) la negociación termina a las 12:00, la fase de cierre dura hasta las 12:06 y la negociación al precio de cierre hasta las 12:16. SGX sigue los festivos de Singapur publicados por el Ministerio de Trabajo (Ministry of Manpower, MOM); no se incluyen los festivos que caen en fin de semana. Cuando un festivo cae en domingo, el MOM declara festivo el lunes siguiente para quienes descansan el domingo; consulta en SGX si abre ese lunes. SGX aún no había publicado sus medias sesiones de 2027 (comprobado el 11 de noviembre de 2026)."
   },
   "nse": {
     "name": "National Stock Exchange of India (NSE)",
     "shortName": "Bombay (NSE)",
-    "city": "Bombay"
+    "city": "Bombay",
+    "notes": "Renta variable: sesión de preapertura de 9:00 a 9:15 (introducción de órdenes y después casación), negociación continua de 9:15 a 15:30, casación de la subasta de cierre de 15:30 a 15:35 (órdenes desde las 15:20) y una sesión de cierre de 15:50 a 16:00. Por Diwali hubo una sesión especial de negociación «Muhurat» el domingo 8 de noviembre de 2026; la NSE anuncia su horario cada año mediante circular. La India no tiene horario de verano. La NSE aún no había publicado sus festivos de 2027."
   },
   "asx": {
     "name": "Australian Securities Exchange (ASX)",
     "shortName": "Sídney (ASX)",
-    "city": "Sídney"
+    "city": "Sídney",
+    "notes": "Subasta de apertura hacia las 9:59 (hora aleatoria), negociación normal hasta las 16:00, una fase de precierre de 16:00 a 16:10 y la subasta de cierre hacia las 16:10. En los días de cierre anticipado la negociación normal termina a las 14:10. El ANZAC Day cae en sábado en 2026; en su día sustitutorio de 2027 (lunes 26 de abril) la ASX abre. Sídney usa horario de verano de octubre a abril, la estación opuesta a la de Europa y EE. UU."
   },
   "tase": {
     "name": "Tel Aviv Stock Exchange (TASE, Bolsa de Tel Aviv)",
     "shortName": "Tel Aviv (TASE)",
-    "city": "Tel Aviv"
+    "city": "Tel Aviv",
+    "notes": "Desde el 5 de enero de 2026 la TASE negocia de lunes a viernes (antes: de domingo a jueves). Acciones del grupo A, de lunes a jueves: preapertura desde las 9:25, subasta de apertura de 9:59 a 10:00, negociación continua hasta el precierre de 17:14 a 17:15, subasta de cierre de 17:24 a 17:25 y negociación al último precio hasta las 17:30. Los viernes termina antes: subasta de cierre de 13:44 a 13:45 y negociación al último precio hasta las 13:50. El horario se reduce en los días intermedios de Pésaj y Sucot (horario exacto en las resoluciones del consejo de la TASE)."
   }
 }

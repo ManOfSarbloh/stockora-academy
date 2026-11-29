@@ -555,7 +555,7 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Names | Official exchange names stay as the exchanges write them (London Stock Exchange, Euronext Paris, SIX Swiss Exchange); a description in the page's language is added in brackets where helpful ("Bourse de Vienne"). Cities follow the spellings already used on the site: de Wien/Tokio/Hongkong/Mumbai, es Viena/Bombay/Sídney/Shanghái, fr Vienne/Bombay/Tel-Aviv, it Vienna/San Paolo/Mumbai |
 | Time zone label | "Now in Vienna" and the helper's "From (Vienna)" use the translated city when the time zone is named after an exchange's own city (exchangeZoneNames(); Europe/Berlin stays Berlin, Asia/Kolkata stays Kolkata). The zone picker keeps the technical IANA names |
 | Check | The validator requires all three names and keeps abbreviations in brackets, e.g. "(LSE)" |
-| Still English | The notes under each exchange (about 6,000 characters), session labels such as "Trading at last" and the 130 holiday names. Possible next step |
+| Notes, holidays, labels (2026-11-29) | Also translated: the note under each exchange (in content/i18n/<lang>/exchanges.json; the validator checks that a note keeps the English note's years) and, in content/i18n/<lang>/exchange-terms.json, all 130 holiday names and 13 session labels, keyed by the English text. German follows the site's Austrian conventions (Christtag, Stefanitag); proper names stay (Tiradentes, Juneteenth, Diwali Balipratipada). A holiday added later to content/exchanges.json shows in English until it is translated; the validator counts it ("holiday names 130/130") instead of failing. Source titles stay as the sources wrote them. The English NSE note now says the 2026 Muhurat session was held (past) |
 
 ## Open items
 

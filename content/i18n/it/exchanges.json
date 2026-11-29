@@ -2,81 +2,97 @@
   "wiener-boerse": {
     "name": "Wiener Börse (Borsa di Vienna)",
     "shortName": "Vienna",
-    "city": "Vienna"
+    "city": "Vienna",
+    "notes": "Orari delle azioni dell’ATX (prime market, negoziazione continua). Una breve asta infragiornaliera si svolge dalle 12:00 alle 12:03. Le azioni meno liquide possono essere negoziate solo in asta. Vienna è aperta in diversi giorni festivi austriaci, per esempio Epifania, Ascensione, Lunedì di Pentecoste e Corpus Domini."
   },
   "xetra": {
     "name": "Xetra (Deutsche Börse, Francoforte)",
     "shortName": "Francoforte (Xetra)",
-    "city": "Francoforte"
+    "city": "Francoforte",
+    "notes": "Negoziazione continua su Xetra dalle 09:00 alle 17:30, con aste di apertura e di chiusura (vedi il calendario delle aste). Il mercato a viva voce di Francoforte (Börse Frankfurt) è di solito aperto dalle 08:00 alle 22:00. Deutsche Börse indica che gli orari possono variare il 30 dicembre 2026."
   },
   "six": {
     "name": "SIX Swiss Exchange",
     "shortName": "Zurigo (SIX)",
-    "city": "Zurigo"
+    "city": "Zurigo",
+    "notes": "Orari delle azioni: asta di apertura alle 09:00, negoziazione continua fino alle 17:20, asta di chiusura dalle 17:20 alle 17:30, poi Trading-At-Last al prezzo di chiusura fino alle 17:40 per blue chip e titoli a media e piccola capitalizzazione."
   },
   "lse": {
     "name": "London Stock Exchange (Borsa di Londra)",
     "shortName": "Londra (LSE)",
-    "city": "Londra"
+    "city": "Londra",
+    "notes": "Orari di SETS, il book di negoziazione delle azioni più liquide: asta di apertura dalle 07:50 alle 08:00, negoziazione continua dalle 08:00 alle 16:30, asta di chiusura dalle 16:30 alle 16:35. Nelle mezze giornate la negoziazione continua termina alle 12:30. La London Stock Exchange segue le festività pubbliche e bancarie di Inghilterra e Galles; quelle precedenti a settembre 2026 provengono da GOV.UK."
   },
   "euronext-paris": {
     "name": "Euronext Paris",
     "shortName": "Parigi (Euronext)",
-    "city": "Parigi"
+    "city": "Parigi",
+    "notes": "Orari delle azioni del CAC 40: negoziazione continua dalle 09:00 alle 17:30 dopo l’asta di apertura, asta di chiusura fino alle 17:35, poi negoziazione al prezzo di chiusura fino alle 17:40. Amsterdam, Bruxelles e Lisbona hanno gli stessi giorni di chiusura e le stesse mezze giornate nel 2026 e nel 2027. Nel 2027 il 1° maggio e il 25 dicembre cadono di sabato. Euronext non aveva ancora pubblicato gli orari esatti delle mezze giornate del 24 e del 31 dicembre 2026 (verificato l’11 novembre 2026)."
   },
   "nyse": {
     "name": "New York Stock Exchange (NYSE, Borsa di New York)",
     "shortName": "New York (NYSE)",
-    "city": "New York"
+    "city": "New York",
+    "notes": "Sessione principale dalle 9:30 alle 16:00, ora di New York (ET), con aste di apertura e di chiusura. Gli orari estesi indicati sono le sessioni anticipata (4:00–9:30) e posticipata (16:00–20:00) di NYSE Arca; altre sedi e broker hanno orari estesi diversi. Nasdaq pubblica le stesse festività e chiusure anticipate per il 2026."
   },
   "tsx": {
     "name": "Toronto Stock Exchange (TSX, Borsa di Toronto)",
     "shortName": "Toronto (TSX)",
-    "city": "Toronto"
+    "city": "Toronto",
+    "notes": "Apertura (Market on Open) alle 9:30 ET, negoziazione continua fino alle 16:00 con la fase Market on Close dalle 15:50, e una sessione estesa dalle 16:15 alle 17:00 solo all’ultimo prezzo. Nel 2027 Natale e il Boxing Day cadono nel fine settimana, quindi la TSX chiude invece lunedì 27 e martedì 28 dicembre."
   },
   "b3": {
     "name": "B3 (Brasil Bolsa Balcão)",
     "shortName": "San Paolo (B3)",
-    "city": "San Paolo"
+    "city": "San Paolo",
+    "notes": "Azioni a pronti: pre-apertura dalle 9:45 alle 10:00, negoziazione dalle 10:00 alle 17:55 e asta di chiusura dalle 17:55 alle 18:00 (ora di San Paolo), come indicato nella pagina degli orari di B3 l’11 novembre 2026, dopo la fine dell’ora legale negli USA. B3 sposta i suoi orari di un’ora quando l’ora legale negli USA inizia e finisce (dal 9 marzo 2026 la negoziazione si svolgeva dalle 10:00 alle 16:55), per questo questi orari sono indicati fino al 12 marzo 2027. Il calendario non prevede negoziazione after-market per le azioni a pronti, solo una fase di cancellazione degli ordini dalle 18:25 alle 18:45. Il Mercoledì delle Ceneri la negoziazione inizia alle 13:00. B3 resta aperta nei giorni festivi della città e dello Stato di San Paolo (25 gennaio, 9 luglio). Nel 2027 la Festa dei lavoratori, la Giornata della coscienza nera e Natale cadono di sabato, quindi ci sono 12 giorni feriali senza negoziazione. Il Brasile non adotta l’ora legale."
   },
   "jpx": {
     "name": "Borsa di Tokyo (Japan Exchange Group)",
     "shortName": "Tokyo",
-    "city": "Tokyo"
+    "city": "Tokyo",
+    "notes": "Sessione del mattino dalle 9:00 alle 11:30, sessione del pomeriggio dalle 12:30 alle 15:30 (la chiusura è passata dalle 15:00 alle 15:30 nel novembre 2024). Il Giappone non adotta l’ora legale."
   },
   "china": {
     "name": "Borse di Shanghai e Shenzhen",
     "shortName": "Shanghai / Shenzhen",
-    "city": "Shanghai"
+    "city": "Shanghai",
+    "notes": "Azioni del mercato principale: asta di apertura dalle 9:15 alle 9:25, negoziazione continua dalle 9:30 alle 11:30 e dalle 13:00 alle 14:57, asta di chiusura dalle 14:57 alle 15:00 (uguale nelle due Borse). Le date delle festività sono quelle del calendario 2026 pubblicato dalla Borsa di Shenzhen; la pagina in inglese della Borsa di Shanghai non riportava ancora il 2026. La Cina non adotta l’ora legale."
   },
   "hkex": {
     "name": "Hong Kong Exchanges and Clearing (HKEX)",
     "shortName": "Hong Kong",
-    "city": "Hong Kong"
+    "city": "Hong Kong",
+    "notes": "Asta di pre-apertura dalle 9:00 alle 9:30, sessione del mattino dalle 9:30 alle 12:00, pausa pranzo dalle 12:00 alle 13:00, sessione del pomeriggio dalle 13:00 alle 16:00, poi un’asta di chiusura che termina in un momento casuale tra le 16:08 e le 16:10. HKEX è aperta dal lunedì al venerdì, tranne nei giorni festivi di Hong Kong (date di GovHK). Alla vigilia di Natale, Capodanno e Capodanno lunare si tiene solo la sessione del mattino, seguita da un’asta di chiusura dalle 12:00."
   },
   "krx": {
     "name": "Korea Exchange (KRX, Borsa della Corea)",
     "shortName": "Seul (KRX)",
-    "city": "Seul"
+    "city": "Seul",
+    "notes": "Sessione regolare dalle 09:00 alle 15:30: negoziazione continua fino alle 15:20, poi un’asta di chiusura fino alle 15:30. KRX ha anche sessioni prima e dopo l’orario regolare; verifica sul sito di KRX i loro orari attuali. Le festività provengono dall’elenco dei giorni di chiusura del mercato di KRX (verificato l’11 novembre 2026); KRX non indica il motivo della chiusura del 17 luglio 2026. Il mercato chiude anche l’ultimo giorno di Borsa dell’anno. La Corea non adotta l’ora legale."
   },
   "sgx": {
     "name": "Singapore Exchange (SGX, Borsa di Singapore)",
     "shortName": "Singapore (SGX)",
-    "city": "Singapore"
+    "city": "Singapore",
+    "notes": "Regolamento di SGX: fase di apertura dalle 08:30 alle 09:00, negoziazione dalle 09:00 alle 12:00, pausa di mezzogiorno dalle 12:00 alle 13:00 (con una propria pre-apertura), negoziazione dalle 13:00 alle 17:00, fase di chiusura fino alle 17:06 e negoziazione al prezzo di chiusura fino alle 17:16. Nelle mezze giornate (vigilie del Capodanno cinese, di Natale e di Capodanno) la negoziazione termina alle 12:00, la fase di chiusura dura fino alle 12:06 e la negoziazione al prezzo di chiusura fino alle 12:16. SGX segue le festività di Singapore pubblicate dal Ministero del Lavoro (Ministry of Manpower, MOM); le festività che cadono nel fine settimana non sono elencate. Quando una festività cade di domenica, il MOM indica come festivo il lunedì successivo per chi ha la domenica come giorno di riposo; verifica sul sito di SGX se quel lunedì è aperta. SGX non aveva ancora pubblicato le mezze giornate del 2027 (verificato l’11 novembre 2026)."
   },
   "nse": {
     "name": "National Stock Exchange of India (NSE)",
     "shortName": "Mumbai (NSE)",
-    "city": "Mumbai"
+    "city": "Mumbai",
+    "notes": "Azioni: sessione di pre-apertura dalle 9:00 alle 9:15 (inserimento degli ordini, poi abbinamento), negoziazione continua dalle 9:15 alle 15:30, abbinamento dell’asta di chiusura dalle 15:30 alle 15:35 (ordini dalle 15:20) e una sessione di chiusura dalle 15:50 alle 16:00. Per Diwali si è tenuta una speciale sessione di negoziazione «Muhurat» domenica 8 novembre 2026; la NSE ne annuncia l’orario ogni anno con una circolare. L’India non adotta l’ora legale. La NSE non aveva ancora pubblicato le festività del 2027."
   },
   "asx": {
     "name": "Australian Securities Exchange (ASX)",
     "shortName": "Sydney (ASX)",
-    "city": "Sydney"
+    "city": "Sydney",
+    "notes": "Asta di apertura verso le 9:59 (orario casuale), negoziazione normale fino alle 16:00, una fase di pre-chiusura dalle 16:00 alle 16:10 e l’asta di chiusura verso le 16:10. Nei giorni di chiusura anticipata la negoziazione normale termina alle 14:10. L’ANZAC Day cade di sabato nel 2026; nel suo giorno sostitutivo del 2027 (lunedì 26 aprile) l’ASX è aperta. Sydney adotta l’ora legale da ottobre ad aprile, la stagione opposta rispetto a Europa e Stati Uniti."
   },
   "tase": {
     "name": "Tel Aviv Stock Exchange (TASE, Borsa di Tel Aviv)",
     "shortName": "Tel Aviv (TASE)",
-    "city": "Tel Aviv"
+    "city": "Tel Aviv",
+    "notes": "Dal 5 gennaio 2026 la TASE è aperta dal lunedì al venerdì (prima: dalla domenica al giovedì). Azioni del gruppo A, dal lunedì al giovedì: pre-apertura dalle 9:25, asta di apertura dalle 9:59 alle 10:00, negoziazione continua fino alla pre-chiusura dalle 17:14 alle 17:15, asta di chiusura dalle 17:24 alle 17:25, negoziazione all’ultimo prezzo fino alle 17:30. Il venerdì la seduta termina prima: asta di chiusura dalle 13:44 alle 13:45, negoziazione all’ultimo prezzo fino alle 13:50. Gli orari sono ridotti nei giorni intermedi di Pesach e Sukkot (orari esatti nelle delibere del consiglio della TASE)."
   }
 }

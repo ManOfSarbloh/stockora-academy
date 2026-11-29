@@ -2,81 +2,97 @@
   "wiener-boerse": {
     "name": "Wiener Börse",
     "shortName": "Wien",
-    "city": "Wien"
+    "city": "Wien",
+    "notes": "Zeiten für ATX-Aktien (prime market, fortlaufender Handel). Eine kurze Untertagsauktion läuft von 12:00 bis 12:03. Weniger liquide Aktien werden eventuell nur in Auktionen gehandelt. Die Wiener Börse handelt an mehreren österreichischen Feiertagen, z. B. Heilige Drei Könige, Christi Himmelfahrt, Pfingstmontag und Fronleichnam."
   },
   "xetra": {
     "name": "Xetra (Deutsche Börse, Frankfurt)",
     "shortName": "Frankfurt (Xetra)",
-    "city": "Frankfurt"
+    "city": "Frankfurt",
+    "notes": "Fortlaufender Xetra-Handel 09:00–17:30, mit Eröffnungs- und Schlussauktion (siehe Auktionsplan). Der Frankfurter Parketthandel (Börse Frankfurt) läuft in der Regel von 08:00 bis 22:00. Laut Deutscher Börse können die Handelszeiten am 30. Dezember 2026 abweichen."
   },
   "six": {
     "name": "SIX Swiss Exchange",
     "shortName": "Zürich (SIX)",
-    "city": "Zürich"
+    "city": "Zürich",
+    "notes": "Zeiten für Aktien: Eröffnungsauktion um 09:00, fortlaufender Handel bis 17:20, Schlussauktion 17:20–17:30, danach Trading-At-Last zum Schlusskurs bis 17:40 für Blue Chips sowie Mid- und Small-Caps."
   },
   "lse": {
     "name": "London Stock Exchange",
     "shortName": "London (LSE)",
-    "city": "London"
+    "city": "London",
+    "notes": "Zeiten für SETS, das Orderbuch für die liquidesten Aktien: Eröffnungsauktion 07:50–08:00, fortlaufender Handel 08:00–16:30, Schlussauktion 16:30–16:35. An halben Handelstagen endet der fortlaufende Handel um 12:30. Die London Stock Exchange richtet sich nach den gesetzlichen Feiertagen und Bank Holidays von England und Wales; Feiertage vor September 2026 stammen von GOV.UK."
   },
   "euronext-paris": {
     "name": "Euronext Paris",
     "shortName": "Paris (Euronext)",
-    "city": "Paris"
+    "city": "Paris",
+    "notes": "Zeiten für CAC-40-Aktien: fortlaufender Handel 09:00–17:30 nach der Eröffnungsauktion, Schlussauktion bis 17:35, danach Handel zum Schlusskurs bis 17:40. Amsterdam, Brüssel und Lissabon haben 2026 und 2027 dieselben Schließ- und Halbtage. 2027 fallen der 1. Mai und der 25. Dezember auf einen Samstag. Euronext hatte die genauen Zeiten für die Halbtage am 24. und 31. Dezember 2026 noch nicht veröffentlicht (geprüft am 11. November 2026)."
   },
   "nyse": {
     "name": "New York Stock Exchange (NYSE)",
     "shortName": "New York (NYSE)",
-    "city": "New York"
+    "city": "New York",
+    "notes": "Kernhandel 9:30–16:00 New Yorker Zeit (ET) mit Eröffnungs- und Schlussauktion. Die gezeigten verlängerten Zeiten sind die frühe (4:00–9:30) und die späte (16:00–20:00) Sitzung von NYSE Arca; andere Handelsplätze und Broker haben andere verlängerte Zeiten. Nasdaq veröffentlicht für 2026 dieselben Feiertage und verkürzten Handelstage."
   },
   "tsx": {
     "name": "Toronto Stock Exchange (TSX)",
     "shortName": "Toronto (TSX)",
-    "city": "Toronto"
+    "city": "Toronto",
+    "notes": "Eröffnung (Market on Open) um 9:30 ET, fortlaufender Handel bis 16:00 mit der Market-on-Close-Phase ab 15:50 und eine verlängerte Sitzung 16:15–17:00 nur zum letzten Kurs. 2027 fallen Christtag und Boxing Day auf ein Wochenende, daher schließt die TSX stattdessen am Montag, 27., und Dienstag, 28. Dezember."
   },
   "b3": {
     "name": "B3 (Brasil Bolsa Balcão)",
     "shortName": "São Paulo (B3)",
-    "city": "São Paulo"
+    "city": "São Paulo",
+    "notes": "Aktien-Kassamarkt: Vorbörse 9:45–10:00, Handel 10:00–17:55 und Schlussauktion 17:55–18:00 (Ortszeit São Paulo), wie auf der Handelszeiten-Seite der B3 am 11. November 2026 angegeben, nach dem Ende der US-Sommerzeit. Die B3 verschiebt ihre Zeiten um eine Stunde, wenn die US-Sommerzeit beginnt und endet (ab 9. März 2026 lief der Handel 10:00–16:55), daher werden diese Zeiten bis 12. März 2027 gezeigt. Für den Aktien-Kassamarkt nennt der Plan keinen nachbörslichen Handel, nur eine Phase zum Löschen von Orders 18:25–18:45. Am Aschermittwoch beginnt der Handel um 13:00. An Feiertagen der Stadt und des Bundesstaats São Paulo (25. Januar, 9. Juli) bleibt die B3 geöffnet. 2027 fallen der Tag der Arbeit, der Tag des schwarzen Bewusstseins und Weihnachten auf einen Samstag, daher gibt es 12 Werktage ohne Handel. Brasilien hat keine Sommerzeit."
   },
   "jpx": {
     "name": "Tokioter Börse (Japan Exchange Group)",
     "shortName": "Tokio",
-    "city": "Tokio"
+    "city": "Tokio",
+    "notes": "Vormittagssitzung 9:00–11:30, Nachmittagssitzung 12:30–15:30 (der Handelsschluss wurde im November 2024 von 15:00 auf 15:30 verlegt). Japan hat keine Sommerzeit."
   },
   "china": {
     "name": "Börsen Shanghai und Shenzhen",
     "shortName": "Shanghai / Shenzhen",
-    "city": "Shanghai"
+    "city": "Shanghai",
+    "notes": "Aktien im Hauptsegment: Eröffnungsauktion 9:15–9:25, fortlaufender Handel 9:30–11:30 und 13:00–14:57, Schlussauktion 14:57–15:00 (an beiden Börsen gleich). Die Feiertage stammen aus dem veröffentlichten Plan 2026 der Börse Shenzhen; die englische Seite der Börse Shanghai nannte 2026 noch nicht. China hat keine Sommerzeit."
   },
   "hkex": {
     "name": "Hong Kong Exchanges and Clearing (HKEX)",
     "shortName": "Hongkong",
-    "city": "Hongkong"
+    "city": "Hongkong",
+    "notes": "Vorbörsliche Auktion 9:00–9:30, Vormittagssitzung 9:30–12:00, Mittagspause 12:00–13:00, Nachmittagssitzung 13:00–16:00, dann eine Schlussauktion, die zu einem zufälligen Zeitpunkt zwischen 16:08 und 16:10 endet. Die HKEX handelt von Montag bis Freitag außer an Feiertagen in Hongkong (Daten von GovHK). Am Vortag von Weihnachten, Neujahr und Mondneujahr gibt es nur die Vormittagssitzung, gefolgt von einer Schlussauktion ab 12:00."
   },
   "krx": {
     "name": "Korea Exchange (KRX)",
     "shortName": "Seoul (KRX)",
-    "city": "Seoul"
+    "city": "Seoul",
+    "notes": "Reguläre Sitzung 09:00–15:30: fortlaufender Handel bis 15:20, dann eine Schlussauktion bis 15:30. Die KRX hat auch vor- und nachbörsliche Sitzungen; deren aktuelle Zeiten findest du bei der KRX. Die Feiertage stammen aus der Liste der Börsenschließtage der KRX (geprüft am 11. November 2026); für die Schließung am 17. Juli 2026 nennt die KRX keinen Grund. Am letzten Handelstag des Jahres ist die Börse ebenfalls geschlossen. Korea hat keine Sommerzeit."
   },
   "sgx": {
     "name": "Singapore Exchange (SGX)",
     "shortName": "Singapur (SGX)",
-    "city": "Singapur"
+    "city": "Singapur",
+    "notes": "Regelwerk der SGX: Eröffnungsphase 08:30–09:00, Handel 09:00–12:00, Mittagspause 12:00–13:00 (mit eigener Vorbörse), Handel 13:00–17:00, Schlussphase bis 17:06 und Handel zum Schlusskurs bis 17:16. An halben Handelstagen (Vortage von chinesischem Neujahr, Weihnachten und Neujahr) endet der Handel um 12:00, die Schlussphase dauert bis 12:06 und der Handel zum Schlusskurs bis 12:16. Die SGX richtet sich nach den Feiertagen Singapurs, wie sie das Arbeitsministerium (Ministry of Manpower, MOM) veröffentlicht; Feiertage am Wochenende sind nicht aufgeführt. Fällt ein Feiertag auf einen Sonntag, nennt das MOM den folgenden Montag als Feiertag für Menschen, deren Ruhetag der Sonntag ist; ob die SGX an diesem Montag handelt, siehst du bei der SGX. Die SGX hatte ihre Halbtage für 2027 noch nicht veröffentlicht (geprüft am 11. November 2026)."
   },
   "nse": {
     "name": "National Stock Exchange of India (NSE)",
     "shortName": "Mumbai (NSE)",
-    "city": "Mumbai"
+    "city": "Mumbai",
+    "notes": "Aktien: vorbörsliche Sitzung 9:00–9:15 (Ordereingabe, dann Zusammenführung), fortlaufender Handel 9:15–15:30, Schlussauktion 15:30–15:35 (Orders ab 15:20) und eine Schlusssession 15:50–16:00. Zu Diwali fand am Sonntag, 8. November 2026, eine besondere „Muhurat“-Handelssitzung statt; die NSE gibt ihre Zeit jedes Jahr per Rundschreiben bekannt. Indien hat keine Sommerzeit. Die NSE hatte ihre Feiertage für 2027 noch nicht veröffentlicht."
   },
   "asx": {
     "name": "Australian Securities Exchange (ASX)",
     "shortName": "Sydney (ASX)",
-    "city": "Sydney"
+    "city": "Sydney",
+    "notes": "Eröffnungsauktion gegen 9:59 (zufälliger Zeitpunkt), normaler Handel bis 16:00, eine Vor-Schluss-Phase 16:00–16:10 und die Schlussauktion gegen 16:10. An Tagen mit verkürztem Handel endet der normale Handel um 14:10. Der ANZAC Day fällt 2026 auf einen Samstag; an seinem Ersatztag 2027 (Montag, 26. April) ist die ASX geöffnet. In Sydney gilt von Oktober bis April Sommerzeit, also in der umgekehrten Jahreszeit wie in Europa und den USA."
   },
   "tase": {
     "name": "Tel Aviv Stock Exchange (TASE)",
     "shortName": "Tel Aviv (TASE)",
-    "city": "Tel Aviv"
+    "city": "Tel Aviv",
+    "notes": "Seit dem 5. Januar 2026 handelt die TASE von Montag bis Freitag (vorher: Sonntag bis Donnerstag). Aktien der Gruppe A, Montag–Donnerstag: Vorbörse ab 9:25, Eröffnungsauktion 9:59–10:00, fortlaufender Handel bis zur Vor-Schluss-Phase 17:14–17:15, Schlussauktion 17:24–17:25, Handel zum letzten Kurs bis 17:30. Freitags endet der Handel früher: Schlussauktion 13:44–13:45, Handel zum letzten Kurs bis 13:50. An den Zwischenfeiertagen von Pessach und Sukkot sind die Zeiten verkürzt (genaue Zeiten in den Beschlüssen des TASE-Vorstands)."
   }
 }

@@ -429,8 +429,30 @@ if (existsSync('content/i18n')) {
           // Abbreviations in brackets, such as "(LSE)", are the same in every language.
           const abbr = e.shortName.match(/\(([A-Z0-9]+)\)/);
           if (abbr && !String(v.shortName).includes(abbr[0])) errors.push(`${where} ${id}: shortName must keep "${abbr[0]}"`);
+          // The note is optional (English is shown without one), but must keep the English note's years.
+          if (v.notes !== undefined) {
+            const years = (s) => (String(s).match(/\b(?:19|20)\d\d\b/g) ?? []).sort().join(',');
+            if (!e.notes) errors.push(`${where} ${id}: has a note but the English exchange has none`);
+            else if (years(v.notes) !== years(e.notes)) errors.push(`${where} ${id}: the note must mention the same years as English (${years(e.notes)})`);
+          }
         }
         status.push(`exchanges ${Object.keys(data).filter((id) => en.has(id)).length}/${en.size}`);
+      } else if (f === 'exchange-terms.json') {
+        // Holiday names and session labels, keyed by the English text. Missing ones show in English (counted below).
+        const names = new Set(exchangeList.flatMap((e) => e.holidays.map((h) => h.name)));
+        const labels = new Set(
+          exchangeList.flatMap((e) => [...e.sessions, ...Object.values(e.weekdaySessions ?? {}).flat()].map((x) => x.label).filter(Boolean)),
+        );
+        for (const [k, v] of Object.entries(data.holidays ?? {})) {
+          if (!names.has(k)) errors.push(`${where}: "${k}" is not a holiday name in content/exchanges.json`);
+          if (typeof v !== 'string' || !v.trim()) errors.push(`${where} holiday "${k}": needs a translation`);
+        }
+        for (const [k, v] of Object.entries(data.sessions ?? {})) {
+          if (!labels.has(k)) errors.push(`${where}: "${k}" is not a session label in content/exchanges.json`);
+          if (typeof v !== 'string' || !v.trim()) errors.push(`${where} session "${k}": needs a translation`);
+        }
+        const done = (set, map) => [...set].filter((k) => map?.[k]).length;
+        status.push(`holiday names ${done(names, data.holidays)}/${names.size}, session labels ${done(labels, data.sessions)}/${labels.size}`);
       } else errors.push(`${where}: unknown translation file`);
     }
     translationStatus.push(`${loc}: ${status.join(', ') || 'no data files'}`);

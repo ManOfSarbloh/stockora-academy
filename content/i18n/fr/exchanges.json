@@ -2,81 +2,97 @@
   "wiener-boerse": {
     "name": "Wiener Börse (Bourse de Vienne)",
     "shortName": "Vienne",
-    "city": "Vienne"
+    "city": "Vienne",
+    "notes": "Horaires des actions de l’ATX (prime market, négociation en continu). Un court fixing intrajournalier a lieu de 12:00 à 12:03. Les actions moins liquides peuvent n’être négociées qu’aux fixings. Vienne est ouverte plusieurs jours fériés autrichiens, par exemple l’Épiphanie, l’Ascension, le lundi de Pentecôte et la Fête-Dieu."
   },
   "xetra": {
     "name": "Xetra (Deutsche Börse, Francfort)",
     "shortName": "Francfort (Xetra)",
-    "city": "Francfort"
+    "city": "Francfort",
+    "notes": "Négociation en continu sur Xetra de 09:00 à 17:30, avec fixings d’ouverture et de clôture (voir le calendrier des fixings). Le parquet de Francfort (Börse Frankfurt) est en général ouvert de 08:00 à 22:00. Deutsche Börse indique que les horaires peuvent différer le 30 décembre 2026."
   },
   "six": {
     "name": "SIX Swiss Exchange",
     "shortName": "Zurich (SIX)",
-    "city": "Zurich"
+    "city": "Zurich",
+    "notes": "Horaires des actions : fixing d’ouverture à 09:00, négociation en continu jusqu’à 17:20, fixing de clôture de 17:20 à 17:30, puis Trading-At-Last au cours de clôture jusqu’à 17:40 pour les blue chips et les moyennes et petites capitalisations."
   },
   "lse": {
     "name": "London Stock Exchange (Bourse de Londres)",
     "shortName": "Londres (LSE)",
-    "city": "Londres"
+    "city": "Londres",
+    "notes": "Horaires de SETS, le carnet d’ordres des actions les plus liquides : fixing d’ouverture de 07:50 à 08:00, négociation en continu de 08:00 à 16:30, fixing de clôture de 16:30 à 16:35. Les demi-journées, la négociation en continu s’arrête à 12:30. La London Stock Exchange suit les jours fériés et bank holidays d’Angleterre et du pays de Galles ; ceux d’avant septembre 2026 proviennent de GOV.UK."
   },
   "euronext-paris": {
     "name": "Euronext Paris",
     "shortName": "Paris (Euronext)",
-    "city": "Paris"
+    "city": "Paris",
+    "notes": "Horaires des actions du CAC 40 : négociation en continu de 09:00 à 17:30 après le fixing d’ouverture, fixing de clôture jusqu’à 17:35, puis négociation au cours de clôture jusqu’à 17:40. Amsterdam, Bruxelles et Lisbonne ont les mêmes jours de fermeture et demi-journées en 2026 et 2027. En 2027, le 1er mai et le 25 décembre tombent un samedi. Euronext n’avait pas encore publié les horaires exacts des demi-journées des 24 et 31 décembre 2026 (vérifié le 11 novembre 2026)."
   },
   "nyse": {
     "name": "New York Stock Exchange (NYSE, Bourse de New York)",
     "shortName": "New York (NYSE)",
-    "city": "New York"
+    "city": "New York",
+    "notes": "Séance principale de 9:30 à 16:00, heure de New York (ET), avec fixings d’ouverture et de clôture. Les horaires étendus indiqués sont les séances matinale (4:00–9:30) et tardive (16:00–20:00) de NYSE Arca ; d’autres plateformes et courtiers ont d’autres horaires étendus. Le Nasdaq publie les mêmes jours fériés et fermetures anticipées pour 2026."
   },
   "tsx": {
     "name": "Toronto Stock Exchange (TSX, Bourse de Toronto)",
     "shortName": "Toronto (TSX)",
-    "city": "Toronto"
+    "city": "Toronto",
+    "notes": "Ouverture (Market on Open) à 9:30 ET, négociation en continu jusqu’à 16:00 avec la phase Market on Close dès 15:50, et une séance prolongée de 16:15 à 17:00 au dernier cours uniquement. En 2027, Noël et le Boxing Day tombent un week-end ; la TSX ferme donc à la place le lundi 27 et le mardi 28 décembre."
   },
   "b3": {
     "name": "B3 (Brasil Bolsa Balcão)",
     "shortName": "São Paulo (B3)",
-    "city": "São Paulo"
+    "city": "São Paulo",
+    "notes": "Actions au comptant : pré-ouverture de 9:45 à 10:00, négociation de 10:00 à 17:55 et fixing de clôture de 17:55 à 18:00 (heure de São Paulo), selon la page des horaires de B3 au 11 novembre 2026, après la fin de l’heure d’été américaine. B3 décale ses horaires d’une heure quand l’heure d’été américaine commence et se termine (à partir du 9 mars 2026, la négociation avait lieu de 10:00 à 16:55) ; ces horaires sont donc affichés jusqu’au 12 mars 2027. Le calendrier ne prévoit pas de négociation after-market pour les actions au comptant, seulement une phase d’annulation des ordres de 18:25 à 18:45. Le mercredi des Cendres, la négociation commence à 13:00. B3 reste ouverte les jours fériés de la ville et de l’État de São Paulo (25 janvier, 9 juillet). En 2027, la fête du Travail, la Journée de la conscience noire et Noël tombent un samedi : il y a donc 12 jours de semaine sans négociation. Le Brésil n’applique pas l’heure d’été."
   },
   "jpx": {
     "name": "Bourse de Tokyo (Japan Exchange Group)",
     "shortName": "Tokyo",
-    "city": "Tokyo"
+    "city": "Tokyo",
+    "notes": "Séance du matin de 9:00 à 11:30, séance de l’après-midi de 12:30 à 15:30 (la clôture est passée de 15:00 à 15:30 en novembre 2024). Le Japon n’applique pas l’heure d’été."
   },
   "china": {
     "name": "Bourses de Shanghai et de Shenzhen",
     "shortName": "Shanghai / Shenzhen",
-    "city": "Shanghai"
+    "city": "Shanghai",
+    "notes": "Actions du marché principal : fixing d’ouverture de 9:15 à 9:25, négociation en continu de 9:30 à 11:30 et de 13:00 à 14:57, fixing de clôture de 14:57 à 15:00 (identique sur les deux Bourses). Les jours fériés viennent du calendrier 2026 publié par la Bourse de Shenzhen ; la page en anglais de la Bourse de Shanghai n’indiquait pas encore 2026. La Chine n’applique pas l’heure d’été."
   },
   "hkex": {
     "name": "Hong Kong Exchanges and Clearing (HKEX)",
     "shortName": "Hong Kong",
-    "city": "Hong Kong"
+    "city": "Hong Kong",
+    "notes": "Enchère de pré-ouverture de 9:00 à 9:30, séance du matin de 9:30 à 12:00, pause de midi de 12:00 à 13:00, séance de l’après-midi de 13:00 à 16:00, puis un fixing de clôture qui se termine à un moment aléatoire entre 16:08 et 16:10. HKEX est ouverte du lundi au vendredi, sauf les jours fériés de Hong Kong (dates de GovHK). Les veilles de Noël, du Nouvel An et du Nouvel An lunaire, seule la séance du matin a lieu, suivie d’un fixing de clôture à partir de 12:00."
   },
   "krx": {
     "name": "Korea Exchange (KRX, Bourse de Corée)",
     "shortName": "Séoul (KRX)",
-    "city": "Séoul"
+    "city": "Séoul",
+    "notes": "Séance régulière de 09:00 à 15:30 : négociation en continu jusqu’à 15:20, puis fixing de clôture jusqu’à 15:30. KRX propose aussi des séances avant et après la séance régulière ; vérifiez leurs horaires actuels auprès de KRX. Les jours fériés proviennent de la liste des jours de fermeture du marché de KRX (vérifiée le 11 novembre 2026) ; KRX ne donne pas de raison pour la fermeture du 17 juillet 2026. Le marché ferme aussi le dernier jour de Bourse de l’année. La Corée n’applique pas l’heure d’été."
   },
   "sgx": {
     "name": "Singapore Exchange (SGX, Bourse de Singapour)",
     "shortName": "Singapour (SGX)",
-    "city": "Singapour"
+    "city": "Singapour",
+    "notes": "Règlement de SGX : phase d’ouverture de 08:30 à 09:00, négociation de 09:00 à 12:00, pause de midi de 12:00 à 13:00 (avec sa propre pré-ouverture), négociation de 13:00 à 17:00, phase de clôture jusqu’à 17:06 et négociation au cours de clôture jusqu’à 17:16. Les demi-journées (veilles du Nouvel An chinois, de Noël et du Nouvel An), la négociation s’arrête à 12:00, la phase de clôture dure jusqu’à 12:06 et la négociation au cours de clôture jusqu’à 12:16. SGX suit les jours fériés de Singapour publiés par le ministère du Travail (Ministry of Manpower, MOM) ; les jours fériés qui tombent un week-end ne sont pas indiqués. Quand un jour férié tombe un dimanche, le MOM déclare férié le lundi suivant pour les personnes dont le jour de repos est le dimanche ; vérifiez auprès de SGX si elle est ouverte ce lundi-là. SGX n’avait pas encore publié ses demi-journées de 2027 (vérifié le 11 novembre 2026)."
   },
   "nse": {
     "name": "National Stock Exchange of India (NSE)",
     "shortName": "Bombay (NSE)",
-    "city": "Bombay"
+    "city": "Bombay",
+    "notes": "Actions : séance de pré-ouverture de 9:00 à 9:15 (saisie des ordres, puis appariement), négociation en continu de 9:15 à 15:30, appariement du fixing de clôture de 15:30 à 15:35 (ordres dès 15:20) et une séance de clôture de 15:50 à 16:00. Une séance spéciale « Muhurat » a eu lieu pour Diwali le dimanche 8 novembre 2026 ; la NSE en annonce l’horaire chaque année par circulaire. L’Inde n’applique pas l’heure d’été. La NSE n’avait pas encore publié ses jours fériés de 2027."
   },
   "asx": {
     "name": "Australian Securities Exchange (ASX)",
     "shortName": "Sydney (ASX)",
-    "city": "Sydney"
+    "city": "Sydney",
+    "notes": "Fixing d’ouverture vers 9:59 (heure aléatoire), négociation normale jusqu’à 16:00, une phase de pré-clôture de 16:00 à 16:10 et le fixing de clôture vers 16:10. Les jours de clôture anticipée, la négociation normale s’arrête à 14:10. L’ANZAC Day tombe un samedi en 2026 ; le jour de remplacement en 2027 (lundi 26 avril), l’ASX est ouverte. Sydney applique l’heure d’été d’octobre à avril, la saison inverse de l’Europe et des États-Unis."
   },
   "tase": {
     "name": "Tel Aviv Stock Exchange (TASE, Bourse de Tel-Aviv)",
     "shortName": "Tel-Aviv (TASE)",
-    "city": "Tel-Aviv"
+    "city": "Tel-Aviv",
+    "notes": "Depuis le 5 janvier 2026, la TASE est ouverte du lundi au vendredi (avant : du dimanche au jeudi). Actions du groupe A, du lundi au jeudi : pré-ouverture dès 9:25, fixing d’ouverture de 9:59 à 10:00, négociation en continu jusqu’à la pré-clôture de 17:14 à 17:15, fixing de clôture de 17:24 à 17:25, négociation au dernier cours jusqu’à 17:30. Le vendredi, la séance se termine plus tôt : fixing de clôture de 13:44 à 13:45, négociation au dernier cours jusqu’à 13:50. Les horaires sont réduits les jours de demi-fête de Pessa’h et de Souccot (horaires exacts dans les décisions du conseil de la TASE)."
   }
 }
