@@ -155,6 +155,7 @@ export const en = {
   'learn.startTopic': 'Start this topic',
 
   'lesson.onThisPage': 'On this page',
+  'lesson.inBrief': 'In 30 seconds',
   'lesson.level': 'Level',
   'lesson.markDone': 'Mark as done',
   'lesson.print': 'Print or save as PDF',

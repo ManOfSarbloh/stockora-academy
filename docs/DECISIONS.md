@@ -532,6 +532,13 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## Lessons in the new style (2026-11-29)
+
+| Decision | Detail |
+|---|---|
+| In 30 seconds | Every lesson starts with an "In 30 seconds" box: the bullets of its own [!TAKEAWAYS] callout, read from the lesson file (or its translation) at build time, so there are no new texts to keep in sync. Hidden in print (the takeaways are printed at the end) and ignored by search, so search results are not duplicated |
+| Colours | Section headings in lessons (and the Tools page) have a blue bar instead of red; the "On this page" marker is blue. Red stays for the big moments: the reading-progress line, the "Next lesson" button and "Done" once a lesson is marked as finished (the button turns red) |
+
 ## Exchange names in every language (2026-11-28)
 
 | Decision | Detail |

@@ -48,6 +48,16 @@ const prevTitle = await trTitle(prev);
 const nextTitle = await trTitle(next);
 const { Content, headings } = await render(tr ?? entry);
 const toc = headings.filter((h) => h.depth === 2);
+// "In 30 seconds": the lesson's own key takeaways (the [!TAKEAWAYS] callout), shown again at the top.
+const brief: string[] = [];
+const takeaways = ((tr ?? entry).body ?? '').match(/^> \[!TAKEAWAYS\][^\n]*\n((?:>.*(?:\n|$))*)/m);
+for (const line of takeaways?.[1].split('\n') ?? []) {
+  const text = line.replace(/^>\s?/, '').trim();
+  if (/^[-*] /.test(text)) brief.push(text.slice(2).trim());
+  else if (text && brief.length) brief[brief.length - 1] += ` ${text}`;
+}
+const inlineMd = (s: string) =>
+  s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 const hasQuiz = (await getCollection('quizzes', (q) => q.data.category === category.id)).length > 0;
 const levelLabel = t(`level.${d.level}`);
 const pageUrl = new URL(Astro.url.pathname, Astro.site).toString();
@@ -104,6 +114,21 @@ const jsonLd = [
 
   <div class="container-page grid gap-10 py-10 lg:grid-cols-[minmax(0,1fr)_15rem]">
     <div class="min-w-0">
+      {
+        brief.length > 0 && (
+          <section class="lesson-brief print-hide mb-8 max-w-3xl" aria-labelledby="brief-title" data-pagefind-ignore>
+            <h2 id="brief-title" class="text-sm font-bold tracking-wide text-link uppercase">
+              <span aria-hidden="true">⏱ </span>
+              {t('lesson.inBrief')}
+            </h2>
+            <ul class="mt-3 space-y-2">
+              {brief.map((b) => (
+                <li set:html={inlineMd(b)} />
+              ))}
+            </ul>
+          </section>
+        )
+      }
       {
         toc.length > 1 && (
           <details class="print-hide card mb-8 p-4 lg:hidden" data-pagefind-ignore>
@@ -197,7 +222,7 @@ const jsonLd = [
             <ul class="mt-3 space-y-2 border-l border-border text-sm">
               {toc.map((h) => (
                 <li>
-                  <a href={`#${h.slug}`} class="-ml-px block border-l-2 border-transparent pl-3 text-muted no-underline hover:border-accent-bar hover:text-link" data-toc-link>
+                  <a href={`#${h.slug}`} class="-ml-px block border-l-2 border-transparent pl-3 text-muted no-underline hover:border-link hover:text-link" data-toc-link>
                     {h.text}
                   </a>
                 </li>
@@ -219,7 +244,7 @@ const jsonLd = [
     const setActive = (id: string) =>
       links.forEach((a) => {
         const on = a.hash === `#${id}`;
-        a.classList.toggle('!border-accent-bar', on);
+        a.classList.toggle('!border-link', on);
         a.classList.toggle('!text-link', on);
         if (on) a.setAttribute('aria-current', 'location');
         else a.removeAttribute('aria-current');

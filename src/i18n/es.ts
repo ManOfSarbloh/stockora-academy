@@ -140,6 +140,7 @@ export const es: Dictionary = {
   'learn.progressLabel': "{done} de {total} lecciones hechas",
   'learn.startTopic': "Empezar este tema",
   'lesson.onThisPage': "En esta página",
+  'lesson.inBrief': "En 30 segundos",
   'lesson.level': "Nivel",
   'lesson.markDone': "Marcar como hecha",
   'lesson.print': "Imprimir o guardar como PDF",

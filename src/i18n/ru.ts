@@ -140,6 +140,7 @@ export const ru: Dictionary = {
   'learn.progressLabel': "Пройдено уроков: {done} из {total}",
   'learn.startTopic': "Начать тему",
   'lesson.onThisPage': "На этой странице",
+  'lesson.inBrief': "За 30 секунд",
   'lesson.level': "Уровень",
   'lesson.markDone': "Отметить как пройденный",
   'lesson.print': "Распечатать или сохранить в PDF",

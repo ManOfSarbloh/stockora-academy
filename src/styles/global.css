@@ -299,7 +299,7 @@
   :is(.on-sky, .band-sky, .band-hero, .band-blend, .band-foot) :is(.card, .on-surface) :is(h1, h2) {
     color: var(--text);
   }
-  /* Section headings with a short red bar underneath (home, Learn, tools; lesson headings via .prose-stockora). */
+  /* Section headings with a short blue bar underneath (tools; lesson headings via .prose-stockora). */
   .title-accent::after {
     content: '';
     display: block;
@@ -307,7 +307,7 @@
     height: 4px;
     margin-top: 0.5rem;
     border-radius: 2px;
-    background: var(--accent);
+    background: var(--teal);
   }
   .card {
     background: var(--surface);
@@ -560,7 +560,36 @@ html[data-read-width='narrow'] .prose {
   height: 3px;
   margin-top: 0.4rem;
   border-radius: 2px;
-  background: var(--accent);
+  /* Section labels are blue; red is kept for the big moments (colour rule, 2026-11-29). */
+  background: var(--teal);
+}
+/* Lessons: "In 30 seconds" box at the top (the lesson's key takeaways). */
+.lesson-brief {
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--teal);
+  border-radius: 0.875rem;
+  background: var(--surface-2);
+  padding: 1rem 1.25rem;
+}
+.lesson-brief li {
+  position: relative;
+  padding-left: 1.1rem;
+}
+.lesson-brief li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: var(--teal);
+}
+/* Finishing a lesson is a big moment: "Done" turns red. */
+[data-lesson-actions] [data-action='done'][aria-pressed='true'] {
+  border-color: var(--cta);
+  background: var(--cta);
+  color: var(--on-cta);
 }
 ::selection {
   background: var(--cta);
