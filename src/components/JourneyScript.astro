@@ -1,0 +1,52 @@
+---
+/**
+ * Marks the stops of a journey ([data-journey] with li[data-topic-keys], on the Learn page and topic pages):
+ * a stop whose lessons are all done gets .is-done, the first unfinished stop gets .is-here and its
+ * .here-label ("You are here", or "You start here" before any lesson is done). A [data-journey-continue]
+ * link is pointed at the "here" stop once something is done. Progress is read from the browser only.
+ */
+---
+
+<script>
+  import { CHANGE_EVENT, countDone, loadProgress } from '@/lib/progress';
+
+  function mark() {
+    const state = loadProgress();
+    for (const root of document.querySelectorAll<HTMLElement>('[data-journey]')) {
+      const stops = [...root.querySelectorAll<HTMLElement>('[data-topic-keys]')];
+      let anyDone = false;
+      let here: HTMLElement | undefined;
+      for (const li of stops) {
+        const keys = (li.dataset.topicKeys ?? '').split(' ').filter(Boolean);
+        const done = countDone(state, keys);
+        const complete = keys.length > 0 && done === keys.length;
+        if (done > 0) anyDone = true;
+        li.classList.toggle('is-done', complete);
+        li.classList.remove('is-here');
+        const label = li.querySelector<HTMLElement>('.here-label');
+        if (label) label.hidden = true;
+        const sr = li.querySelector<HTMLElement>('.done-sr');
+        if (sr) sr.textContent = complete ? ` (${root.dataset.labelDone ?? ''})` : '';
+        if (!here && done < keys.length) here = li;
+      }
+      for (const s of root.querySelectorAll('.journey-stage')) s.classList.toggle('is-current', !!here && s.contains(here));
+      if (here) {
+        here.classList.add('is-here');
+        const label = here.querySelector<HTMLElement>('.here-label');
+        if (label) {
+          label.textContent = `📍 ${(anyDone ? root.dataset.labelHere : root.dataset.labelStart) ?? ''}`;
+          label.hidden = false;
+        }
+      }
+      const cont = document.querySelector<HTMLAnchorElement>('[data-journey-continue]');
+      const target = here?.querySelector<HTMLAnchorElement>('a[href]');
+      if (cont && anyDone && target) {
+        cont.href = target.href;
+        cont.textContent = cont.dataset.labelContinue ?? cont.textContent;
+      }
+    }
+  }
+  mark();
+  window.addEventListener(CHANGE_EVENT, mark);
+  window.addEventListener('storage', mark);
+</script>

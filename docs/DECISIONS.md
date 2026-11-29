@@ -539,6 +539,8 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | What | /learn shows the learning path as one red line: the four stages are big stops ("Stop 1 of 4", icon, lead, "x of y lessons done") and each of the 23 topics is a small stop with its card. One column on every screen size, so every topic has its own stop; on wide screens a sticky side panel shows overall progress with a continue link and jumps to the four stops |
 | Progress | Read from the browser only (stockora-progress). A finished topic gets a filled dot; the first unfinished topic in path order is "You are here" (or "You start here" before any lesson is done), and its stage gets a filled stage dot. Updates live when progress changes in another tab |
 | Colours | Red for the line, stops and "You are here"; the small labels ("Stop 1 of 4", "Step 3" on topic cards) are blue. Stage icons (STAGE_ICONS in src/lib/categories.ts) are shared with the home page |
+| Topic pages (2026-11-29) | Each topic page shows its lessons the same way: every lesson is a numbered stop on the red line (✓ when done, "You are here" at the first unfinished one) and the path ends at the topic quiz. The header shows "x of y lessons done", and "Start this topic" becomes "Continue learning" (to the next unfinished lesson) once a lesson is done. The line is drawn in segments from stop to stop, so it fits cards of any height. Screen readers hear the lesson number and "(Done)" in the page's language (it was a hard-coded English "(done)") |
+| Code | Journey styles live in global.css (.learn-journey, .lesson-path); JourneyScript.astro marks the stops on both pages and updates when progress changes |
 
 ## Lessons in the new style (2026-11-29)
 

@@ -5,9 +5,13 @@ import PageHeader from '@/components/PageHeader.astro';
 import { topicIcon } from '@/components/art/icons';
 import VideoList from '@/components/VideoList.astro';
 import QuizSection from '@/components/quiz/QuizSection.astro';
+import Icon from '@/components/art/Icon.astro';
+import ProgressScript from '@/components/ProgressScript.astro';
+import JourneyScript from '@/components/JourneyScript.astro';
+import { getCollection } from 'astro:content';
 import { getCategories, type Category } from '@/lib/categories';
 import { getLessonSequence, type LessonRef } from '@/lib/lessons';
-import { getLocale, t } from '@/i18n';
+import { getLocale, intlLocale, t } from '@/i18n';
 import { ACTIVE_LOCALES } from '@/i18n/pages';
 import { lessonLanguages, lessonTranslation } from '@/lib/lesson-translations';
 import { absoluteUrl, url } from '@/lib/url';
@@ -49,6 +53,9 @@ const shown = await Promise.all(
 // The topic page counts as translated in a language once all its lessons are.
 const perLesson = await Promise.all(lessons.map((l) => lessonLanguages(l.entry)));
 const languages = lessons.length ? ACTIVE_LOCALES.filter((l) => perLesson.every((langs) => langs.includes(l))) : undefined;
+const quizCount = (await getCollection('quizzes', (q) => q.data.category === c.id)).length;
+const lessonKeys = lessons.map((l) => l.key);
+const nf = new Intl.NumberFormat(intlLocale[locale]);
 ---
 
 <BaseLayout
@@ -61,8 +68,23 @@ const languages = lessons.length ? ACTIVE_LOCALES.filter((l) => perLesson.every(
   ])}
 >
   <PageHeader art={topicIcon(c.id)} title={c.title} lead={c.summary} eyebrow={`${t('learn.title')} · ${c.id}`}>
+    {
+      lessons.length > 0 && (
+        <p class="mt-3 text-sm font-medium" data-progress-keys={lessonKeys.join(' ')}>
+          <span class="progress-text" data-label={t('learn.progressLabel')}>
+            {lessons.length === 1 ? t('learn.lessonCountOne') : t('learn.lessonCount', { n: nf.format(lessons.length) })}
+          </span>
+        </p>
+      )
+    }
     <div class="mt-5 flex flex-wrap items-center gap-4">
-      {lessons[0] && <a href={url(lessons[0].href)} class="btn btn-primary">{t('learn.startTopic')}</a>}
+      {
+        lessons[0] && (
+          <a href={url(lessons[0].href)} class="btn btn-primary" data-journey-continue data-label-continue={t('me.continue')}>
+            {t('learn.startTopic')}
+          </a>
+        )
+      }
       <a href={url('/learn')} class="text-sm font-medium">← {t('learn.backToTopics')}</a>
     </div>
   </PageHeader>
@@ -73,25 +95,44 @@ const languages = lessons.length ? ACTIVE_LOCALES.filter((l) => perLesson.every(
       lessons.length === 0 ? (
         <p class="card mt-4 p-5 text-muted">{t('learn.noLessons')}</p>
       ) : (
-        <ol class="mt-4 max-w-3xl space-y-3">
+        <ol
+          class="lesson-path mt-6 max-w-3xl"
+          data-journey
+          data-label-start={t('home.journey.start')}
+          data-label-here={t('learn.journey.here')}
+          data-label-done={t('lesson.done')}
+        >
           {shown.map((l, i) => (
-            <li>
-              <a href={url(l.href)} class="card group flex items-start gap-4 p-4 text-text no-underline hover:border-accent-bar" data-lesson-key={l.key}>
-                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-2 border-border text-sm font-semibold text-muted">
-                  <span class="lesson-num">{i + 1}</span>
-                  <svg class="lesson-tick hidden h-4 w-4 text-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg>
+            <li data-topic-keys={l.key}>
+              <span class="lesson-dot" aria-hidden="true">
+                <span class="num">{i + 1}</span>
+                <span class="tick">✓</span>
+              </span>
+              <a href={url(l.href)} class="card group block p-4 text-text no-underline hover:border-accent-bar">
+                <span class="here-label block" hidden />
+                <span class="block font-semibold group-hover:text-link">
+                  <span class="sr-only">{i + 1}. </span>
+                  {l.title}
+                  <span class="done-sr sr-only" />
                 </span>
-                <span class="min-w-0">
-                  <span class="block font-semibold group-hover:text-link">{l.title}</span>
-                  <span class="mt-1 block text-sm text-muted">{l.summary}</span>
-                  <span class="mt-2 block text-xs text-muted">
-                    {t(`level.${l.entry.data.level}`)} · {t('learn.readingTime', { n: l.entry.data.readingTime })}
-                    <span class="lesson-done-label sr-only"></span>
-                  </span>
+                <span class="mt-1 block text-sm text-muted">{l.summary}</span>
+                <span class="mt-2 block text-xs text-muted">
+                  {t(`level.${l.entry.data.level}`)} · {t('learn.readingTime', { n: l.entry.data.readingTime })}
                 </span>
               </a>
             </li>
           ))}
+          {quizCount > 0 && (
+            <li>
+              <span class="lesson-dot" aria-hidden="true">
+                <Icon name="quiz" size={18} strokeWidth={3} />
+              </span>
+              <a href="#quiz" class="card group block p-4 text-text no-underline hover:border-accent-bar">
+                <span class="block font-semibold group-hover:text-link">{t('lesson.takeQuiz')}</span>
+                <span class="mt-1 block text-sm text-muted">{t('quiz.topicQuizLead', { n: nf.format(quizCount) })}</span>
+              </a>
+            </li>
+          )}
         </ol>
       )
     }
@@ -106,17 +147,6 @@ const languages = lessons.length ? ACTIVE_LOCALES.filter((l) => perLesson.every(
       {nextCat && <a href={url(`/learn/${nextCat.slug}`)}>{nextCat.id}. {nextCat.title} →</a>}
     </nav>
   </div>
+  <ProgressScript />
+  <JourneyScript />
 </BaseLayout>
-
-<script>
-  import { loadProgress } from '@/lib/progress';
-
-  const progress = loadProgress();
-  for (const el of document.querySelectorAll<HTMLElement>('[data-lesson-key]')) {
-    if (!(el.dataset.lessonKey! in progress.done)) continue;
-    el.querySelector('.lesson-num')?.classList.add('hidden');
-    el.querySelector('.lesson-tick')?.classList.remove('hidden');
-    const label = el.querySelector('.lesson-done-label');
-    if (label) label.textContent = '(done)';
-  }
-</script>

@@ -585,6 +585,157 @@ html[data-read-width='narrow'] .prose {
   border-radius: 999px;
   background: var(--teal);
 }
+/* ---- Journey: the red line through the learning path (Learn page and topic pages) ---- */
+/* One red line through the whole path (the owner's "breakthrough" colour). */
+.learn-journey {
+  --rail: 1.25rem;
+  --indent: 3rem;
+  position: relative;
+}
+.learn-journey::before {
+  content: '';
+  position: absolute;
+  top: 1.5rem;
+  bottom: 3rem;
+  left: var(--rail);
+  width: 3px;
+  transform: translateX(-50%);
+  border-radius: 2px;
+  background: var(--accent);
+}
+.journey-stage + .journey-stage {
+  margin-top: 3rem;
+}
+.stage-head {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.stage-dot {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 3px solid var(--accent);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--accent);
+  --teal: currentColor;
+}
+.journey-stage.is-current .stage-dot {
+  background: var(--accent);
+  color: #fff;
+}
+.stage-topics {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  padding-left: var(--indent);
+}
+.topic-stop {
+  position: relative;
+}
+/* Topic cards fill their grid cell elsewhere; here the label above a card must not stretch it. */
+.topic-stop .card {
+  height: auto;
+}
+.topic-dot {
+  position: absolute;
+  top: 50%;
+  left: calc(var(--rail) - var(--indent));
+  z-index: 1;
+  width: 1rem;
+  height: 1rem;
+  transform: translate(-50%, -50%);
+  border: 3px solid var(--accent);
+  border-radius: 999px;
+  background: var(--bg);
+}
+.topic-stop.is-done .topic-dot {
+  background: var(--accent);
+}
+.topic-stop.is-here .topic-dot {
+  width: 1.35rem;
+  height: 1.35rem;
+  background: var(--accent);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+.here-label {
+  margin-bottom: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--accent-text);
+}
+@media (min-width: 640px) {
+  .learn-journey {
+    --rail: 1.5rem;
+    --indent: 4.5rem;
+  }
+  .stage-dot {
+    width: 3rem;
+    height: 3rem;
+  }
+}
+/* Topic pages: every lesson is a numbered stop; the line is drawn in segments from stop to stop. */
+.lesson-path {
+  display: grid;
+  gap: 0.75rem;
+}
+.lesson-path > li {
+  position: relative;
+  padding-left: 3.25rem;
+}
+.lesson-path > li:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  top: 1.6rem;
+  bottom: calc(-0.75rem - 1.6rem);
+  left: 1.125rem;
+  width: 3px;
+  transform: translateX(-50%);
+  background: var(--accent);
+}
+.lesson-dot {
+  position: absolute;
+  top: 1.6rem;
+  left: 1.125rem;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  transform: translate(-50%, -50%);
+  border: 3px solid var(--accent);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--accent-text);
+  font-size: 0.85rem;
+  font-weight: 700;
+  --teal: currentColor;
+}
+.lesson-dot .tick {
+  display: none;
+}
+.lesson-path > li.is-done > .lesson-dot,
+.lesson-path > li.is-here > .lesson-dot {
+  background: var(--accent);
+  color: #fff;
+}
+.lesson-path > li.is-done > .lesson-dot .num {
+  display: none;
+}
+.lesson-path > li.is-done > .lesson-dot .tick {
+  display: inline;
+}
+.lesson-path > li.is-here > .lesson-dot {
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 25%, transparent);
+}
 /* Finishing a lesson is a big moment: "Done" turns red. */
 [data-lesson-actions] [data-action='done'][aria-pressed='true'] {
   border-color: var(--cta);

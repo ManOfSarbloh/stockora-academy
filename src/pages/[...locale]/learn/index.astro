@@ -7,6 +7,7 @@ import PageHeader from '@/components/PageHeader.astro';
 import CategoryCard from '@/components/CategoryCard.astro';
 import HomeProgress from '@/components/HomeProgress.astro';
 import ProgressScript from '@/components/ProgressScript.astro';
+import JourneyScript from '@/components/JourneyScript.astro';
 import Icon from '@/components/art/Icon.astro';
 import { getCategories, STAGES, STAGE_ICONS } from '@/lib/categories';
 import { getLessonKeysByCategory } from '@/lib/lessons';
@@ -29,7 +30,7 @@ const stages = STAGES.map((id) => {
 <BaseLayout title={t('learn.title')} description={t('learn.lead')}>
   <PageHeader art="learn" title={t('learn.title')} lead={t('learn.lead')} />
   <div class="container-page grid gap-10 py-6 lg:grid-cols-[minmax(0,1fr)_18rem]">
-    <div class="learn-journey" data-journey data-label-start={t('home.journey.start')} data-label-here={t('learn.journey.here')}>
+    <div class="learn-journey" data-journey data-label-start={t('home.journey.start')} data-label-here={t('learn.journey.here')} data-label-done={t('lesson.done')}>
       {
         stages.map((stage, i) => (
           <section class="journey-stage" aria-labelledby={`stage-${stage.id}`}>
@@ -85,134 +86,5 @@ const stages = STAGES.map((id) => {
     </aside>
   </div>
   <ProgressScript />
+  <JourneyScript />
 </BaseLayout>
-
-<script>
-  import { CHANGE_EVENT, countDone, loadProgress } from '@/lib/progress';
-
-  const root = document.querySelector<HTMLElement>('[data-journey]');
-  function mark() {
-    if (!root) return;
-    const state = loadProgress();
-    const stops = [...root.querySelectorAll<HTMLElement>('[data-topic-keys]')];
-    let anyDone = false;
-    let here: HTMLElement | undefined;
-    for (const li of stops) {
-      const keys = (li.dataset.topicKeys ?? '').split(' ').filter(Boolean);
-      const done = countDone(state, keys);
-      if (done > 0) anyDone = true;
-      li.classList.toggle('is-done', keys.length > 0 && done === keys.length);
-      li.classList.remove('is-here');
-      li.querySelector<HTMLElement>('.here-label')!.hidden = true;
-      if (!here && done < keys.length) here = li;
-    }
-    for (const s of root.querySelectorAll('.journey-stage')) s.classList.toggle('is-current', !!here && s.contains(here));
-    if (here) {
-      here.classList.add('is-here');
-      const label = here.querySelector<HTMLElement>('.here-label')!;
-      label.textContent = `📍 ${(anyDone ? root.dataset.labelHere : root.dataset.labelStart) ?? ''}`;
-      label.hidden = false;
-    }
-  }
-  mark();
-  window.addEventListener(CHANGE_EVENT, mark);
-  window.addEventListener('storage', mark);
-</script>
-
-<style>
-  /* One red line through the whole path (the owner's "breakthrough" colour). */
-  .learn-journey {
-    --rail: 1.25rem;
-    --indent: 3rem;
-    position: relative;
-  }
-  .learn-journey::before {
-    content: '';
-    position: absolute;
-    top: 1.5rem;
-    bottom: 3rem;
-    left: var(--rail);
-    width: 3px;
-    transform: translateX(-50%);
-    border-radius: 2px;
-    background: var(--accent);
-  }
-  .journey-stage + .journey-stage {
-    margin-top: 3rem;
-  }
-  .stage-head {
-    position: relative;
-    display: flex;
-    align-items: flex-start;
-    gap: 1rem;
-  }
-  .stage-dot {
-    position: relative;
-    z-index: 1;
-    display: flex;
-    flex-shrink: 0;
-    align-items: center;
-    justify-content: center;
-    width: 2.5rem;
-    height: 2.5rem;
-    border: 3px solid var(--accent);
-    border-radius: 999px;
-    background: var(--bg);
-    color: var(--accent);
-    --teal: currentColor;
-  }
-  .journey-stage.is-current .stage-dot {
-    background: var(--accent);
-    color: #fff;
-  }
-  .stage-topics {
-    display: grid;
-    gap: 1rem;
-    margin-top: 1.25rem;
-    padding-left: var(--indent);
-  }
-  .topic-stop {
-    position: relative;
-  }
-  /* Topic cards fill their grid cell elsewhere; here the label above a card must not stretch it. */
-  .topic-stop :global(.card) {
-    height: auto;
-  }
-  .topic-dot {
-    position: absolute;
-    top: 50%;
-    left: calc(var(--rail) - var(--indent));
-    z-index: 1;
-    width: 1rem;
-    height: 1rem;
-    transform: translate(-50%, -50%);
-    border: 3px solid var(--accent);
-    border-radius: 999px;
-    background: var(--bg);
-  }
-  .topic-stop.is-done .topic-dot {
-    background: var(--accent);
-  }
-  .topic-stop.is-here .topic-dot {
-    width: 1.35rem;
-    height: 1.35rem;
-    background: var(--accent);
-    box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 25%, transparent);
-  }
-  .here-label {
-    margin-bottom: 0.4rem;
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--accent-text);
-  }
-  @media (min-width: 640px) {
-    .learn-journey {
-      --rail: 1.5rem;
-      --indent: 4.5rem;
-    }
-    .stage-dot {
-      width: 3rem;
-      height: 3rem;
-    }
-  }
-</style>
