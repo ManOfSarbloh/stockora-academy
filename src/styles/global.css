@@ -149,6 +149,8 @@
   --color-warn-bg: var(--warn-bg);
   --color-warn-border: var(--warn-border);
   --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Headings: Bricolage Grotesque (owner's choice, 2026-11-29), self-hosted like Inter; body text stays Inter. */
+  --font-display: 'Bricolage Grotesque Variable', var(--font-sans);
 }
 
 @layer base {
@@ -169,6 +171,12 @@
     color: var(--text);
     font-family: var(--font-sans);
     line-height: 1.6;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
   }
   a {
     color: var(--link);
@@ -744,6 +752,10 @@ html[data-read-width='narrow'] .prose {
     align-items: center;
     min-height: 1.5rem;
   }
+}
+/* Bricolage Grotesque is already tightly spaced at large sizes, so headings drop Tailwind's tracking-tight. */
+:is(h1, h2, h3).tracking-tight {
+  letter-spacing: -0.005em;
 }
 /* Finishing a lesson is a big moment: "Done" turns red. */
 [data-lesson-actions] [data-action='done'][aria-pressed='true'] {

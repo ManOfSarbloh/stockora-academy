@@ -1,7 +1,7 @@
 ---
 title: "Sources et méthodologie"
 lead: "Comment le contenu de Stockora Academy est recherché, rédigé et tenu à jour."
-lastUpdated: 2026-11-21
+lastUpdated: 2026-11-29
 ---
 
 ## Les sources que nous utilisons
@@ -39,7 +39,7 @@ Les vidéos sont choisies pour leur exactitude et leur neutralité, de préfére
 
 ## Licences de tiers
 
-Le site utilise des logiciels, polices et données open source : React, Astro, Tailwind CSS et Pagefind (licence MIT), la police Inter (SIL Open Font License 1.1) et les contours des pays de Natural Earth (domaine public) via world-atlas (licence ISC). Les tailles de marché des pages sur les marchés du monde proviennent des World Development Indicators de la Banque mondiale (source : World Federation of Exchanges), sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), arrondies. Textes complets des licences (en anglais) : [third-party-licenses.txt](/third-party-licenses.txt).
+Le site utilise des logiciels, polices et données open source : React, Astro, Tailwind CSS et Pagefind (licence MIT), les polices Inter et Bricolage Grotesque (SIL Open Font License 1.1) et les contours des pays de Natural Earth (domaine public) via world-atlas (licence ISC). Les tailles de marché des pages sur les marchés du monde proviennent des World Development Indicators de la Banque mondiale (source : World Federation of Exchanges), sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), arrondies. Textes complets des licences (en anglais) : [third-party-licenses.txt](/third-party-licenses.txt).
 
 ## Erreurs
 

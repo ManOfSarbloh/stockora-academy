@@ -1,7 +1,7 @@
 ---
 title: "Fonti e metodo"
 lead: "Come vengono ricercati, scritti e aggiornati i contenuti di Stockora Academy."
-lastUpdated: 2026-11-21
+lastUpdated: 2026-11-29
 ---
 
 ## Quali fonti usiamo
@@ -39,7 +39,7 @@ I video sono scelti per accuratezza e neutralità, preferendo divulgatori, unive
 
 ## Licenze di terzi
 
-Il sito usa software, caratteri e dati open source: React, Astro, Tailwind CSS e Pagefind (licenza MIT), il carattere Inter (SIL Open Font License 1.1) e i confini dei Paesi di Natural Earth (pubblico dominio) tramite world-atlas (licenza ISC). Le dimensioni dei mercati nelle pagine sui mercati del mondo provengono dai World Development Indicators della Banca mondiale (fonte: World Federation of Exchanges) con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it), arrotondate. Testi completi delle licenze (in inglese): [third-party-licenses.txt](/third-party-licenses.txt).
+Il sito usa software, caratteri e dati open source: React, Astro, Tailwind CSS e Pagefind (licenza MIT), i caratteri Inter e Bricolage Grotesque (SIL Open Font License 1.1) e i confini dei Paesi di Natural Earth (pubblico dominio) tramite world-atlas (licenza ISC). Le dimensioni dei mercati nelle pagine sui mercati del mondo provengono dai World Development Indicators della Banca mondiale (fonte: World Federation of Exchanges) con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it), arrotondate. Testi completi delle licenze (in inglese): [third-party-licenses.txt](/third-party-licenses.txt).
 
 ## Errori
 

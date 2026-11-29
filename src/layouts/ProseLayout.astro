@@ -20,7 +20,7 @@ const { title, lead, description = lead, lastUpdated, noindex = false, lang } = 
 <BaseLayout title={title} description={description} noindex={noindex}>
   <PageHeader title={title} lead={lead} />
   <div class="container-page py-10">
-    <article class="prose prose-stockora max-w-3xl prose-headings:tracking-tight prose-a:font-medium" lang={lang}>
+    <article class="prose prose-stockora max-w-3xl prose-a:font-medium" lang={lang}>
       <slot />
       {lastUpdated && <p class="text-sm text-muted">{t('page.lastUpdated', { date: dateLong(lastUpdated) })}</p>}
     </article>

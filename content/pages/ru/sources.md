@@ -1,7 +1,7 @@
 ---
 title: "Источники и методология"
 lead: "Как исследуется, пишется и обновляется содержание Stockora Academy."
-lastUpdated: 2026-11-21
+lastUpdated: 2026-11-29
 ---
 
 ## Какие источники мы используем
@@ -39,7 +39,7 @@ lastUpdated: 2026-11-21
 
 ## Лицензии третьих сторон
 
-Сайт использует программы, шрифты и данные с открытыми лицензиями: React, Astro, Tailwind CSS и Pagefind (лицензия MIT), шрифт Inter (SIL Open Font License 1.1) и контуры стран Natural Earth (общественное достояние) через world-atlas (лицензия ISC). Размеры рынков на страницах о рынках мира взяты из World Development Indicators Всемирного банка (источник: World Federation of Exchanges) по лицензии [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru), с округлением. Полные тексты лицензий (на английском): [third-party-licenses.txt](/third-party-licenses.txt).
+Сайт использует программы, шрифты и данные с открытыми лицензиями: React, Astro, Tailwind CSS и Pagefind (лицензия MIT), шрифты Inter и Bricolage Grotesque (SIL Open Font License 1.1) и контуры стран Natural Earth (общественное достояние) через world-atlas (лицензия ISC). Размеры рынков на страницах о рынках мира взяты из World Development Indicators Всемирного банка (источник: World Federation of Exchanges) по лицензии [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru), с округлением. Полные тексты лицензий (на английском): [third-party-licenses.txt](/third-party-licenses.txt).
 
 ## Ошибки
 

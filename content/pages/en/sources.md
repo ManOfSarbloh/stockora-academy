@@ -1,7 +1,7 @@
 ---
 title: "Sources & Methodology"
 lead: "How content on Stockora Academy is researched, written and kept up to date."
-lastUpdated: 2026-11-21
+lastUpdated: 2026-11-29
 ---
 
 ## Which sources we use
@@ -39,7 +39,7 @@ Videos are chosen for accuracy and neutrality, preferring educators, universitie
 
 ## Third-party licences
 
-The site uses open-source software, fonts and data: React, Astro, Tailwind CSS and Pagefind (MIT licence), the Inter font (SIL Open Font License 1.1) and country shapes from Natural Earth (public domain) via world-atlas (ISC licence). Market sizes on the World Markets pages come from the World Bank's World Development Indicators (source: World Federation of Exchanges) under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence, rounded. Full licence texts: [third-party-licenses.txt](/third-party-licenses.txt).
+The site uses open-source software, fonts and data: React, Astro, Tailwind CSS and Pagefind (MIT licence), the fonts Inter and Bricolage Grotesque (SIL Open Font License 1.1) and country shapes from Natural Earth (public domain) via world-atlas (ISC licence). Market sizes on the World Markets pages come from the World Bank's World Development Indicators (source: World Federation of Exchanges) under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence, rounded. Full licence texts: [third-party-licenses.txt](/third-party-licenses.txt).
 
 ## Mistakes
 

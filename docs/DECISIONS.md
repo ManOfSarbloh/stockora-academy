@@ -532,6 +532,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## Heading font (2026-11-29)
+
+| Decision | Detail |
+|---|---|
+| Font | Headings (h1–h3) use Bricolage Grotesque, chosen by the owner from three options (Bricolage Grotesque, Plus Jakarta Sans, Fraunces); body text stays Inter. Self-hosted from the @fontsource-variable/bricolage-grotesque package (5.3.0, SIL Open Font License 1.1), like Inter; no Google request |
+| Variant | The optical-size variable font (opsz.css), so large headings get the font's display shapes; about 77 KB (Latin) and 31 KB (Latin Extended), loaded only when needed, with font-display: swap so text shows at once |
+| Spacing | Tailwind's tracking-tight is dropped on headings (the font is already tight at large sizes) |
+| Wording | French: the four big stops are "Escale 1 sur 4", so they no longer clash with "Étape" on topic cards |
+| Licence | Added to scripts/build-licenses.mjs (third-party-licenses.txt) and named on the Sources pages in every language |
+
 ## Check of the new design (2026-11-29)
 
 | Decision | Detail |

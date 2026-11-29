@@ -1,7 +1,7 @@
 ---
 title: "Fuentes y metodología"
 lead: "Cómo se investiga, se escribe y se mantiene al día el contenido de Stockora Academy."
-lastUpdated: 2026-11-21
+lastUpdated: 2026-11-29
 ---
 
 ## Qué fuentes usamos
@@ -39,7 +39,7 @@ Los vídeos se eligen por su precisión y neutralidad, con preferencia por divul
 
 ## Licencias de terceros
 
-El sitio usa software, tipografías y datos de código abierto: React, Astro, Tailwind CSS y Pagefind (licencia MIT), la tipografía Inter (SIL Open Font License 1.1) y las formas de los países de Natural Earth (dominio público) a través de world-atlas (licencia ISC). Los tamaños de mercado de las páginas sobre los mercados del mundo proceden de los World Development Indicators del Banco Mundial (fuente: World Federation of Exchanges) con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), redondeados. Textos completos de las licencias (en inglés): [third-party-licenses.txt](/third-party-licenses.txt).
+El sitio usa software, tipografías y datos de código abierto: React, Astro, Tailwind CSS y Pagefind (licencia MIT), las tipografías Inter y Bricolage Grotesque (SIL Open Font License 1.1) y las formas de los países de Natural Earth (dominio público) a través de world-atlas (licencia ISC). Los tamaños de mercado de las páginas sobre los mercados del mundo proceden de los World Development Indicators del Banco Mundial (fuente: World Federation of Exchanges) con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es), redondeados. Textos completos de las licencias (en inglés): [third-party-licenses.txt](/third-party-licenses.txt).
 
 ## Errores
 

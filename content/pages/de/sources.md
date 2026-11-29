@@ -1,7 +1,7 @@
 ---
 title: "Quellen & Methodik"
 lead: "Wie die Inhalte der Stockora Academy recherchiert, geschrieben und aktuell gehalten werden."
-lastUpdated: 2026-11-21
+lastUpdated: 2026-11-29
 ---
 
 ## Welche Quellen wir verwenden
@@ -39,7 +39,7 @@ Videos werden nach Richtigkeit und Neutralität ausgewählt, bevorzugt von Bildu
 
 ## Lizenzen von Drittanbietern
 
-Die Seite verwendet Open-Source-Software, Schriften und Daten: React, Astro, Tailwind CSS und Pagefind (MIT-Lizenz), die Schrift Inter (SIL Open Font License 1.1) und Ländergrenzen von Natural Earth (gemeinfrei) über world-atlas (ISC-Lizenz). Die Marktgrößen auf den Seiten zu den Weltmärkten stammen aus den World Development Indicators der Weltbank (Quelle: World Federation of Exchanges) unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), gerundet. Vollständige Lizenztexte (auf Englisch): [third-party-licenses.txt](/third-party-licenses.txt).
+Die Seite verwendet Open-Source-Software, Schriften und Daten: React, Astro, Tailwind CSS und Pagefind (MIT-Lizenz), die Schriften Inter und Bricolage Grotesque (SIL Open Font License 1.1) und Ländergrenzen von Natural Earth (gemeinfrei) über world-atlas (ISC-Lizenz). Die Marktgrößen auf den Seiten zu den Weltmärkten stammen aus den World Development Indicators der Weltbank (Quelle: World Federation of Exchanges) unter der Lizenz [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), gerundet. Vollständige Lizenztexte (auf Englisch): [third-party-licenses.txt](/third-party-licenses.txt).
 
 ## Fehler
 

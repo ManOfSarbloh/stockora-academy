@@ -12,6 +12,7 @@ const packages = [
   { name: 'tailwindcss', use: 'parts of the stylesheet (base styles)' },
   { name: 'pagefind', use: 'site search (files under /pagefind/)', license: 'LICENSE/LICENSE' },
   { name: '@fontsource-variable/inter', use: 'the Inter font' },
+  { name: '@fontsource-variable/bricolage-grotesque', use: 'the Bricolage Grotesque font (headings)' },
   { name: 'world-atlas', use: 'country shapes of the world map (Natural Earth data, public domain)' },
 ];
 
