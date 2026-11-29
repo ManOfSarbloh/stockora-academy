@@ -532,6 +532,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## Other pages in the new style (2026-11-29)
+
+| Decision | Detail |
+|---|---|
+| Reviewed | Quizzes, Tools, World Markets, Chart School and Glossary in light and dark mode against the colour rule |
+| Changed | Page-header labels ("Country explorer", "Learn · A", "Trading Times") are white pills like the home badge instead of red; tool icons sit on soft blue tiles instead of red; the world map uses shades of the brand blue (--map-1…4, lighter shades in dark mode) instead of the general chart palette (green/orange) |
+| Kept | The --series-* chart palette stays varied, because data charts need clearly different colours. Red stays for the main buttons (one per card on the quiz page), the selected reading setting in the header and the numbered steps of How Stocks Are Made (a journey like the Learn page). Chart School and the Glossary already fitted |
+
 ## Heading font (2026-11-29)
 
 | Decision | Detail |

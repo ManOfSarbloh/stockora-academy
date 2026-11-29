@@ -20,10 +20,10 @@ const { countries, current, class: className } = Astro.props;
 const map = buildWorldMap();
 const byCode = new Map(countries.map((c) => [c.code, c]));
 const regionClass: Record<string, string> = {
-  europe: 'fill-[var(--series-1)]',
-  americas: 'fill-[var(--series-3)]',
-  'asia-pacific': 'fill-[var(--series-2)]',
-  'middle-east-africa': 'fill-[var(--series-7)]',
+  europe: 'fill-[var(--map-1)]',
+  americas: 'fill-[var(--map-2)]',
+  'asia-pacific': 'fill-[var(--map-3)]',
+  'middle-east-africa': 'fill-[var(--map-4)]',
 };
 const regions = [...new Set(countries.map((c) => c.region))];
 ---
