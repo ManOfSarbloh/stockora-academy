@@ -1,5 +1,6 @@
 ---
 import HeroArt from '@/components/art/HeroArt.astro';
+import TopicArt from '@/components/art/TopicArt.astro';
 import type { IconName } from '@/components/art/icons';
 
 interface Props {
@@ -8,18 +9,20 @@ interface Props {
   eyebrow?: string;
   /** Decorative illustration shown next to the title on wider screens. */
   art?: IconName;
+  /** A topic id: shows that topic's illustration instead of `art`. */
+  topic?: string;
 }
-const { title, lead, eyebrow, art } = Astro.props;
+const { title, lead, eyebrow, art, topic } = Astro.props;
 ---
 
 <div class="band-hero">
-  <div class:list={['container-page pt-10 pb-20 sm:pt-14 sm:pb-24', art && 'md:flex md:items-center md:justify-between md:gap-10']}>
+  <div class:list={['container-page pt-10 pb-20 sm:pt-14 sm:pb-24', (art || topic) && 'md:flex md:items-center md:justify-between md:gap-10']}>
     <div class="min-w-0">
       {eyebrow && <p class="inline-block rounded-full bg-[var(--c-surface)] px-3 py-1 text-xs font-bold tracking-wide text-[var(--c-text)] uppercase">{eyebrow}</p>}
       <h1 class="mt-1 text-3xl font-bold tracking-tight text-balance sm:text-4xl">{title}</h1>
       {lead && <p class="mt-3 max-w-2xl text-lg text-muted">{lead}</p>}
       <slot />
     </div>
-    {art && <HeroArt name={art} class="hidden h-40 w-auto shrink-0 md:block lg:h-44" />}
+    {topic ? <TopicArt id={topic} class="hidden h-44 w-44 md:block lg:h-52 lg:w-52" /> : art && <HeroArt name={art} class="hidden h-40 w-auto shrink-0 md:block lg:h-44" />}
   </div>
 </div>

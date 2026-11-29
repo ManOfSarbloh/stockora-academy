@@ -59,6 +59,13 @@
   --band-focus: #0a1f33;
   --band-accent: #ffffff;
   /* Chart series (categorical, fixed order; validated with the dataviz palette checker on --surface). */
+  /* Topic illustrations (TopicArt): brand colours with one red detail each. */
+  --ill-blob: #e3f1fd;
+  --ill-sky: #0096fa;
+  --ill-ink: #003a66;
+  --ill-paper: #ffffff;
+  --ill-soft: #b9dcfa;
+  --ill-red: #e0230a;
   /* World map regions: shades of the brand blue (the --series-* chart palette stays varied for data charts). */
   --map-1: #0096fa;
   --map-2: #003a66;
@@ -116,6 +123,12 @@
   --band-focus: #a8dcff;
   --band-accent: #4db8ff;
   color-scheme: dark;
+  --ill-blob: #0f2a44;
+  --ill-sky: #0096fa;
+  --ill-ink: #cfe3f5;
+  --ill-paper: #16212d;
+  --ill-soft: #245a8c;
+  --ill-red: #e0230a;
   --map-1: #0096fa;
   --map-2: #a8dcff;
   --map-3: #2f6aa3;

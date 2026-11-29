@@ -1,0 +1,13 @@
+---
+/** A topic's illustration (src/components/art/topic-art.ts). Decorative: hidden from screen readers. */
+import { TOPIC_ART } from './topic-art';
+
+interface Props {
+  id: string;
+  class?: string;
+}
+const { id, class: className } = Astro.props;
+const art = TOPIC_ART[id];
+---
+
+{art && <svg viewBox="0 0 120 120" class:list={['topic-art shrink-0', className]} aria-hidden="true" focusable="false" set:html={art} />}

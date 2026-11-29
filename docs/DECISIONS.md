@@ -532,6 +532,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## Topic illustrations (2026-11-29)
+
+| Decision | Detail |
+|---|---|
+| What | Each of the 23 learning-path topics has its own original illustration (src/components/art/topic-art.ts, 120×120 SVG, TopicArt.astro): a light blue round background, blue, snow white and dark blue, and exactly one red detail (the owner's "breakthrough" colour). Style approved by the owner from a four-picture sample |
+| Where | Large next to the title on the topic pages (from 768 px; replaces the generic icon art), and on the right of the topic cards when a card is at least 32rem wide (container query), e.g. on the Learn page; narrow cards (phones, My learning grid) keep their compact layout |
+| Colours | --ill-blob, --ill-sky, --ill-ink, --ill-paper, --ill-soft, --ill-red in global.css, with dark-mode values, so every picture has a light and a dark version. Decorative only (aria-hidden) |
+
 ## Share picture in the new look (2026-11-29)
 
 | Decision | Detail |

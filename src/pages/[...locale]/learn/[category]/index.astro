@@ -2,7 +2,6 @@
 import { withLocales } from '@/i18n/pages';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageHeader from '@/components/PageHeader.astro';
-import { topicIcon } from '@/components/art/icons';
 import VideoList from '@/components/VideoList.astro';
 import QuizSection from '@/components/quiz/QuizSection.astro';
 import Icon from '@/components/art/Icon.astro';
@@ -67,7 +66,7 @@ const nf = new Intl.NumberFormat(intlLocale[locale]);
     { name: `${c.id}. ${c.title}`, url: absoluteUrl(`/learn/${c.slug}`, Astro.site) },
   ])}
 >
-  <PageHeader art={topicIcon(c.id)} title={c.title} lead={c.summary} eyebrow={`${t('learn.title')} · ${c.id}`}>
+  <PageHeader topic={c.id} title={c.title} lead={c.summary} eyebrow={`${t('learn.title')} · ${c.id}`}>
     {
       lessons.length > 0 && (
         <p class="mt-3 text-sm font-medium" data-progress-keys={lessonKeys.join(' ')}>
