@@ -124,7 +124,7 @@ for (const l of groups.keys()) if (!alphabet.includes(l)) alphabet.push(l);
                         </span>
                       )}
                       {g.categories.map((c) => (
-                        <a href={url(`/learn/${categories.get(c)?.slug}`)} class="inline-block rounded-full bg-surface-2 px-2 py-1 text-muted no-underline hover:text-link">
+                        <a href={url(`/learn/${categories.get(c)?.slug}`)} class="tap rounded-full bg-surface-2 px-2 py-1 text-muted no-underline hover:text-link">
                           {c}. {categories.get(c)?.title}
                         </a>
                       ))}

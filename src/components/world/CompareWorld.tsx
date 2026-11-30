@@ -135,32 +135,48 @@ export default function CompareWorld({ rows, base }: { rows: CompareRow[]; base:
           </label>
         </div>
         {ca && cb && (
-          <div className="mt-4 overflow-x-auto">
-            <table className="w-full min-w-[36rem] text-sm">
-              <thead>
-                <tr className="border-b border-border text-left">
-                  <th scope="col" className="w-48 py-2 pr-3 text-muted"></th>
-                  <th scope="col" className="py-2 pr-3">
-                    {link(ca)}
-                  </th>
-                  <th scope="col" className="py-2">
-                    {link(cb)}
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {facts.map(([label, f]) => (
-                  <tr key={label} className="border-b border-border/60 align-top">
-                    <th scope="row" className="py-2 pr-3 text-left font-medium text-muted">
-                      {label}
+          <>
+            {/* Phones: one fact per row, both countries under it (a 3-column table would need sideways scrolling). */}
+            <dl className="mt-4 sm:hidden">
+              {facts.map(([label, f]) => (
+                <div key={label} className="border-b border-border/60 py-2.5 text-sm">
+                  <dt className="font-medium text-muted">{label}</dt>
+                  <dd className="mt-1 grid grid-cols-[minmax(0,7rem)_minmax(0,1fr)] gap-x-3 gap-y-1">
+                    <span className="font-semibold">{ca.name}</span>
+                    <span>{f(ca)}</span>
+                    <span className="font-semibold">{cb.name}</span>
+                    <span>{f(cb)}</span>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <div className="mt-4 overflow-x-auto max-sm:hidden">
+              <table className="w-full min-w-[36rem] text-sm">
+                <thead>
+                  <tr className="border-b border-border text-left">
+                    <th scope="col" className="w-48 py-2 pr-3 text-muted"></th>
+                    <th scope="col" className="py-2 pr-3">
+                      {link(ca)}
                     </th>
-                    <td className="py-2 pr-3">{f(ca)}</td>
-                    <td className="py-2">{f(cb)}</td>
+                    <th scope="col" className="py-2">
+                      {link(cb)}
+                    </th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+                </thead>
+                <tbody>
+                  {facts.map(([label, f]) => (
+                    <tr key={label} className="border-b border-border/60 align-top">
+                      <th scope="row" className="py-2 pr-3 text-left font-medium text-muted">
+                        {label}
+                      </th>
+                      <td className="py-2 pr-3">{f(ca)}</td>
+                      <td className="py-2">{f(cb)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </>
         )}
       </section>
 
@@ -202,6 +218,7 @@ export default function CompareWorld({ rows, base }: { rows: CompareRow[]; base:
           </label>
         </div>
 
+        <p className="mt-3 text-sm text-muted sm:hidden">{t('wm.cmp.swipe')}</p>
         <div className="mt-4 overflow-x-auto">
           {table === 'overview' && (
             <table className="w-full min-w-[48rem] text-sm tabular-nums">

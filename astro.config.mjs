@@ -9,6 +9,7 @@ import { remarkCallouts } from './src/lib/markdown/callouts.ts';
 import { remarkAnimations } from './src/lib/markdown/animations.ts';
 import { rehypeGlossaryLinks } from './src/lib/markdown/glossary-links.ts';
 import { rehypeBaseLinks } from './src/lib/markdown/base-links.ts';
+import { rehypeStepHeadingIds } from './src/lib/markdown/step-heading-ids.ts';
 import { isEnglishOnly, localeFromPath, stripLocale } from './src/i18n/routes.ts';
 import { translatedRoutes } from './src/i18n/translated-routes.ts';
 
@@ -74,7 +75,7 @@ export default defineConfig({
     // The unified pipeline (remark/rehype) is used for our two small content plugins.
     processor: unified({
       remarkPlugins: [remarkAnimations, remarkCallouts],
-      rehypePlugins: [[rehypeGlossaryLinks, { terms: glossaryTerms, termsByLocale: glossaryByLocale, base }], [rehypeBaseLinks, { base }]],
+      rehypePlugins: [[rehypeGlossaryLinks, { terms: glossaryTerms, termsByLocale: glossaryByLocale, base }], [rehypeBaseLinks, { base }], rehypeStepHeadingIds],
     }),
   },
   i18n: {

@@ -155,7 +155,7 @@ const nested = (name: keyof typeof ICONS, x: number, y: number, size: number) =>
               <p class="text-sm font-semibold tracking-wide text-link uppercase">{t('hsm.stepN', { n: s.step, total })}</p>
               <h3 class="mt-1 text-xl font-bold">{s.title}</h3>
               <p class="mt-2 text-muted">{s.summary}</p>
-              <a class="mt-3 inline-block text-sm font-semibold" href={`#step-${s.step}`}>
+              <a class="tap mt-3 text-sm font-semibold" href={`#step-${s.step}`}>
                 {t('hsm.scroll.read', { n: s.step })} ↓
               </a>
             </div>

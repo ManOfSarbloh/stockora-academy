@@ -36,8 +36,8 @@ const data = tr
   <PageHeader art="shield" title={t('ss.title')} lead={t('ss.lead')}>
     <p class="callout callout-warning mt-4 max-w-2xl text-sm">{t('ss.stat')}</p>
     <p class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
-      <a href={`${url('/quizzes/play')}?kind=special&id=scam-spotter`}>{t('ss.quiz')} →</a>
-      <a href={url('/learn/scams-safety')}>{t('ss.lessons')} →</a>
+      <a class="tap" href={`${url('/quizzes/play')}?kind=special&id=scam-spotter`}>{t('ss.quiz')} →</a>
+      <a class="tap" href={url('/learn/scams-safety')}>{t('ss.lessons')} →</a>
     </p>
   </PageHeader>
 
@@ -60,7 +60,7 @@ const data = tr
               <span>
                 <span class="block font-semibold">{c.title}</span>
                 <span class="mt-0.5 block text-sm text-muted">{c.text}</span>
-                <a class="mt-1 inline-block text-sm" href={c.href} rel="noopener">
+                <a class="tap mt-1 text-sm" href={c.href} rel="noopener">
                   {c.link} ↗
                 </a>
               </span>

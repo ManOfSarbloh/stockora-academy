@@ -89,6 +89,9 @@ export const en = {
   'home.chip.questions': '{n} quiz questions',
   'home.chip.countries': '{n} countries',
   'home.strip.title': 'Markets right now',
+  'home.strip.opensIn': 'opens in {time}',
+  'home.strip.opensAt': 'opens {when}',
+  'home.strip.closesIn': 'closes in {time}',
   'home.try.kicker': 'Try it in 10 seconds',
   'home.try.title': 'No reading first. Just have a go.',
   'home.try.lead': 'One question and one slider: that is lesson 1 in a nutshell.',
@@ -781,6 +784,7 @@ export const en = {
   'notFound.title': 'Page not found',
   'notFound.body': 'This page does not exist (yet). Try the search or go back to the start.',
   'notFound.home': 'Go to the home page',
+  'notFound.popular': 'Or go straight to:',
 
   // World Markets
   'wm.title': 'World Markets',
@@ -842,6 +846,7 @@ export const en = {
   'wm.cmp.note': "End-of-year values for listed domestic companies, from the World Federation of Exchanges via the World Bank. Market capitalisation in US dollars at year-end exchange rates. Some countries have no recent value because their exchange belongs to a multi-country group.",
   'wm.cmp.minYear': "Figures older than {year} are not shown.",
   'wm.cmp.source': "Source:",
+  'wm.cmp.swipe': 'Swipe sideways to see all columns →',
   'wm.cmp.updated': "data updated {date}",
   'wm.cmp.classLabel': "Classification",
   'wm.cmp.classAsOf': "FTSE Russell, as of {date}:",

@@ -9,6 +9,7 @@ import {
   intersect,
   localSessions,
   minutesToHHMM,
+  nextRegularOpen,
   offsetMinutes,
   regularMinutesIn,
   regularOnly,
@@ -109,6 +110,14 @@ describe('weekends, holidays and status', () => {
     expect(s.state).toBe('holiday');
     expect(s.day.holiday?.name).toBe('Christmas Eve');
     expect(zonedDate(s.nextChange!, 'Europe/Vienna')).toBe('2026-12-28');
+  });
+  it('finds the next start of continuous trading, skipping auctions and pre-market', () => {
+    // Saturday: Vienna continues at 09:00 on Monday (after the 08:55 opening auction).
+    expect(iso(nextRegularOpen(ex('wiener-boerse'), at('2026-10-10T10:00:00Z'))!)).toBe('2026-10-12T07:00Z');
+    // New York: 9:30 ET, not the 4:00 pre-market session.
+    expect(iso(nextRegularOpen(ex('nyse'), at('2026-10-10T10:00:00Z'))!)).toBe('2026-10-12T13:30Z');
+    // Tokyo lunch break (11:30–12:30 JST): trading resumes at 12:30.
+    expect(iso(nextRegularOpen(ex('jpx'), at('2026-10-14T02:45:00Z'))!)).toBe('2026-10-14T03:30Z');
   });
   it('knows Vienna trades on some public holidays', () => {
     expect(daySchedule(ex('wiener-boerse'), '2026-12-08').kind).toBe('trading');

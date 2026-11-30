@@ -532,6 +532,17 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## Site review fixes (2026-11-30)
+
+| Decision | Detail |
+|---|---|
+| Review | Owner asked to "check the website for room for improvements": 30 pages in light and dark mode (phone and desktop), content statistics, search-engine basics. Speed, contrast, labels, titles/descriptions/hreflang, review dates (all within 50 days) and lesson quizzes (5+ per lesson) were fine |
+| Anchors | How Stocks Are Made: the nine step files share their subheadings, which gave nine identical ids each. rehypeStepHeadingIds (src/lib/markdown/step-heading-ids.ts) prefixes them with the step ("step-02-what-happens"), in every language |
+| Compare countries | On phones the two-country comparison is a list (each fact with both countries under it) instead of a three-column table that had to be scrolled sideways without a hint; the big comparison tables keep scrolling and get a "swipe sideways" hint |
+| Tap targets | Topic chips on Videos and the Glossary, the History period, link and source rows, Scam Shield links and the How Stocks Are Made step links use the 24 px .tap area |
+| 404 | The not-found page lists six places to go (Learn, Quizzes, Trading Times, Tools, Glossary, Scam Shield) |
+| Market strip | Shows when continuous trading next starts for closed markets ("opens in 11 h 58 min", "opens Mon 09:00", in the viewer's time zone) and "closes in …" for open ones; nextRegularOpen() in market-hours.ts skips auctions and pre-market (tests: Vienna, New York, Tokyo lunch) |
+
 ## First-visit walkthrough (2026-11-30)
 
 | Decision | Detail |

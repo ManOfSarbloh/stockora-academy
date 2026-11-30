@@ -363,6 +363,22 @@ export function statusAt(ex: Exchange, now: Date): Status {
   return { state, interval: current, nextChange, nextState, localDate, localTime: zonedTime(now, ex.timeZone), day };
 }
 
+/**
+ * When continuous trading (a "regular" session) next starts after `now`, looking up to two weeks ahead;
+ * pre-market, auctions and extended hours are skipped. Undefined if no confirmed hours are known.
+ */
+export function nextRegularOpen(ex: Exchange, now: Date): Date | undefined {
+  const t = now.getTime();
+  const today = zonedDate(now, ex.timeZone);
+  for (let d = 0; d < 15; d++) {
+    const sched = daySchedule(ex, addDays(today, d));
+    if (sched.kind === 'hours-unconfirmed') return undefined;
+    const next = sched.intervals.find((i) => i.type === 'regular' && i.start.getTime() > t);
+    if (next) return next.start;
+  }
+  return undefined;
+}
+
 // ---------------------------------------------------------------------------------------------
 // Timeline, overlaps and conversions
 // ---------------------------------------------------------------------------------------------

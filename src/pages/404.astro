@@ -2,6 +2,18 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { t } from '@/i18n';
 import { url } from '@/lib/url';
+import Icon from '@/components/art/Icon.astro';
+import type { IconName } from '@/components/art/icons';
+import type { UiKey } from '@/i18n';
+
+const places: [string, UiKey, IconName][] = [
+  ['/learn', 'nav.learn', 'learn'],
+  ['/quizzes', 'nav.quizzes', 'quiz'],
+  ['/times', 'nav.times', 'clock'],
+  ['/tools', 'nav.tools', 'calculator'],
+  ['/glossary', 'nav.glossary', 'book'],
+  ['/scams', 'nav.scams', 'shield'],
+];
 ---
 
 <BaseLayout localized={false} title={t('notFound.title')} searchable={false} noindex>
@@ -13,5 +25,20 @@ import { url } from '@/lib/url';
       <a href={url('/')} class="btn btn-primary">{t('notFound.home')}</a>
       <a href={url('/search')} class="btn btn-ghost">{t('nav.search')}</a>
     </div>
+    <p class="mt-12 font-semibold">{t('notFound.popular')}</p>
+    <ul class="mx-auto mt-4 grid max-w-3xl grid-cols-2 gap-3 text-left sm:grid-cols-3">
+      {
+        places.map(([href, key, icon]) => (
+          <li>
+            <a href={url(href)} class="card flex h-full items-center gap-3 p-3 font-semibold text-text no-underline hover:border-accent-bar">
+              <span class="icon-tile !h-10 !w-10 text-link">
+                <Icon name={icon} size={22} />
+              </span>
+              {t(key)}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
   </div>
 </BaseLayout>

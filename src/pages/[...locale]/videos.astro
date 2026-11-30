@@ -100,7 +100,7 @@ const lengthBucket = (m: number) => (m <= 5 ? 'short' : m <= 15 ? 'medium' : m <
               {v.categories
                 .filter((c) => names.has(c))
                 .map((c) => (
-                  <a href={url(names.get(c)!.href)} class="rounded-full bg-surface-2 px-2 py-0.5 text-muted no-underline hover:text-link">
+                  <a href={url(names.get(c)!.href)} class="tap rounded-full bg-surface-2 px-2 py-0.5 text-muted no-underline hover:text-link">
                     {names.get(c)!.label}
                   </a>
                 ))}
