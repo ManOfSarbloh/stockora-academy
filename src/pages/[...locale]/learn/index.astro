@@ -11,7 +11,7 @@ import JourneyScript from '@/components/JourneyScript.astro';
 import Icon from '@/components/art/Icon.astro';
 import { getCategories, STAGES, STAGE_ICONS } from '@/lib/categories';
 import { getLessonKeysByCategory } from '@/lib/lessons';
-import { getLocale, intlLocale, t } from '@/i18n';
+import { getLocale, numberLocale, t } from '@/i18n';
 
 /*
  * The learning path as one journey: a red line through the four stages (big stops) and their topics
@@ -20,7 +20,7 @@ import { getLocale, intlLocale, t } from '@/i18n';
  */
 const categories = await getCategories();
 const keys = await getLessonKeysByCategory();
-const nf = new Intl.NumberFormat(intlLocale[getLocale()]);
+const nf = new Intl.NumberFormat(numberLocale[getLocale()]);
 const stages = STAGES.map((id) => {
   const topics = categories.filter((c) => c.pathStage === id);
   return { id, topics, lessonKeys: topics.flatMap((c) => keys[c.id] ?? []) };

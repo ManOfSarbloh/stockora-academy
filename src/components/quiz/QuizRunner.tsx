@@ -5,7 +5,7 @@
  * Results: score, time, score by topic, topics to revise, wrong answers with explanations, new badges.
  */
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react';
-import { t, type UiKey } from '@/i18n';
+import { getLocale, numberLocale, t, type UiKey } from '@/i18n';
 import { url } from '@/lib/url';
 import { correctAnswerText, isAnswered, isCorrect, isSupported, prepareQuiz, type AnswerValue, type Question } from '@/lib/quiz';
 import { breakdown, formatDuration, type BadgeId } from '@/lib/quiz-engine';
@@ -312,7 +312,7 @@ export default function QuizRunner({
                 <li key={x.id} className="rounded-lg border border-border p-3 text-sm">
                   <p className="font-semibold">{x.question}</p>
                   <p className="mt-1">
-                    <span className="text-muted">{t('quiz.correctAnswer')}:</span> {correctAnswerText(x, { true: t('quiz.true'), false: t('quiz.false') })}
+                    <span className="text-muted">{t('quiz.correctAnswer')}:</span> {correctAnswerText(x, { true: t('quiz.true'), false: t('quiz.false') }, numberLocale[getLocale()])}
                   </p>
                   <p className="mt-1 text-muted">{x.explanation}</p>
                   <p className="mt-1">
@@ -590,7 +590,7 @@ export default function QuizRunner({
             {!ok && (
               <p>
                 <span className="text-muted">{t('quiz.correctAnswer')}:</span>{' '}
-                <strong>{correctAnswerText(q, { true: t('quiz.true'), false: t('quiz.false') })}</strong>
+                <strong>{correctAnswerText(q, { true: t('quiz.true'), false: t('quiz.false') }, numberLocale[getLocale()])}</strong>
               </p>
             )}
             <p>{q.explanation}</p>

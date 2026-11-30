@@ -3,7 +3,7 @@
  * and explanation). Cards marked "Again" come back a few cards later in the same session.
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { t } from '@/i18n';
+import { getLocale, numberLocale, t } from '@/i18n';
 import { url } from '@/lib/url';
 import { correctAnswerText, shuffle, type Question } from '@/lib/quiz';
 import { loadQuizData } from '@/lib/quiz-data';
@@ -61,7 +61,7 @@ export default function Flashcards({ names, topics, countries }: Props) {
       .map((q: Question) => ({
         id: q.id,
         front: q.question,
-        back: correctAnswerText(q, { true: t('quiz.true'), false: t('quiz.false') }),
+        back: correctAnswerText(q, { true: t('quiz.true'), false: t('quiz.false') }, numberLocale[getLocale()]),
         detail: q.explanation,
         href: q.lessonLink,
       }));

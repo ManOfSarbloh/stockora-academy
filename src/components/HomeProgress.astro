@@ -38,6 +38,7 @@ const lessons = seq.map((l) => ({ key: l.key, title: l.title, href: url(l.href) 
 
 <script>
   import { countDone, loadProgress, nextUnfinished } from '@/lib/progress';
+  import { getLocale, numberLocale } from '@/i18n';
   import { loadStats } from '@/lib/quiz-store';
   import { dayKey } from '@/lib/quiz-engine';
 
@@ -63,7 +64,8 @@ const lessons = seq.map((l) => ({ key: l.key, title: l.title, href: url(l.href) 
     box.querySelector<HTMLElement>('.progress-bar')!.style.width = `${pct}%`;
     box.querySelector('[role=progressbar]')!.setAttribute('aria-valuenow', String(pct));
     const summary = box.querySelector<HTMLElement>('.progress-summary')!;
-    summary.textContent = `${summary.dataset.label!.replace('{done}', String(done)).replace('{total}', String(keys.length))} (${pct}%)`;
+    const share = new Intl.NumberFormat(numberLocale[getLocale()], { style: 'percent' }).format(done / keys.length);
+    summary.textContent = `${summary.dataset.label!.replace('{done}', String(done)).replace('{total}', String(keys.length))} (${share})`;
     const nextKey = nextUnfinished(state, keys);
     const link = box.querySelector<HTMLAnchorElement>('.continue-link')!;
     const next = lessons.find((l) => l.key === nextKey);

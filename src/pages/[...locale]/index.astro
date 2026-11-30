@@ -10,7 +10,7 @@ import HomeProgress from '@/components/HomeProgress.astro';
 import MarketStrip from '@/components/home/MarketStrip';
 import { getLessonSequence } from '@/lib/lessons';
 import { getCategories, STAGES, STAGE_ICONS } from '@/lib/categories';
-import { getLocale, intlLocale, t } from '@/i18n';
+import { getLocale, numberLocale, t } from '@/i18n';
 import type { UiKey } from '@/i18n';
 import { absoluteUrl, url } from '@/lib/url';
 import * as seo from '@/lib/seo';
@@ -33,8 +33,8 @@ const [categories, lessons, questions, countries, allExchanges] = await Promise.
   getCollection('exchanges'),
 ]);
 const locale = getLocale();
-const nf = new Intl.NumberFormat(intlLocale[locale]);
-const pct = (x: number) => new Intl.NumberFormat(intlLocale[locale], { style: 'percent' }).format(x);
+const nf = new Intl.NumberFormat(numberLocale[locale]);
+const pct = (x: number) => new Intl.NumberFormat(numberLocale[locale], { style: 'percent' }).format(x);
 const firstLesson = lessons[0];
 
 const stages = STAGES.map((s) => ({ id: s, icon: STAGE_ICONS[s], topics: categories.filter((c) => c.pathStage === s).length }));
@@ -159,7 +159,7 @@ const stripExchanges = localizedExchanges(
         <a href={url(firstLesson.href)} class="more mt-1 inline-block text-sm font-semibold" hidden>{t('home.q.more')} →</a>
       </div>
 
-      <div class="card p-5" data-home-slice data-locale={intlLocale[locale]} data-shares={t('home.slice.shares')} data-result={t('home.slice.result')}>
+      <div class="card p-5" data-home-slice data-locale={numberLocale[locale]} data-shares={t('home.slice.shares')} data-result={t('home.slice.result')}>
         <p class="text-sm text-muted">{t('home.slice.label')}</p>
         <div class="mt-3 flex items-center gap-5">
           <svg viewBox="0 0 100 100" class="h-28 w-28 shrink-0" aria-hidden="true" focusable="false">

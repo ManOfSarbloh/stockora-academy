@@ -10,7 +10,7 @@ import JourneyScript from '@/components/JourneyScript.astro';
 import { getCollection } from 'astro:content';
 import { getCategories, type Category } from '@/lib/categories';
 import { getLessonSequence, type LessonRef } from '@/lib/lessons';
-import { getLocale, intlLocale, t } from '@/i18n';
+import { getLocale, numberLocale, t } from '@/i18n';
 import { ACTIVE_LOCALES } from '@/i18n/pages';
 import { lessonLanguages, lessonTranslation } from '@/lib/lesson-translations';
 import { absoluteUrl, url } from '@/lib/url';
@@ -54,7 +54,7 @@ const perLesson = await Promise.all(lessons.map((l) => lessonLanguages(l.entry))
 const languages = lessons.length ? ACTIVE_LOCALES.filter((l) => perLesson.every((langs) => langs.includes(l))) : undefined;
 const quizCount = (await getCollection('quizzes', (q) => q.data.category === c.id)).length;
 const lessonKeys = lessons.map((l) => l.key);
-const nf = new Intl.NumberFormat(intlLocale[locale]);
+const nf = new Intl.NumberFormat(numberLocale[locale]);
 ---
 
 <BaseLayout

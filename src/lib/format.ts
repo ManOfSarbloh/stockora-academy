@@ -1,12 +1,13 @@
 /**
- * Number and date formatting in the page's language (German uses Austrian conventions):
- * eur(1250000) is "€1,250,000" in English and "€ 1.250.000" in German.
+ * Number and date formatting in the page's language: eur(1250000) is "€1,250,000" in English and
+ * "€ 1.250.000" in German (Austrian money format); int(1250000) is "1.250.000" in German.
  */
-import { getLocale, intlLocale, t } from '@/i18n';
+import { getLocale, intlLocale, numberLocale, t } from '@/i18n';
 
 const cache = new Map<string, Intl.NumberFormat>();
 function nf(options: Intl.NumberFormatOptions): Intl.NumberFormat {
-  const loc = intlLocale[getLocale()];
+  // Money keeps the Austrian format (€ 1.250); plain numbers use numberLocale (1.250 in German).
+  const loc = options.style === 'currency' ? intlLocale[getLocale()] : numberLocale[getLocale()];
   const key = `${loc}|${JSON.stringify(options)}`;
   let f = cache.get(key);
   if (!f) {

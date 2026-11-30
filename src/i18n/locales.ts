@@ -15,7 +15,20 @@ export const localeNames: Record<Locale, string> = {
   ru: 'Русский',
 };
 
-/** Locale used for numbers and dates. German uses the Austrian conventions (the site's home market). */
+/**
+ * Plain numbers (counts, decimals, percentages): German writes thousands with a dot, 1.000, like the site's
+ * texts (owner's choice, 2026-11-30); de-AT would use a space (1 000). Dates and money keep intlLocale.
+ */
+export const numberLocale: Record<Locale, string> = {
+  en: 'en-GB',
+  de: 'de-DE',
+  es: 'es-ES',
+  fr: 'fr-FR',
+  it: 'it-IT',
+  ru: 'ru-RU',
+};
+
+/** Locale used for dates and money. German uses the Austrian conventions (the site's home market): 5. Jän., € 1.250. */
 export const intlLocale: Record<Locale, string> = {
   en: 'en-GB',
   de: 'de-AT',

@@ -175,7 +175,7 @@ export function scoreQuiz(questions: Question[], answers: Record<string, AnswerV
 }
 
 /** Human-readable correct answer, for the feedback box. */
-export function correctAnswerText(q: Question, labels: { true: string; false: string }): string {
+export function correctAnswerText(q: Question, labels: { true: string; false: string }, locale = 'en'): string {
   switch (q.type) {
     case 'multiple_choice':
       return q.options[q.answerIndex];
@@ -184,7 +184,7 @@ export function correctAnswerText(q: Question, labels: { true: string; false: st
     case 'true_false':
       return q.answerBool ? labels.true : labels.false;
     case 'number':
-      return `${q.answerNumber.toLocaleString('en')}${q.unit ? ` ${q.unit}` : ''}`;
+      return `${q.answerNumber.toLocaleString(locale)}${q.unit ? ` ${q.unit}` : ''}`;
     case 'order':
       return q.orderedItems.map((s, i) => `${i + 1}. ${s}`).join(' → ');
     case 'match':

@@ -128,6 +128,12 @@ describe('correctAnswerText', () => {
     expect(correctAnswerText(tf, labels)).toBe('False');
     expect(correctAnswerText(num, labels)).toBe('2.5 %');
   });
+  it('writes numbers in the page language (German: dot for thousands, comma for decimals)', () => {
+    const big = { ...num, answerNumber: 30000 };
+    expect(correctAnswerText(big, labels, 'en-GB')).toBe('30,000 %');
+    expect(correctAnswerText(big, labels, 'de-DE')).toBe('30.000 %');
+    expect(correctAnswerText(num, labels, 'de-DE')).toBe('2,5 %');
+  });
 });
 
 describe('match questions', () => {

@@ -1,7 +1,7 @@
 import { en, type UiKey } from './en';
 import { LOCALES, defaultLocale, isLocale, type Locale } from './locales';
 
-export { LOCALES, defaultLocale, isLocale, localeNames, intlLocale, type Locale } from './locales';
+export { LOCALES, defaultLocale, isLocale, localeNames, intlLocale, numberLocale, type Locale } from './locales';
 export type { UiKey };
 
 export type Dictionary = Record<UiKey, string>;

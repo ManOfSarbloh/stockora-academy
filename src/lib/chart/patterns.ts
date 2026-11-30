@@ -4,7 +4,7 @@
  * in words, because patterns are probabilities, not promises.
  */
 import type { Candle } from './core';
-import { getLocale, intlLocale, t } from '@/i18n';
+import { getLocale, numberLocale, t } from '@/i18n';
 
 export type TrendContext = 'up' | 'down' | 'sideways';
 
@@ -48,7 +48,7 @@ export interface Match {
 }
 
 const pct = (x: number) => Math.round(x * 100);
-const times = (x: number) => x.toLocaleString(intlLocale[getLocale()], { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const times = (x: number) => x.toLocaleString(numberLocale[getLocale()], { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
 /** Single-candle shapes at bar `i`, most specific first. */
 export function singleCandle(candles: Candle[], i: number): Match | null {
