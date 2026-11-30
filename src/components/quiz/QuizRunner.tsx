@@ -42,8 +42,11 @@ interface Props {
 }
 
 type Phase = 'answering' | 'feedback' | 'done';
-const LOST = 'border-[#c2410c] bg-[#c2410c]/10 dark:border-[#fb923c] dark:bg-[#fb923c]/10';
-const LOST_TEXT = 'text-[#c2410c] dark:text-[#fb923c]';
+// A wrong answer is shown in neutral grey with ✗ and a label (never red: red is the site's highlight colour,
+// and the meaning must not rely on colour). Orange stays for real warnings such as the running-out timer.
+const LOST = 'border-[var(--muted)] bg-surface-2';
+const LOST_TEXT = 'text-muted';
+const WARN_TEXT = 'text-[#9a4a00] dark:text-[#f0b44c]';
 
 export default function QuizRunner({
   questions,
@@ -240,7 +243,7 @@ export default function QuizRunner({
         </p>
         {timedOut && <p className="callout callout-warning mt-3">{t('quiz.timeUp')}</p>}
         {passPercent !== undefined && (
-          <p className={`callout mt-3 ${pct >= passPercent ? 'callout-tip' : 'callout-warning'}`}>
+          <p className={`callout mt-3 ${pct >= passPercent ? 'callout-tip' : ''}`}>
             {pct >= passPercent ? t('quiz.passed', { pass: passPercent }) : t('quiz.notPassed', { pass: passPercent })}
           </p>
         )}
@@ -382,7 +385,7 @@ export default function QuizRunner({
       <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-muted">
         <p aria-live="polite">{t('quiz.questionOf', { n: index + 1, total: run.length })}</p>
         {limitMs > 0 && (
-          <p className={`tabular-nums ${remaining < 5 * 60_000 ? LOST_TEXT : ''}`} role="timer" aria-live="off">
+          <p className={`tabular-nums ${remaining < 5 * 60_000 ? WARN_TEXT : ''}`} role="timer" aria-live="off">
             {t('quiz.timeLeft', { time: formatDuration(remaining) })}
           </p>
         )}
@@ -582,7 +585,7 @@ export default function QuizRunner({
 
       <div aria-live="polite">
         {locked && (
-          <div className={`callout mt-5 ${ok ? 'callout-tip' : 'callout-warning'}`}>
+          <div className={`callout mt-5 ${ok ? 'callout-tip' : ''}`}>
             <p className="callout-title">{ok ? t('quiz.correct') : t('quiz.incorrect')}</p>
             {!ok && (
               <p>

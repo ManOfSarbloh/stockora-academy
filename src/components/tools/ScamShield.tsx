@@ -20,7 +20,8 @@ interface Scenario {
   explain: string;
 }
 
-const LOST = 'text-[#c2410c] dark:text-[#fb923c]';
+// Wrong answers: neutral, with the words "Not quite" (never red, see QuizRunner).
+const LOST = '';
 
 export function RedFlagChecklist({ flags }: { flags: Flag[] }) {
   const uid = useId();
@@ -106,7 +107,7 @@ export function SpotTheScam({ scenarios }: { scenarios: Scenario[] }) {
                   </button>
                 </div>
               ) : (
-                <div className={`callout mt-4 ${correct ? 'callout-tip' : 'callout-warning'}`} aria-live="polite">
+                <div className={`callout mt-4 ${correct ? 'callout-tip' : ''}`} aria-live="polite">
                   <p className={`callout-title ${correct ? '' : LOST}`}>
                     {correct ? t('quiz.correct') : t('quiz.incorrect')} {s.scam ? t('ss.answerScam') : t('ss.answerLegit')}
                   </p>

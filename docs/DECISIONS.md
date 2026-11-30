@@ -532,6 +532,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## First-visit walkthrough (2026-11-30)
+
+| Decision | Detail |
+|---|---|
+| Method | Live site, fresh browser profile, phone screen, English (dark mode) and German (light mode): front page → quick question and slider → Start learning → Mark as done → lesson quiz → Next lesson → Learn page → topic page → front page again as a returning learner. No JavaScript errors; progress, "You are here", Continue buttons and the dashboard all worked |
+| Fixed | Wrong answers were shown in a burnt orange that reads as red (lesson and topic quizzes, Final Exam, Scam Shield, World Markets game). They are now neutral grey with ✗ and a label, and the feedback box is the neutral callout; correct answers stay blue with ✓. Orange stays for real warnings (the timer under 5 minutes, warning callouts in lessons, the Scam Shield warning signs, total loss in the leverage calculator) |
+| Fixed | Returning learners: the dashboard moved under the hero had lost its top padding, so the white heading sat on the pale start of the blue band (hard to read in light mode). The padding stays now |
+| Open | German numbers: hand-written texts use 1.000, while numbers formatted by the browser follow the Austrian standard (1 000 with a space), e.g. "500 von 1 000 Aktien" under a question with "1.000". To be decided by the owner |
+
 ## Topic illustrations (2026-11-29)
 
 | Decision | Detail |

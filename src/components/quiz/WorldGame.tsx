@@ -22,7 +22,8 @@ interface Props {
 
 const MATCH_N = 6;
 const MAP_N = 5;
-const LOST = 'text-[#c2410c] dark:text-[#fb923c]';
+// Wrong answers: neutral grey with ✗ (never red, see QuizRunner).
+const LOST = 'text-muted';
 
 export default function WorldGame({ countries, map }: Props) {
   const uid = useId();
@@ -89,7 +90,7 @@ export default function WorldGame({ countries, map }: Props) {
   const fillFor = (code: string | null) => {
     if (!code || !targetCodes.has(code)) return 'fill-[var(--chart-grid)]';
     if (checked2 && q2 && code === q2.code) return 'fill-[var(--series-1)]';
-    if (checked2 && code === pick2) return 'fill-[#c2410c] dark:fill-[#fb923c]';
+    if (checked2 && code === pick2) return 'fill-[var(--muted)]';
     if (code === pick2) return 'fill-[var(--link)]';
     return 'fill-[var(--series-3)] hover:fill-[var(--link)] cursor-pointer';
   };
@@ -109,7 +110,7 @@ export default function WorldGame({ countries, map }: Props) {
               <li
                 key={it.label}
                 className={`grid gap-2 rounded-lg border-2 px-3 py-2.5 sm:grid-cols-[1fr_minmax(0,14rem)] sm:items-center ${
-                  !checked1 ? 'border-border' : right ? 'border-link bg-link/10' : 'border-[#c2410c] dark:border-[#fb923c]'
+                  !checked1 ? 'border-border' : right ? 'border-link bg-link/10' : 'border-[var(--muted)]'
                 }`}
               >
                 <span>{t(it.kind === 'index' ? 'wg.index' : 'wg.currency', { item: it.label })}</span>
