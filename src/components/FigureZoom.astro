@@ -1,0 +1,171 @@
+---
+/**
+ * Tap to enlarge. Lesson pictures (SVG images inside .prose) shrink with the screen; on a phone their
+ * text becomes too small to read. When a picture is shown clearly smaller than it was drawn, an
+ * "Enlarge picture" button appears under it. The button (or a tap on the picture) opens it full screen
+ * at least at its drawn size, where it can be scrolled sideways and pinch-zoomed. Nothing is stored.
+ */
+---
+
+<script>
+  import { t } from '@/i18n';
+
+  const imgs = [...document.querySelectorAll<HTMLImageElement>('.prose img[src*=".svg"]')];
+  let dialog: HTMLDialogElement | undefined;
+  let big: HTMLImageElement;
+  let opener: HTMLElement | null = null;
+
+  function getDialog(): HTMLDialogElement {
+    if (dialog) return dialog;
+    dialog = document.createElement('dialog');
+    dialog.className = 'figure-zoom';
+    dialog.setAttribute('aria-label', t('fig.dialog'));
+    const bar = document.createElement('div');
+    bar.className = 'figure-zoom-bar';
+    const hint = document.createElement('p');
+    hint.className = 'figure-zoom-hint';
+    hint.textContent = t('fig.hint');
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'btn btn-ghost figure-zoom-close';
+    close.textContent = `✕ ${t('fig.close')}`;
+    close.addEventListener('click', () => dialog!.close());
+    bar.append(hint, close);
+    const scroll = document.createElement('div');
+    scroll.className = 'figure-zoom-scroll';
+    big = document.createElement('img');
+    big.decoding = 'async';
+    scroll.append(big);
+    dialog.append(bar, scroll);
+    // A tap next to the picture closes it, like the close button.
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog || e.target === scroll) dialog!.close();
+    });
+    dialog.addEventListener('close', () => opener?.focus());
+    document.body.append(dialog);
+    return dialog;
+  }
+
+  function open(img: HTMLImageElement, from: HTMLElement) {
+    const d = getDialog();
+    big.src = img.currentSrc || img.src;
+    big.alt = img.alt;
+    big.style.setProperty('--drawn', `${img.getAttribute('width') || 760}px`);
+    opener = from;
+    d.showModal();
+    d.querySelector<HTMLElement>('.figure-zoom-scroll')!.scrollTo(0, 0);
+  }
+
+  for (const img of imgs) {
+    const drawn = Number(img.getAttribute('width')) || 0;
+    if (!drawn) continue;
+    const frame = document.createElement('span');
+    frame.className = 'figure-zoom-frame';
+    img.replaceWith(frame);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'figure-zoom-open print-hide';
+    btn.setAttribute('aria-haspopup', 'dialog');
+    btn.innerHTML = '<span aria-hidden="true">⤢</span> ';
+    btn.append(t('fig.enlarge'));
+    frame.append(img, btn);
+    const scaled = () => img.clientWidth > 0 && img.clientWidth < drawn * 0.85;
+    const update = () => {
+      btn.hidden = !scaled();
+      frame.classList.toggle('is-scaled', !btn.hidden);
+    };
+    btn.addEventListener('click', () => open(img, btn));
+    img.addEventListener('click', () => {
+      if (scaled()) open(img, btn);
+    });
+    if ('ResizeObserver' in window) new ResizeObserver(update).observe(img);
+    img.addEventListener('load', update);
+    update();
+  }
+</script>
+
+<style is:global>
+  .prose .figure-zoom-frame {
+    display: block;
+    margin: 1.75em 0;
+  }
+  .prose .figure-zoom-frame img {
+    margin: 0;
+  }
+  .figure-zoom-frame.is-scaled img {
+    cursor: zoom-in;
+  }
+  .prose .figure-zoom-open {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 1.5rem;
+    margin-top: 0.5rem;
+    border: 0;
+    background: none;
+    padding: 0;
+    color: var(--link);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    cursor: pointer;
+  }
+  .prose .figure-zoom-open[hidden] {
+    display: none;
+  }
+  dialog.figure-zoom {
+    width: 100vw;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    border: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+  }
+  dialog.figure-zoom::backdrop {
+    background: rgb(10 31 51 / 0.6);
+  }
+  .figure-zoom-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+    padding: 0.6rem 1rem;
+  }
+  .figure-zoom-hint {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.875rem;
+  }
+  .figure-zoom-close {
+    flex-shrink: 0;
+  }
+  dialog.figure-zoom[open] {
+    display: flex;
+    flex-direction: column;
+  }
+  .figure-zoom-scroll {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 1rem;
+  }
+  /* margin: auto centres the picture without cutting off its left side when it is wider than the screen. */
+  .figure-zoom-scroll img {
+    display: block;
+    flex-shrink: 0;
+    width: 100%;
+    min-width: var(--drawn, 760px);
+    max-width: 1200px;
+    height: auto;
+    margin: auto;
+    border-radius: 14px;
+  }
+</style>

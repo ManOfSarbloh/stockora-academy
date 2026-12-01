@@ -648,6 +648,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Translations | 167 new strings in content/i18n/<lang>/figures.json; French uses a narrow no-break space before : ; ? and the ’ apostrophe, like the other French figures. Spanish names follow the lesson (Grande AG, Pequeña AG), German too (Groß AG, Klein AG) |
 | German numbers | Plain numbers in German figures now use a dot for thousands (1.000, 182.000), like the lesson texts; money keeps the Austrian format (€ 1.250). This also updated four older German figures |
 
+## Pictures readable on phones (2026-12-01)
+
+| Topic | Decision |
+|---|---|
+| Problem | Lesson pictures are drawn 760 px wide; on a phone they shrink to about 45%, so their text is 5–6 px |
+| Solution | src/components/FigureZoom.astro (lesson pages and How Stocks Are Made): when a picture inside .prose is shown below 85% of its drawn width, an "Enlarge picture" button appears under it. The button, or a tap on the picture, opens a full-screen dialog with the picture at least at its drawn width, scrollable sideways and pinch-zoomable; Escape, the close button or a tap beside the picture closes it and focus returns to the button. On desktop the button stays hidden. Nothing is stored |
+| Text | Keys fig.enlarge, fig.close, fig.hint, fig.dialog in all languages |
+
 ## Open items
 
 - January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors) and NSE's 2027 Muhurat date (usually announced in October).

@@ -15,6 +15,7 @@ import CapTableSimulator from '@/components/tools/CapTableSimulator';
 import BookbuildingSimulator from '@/components/tools/BookbuildingSimulator';
 import FounderGame from '@/components/tools/FounderGame';
 import JourneyScroller from '@/components/JourneyScroller.astro';
+import FigureZoom from '@/components/FigureZoom.astro';
 import { getLessonSequence } from '@/lib/lessons';
 import { getLocale, t } from '@/i18n';
 import { journeyLanguages, journeyTranslation } from '@/lib/journey-translations';
@@ -225,6 +226,7 @@ const lastReviewed = [...steps, ...cases].map((e) => e.data.lastReviewed).sort()
 
     <p class="mt-12 max-w-3xl text-sm text-muted">{t('hsm.disclaimer')}</p>
   </div>
+  <FigureZoom />
 </BaseLayout>
 
 <script>

@@ -7,6 +7,7 @@ import LessonNotes from '@/components/LessonNotes.astro';
 import VideoList from '@/components/VideoList.astro';
 import QuizSection from '@/components/quiz/QuizSection.astro';
 import AnimationScript from '@/components/AnimationScript.astro';
+import FigureZoom from '@/components/FigureZoom.astro';
 import { getLessonSequence, lessonSlug, type LessonRef } from '@/lib/lessons';
 import { getCategories } from '@/lib/categories';
 import { reportMistakeHref } from '@/lib/report';
@@ -234,6 +235,7 @@ const jsonLd = [
     }
   </div>
   <AnimationScript />
+  <FigureZoom />
 </BaseLayout>
 
 <script>
