@@ -532,6 +532,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## "Where do I start?" check (2026-12-01)
+
+| Decision | Detail |
+|---|---|
+| What | A collapsed box at the top of the Learn page (StartCheck.astro, #start-check; the home page journey links there and the box opens itself): three questions (bought a share or fund before? know what an ETF is? what do you want most?) suggest one starting topic, shown with its illustration and a link |
+| Rule | Experience = Q1 + Q2 (0–4). Little experience (0–1) or "understand the basics" → Foundations of Stocks; "start investing carefully" → Indexes, ETFs & Funds, or Investing Strategies & Portfolios if they can explain an ETF; "go deeper" → the first topic of stage 2 (Understanding markets) |
+| Rules kept | Nothing is stored; the box says the suggestion is for learning only, not investment advice, and that any topic can be opened at any time. All texts in every language |
+
 ## Site review fixes (2026-11-30)
 
 | Decision | Detail |

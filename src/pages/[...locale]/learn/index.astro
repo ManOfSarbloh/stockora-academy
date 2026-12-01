@@ -8,6 +8,7 @@ import CategoryCard from '@/components/CategoryCard.astro';
 import HomeProgress from '@/components/HomeProgress.astro';
 import ProgressScript from '@/components/ProgressScript.astro';
 import JourneyScript from '@/components/JourneyScript.astro';
+import StartCheck from '@/components/StartCheck.astro';
 import Icon from '@/components/art/Icon.astro';
 import { getCategories, STAGES, STAGE_ICONS } from '@/lib/categories';
 import { getLessonKeysByCategory } from '@/lib/lessons';
@@ -30,6 +31,9 @@ const stages = STAGES.map((id) => {
 <BaseLayout title={t('learn.title')} description={t('learn.lead')}>
   <PageHeader art="learn" title={t('learn.title')} lead={t('learn.lead')} />
   <div class="container-page grid gap-10 py-6 lg:grid-cols-[minmax(0,1fr)_18rem]">
+    <div class="lg:col-span-2">
+      <StartCheck />
+    </div>
     <div class="learn-journey" data-journey data-label-start={t('home.journey.start')} data-label-here={t('learn.journey.here')} data-label-done={t('lesson.done')}>
       {
         stages.map((stage, i) => (

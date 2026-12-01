@@ -1,0 +1,144 @@
+---
+/**
+ * "Not sure where to start?": three quick questions that suggest a starting topic (Learn page).
+ * Nothing is stored; the suggestion is for learning only. Opens by itself when the page is opened
+ * with #start-check (the home page links there).
+ *   experience = Q1 + Q2 (0–4). Little experience or "basics" → Foundations of Stocks;
+ *   "invest carefully" → Indexes, ETFs & Funds, or Investing Strategies if they can explain an ETF;
+ *   "go deeper" → the first topic of stage 2 (Understanding markets).
+ */
+import TopicArt from '@/components/art/TopicArt.astro';
+import { getCategories } from '@/lib/categories';
+import { t, type UiKey } from '@/i18n';
+import { url } from '@/lib/url';
+
+const categories = await getCategories();
+const byId = (id: string) => categories.find((c) => c.id === id)!;
+const deeper = categories.find((c) => c.pathStage === 'markets')!;
+const outcomes: { key: string; cat: (typeof categories)[number]; text: UiKey }[] = [
+  { key: 'basics', cat: byId('A'), text: 'start.r.basics' },
+  { key: 'etfs', cat: byId('H'), text: 'start.r.etfs' },
+  { key: 'strategies', cat: byId('M'), text: 'start.r.strategies' },
+  { key: 'deeper', cat: deeper, text: 'start.r.deeper' },
+];
+const questions: [UiKey, UiKey[]][] = [
+  ['start.q1', ['start.q1a', 'start.q1b', 'start.q1c']],
+  ['start.q2', ['start.q2a', 'start.q2b', 'start.q2c']],
+  ['start.q3', ['start.q3a', 'start.q3b', 'start.q3c']],
+];
+---
+
+<details id="start-check" class="start-check card scroll-mt-24" data-start-check>
+  <summary class="flex cursor-pointer items-center gap-3 p-4 sm:p-5">
+    <span class="text-xl" aria-hidden="true">🧭</span>
+    <span class="min-w-0">
+      <span class="block font-semibold">{t('start.title')}</span>
+      <span class="block text-sm text-muted">{t('start.lead')}</span>
+    </span>
+  </summary>
+  <div class="border-t border-border p-4 sm:p-5">
+    <form class="space-y-5" novalidate>
+      {
+        questions.map(([q, opts], qi) => (
+          <fieldset>
+            <legend class="font-semibold">{t(q)}</legend>
+            <div class="mt-2 grid gap-2 sm:grid-cols-3">
+              {opts.map((o, oi) => (
+                <label class="start-option">
+                  <input type="radio" name={`start-q${qi}`} value={oi} class="accent-[var(--link)]" />
+                  <span>{t(o)}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        ))
+      }
+      <p class="error text-sm font-semibold text-[#9a4a00] dark:text-[#f0b44c]" role="alert" hidden>{t('start.missing')}</p>
+      <button type="submit" class="btn btn-primary">{t('start.submit')}</button>
+    </form>
+    <div class="result mt-2" aria-live="polite" hidden>
+      <p class="text-xs font-bold tracking-wide text-link uppercase">{t('start.result')}</p>
+      {
+        outcomes.map((o) => (
+          <div data-outcome={o.key} hidden>
+            <a href={url(`/learn/${o.cat.slug}`)} class="mt-2 flex items-center gap-4 rounded-xl border border-border bg-surface-2 p-3 text-text no-underline hover:border-accent-bar">
+              <TopicArt id={o.cat.id} class="h-16 w-16" />
+              <span class="min-w-0">
+                <span class="block text-lg font-semibold">{o.cat.title}</span>
+                <span class="mt-0.5 block text-sm text-muted">{t(o.text)}</span>
+                <span class="mt-1 block text-sm font-semibold text-link">{t('start.go')} →</span>
+              </span>
+            </a>
+          </div>
+        ))
+      }
+      <p class="mt-3 text-sm text-muted">{t('start.anywhere')}</p>
+      <button type="button" class="again mt-2 text-sm font-semibold text-link underline">{t('start.again')}</button>
+    </div>
+  </div>
+</details>
+
+<script>
+  for (const box of document.querySelectorAll<HTMLDetailsElement>('[data-start-check]')) {
+    const form = box.querySelector('form')!;
+    const error = box.querySelector<HTMLElement>('.error')!;
+    const result = box.querySelector<HTMLElement>('.result')!;
+    if (location.hash === '#start-check') box.open = true;
+    form.addEventListener('change', () => (error.hidden = true));
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const v = [0, 1, 2].map((i) => form.querySelector<HTMLInputElement>(`input[name="start-q${i}"]:checked`)?.value);
+      if (v.some((x) => x === undefined)) {
+        error.hidden = false;
+        return;
+      }
+      const [q1, q2, q3] = v.map(Number);
+      const outcome = q1 + q2 <= 1 || q3 === 0 ? 'basics' : q3 === 1 ? (q2 === 2 ? 'strategies' : 'etfs') : 'deeper';
+      for (const el of result.querySelectorAll<HTMLElement>('[data-outcome]')) el.hidden = el.dataset.outcome !== outcome;
+      form.hidden = true;
+      result.hidden = false;
+      result.querySelector<HTMLElement>(`[data-outcome="${outcome}"] a`)?.focus();
+    });
+    box.querySelector('.again')!.addEventListener('click', () => {
+      form.reset();
+      form.hidden = false;
+      result.hidden = true;
+      form.querySelector<HTMLInputElement>('input')?.focus();
+    });
+  }
+</script>
+
+<style>
+  .start-check summary {
+    list-style: none;
+  }
+  .start-check summary::-webkit-details-marker {
+    display: none;
+  }
+  .start-check summary::after {
+    content: '▾';
+    margin-left: auto;
+    color: var(--muted);
+    transition: transform 0.15s;
+  }
+  .start-check[open] summary::after {
+    transform: rotate(180deg);
+  }
+  .start-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    border: 1px solid var(--border);
+    border-radius: 0.625rem;
+    background: var(--surface);
+    padding: 0.6rem 0.8rem;
+    cursor: pointer;
+  }
+  .start-option:has(:checked) {
+    border-color: var(--link);
+    background: var(--surface-2);
+  }
+  .start-option input {
+    margin-top: 0.3rem;
+  }
+</style>

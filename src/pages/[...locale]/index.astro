@@ -181,6 +181,7 @@ const stripExchanges = localizedExchanges(
       <p class="kicker">{t('home.journey.kicker')}</p>
       <h2 id="journey-title" class="mt-1 text-2xl font-bold tracking-tight">{t('home.journey.title')}</h2>
       <p class="mt-2 text-muted">{t('home.journey.lead')}</p>
+      <p class="mt-2"><a class="tap font-semibold" href={`${url('/learn')}#start-check`}>🧭 {t('start.homeLink')} →</a></p>
       <ol class="journey mt-8">
         {
           stages.map((s, i) => (
