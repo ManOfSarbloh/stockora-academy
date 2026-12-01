@@ -17,6 +17,8 @@ Cuando se funda una empresa, sus dueños le aportan dinero (o a veces otros bien
 
 Los fundadores suelen firmar además un **pacto de socios** (en Austria, a menudo llamado Syndikatsvertrag). Establece reglas entre los dueños que van más allá de la ley, por ejemplo quién puede vender acciones a quién, qué pasa si un fundador se va y cómo se toman las grandes decisiones.
 
+![Dos fundadores aportan 50.000 € cada uno, lo que da 100.000 € de capital social dividido en 100.000 acciones; cada fundador recibe 50.000 acciones y posee el 50 %. Con 10.000 o 1.000.000 acciones, cada uno seguiría teniendo el 50 %](../../../../lessons/B/img/share-capital-first-shares.svg)
+
 ## Acciones autorizadas y acciones emitidas
 
 Los documentos de constitución de una empresa pueden permitirle crear más acciones de las que ha repartido hasta ahora:

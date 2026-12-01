@@ -20,6 +20,8 @@ Noch handelt niemand: Der günstigste Verkäufer will 41 €, der großzügigste
 
 Die Aufgabe der Börse ist, diese Orders zu sammeln und fair zusammenzuführen. (Wie genau das mit Orderbüchern und Auktionen funktioniert, behandelt Kategorie D.)
 
+![Orderliste: Verkäufer wollen mindestens € 42, € 41 und € 41; Käufer bieten höchstens € 40, € 39 und € 38, also handelt niemand. Ein neuer Käufer akzeptiert € 41, es kommt zu einem Handel zu € 41, und das wird der neue Aktienkurs](../../../../lessons/A/img/price-is-an-agreement.svg)
+
 ## Was den Kurs bewegt
 
 Ein Kurs bewegt sich, wenn sich das Gleichgewicht zwischen Käufern und Verkäufern verschiebt. Das passiert, wenn Menschen ihre Meinung darüber ändern, was das Unternehmen in Zukunft wert sein wird. Typische Gründe:

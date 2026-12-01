@@ -15,6 +15,8 @@ Fijarse solo en el precio de la acción puede engañar. Una empresa que paga div
 >
 > Rentabilidad total = (86 € − 80 € + 2 €) ÷ 80 € = 8 € ÷ 80 € = **10 %**. Mirando solo el precio, verías solo un 7,5 %.
 
+![Dos barras: mirando solo el precio, la acción ganó 6 € sobre 80 €, un 7,5 %; sumando el dividendo de 2 €, la rentabilidad total es de 8 € sobre 80 €, un 10 %](../../../../lessons/G/img/total-return-price-plus-dividend.svg)
+
 ## Reinvertir los ingresos
 
 Si **reinviertes** los dividendos (compras más acciones con ellos), la rentabilidad futura se gana sobre un importe mayor. Con los años, esto marca una gran diferencia: es el efecto compuesto que se explica en la siguiente lección. Muchos ETF reinvierten automáticamente (fondos de «acumulación», categoría H).

@@ -15,6 +15,8 @@ Guardare solo il prezzo dell'azione può essere fuorviante. Una società che pag
 >
 > Rendimento totale = (86 € − 80 € + 2 €) ÷ 80 € = 8 € ÷ 80 € = **10%**. Guardando solo il prezzo, vedresti soltanto il 7,5%.
 
+![Due barre: guardando solo il prezzo, l'azione ha guadagnato 6 € su 80 €, cioè il 7,5%; aggiungendo il dividendo di 2 €, il rendimento totale è di 8 € su 80 €, cioè il 10%](../../../../lessons/G/img/total-return-price-plus-dividend.svg)
+
 ## Reinvestire i redditi
 
 Se **reinvesti** i dividendi (ci compri altre azioni), i rendimenti futuri maturano su un importo più grande. Nell'arco di molti anni questo fa una grande differenza: è l'effetto della capitalizzazione composta, spiegato in un'altra lezione. Molti ETF reinvestono automaticamente (fondi «ad accumulazione», categoria H).

@@ -30,6 +30,8 @@ Le **taux de distribution** indique quelle part de son bénéfice une entreprise
 
 Un taux de distribution supérieur à 100 % signifie que l'entreprise verse plus qu'elle n'a gagné, ce qu'elle ne peut pas faire indéfiniment sans puiser dans ses réserves ou emprunter.
 
+![Rendement du dividende : un dividende de 6 € sur une action à 200 € donne 3 %, et 4 % si le cours tombe à 150 €, alors que le dividende est le même. Taux de distribution : sur 4,00 € de bénéfice par action, 1,60 € est distribué (40 %) et 2,40 € reste dans l’entreprise (60 %)](../../../../lessons/G/img/dividend-yield-payout.svg)
+
 ## Attention au « piège du rendement élevé »
 
 Un rendement du dividende très élevé peut être un signal d'alerte plutôt qu'une bonne affaire. Souvent, le rendement est élevé parce que **le cours a fortement baissé**, par exemple parce que les investisseurs s'attendent à des problèmes. Si l'entreprise réduit ensuite son dividende, le rendement élevé disparaît et le cours peut encore baisser.

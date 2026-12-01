@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Toda operación necesita dos partes: alguien que compra y alguien que vende. ¿Quiénes son todas esas personas y organizaciones, y por qué negocian?
 
+![Quién participa: inversores institucionales, creadores de mercado, empresas, brókeres y Gobiernos en torno a la bolsa, supervisados por autoridades como la FMA; los inversores minoristas como tú llegan a la bolsa a través de un bróker](../../../../lessons/A/img/who-takes-part.svg)
+
 ## Inversores minoristas
 
 Los **inversores minoristas** (también llamados particulares o individuales) usan su propio dinero para comprar y vender inversiones para sí mismos. Si abres una cuenta en un bróker y compras unas cuantas acciones, eres un inversor minorista. Los minoristas suelen operar con importes pequeños y dependen de los brókeres para llegar al mercado.

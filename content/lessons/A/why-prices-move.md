@@ -30,6 +30,8 @@ Nobody trades yet: the cheapest seller wants €41, the most generous buyer offe
 
 The exchange's job is to collect these orders and match them fairly. (How exactly this works, with order books and auctions, is covered in Category D.)
 
+![Order ladder: sellers want at least €42, €41 and €41; buyers offer at most €40, €39 and €38, so nobody trades. A new buyer accepts €41, a trade happens at €41 and that becomes the new share price](./img/price-is-an-agreement.svg)
+
 ## What moves the price
 
 A price moves when the balance between buyers and sellers changes. That happens when people change their minds about what the company will be worth in the future. Typical reasons:

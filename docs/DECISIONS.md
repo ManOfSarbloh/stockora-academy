@@ -638,6 +638,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Check | The validator requires all three names and keeps abbreviations in brackets, e.g. "(LSE)" |
 | Notes, holidays, labels (2026-11-29) | Also translated: the note under each exchange (in content/i18n/<lang>/exchanges.json; the validator checks that a note keeps the English note's years) and, in content/i18n/<lang>/exchange-terms.json, all 130 holiday names and 13 session labels, keyed by the English text. German follows the site's Austrian conventions (Christtag, Stefanitag); proper names stay (Tiradentes, Juneteenth, Diwali Balipratipada). A holiday added later to content/exchanges.json shows in English until it is translated; the validator counts it ("holiday names 130/130") instead of failing. Source titles stay as the sources wrote them. The English NSE note now says the 2026 Muhurat session was held (past) |
 
+## Pictures for 12 beginner lessons (2026-12-01)
+
+| Topic | Decision |
+|---|---|
+| Lessons | New diagrams in why-prices-move, who-takes-part, equity-vs-debt, share-capital-and-first-shares, what-a-broker-does, total-return, dividend-yield-and-payout-ratio, capital-gains-and-losses, what-is-an-index, diversification, before-you-invest and cash-and-deposits, each placed after the worked example it draws, in all five languages |
+| Numbers | Every number comes from that lesson's own worked example (scripts/build-lesson-images.mjs; change the lesson and the drawing together) |
+| Colours | Same card style as the earlier diagrams, following the owner's rule: blue and white carry the picture, brand red (#e0230a, text #d01f08) marks only the one moment it clicks (the trade at €41, "a loss 100 times smaller", the €2 dividend, "paid before Max"). Losses are not red: a failed company is a dashed empty box |
+| Translations | 167 new strings in content/i18n/<lang>/figures.json; French uses a narrow no-break space before : ; ? and the ’ apostrophe, like the other French figures. Spanish names follow the lesson (Grande AG, Pequeña AG), German too (Groß AG, Klein AG) |
+| German numbers | Plain numbers in German figures now use a dot for thousands (1.000, 182.000), like the lesson texts; money keeps the Austrian format (€ 1.250). This also updated four older German figures |
+
 ## Open items
 
 - January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors) and NSE's 2027 Muhurat date (usually announced in October).

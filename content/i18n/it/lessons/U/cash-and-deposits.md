@@ -42,6 +42,8 @@ La liquidità ti protegge dalle oscillazioni dei prezzi, non dall'aumento dei pr
 > - Interessi: 250 €; imposta al 25%: 62,50 €; netto: 187,50 € (1,875%).
 > - Se l'inflazione è al 3%, il potere d'acquisto del denaro scende comunque di circa l'1,1%.
 
+![10.000 € al 2,5% per un anno rendono 250 € di interessi; dopo il 25% di tasse restano 187,50 €, cioè l'1,875%. Con un'inflazione del 3%, il denaro compra circa l'1,1% in meno dopo un anno](../../../../lessons/U/img/cash-after-tax-and-inflation.svg)
+
 ## A che cosa serve la liquidità
 
 - Un **fondo di emergenza** e il denaro che servirà nei prossimi anni (categoria M).

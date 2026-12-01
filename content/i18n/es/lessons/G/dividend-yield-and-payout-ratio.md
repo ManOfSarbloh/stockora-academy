@@ -30,6 +30,8 @@ La **tasa de reparto** (payout ratio) te dice qué parte de su beneficio reparte
 
 Una tasa de reparto superior al 100 % significa que la empresa reparte más de lo que ganó, algo que no puede hacer siempre sin usar reservas o endeudarse.
 
+![Rentabilidad por dividendo: un dividendo de 6 € sobre una acción de 200 € es un 3 %, y un 4 % si el precio cae a 150 €, aunque el dividendo sea el mismo. Tasa de reparto: de 4,00 € de beneficio por acción, se reparten 1,60 € (40 %) y 2,40 € se quedan en la empresa (60 %)](../../../../lessons/G/img/dividend-yield-payout.svg)
+
 ## Cuidado con la «trampa de la alta rentabilidad»
 
 Una rentabilidad por dividendo muy alta puede ser una señal de alarma más que una ganga. A menudo la rentabilidad es alta porque **el precio de la acción ha caído mucho**, por ejemplo porque los inversores esperan problemas. Si la empresa recorta después su dividendo, la alta rentabilidad desaparece y el precio puede caer más.

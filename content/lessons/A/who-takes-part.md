@@ -20,6 +20,8 @@ sources:
 
 Every trade needs two sides: someone who buys and someone who sells. Who are all these people and organisations, and why do they trade?
 
+![Who takes part: institutional investors, market makers, companies, brokers and governments around the stock exchange, with regulators such as the FMA supervising; retail investors like you reach the exchange through a broker](./img/who-takes-part.svg)
+
 ## Retail investors
 
 **Retail investors** (also called private or individual investors) use their own money to buy and sell investments for themselves. If you open an account with a broker and buy a few shares, you are a retail investor. Retail investors usually trade in small amounts and rely on brokers to reach the market.

@@ -41,6 +41,8 @@ Jeder Index hat Regeln, die drei Fragen beantworten:
 >
 > Steigt Klein AG um 10 % und bleibt Groß AG gleich, steigt der Index nach Marktkapitalisierung um 1 %, der preisgewichtete Index um etwa 9 % und der gleichgewichtete um 5 %.
 
+![Groß AG (Marktwert 180 Mio. €, Kurs € 20) und Klein AG (20 Mio. €, Kurs € 200): nach Marktwert gewichtet 90 % und 10 %, nach Kurs rund 9 % und 91 %, gleich gewichtet je 50 %. Steigt Klein AG um 10 %, steigt der Index um 1 %, rund 9 % oder 5 %](../../../../lessons/H/img/index-weighting-three-ways.svg)
+
 ## Andere „smarte“ Gewichtungen
 
 Manche Indizes werden nach anderen Regeln gewichtet, etwa nach Dividenden, Umsätzen oder Volatilität. Die FINRA nennt das **Smart-Beta**-Ansätze und warnt, dass ihre Renditen stark von Indizes nach Marktkapitalisierung abweichen können und manche konzentrierter sind (siehe die Lektion über Faktor-ETFs).

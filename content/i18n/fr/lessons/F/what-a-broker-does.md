@@ -13,6 +13,8 @@ Les investisseurs particuliers ne peuvent pas simplement se présenter à une Bo
 3. **Il gère l'argent :** il tient un compte espèces (en Autriche, souvent appelé Verrechnungskonto) pour les achats, les ventes et les dividendes.
 4. **Il vous informe :** il envoie des confirmations, des relevés et des documents fiscaux.
 
+![Vous passez un ordre d’achat de 20 actions, votre courtier le vérifie et le transmet, la Bourse l’apparie avec un vendeur et les actions sont inscrites sur votre Depot ; le courtier tient aussi un compte espèces et envoie des relevés. Les actions de votre Depot vous appartiennent, pas au courtier](../../../../lessons/F/img/what-a-broker-does.svg)
+
 ## Les types de courtiers
 
 | Type | Caractéristiques typiques |

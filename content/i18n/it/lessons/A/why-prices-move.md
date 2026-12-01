@@ -20,6 +20,8 @@ Per ora nessuno conclude: il venditore più economico vuole 41 €, il comprator
 
 Il compito della Borsa è raccogliere questi ordini e abbinarli in modo equo. (Come funziona esattamente, con book di negoziazione e aste, è spiegato nella categoria D.)
 
+![Elenco degli ordini: i venditori vogliono almeno 42 €, 41 € e 41 €; i compratori offrono al massimo 40 €, 39 € e 38 €, quindi nessuno scambia. Un nuovo compratore accetta 41 €, avviene uno scambio a 41 € e quello diventa il nuovo prezzo dell'azione](../../../../lessons/A/img/price-is-an-agreement.svg)
+
 ## Che cosa muove il prezzo
 
 Un prezzo si muove quando cambia l'equilibrio tra compratori e venditori. Succede quando le persone cambiano idea su quanto varrà l'impresa in futuro. Motivi tipici:

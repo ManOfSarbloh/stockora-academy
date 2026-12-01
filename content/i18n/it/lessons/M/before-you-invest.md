@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 La maggior parte degli errori d'investimento non riguarda la scelta dell'azione sbagliata. Succedono perché il denaro è stato investito senza uno scopo chiaro, o perché è stato necessario ritirarlo nel momento peggiore. Questa categoria riguarda la costruzione di un piano. Non raccomanda alcun prodotto in particolare.
 
+![Cinque passi prima di scegliere gli investimenti: decidere a cosa serve il denaro e quando ti servirà, creare un fondo di emergenza spesso da 3 a 6 mesi di spese, estinguere i debiti costosi e sapere quanta perdita potresti permetterti e sopportare; solo allora scegliere gli investimenti](../../../../lessons/M/img/steps-before-investing.svg)
+
 ## Passo 1: a che cosa serve il denaro?
 
 La FINRA, l'organismo statunitense di tutela degli investitori, lo dice in modo semplice: il primo passo prima di aprire un conto d'investimento è **definire i tuoi obiettivi**. Obiettivi tipici:

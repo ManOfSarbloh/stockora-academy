@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 La mayoría de los errores de inversión no consisten en elegir la acción equivocada. Ocurren porque se invirtió dinero sin un propósito claro, o porque hubo que sacarlo en el peor momento posible. Esta categoría trata de construir un plan. No recomienda ningún producto concreto.
 
+![Cinco pasos antes de elegir inversiones: decidir para qué es el dinero y cuándo lo necesitarás, crear un fondo de emergencia de a menudo 3 a 6 meses de gastos, pagar las deudas caras y saber cuántas pérdidas podrías permitirte y soportar; solo entonces elegir inversiones](../../../../lessons/M/img/steps-before-investing.svg)
+
 ## Paso 1: ¿para qué es el dinero?
 
 FINRA, el organismo estadounidense de protección del inversor, lo dice con sencillez: el primer paso antes de abrir una cuenta de inversión es **definir tus objetivos**. Objetivos típicos:

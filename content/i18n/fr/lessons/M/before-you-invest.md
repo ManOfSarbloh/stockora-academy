@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 La plupart des erreurs d'investissement ne viennent pas du choix de la mauvaise action. Elles se produisent parce que l'argent a été investi sans but clair, ou parce qu'il a fallu le retirer au pire moment. Cette catégorie porte sur la construction d'un plan. Elle ne recommande aucun produit en particulier.
 
+![Cinq étapes avant de choisir des placements : savoir à quoi sert l’argent et quand vous en aurez besoin, constituer une épargne de précaution de souvent 3 à 6 mois de dépenses, rembourser les dettes coûteuses et savoir quelle perte vous pourriez vous permettre et supporter ; ensuite seulement, choisir des placements](../../../../lessons/M/img/steps-before-investing.svg)
+
 ## Étape 1 : à quoi sert l'argent ?
 
 La FINRA, l'organisme américain de protection des investisseurs, le dit simplement : la première étape avant d'ouvrir un compte d'investissement est de **définir vos objectifs**. Objectifs typiques :

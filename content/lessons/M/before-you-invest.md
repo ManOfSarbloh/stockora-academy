@@ -22,6 +22,8 @@ sources:
 
 Most investment mistakes are not about choosing the wrong share. They happen because money was invested without a clear purpose, or because it had to be taken out at the worst possible moment. This category is about building a plan. It does not recommend any particular product.
 
+![Five steps before choosing investments: decide what the money is for, when you will need it, build an emergency fund of often 3 to 6 months of expenses, pay off expensive debt, and know how much loss you could afford and bear; only then choose investments](./img/steps-before-investing.svg)
+
 ## Step 1: what is the money for?
 
 FINRA, the US investor protection body, puts it simply: the first step before opening an investment account is to **define your goals**. Typical goals:

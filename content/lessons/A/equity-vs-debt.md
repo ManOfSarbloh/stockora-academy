@@ -46,6 +46,8 @@ As a shareholder, nobody promises you anything. You get no fixed interest and no
 >
 > **If the company goes bankrupt:** Lena is in the queue before Max and may get some or all of her money back. Max, as an ordinary shareholder, only gets what is left after all lenders are paid, which is often nothing.
 
+![Lena lends €10,000 through a bond at 5% a year for 5 years; Max buys shares for €10,000. If the company does well, Lena gets €2,500 interest plus her money back while Max's shares might double; after a few bad years Lena is still paid while Max's shares may be worth less; in a bankruptcy Lena is paid before Max, who often gets nothing](./img/lend-or-own.svg)
+
 ## Who gets paid first?
 
 If a company goes bankrupt and its assets are sold, the money is paid out in a fixed order. Bondholders and other lenders come first, then holders of preferred shares, and ordinary (common) shareholders come **last**.

@@ -17,6 +17,8 @@ Wenn eine Gesellschaft gegründet wird, bringen ihre Eigentümer Geld (oder manc
 
 Die Gründer unterschreiben meist auch eine **Gesellschaftervereinbarung** (in Österreich oft Syndikatsvertrag genannt). Sie legt Regeln zwischen den Eigentümern fest, die über das Gesetz hinausgehen, zum Beispiel wer an wen Aktien verkaufen darf, was passiert, wenn ein Gründer aussteigt, und wie große Entscheidungen getroffen werden.
 
+![Zwei Gründer zahlen je € 50.000 ein, das ergibt € 100.000 Grundkapital, aufgeteilt in 100.000 Aktien; jeder Gründer erhält 50.000 Aktien und besitzt 50 %. Mit 10.000 oder 1.000.000 Aktien besäße jeder weiterhin 50 %](../../../../lessons/B/img/share-capital-first-shares.svg)
+
 ## Genehmigte und ausgegebene Aktien
 
 Die Gründungsdokumente einer Gesellschaft können ihr erlauben, mehr Aktien zu schaffen, als sie bisher ausgegeben hat:

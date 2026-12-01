@@ -20,6 +20,8 @@ Todavía no hay operación: el vendedor más barato quiere 41 € y el comprador
 
 El trabajo de la bolsa es reunir estas órdenes y casarlas de forma justa. (Cómo funciona exactamente, con libros de órdenes y subastas, se explica en la categoría D.)
 
+![Lista de órdenes: los vendedores piden al menos 42 €, 41 € y 41 €; los compradores ofrecen como máximo 40 €, 39 € y 38 €, así que nadie negocia. Un nuevo comprador acepta 41 €, se cierra una operación a 41 € y ese pasa a ser el nuevo precio de la acción](../../../../lessons/A/img/price-is-an-agreement.svg)
+
 ## Qué mueve el precio
 
 Un precio se mueve cuando cambia el equilibrio entre compradores y vendedores. Eso ocurre cuando la gente cambia de opinión sobre lo que valdrá la empresa en el futuro. Motivos típicos:

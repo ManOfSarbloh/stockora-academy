@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Ogni operazione ha bisogno di due parti: qualcuno che compra e qualcuno che vende. Chi sono tutte queste persone e organizzazioni, e perché negoziano?
 
+![Chi partecipa: investitori istituzionali, market maker, imprese, broker e Stati attorno alla Borsa, vigilati da autorità come la FMA; gli investitori al dettaglio come te raggiungono la Borsa tramite un broker](../../../../lessons/A/img/who-takes-part.svg)
+
 ## Gli investitori al dettaglio
 
 Gli **investitori al dettaglio** (detti anche privati o retail) usano il proprio denaro per comprare e vendere investimenti per sé. Se apri un conto presso un broker e compri qualche azione, sei un investitore al dettaglio. Di solito negoziano piccoli importi e si affidano ai broker per accedere al mercato.

@@ -42,6 +42,8 @@ The SEC's guide says a share portfolio of only four or five individual shares is
 
 Single companies really can fail completely. Wirecard, a member of Germany's DAX 30 index, filed for insolvency in 2020 after announcing that €1.9 billion of its reported cash did not exist (ESMA; Category I). In 1873 about half of the companies listed in Vienna disappeared (Wiener Börse; Category K).
 
+![Two portfolios of €20,000: portfolio A holds 5 shares of €4,000, portfolio B a fund with 500 companies of €40 each. One company goes bankrupt: A loses €4,000 (20%), B loses €40 (0.2%), a loss 100 times smaller](./img/diversification-one-failure.svg)
+
 ## Diversifying across countries
 
 A market where you live is only a small part of the world. Holding mainly shares of your own country, called **home bias**, ties your savings to one economy that may already determine your job and the value of your home. Japan's market needed more than 34 years to regain its 1989 peak (Category K). Funds that cover many countries spread this risk.

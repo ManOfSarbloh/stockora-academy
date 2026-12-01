@@ -30,6 +30,8 @@ Il **payout ratio** (quota di distribuzione) ti dice quanta parte dell'utile una
 
 Un payout ratio superiore al 100% significa che la società distribuisce più di quanto ha guadagnato, cosa che non può fare per sempre senza attingere alle riserve o indebitarsi.
 
+![Rendimento da dividendo: un dividendo di 6 € su un'azione da 200 € è il 3%, e il 4% se il prezzo scende a 150 €, anche se il dividendo è lo stesso. Payout ratio: di 4,00 € di utile per azione, 1,60 € viene distribuito (40%) e 2,40 € resta nell'impresa (60%)](../../../../lessons/G/img/dividend-yield-payout.svg)
+
 ## Attenzione alla «trappola del rendimento elevato»
 
 Un rendimento da dividendo molto alto può essere un segnale d'allarme più che un affare. Spesso il rendimento è alto perché il **prezzo dell'azione è sceso bruscamente**, per esempio perché gli investitori si aspettano problemi. Se poi la società taglia il dividendo, il rendimento elevato sparisce e il prezzo può scendere ancora.

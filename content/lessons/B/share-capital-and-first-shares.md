@@ -27,6 +27,8 @@ When a company is founded, its owners put money (or sometimes other assets) into
 
 The founders usually also sign a **shareholders' agreement** (in Austria often called a Syndikatsvertrag). It sets out rules between the owners that go beyond the law, for example who may sell shares to whom, what happens if a founder leaves, and how big decisions are made.
 
+![Two founders each pay in €50,000, giving €100,000 of share capital divided into 100,000 shares; each founder receives 50,000 shares and owns 50%. With 10,000 or 1,000,000 shares, each would still own 50%](./img/share-capital-first-shares.svg)
+
 ## Authorised and issued shares
 
 A company's founding documents can allow it to create more shares than it has handed out so far:

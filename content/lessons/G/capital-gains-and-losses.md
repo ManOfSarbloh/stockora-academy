@@ -40,6 +40,8 @@ To compare investments of different sizes, use percentages:
 
 Note that a −25% loss needs **more** than +25% to recover: from €60, the price must rise by €20, which is +33%. This asymmetry of losses is explained in Category P.
 
+![50 shares bought at €80 and sold at €100: a price gain of €1,000, minus €4 fees, is €996 before tax. In percent, a fall from €80 to €60 is −25%, but getting back from €60 to €80 needs +33%](./img/capital-gains-euros-percent.svg)
+
 ## Realised and unrealised
 
 - An **unrealised** (paper) gain or loss exists while you still hold the share: it changes every day with the price.

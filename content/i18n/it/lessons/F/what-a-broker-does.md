@@ -13,6 +13,8 @@ I piccoli investitori non possono semplicemente presentarsi in Borsa e comprare 
 3. **Gestisce la liquidità:** tiene un conto di appoggio (in Austria spesso chiamato Verrechnungskonto) per acquisti, vendite e dividendi.
 4. **Rendiconta:** invia conferme, estratti conto e documenti fiscali.
 
+![Dai un ordine di acquisto di 20 azioni, il tuo broker lo controlla e lo trasmette, la Borsa lo abbina a un venditore e le azioni vengono registrate nel tuo Depot; il broker tiene anche un conto di appoggio e invia rendiconti. Le azioni nel tuo Depot appartengono a te, non al broker](../../../../lessons/F/img/what-a-broker-does.svg)
+
 ## Tipi di broker
 
 | Tipo | Caratteristiche tipiche |

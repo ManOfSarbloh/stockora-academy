@@ -41,6 +41,8 @@ Ogni indice ha regole che rispondono a tre domande:
 >
 > Se Small AG sale del 10% e Big AG resta ferma, l'indice per capitalizzazione sale dell'1%, quello ponderato per prezzo di circa il 9% e quello equiponderato del 5%.
 
+![Big AG (valore di mercato 180 M€, prezzo 20 €) e Small AG (20 M€, prezzo 200 €): ponderato per capitalizzazione 90% e 10%, per prezzo circa 9% e 91%, equiponderato 50% ciascuna. Se Small AG sale del 10%, l'indice sale dell'1%, di circa il 9% o del 5%](../../../../lessons/H/img/index-weighting-three-ways.svg)
+
 ## Altre ponderazioni «intelligenti»
 
 Alcuni indici sono ponderati secondo altre regole, come dividendi, ricavi o volatilità. La FINRA chiama questi approcci **smart beta** e avverte che i loro rendimenti possono differire molto da quelli degli indici ponderati per capitalizzazione e che alcuni sono più concentrati (vedi la lezione sugli ETF fattoriali).

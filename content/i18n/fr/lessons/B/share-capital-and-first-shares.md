@@ -17,6 +17,8 @@ Quand une société est fondée, ses propriétaires y apportent de l'argent (ou 
 
 Les fondateurs signent généralement aussi un **pacte d'actionnaires** (en Autriche, souvent appelé Syndikatsvertrag). Il fixe entre les propriétaires des règles qui vont au-delà de la loi, par exemple qui peut vendre des actions à qui, ce qui se passe si un fondateur s'en va et comment se prennent les grandes décisions.
 
+![Deux fondateurs apportent chacun 50 000 €, soit 100 000 € de capital social divisé en 100 000 actions ; chaque fondateur reçoit 50 000 actions et détient 50 %. Avec 10 000 ou 1 000 000 actions, chacun détiendrait toujours 50 %](../../../../lessons/B/img/share-capital-first-shares.svg)
+
 ## Actions autorisées et actions émises
 
 Les statuts d'une société peuvent lui permettre de créer plus d'actions qu'elle n'en a distribué jusqu'ici :

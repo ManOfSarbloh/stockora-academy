@@ -41,6 +41,8 @@ Todo índice tiene reglas que responden a tres preguntas:
 >
 > Si Pequeña AG sube un 10 % y Grande AG no se mueve, el índice por capitalización sube un 1 %, el ponderado por precio alrededor de un 9 % y el equiponderado un 5 %.
 
+![Grande AG (valor de mercado 180 M€, precio 20 €) y Pequeña AG (20 M€, precio 200 €): por capitalización, 90 % y 10 %; por precio, cerca del 9 % y el 91 %; equiponderado, 50 % cada una. Si Pequeña AG sube un 10 %, el índice sube un 1 %, cerca de un 9 % o un 5 %](../../../../lessons/H/img/index-weighting-three-ways.svg)
+
 ## Otras ponderaciones «inteligentes»
 
 Algunos índices se ponderan con otras reglas, como los dividendos, los ingresos o la volatilidad. FINRA llama a estos enfoques **smart beta** y advierte de que su rentabilidad puede diferir mucho de la de los índices por capitalización y de que algunos están más concentrados (mira la lección sobre ETF de factores).

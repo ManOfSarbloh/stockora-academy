@@ -42,6 +42,8 @@ Bargeld schützt dich vor Kursschwankungen, nicht vor steigenden Preisen. Ist di
 > - Zinsen: 250 €; Steuer mit 25 %: 62,50 €; netto: 187,50 € (1,875 %).
 > - Beträgt die Inflation 3 %, sinkt die Kaufkraft des Geldes trotzdem um etwa 1,1 %.
 
+![€ 10.000 zu 2,5 % für ein Jahr bringen € 250 Zinsen; nach 25 % Steuer bleiben € 187,50 oder 1,875 %. Bei einer Inflation von 3 % kauft das Geld nach einem Jahr rund 1,1 % weniger](../../../../lessons/U/img/cash-after-tax-and-inflation.svg)
+
 ## Wofür Bargeld da ist
 
 - Ein **Notgroschen** und Geld, das du in den nächsten Jahren brauchst (Kategorie M).

@@ -34,6 +34,8 @@ Als Aktionär verspricht dir niemand etwas. Du bekommst keine festen Zinsen und 
 >
 > **Geht das Unternehmen in Konkurs:** Lena steht in der Reihe vor Max und bekommt vielleicht einen Teil oder ihr ganzes Geld zurück. Max bekommt als Stammaktionär nur, was übrig bleibt, nachdem alle Kreditgeber bezahlt sind, und das ist oft nichts.
 
+![Lena leiht € 10.000 über eine Anleihe mit 5 % pro Jahr für 5 Jahre; Max kauft Aktien um € 10.000. Läuft es für das Unternehmen gut, bekommt Lena € 2.500 Zinsen und ihr Geld zurück, während sich die Aktien von Max verdoppeln könnten; nach ein paar schlechten Jahren wird Lena trotzdem bezahlt, während die Aktien von Max weniger wert sein können; bei einer Insolvenz wird Lena vor Max bezahlt, der oft nichts bekommt](../../../../lessons/A/img/lend-or-own.svg)
+
 ## Wer wird zuerst bezahlt?
 
 Geht ein Unternehmen in Konkurs und wird sein Vermögen verkauft, wird das Geld in einer festen Reihenfolge verteilt. Zuerst kommen Anleihegläubiger und andere Kreditgeber, dann die Inhaber von Vorzugsaktien, und die Stammaktionäre kommen **zuletzt**.

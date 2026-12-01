@@ -23,6 +23,8 @@ Private investors cannot simply walk up to a stock exchange and buy shares. Exch
 3. **Handles cash:** keeps a cash account (in Austria often called a Verrechnungskonto) for purchases, sales and dividends.
 4. **Reports:** sends confirmations, statements and tax documents.
 
+![You place an order to buy 20 shares, your broker checks it and passes it on, the exchange matches it with a seller and the shares are booked into your Depot; the broker also keeps a cash account and sends reports. The shares in your Depot belong to you, not to the broker](./img/what-a-broker-does.svg)
+
 ## Types of brokers
 
 | Type | Typical features |

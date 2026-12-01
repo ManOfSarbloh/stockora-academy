@@ -58,6 +58,8 @@ Cash protects you from price swings, not from rising prices. If inflation is hig
 > - Interest: €250; tax at 25%: €62.50; net: €187.50 (1.875%).
 > - If inflation is 3%, the money's purchasing power still falls by about 1.1%.
 
+![€10,000 at 2.5% for one year earns €250 of interest; after 25% tax, €187.50 or 1.875% is left. With inflation at 3%, the money buys about 1.1% less after a year](./img/cash-after-tax-and-inflation.svg)
+
 ## What cash is for
 
 - An **emergency fund** and money needed in the next few years (Category M).

@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Die meisten Anlagefehler haben nichts mit der Wahl der falschen Aktie zu tun. Sie passieren, weil Geld ohne klaren Zweck investiert wurde oder weil es im schlechtesten Moment entnommen werden musste. In dieser Kategorie geht es darum, einen Plan aufzubauen. Sie empfiehlt kein bestimmtes Produkt.
 
+![Fünf Schritte vor der Wahl von Anlagen: klären, wofür das Geld ist und wann du es brauchst, einen Notgroschen von oft 3 bis 6 Monatsausgaben aufbauen, teure Schulden abbauen und wissen, wie viel Verlust du dir leisten und aushalten könntest; erst dann Anlagen wählen](../../../../lessons/M/img/steps-before-investing.svg)
+
 ## Schritt 1: Wofür ist das Geld?
 
 Die FINRA, die US-Anlegerschutzorganisation, sagt es einfach: Der erste Schritt vor der Eröffnung eines Depots ist, **deine Ziele festzulegen**. Typische Ziele:

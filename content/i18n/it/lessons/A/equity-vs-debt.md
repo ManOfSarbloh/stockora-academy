@@ -34,6 +34,8 @@ Come azionista, nessuno ti promette nulla. Non ricevi interessi fissi né una da
 >
 > **Se l'impresa fallisce:** Lena è in fila prima di Max e potrebbe recuperare una parte o tutto il suo denaro. Max, come azionista ordinario, riceve solo ciò che resta dopo che tutti i creditori sono stati pagati, e spesso non resta nulla.
 
+![Lena presta 10.000 € tramite un'obbligazione al 5% all'anno per 5 anni; Max compra azioni per 10.000 €. Se l'impresa va bene, Lena riceve 2500 € di interessi più il suo denaro, mentre le azioni di Max potrebbero raddoppiare; dopo qualche anno difficile Lena viene comunque pagata, mentre le azioni di Max possono valere meno; in caso di fallimento Lena viene pagata prima di Max, che spesso non riceve nulla](../../../../lessons/A/img/lend-or-own.svg)
+
 ## Chi viene pagato per primo?
 
 Se un'impresa fallisce e i suoi beni vengono venduti, il ricavato viene distribuito in un ordine fisso. Prima vengono gli obbligazionisti e gli altri creditori, poi i titolari di azioni privilegiate, e gli azionisti ordinari arrivano **per ultimi**.

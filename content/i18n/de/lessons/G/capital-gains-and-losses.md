@@ -30,6 +30,8 @@ Um Anlagen unterschiedlicher Größe zu vergleichen, verwendest du Prozent:
 
 Beachte, dass ein Verlust von −25 % **mehr** als +25 % braucht, um wieder aufgeholt zu werden: Von 60 € muss der Kurs um 20 € steigen, das sind +33 %. Diese Asymmetrie von Verlusten erklärt Kategorie P.
 
+![50 Aktien, gekauft um € 80 und verkauft um € 100: ein Kursgewinn von € 1.000, abzüglich € 4 Gebühren, ergibt € 996 vor Steuern. In Prozent ist ein Fall von € 80 auf € 60 −25 %, aber der Weg von € 60 zurück auf € 80 braucht +33 %](../../../../lessons/G/img/capital-gains-euros-percent.svg)
+
 ## Realisiert und unrealisiert
 
 - Ein **unrealisierter** Gewinn oder Verlust (Buchgewinn, Buchverlust) besteht, solange du die Aktie noch hältst: Er ändert sich jeden Tag mit dem Kurs.

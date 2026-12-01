@@ -30,6 +30,8 @@ Per confrontare investimenti di dimensioni diverse, usa le percentuali:
 
 Nota che una perdita del −25% richiede **più** del +25% per essere recuperata: da 60 €, il prezzo deve salire di 20 €, cioè del +33%. Questa asimmetria delle perdite è spiegata nella categoria P.
 
+![50 azioni comprate a 80 € e vendute a 100 €: un guadagno di 1000 €, meno 4 € di commissioni, dà 996 € prima delle tasse. In percentuale, un calo da 80 € a 60 € è del −25%, ma tornare da 60 € a 80 € richiede il +33%](../../../../lessons/G/img/capital-gains-euros-percent.svg)
+
 ## Realizzato e non realizzato
 
 - Un guadagno o una perdita **non realizzati** (sulla carta) esistono finché detieni ancora l'azione: cambiano ogni giorno con il prezzo.

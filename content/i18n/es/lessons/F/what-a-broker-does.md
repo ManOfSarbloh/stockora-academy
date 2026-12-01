@@ -13,6 +13,8 @@ Los inversores particulares no pueden presentarse sin más en una bolsa y compra
 3. **Gestiona el efectivo:** lleva una cuenta de efectivo (en Austria a menudo llamada Verrechnungskonto) para compras, ventas y dividendos.
 4. **Informa:** envía confirmaciones, extractos y documentos fiscales.
 
+![Das una orden de compra de 20 acciones, tu bróker la revisa y la transmite, la bolsa la casa con un vendedor y las acciones se anotan en tu Depot; el bróker también lleva una cuenta de efectivo y envía informes. Las acciones de tu Depot son tuyas, no del bróker](../../../../lessons/F/img/what-a-broker-does.svg)
+
 ## Tipos de bróker
 
 | Tipo | Rasgos típicos |

@@ -30,6 +30,8 @@ Pour comparer des placements de tailles différentes, utilisez des pourcentages 
 
 Notez qu'une perte de −25 % demande **plus** de +25 % pour être rattrapée : depuis 60 €, le cours doit monter de 20 €, soit +33 %. Cette asymétrie des pertes est expliquée dans la catégorie P.
 
+![50 actions achetées à 80 € et vendues à 100 € : un gain de 1 000 €, moins 4 € de frais, donne 996 € avant impôt. En pourcentage, une baisse de 80 € à 60 € fait −25 %, mais remonter de 60 € à 80 € demande +33 %](../../../../lessons/G/img/capital-gains-euros-percent.svg)
+
 ## Réalisée et latente
 
 - Une plus-value ou une moins-value **latente** (sur le papier) existe tant que vous détenez l'action : elle change chaque jour avec le cours.

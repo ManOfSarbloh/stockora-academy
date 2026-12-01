@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" font-family="Inter, system-ui, sans-serif">
-<title>Beispiel eines Orderbuchs: Verkäufer (Ask) zu 10,04 Euro für 300 Aktien, 10,03 für 500, 10,02 für 200; Käufer (Bid) zu 10,00 für 400, 9,99 für 600, 9,98 für 1 000. Der Spread beträgt 0,02 Euro.</title>
+<title>Beispiel eines Orderbuchs: Verkäufer (Ask) zu 10,04 Euro für 300 Aktien, 10,03 für 500, 10,02 für 200; Käufer (Bid) zu 10,00 für 400, 9,99 für 600, 9,98 für 1.000. Der Spread beträgt 0,02 Euro.</title>
 <rect width="560" height="400" rx="16" fill="#ffffff"/>
 <text x="28" y="36" font-size="13" font-weight="700" fill="#4a5c71" letter-spacing="0.5">ORDERBUCH</text>
 <text x="160" y="66" font-size="12" font-weight="600" fill="#4a5c71">Preis</text><text x="260" y="66" font-size="12" font-weight="600" fill="#4a5c71">Aktien</text>
@@ -14,6 +14,6 @@
 <text x="28" y="254" font-size="13" font-weight="700" fill="#0070c0">Käufer</text><text x="28" y="272" font-size="11.5" fill="#4a5c71">(Bid)</text>
 <rect x="260" y="204" width="80.0" height="26" rx="4" fill="#E4DBEF"/><text x="160" y="222" font-size="14" font-weight="600" fill="#0a1f33">€ 10,00</text><text x="344.0" y="222" font-size="13" fill="#0a1f33">400</text>
 <rect x="260" y="238" width="120.0" height="26" rx="4" fill="#E4DBEF"/><text x="160" y="256" font-size="14" font-weight="600" fill="#0a1f33">€ 9,99</text><text x="384.0" y="256" font-size="13" fill="#0a1f33">600</text>
-<rect x="260" y="272" width="200.0" height="26" rx="4" fill="#E4DBEF"/><text x="160" y="290" font-size="14" font-weight="600" fill="#0a1f33">€ 9,98</text><text x="464.0" y="290" font-size="13" fill="#0a1f33">1 000</text>
+<rect x="260" y="272" width="200.0" height="26" rx="4" fill="#E4DBEF"/><text x="160" y="290" font-size="14" font-weight="600" fill="#0a1f33">€ 9,98</text><text x="464.0" y="290" font-size="13" fill="#0a1f33">1.000</text>
 <text x="28" y="380" font-size="11.5" fill="#4a5c71">Die besten Preise stehen in der Mitte. Bei gleichem Preis kommen frühere Orders zuerst.</text>
 </svg>

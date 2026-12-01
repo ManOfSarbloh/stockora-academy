@@ -30,6 +30,8 @@ Para comparar inversiones de distinto tamaño, usa porcentajes:
 
 Fíjate en que una pérdida del −25 % necesita **más** de un +25 % para recuperarse: desde 60 €, el precio tiene que subir 20 €, que es un +33 %. Esta asimetría de las pérdidas se explica en la categoría P.
 
+![50 acciones compradas a 80 € y vendidas a 100 €: una ganancia de 1000 €, menos 4 € de comisiones, son 996 € antes de impuestos. En porcentaje, una caída de 80 € a 60 € es un −25 %, pero volver de 60 € a 80 € requiere un +33 %](../../../../lessons/G/img/capital-gains-euros-percent.svg)
+
 ## Realizadas y no realizadas
 
 - Una ganancia o pérdida **no realizada** (latente o «sobre el papel») existe mientras sigues teniendo la acción: cambia cada día con el precio.

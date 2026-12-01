@@ -22,6 +22,9 @@ const C = {
   muted: '#4A5C71',
   grid: '#e3e8ee',
   white: '#ffffff',
+  // Brand red: only for the one "breakthrough" in a drawing (the moment it clicks), never for losses.
+  red: '#e0230a',
+  redText: '#d01f08',
 };
 const FONT = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif";
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -57,6 +60,136 @@ function write(topic, name, svg) {
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, name), svg);
   files.push(`${topic}/img/${name}`);
+}
+
+// ---- A: a price is an agreement (lesson: why-prices-move) ------------------------------------
+{
+  const W = 760;
+  const H = 340;
+  const prices = [42, 41, 40, 39, 38];
+  const sellers = { 42: 1, 41: 2 };
+  const buyers = { 40: 1, 39: 1, 38: 1 };
+  const cw = 86; // chip width (room for longer words such as "Compratore")
+  const rowY = (p) => 112 + prices.indexOf(p) * 36;
+  const chip = (x, y, label, fill, o = {}) =>
+    R(x, y - 13, cw, 26, fill, { rx: 13, stroke: o.stroke, sw: 2 }) + T(x + cw / 2, y + 4.5, label, { anchor: 'middle', size: 11.5, weight: 700, fill: o.text ?? C.white });
+  const ladder = (px, trade) => {
+    let s = R(px + 100, 92, 62, prices.length * 36 + 4, C.pale, { rx: 10 });
+    for (const p of prices) {
+      const y = rowY(p);
+      if (trade && p === 41) s += R(px + 105, y - 14, 52, 28, C.red, { rx: 8 });
+      s += T(px + 131, y + 5, eur(p), { anchor: 'middle', size: 14, weight: 700, fill: trade && p === 41 ? C.white : C.text });
+      for (let i = 0; i < (sellers[p] ?? 0); i++) s += chip(px + 170 + i * (cw + 6), y, 'Seller', C.navy);
+      for (let i = 0; i < (buyers[p] ?? 0); i++) s += chip(px + 8, y, 'Buyer', C.teal);
+    }
+    return s;
+  };
+  let b = T(40, 36, 'A price is where a buyer and a seller agree', { size: 16, weight: 700 });
+  // 1: the gap
+  const p1 = 24;
+  b += T(p1 + 16, 72, '1 · Nobody trades yet', { size: 13, weight: 700, fill: C.navy });
+  b += ladder(p1, false);
+  b += L(p1 + 8, (rowY(41) + rowY(40)) / 2, p1 + 348, (rowY(41) + rowY(40)) / 2, { stroke: C.slate, w: 1.2, dash: '4 4' });
+  b += T(p1 + 16, 300, 'The cheapest seller wants €41,', { size: 12.5, fill: C.muted });
+  b += T(p1 + 16, 318, 'the best buyer offers only €40.', { size: 12.5, fill: C.muted });
+  // 2: a new buyer accepts €41
+  const p2 = 392;
+  b += L(380, 64, 380, 322, { stroke: C.grid, w: 1.5 });
+  b += T(p2 + 16, 72, '2 · A new buyer accepts €41', { size: 13, weight: 700, fill: C.navy });
+  b += ladder(p2, true);
+  b += chip(p2 + 8, rowY(41), 'Buyer', C.white, { stroke: C.red, text: C.redText });
+  b += T(p2 + 16, 300, 'Trade at €41:', { size: 14, weight: 700, fill: C.redText });
+  b += T(p2 + 16, 318, 'this is now the share price on screen.', { size: 12.5, fill: C.muted });
+  write('A', 'price-is-an-agreement.svg', doc(W, H, b, 'Order ladder: sellers want at least €42, €41 and €41; buyers offer at most €40, €39 and €38, so nobody trades. A new buyer accepts €41, a trade happens at €41 and that becomes the new share price'));
+}
+
+// ---- A: who takes part (lesson: who-takes-part) ------------------------------------------------
+{
+  const W = 760;
+  const H = 400;
+  const defs = arrowDef('wr', C.red);
+  const c = [24, 290, 516];
+  const cw = [220, 180, 220];
+  const r = [60, 164, 268];
+  const bh = 76;
+  const cell = (ci, ri, lines, o = {}) => box(c[ci], r[ri], cw[ci], bh, lines, { fill: C.white, ...o });
+  let b = T(40, 36, 'Who takes part in the stock market', { size: 16, weight: 700 });
+  b += cell(0, 0, ['Institutional investors', 'funds, pension funds,', 'insurers, banks']);
+  b += cell(1, 0, ['Market makers', 'always quote a buying', 'and a selling price']);
+  b += cell(2, 0, ['Companies', 'issue new shares,', 'buy back their own']);
+  b += cell(0, 1, ['Brokers', 'pass your orders on', 'and hold your shares']);
+  b += R(c[1], r[1], cw[1], bh, C.navy, { rx: 10 });
+  b += T(380, r[1] + 33, 'Stock exchange', { anchor: 'middle', size: 14, weight: 700, fill: C.white });
+  b += T(380, r[1] + 52, 'matches buyers and sellers', { anchor: 'middle', size: 12, fill: C.light });
+  b += cell(2, 1, ['Governments', 'own stakes (ÖBAG)', 'and make the rules']);
+  b += cell(0, 2, ['Retail investors', 'people like you,', 'usually small amounts'], { stroke: C.red, titleFill: C.redText });
+  b += R(c[2], r[2], cw[2], bh, C.white, { rx: 10, stroke: C.slate, dash: '5 4' });
+  b += T(626, r[2] + 25, 'Regulators', { anchor: 'middle', size: 14, weight: 700 }) + T(626, r[2] + 43, 'supervise the market', { anchor: 'middle', size: 12.5, fill: C.muted }) + T(626, r[2] + 61, '(FMA in Austria)', { anchor: 'middle', size: 12.5, fill: C.muted });
+  const link = { stroke: C.light, w: 2.5 };
+  b += L(c[0] + cw[0] - 10, r[0] + bh, c[1] + 12, r[1], link) + L(380, r[0] + bh, 380, r[1], link) + L(c[2] + 10, r[0] + bh, c[1] + cw[1] - 12, r[1], link);
+  b += L(c[2], r[1] + bh / 2, c[1] + cw[1], r[1] + bh / 2, link);
+  b += L(c[2] + 10, r[2], c[1] + cw[1] - 12, r[1] + bh, { stroke: C.slate, w: 1.5, dash: '5 4' });
+  // your path: retail investor -> broker -> exchange
+  b += L(134, r[2] - 2, 134, r[1] + bh + 6, { stroke: C.red, w: 2.5, arrow: 'wr' });
+  b += T(146, r[2] - 9, 'your order', { size: 12, weight: 700, fill: C.redText });
+  b += L(c[0] + cw[0] + 2, r[1] + bh / 2, c[1] - 6, r[1] + bh / 2, { stroke: C.red, w: 2.5, arrow: 'wr' });
+  b += T(40, 380, 'Many people also own shares indirectly, through pension funds and ETFs.', { size: 12.5, fill: C.muted });
+  write('A', 'who-takes-part.svg', doc(W, H, b, 'Who takes part: institutional investors, market makers, companies, brokers and governments around the stock exchange, with regulators such as the FMA supervising; retail investors like you reach the exchange through a broker', defs));
+}
+
+// ---- A: lend or own (lesson: equity-vs-debt) ----------------------------------------------------
+{
+  const W = 760;
+  const H = 384;
+  const cx = [212, 480];
+  const cwid = 256;
+  const rows = [124, 192, 260];
+  let b = T(40, 36, 'Two ways to put €10,000 into the same company', { size: 16, weight: 700 });
+  const head = (x, t1, t2) => R(x, 56, cwid, 54, C.pale, { rx: 10 }) + T(x + 14, 78, t1, { size: 14, weight: 700 }) + T(x + 14, 97, t2, { size: 12, fill: C.muted });
+  b += head(cx[0], 'Lena lends €10,000', 'a bond paying 5% a year for 5 years');
+  b += head(cx[1], 'Max buys shares for €10,000', 'an owner: nothing is promised');
+  const labels = [['The company', 'does very well'], ['A few bad years,', 'but it survives'], ['The company', 'goes bankrupt']];
+  const cells = [
+    [['€2,500 interest', 'plus her €10,000 back'], ['His shares might be worth', 'double, or more']],
+    [['Still €2,500 interest', 'plus her €10,000 back'], ['His shares may be worth', 'less than he paid']],
+    [['Paid before Max:', 'may get some or all back'], ['Paid last:', 'often nothing is left']],
+  ];
+  rows.forEach((y, i) => {
+    b += T(24, y + 25, labels[i][0], { size: 13, weight: 700 }) + T(24, y + 43, labels[i][1], { size: 13, weight: 700 });
+    cells[i].forEach(([t1, t2], j) => {
+      const red = i === 2 && j === 0;
+      b += R(cx[j], y, cwid, 58, C.white, { rx: 10, stroke: red ? C.red : C.light, sw: red ? 2 : 1.5 });
+      b += T(cx[j] + 14, y + 25, t1, { size: 13.5, weight: 700, fill: red ? C.redText : C.text }) + T(cx[j] + 14, y + 44, t2, { size: 12.5, fill: C.muted });
+    });
+  });
+  b += T(24, 352, 'Lenders get a limited return but more safety; owners take more risk, with no upper limit.', { size: 12.5, fill: C.muted });
+  write('A', 'lend-or-own.svg', doc(W, H, b, 'Lena lends €10,000 through a bond at 5% a year for 5 years; Max buys shares for €10,000. If the company does well, Lena gets €2,500 interest plus her money back while Max\'s shares might double; after a few bad years Lena is still paid while Max\'s shares may be worth less; in a bankruptcy Lena is paid before Max, who often gets nothing'));
+}
+
+// ---- B: share capital and the first shares (lesson: share-capital-and-first-shares) -------------
+{
+  const W = 760;
+  const H = 340;
+  const defs = arrowDef('sc', C.teal);
+  let b = T(40, 36, 'Two founders, €100,000 of share capital', { size: 16, weight: 700 });
+  b += box(24, 62, 170, 56, ['Founder 1', 'pays in €50,000'], { fill: C.white });
+  b += box(24, 140, 170, 56, ['Founder 2', 'pays in €50,000'], { fill: C.white });
+  b += L(198, 92, 236, 116, { stroke: C.teal, w: 2, arrow: 'sc' }) + L(198, 166, 236, 144, { stroke: C.teal, w: 2, arrow: 'sc' });
+  b += box(240, 90, 200, 78, ['Share capital', '€100,000, divided into', '100,000 shares'], { fill: C.pale, stroke: C.navy });
+  b += L(444, 129, 480, 129, { stroke: C.teal, w: 2, arrow: 'sc' });
+  b += R(486, 99, 123, 60, C.teal, { rx: 8 }) + R(612, 99, 124, 60, C.light, { rx: 8 });
+  b += T(547, 124, 'Founder 1', { anchor: 'middle', size: 12.5, weight: 700, fill: C.white }) + T(547, 143, '50,000 shares', { anchor: 'middle', size: 12.5, fill: C.white });
+  b += T(674, 124, 'Founder 2', { anchor: 'middle', size: 12.5, weight: 700 }) + T(674, 143, '50,000 shares', { anchor: 'middle', size: 12.5, fill: C.text });
+  b += R(536, 170, 150, 30, C.red, { rx: 15 }) + T(611, 190, 'each owns 50%', { anchor: 'middle', size: 13, weight: 700, fill: C.white });
+  b += L(24, 222, 736, 222, { stroke: C.grid, w: 1.5 });
+  b += T(24, 248, 'The number of shares is a choice; each owner\'s fraction is what matters', { size: 13, weight: 700 });
+  [['10,000 shares', '5,000 each'], ['100,000 shares', '50,000 each'], ['1,000,000 shares', '500,000 each']].forEach(([n, each], i) => {
+    const y = 272 + i * 22;
+    b += T(24, y + 4, n, { size: 12.5, weight: 600 }) + T(170, y + 4, each, { size: 12.5, fill: C.muted });
+    b += R(330, y - 8, 99, 14, C.teal, { rx: 3 }) + R(431, y - 8, 99, 14, C.light, { rx: 3 });
+    b += T(546, y + 4, '50% each', { size: 12.5, weight: 600, fill: C.muted });
+  });
+  write('B', 'share-capital-first-shares.svg', doc(W, H, b, 'Two founders each pay in €50,000, giving €100,000 of share capital divided into 100,000 shares; each founder receives 50,000 shares and owns 50%. With 10,000 or 1,000,000 shares, each would still own 50%', defs));
 }
 
 // ---- C: share classes and voting (lesson: share-classes-and-voting) ------------------------
@@ -114,6 +247,119 @@ function write(topic, name, svg) {
   write('E', 'trading-day-vienna.svg', doc(W, H, b, 'Timeline of a normal trading day in Vienna time: Vienna opening auction 08:55, continuous trading 09:00 to 17:30 with a short midday auction, closing auction 17:30 to 17:35, trade at close to 17:45; the NYSE core session normally runs 15:30 to 22:00 Vienna time, so both are open from 15:30 to 17:30'));
 }
 
+// ---- F: what a broker does (lesson: what-a-broker-does) -----------------------------------------
+{
+  const W = 760;
+  const H = 330;
+  const defs = arrowDef('bk', C.teal);
+  let b = T(40, 36, 'What happens when you buy 20 shares through a broker', { size: 16, weight: 700 });
+  const steps = [
+    ['1 · You', 'place an order:', 'buy 20 shares'],
+    ['2 · Your broker', 'checks the order', 'and passes it on'],
+    ['3 · The exchange', 'matches it', 'with a seller'],
+    ['4 · Your Depot', 'the 20 shares', 'are booked in'],
+  ];
+  steps.forEach((lines, i) => {
+    const x = 24 + i * 186;
+    b += box(x, 60, 152, 80, lines, { fill: i === 2 ? C.pale : C.white, stroke: i === 2 ? C.navy : C.light });
+    if (i < 3) b += L(x + 156, 100, x + 182, 100, { stroke: C.teal, w: 2, arrow: 'bk' });
+  });
+  b += T(24, 176, 'Your broker also', { size: 13, weight: 700, fill: C.muted });
+  b += box(24, 188, 348, 62, ['Keeps a cash account', 'pays for purchases, receives sales and dividends'], { fill: C.white });
+  b += box(388, 188, 348, 62, ['Sends reports', 'confirmations, statements and tax documents'], { fill: C.white });
+  b += R(24, 268, 712, 44, C.white, { rx: 10, stroke: C.red, sw: 2 });
+  b += T(380, 296, 'The shares in your Depot belong to you, not to the broker.', { anchor: 'middle', size: 14, weight: 700, fill: C.redText });
+  write('F', 'what-a-broker-does.svg', doc(W, H, b, 'You place an order to buy 20 shares, your broker checks it and passes it on, the exchange matches it with a seller and the shares are booked into your Depot; the broker also keeps a cash account and sends reports. The shares in your Depot belong to you, not to the broker', defs));
+}
+
+// ---- G: total return = price change + income (lesson: total-return) ------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const x0 = 220;
+  const unit = 44; // px per euro of gain
+  const bar = (y, parts) => {
+    let x = x0;
+    let s = '';
+    for (const [eurs, fill, label, textFill] of parts) {
+      s += R(x, y, eurs * unit - 3, 40, fill, { rx: 6 });
+      s += T(x + (eurs * unit - 3) / 2, y + 25, label, { anchor: 'middle', size: 12.5, weight: 700, fill: textFill ?? C.white });
+      x += eurs * unit;
+    }
+    return s;
+  };
+  let b = T(40, 36, 'You buy at €80. A year later: €86, plus a €2 dividend', { size: 16, weight: 700 });
+  b += L(x0 - 2, 62, x0 - 2, 214, { stroke: C.navy, w: 1.5 });
+  b += T(x0 - 14, 94, 'Price alone', { anchor: 'end', weight: 700 }) + T(x0 - 14, 112, 'what the chart shows', { anchor: 'end', size: 12, fill: C.muted });
+  b += bar(78, [[6, C.teal, '+€6 price']]);
+  b += T(x0 + 6 * unit + 12, 103, '€6 ÷ €80 = 7.5%', { weight: 700, fill: C.text });
+  b += T(x0 - 14, 170, 'Total return', { anchor: 'end', weight: 700 }) + T(x0 - 14, 188, 'what you really earned', { anchor: 'end', size: 12, fill: C.muted });
+  b += bar(154, [[6, C.teal, '+€6 price'], [2, C.red, '+€2']]);
+  b += T(x0 + 8 * unit + 12, 179, '€8 ÷ €80 = 10%', { size: 15, weight: 700, fill: C.redText });
+  b += T(x0 + 7 * unit, 214, 'dividend', { anchor: 'middle', size: 12, weight: 700, fill: C.redText });
+  b += R(40, 238, 680, 40, C.pale, { rx: 10 });
+  b += T(56, 263, 'Total return = (end value − start value + income) ÷ start value', { size: 13, weight: 600 });
+  write('G', 'total-return-price-plus-dividend.svg', doc(W, H, b, 'Two bars: looking at the price alone, the share gained €6 on €80, or 7.5%; adding the €2 dividend, the total return is €8 on €80, or 10%'));
+}
+
+// ---- G: dividend yield and payout ratio (lesson: dividend-yield-and-payout-ratio) ---------------
+{
+  const W = 760;
+  const H = 330;
+  const waffle = (x, y, filled) => {
+    let s = '';
+    for (let i = 0; i < 100; i++) s += R(x + (i % 10) * 11, y + Math.floor(i / 10) * 11, 9, 9, i < filled ? C.teal : C.pale, { rx: 1.5 });
+    return s;
+  };
+  let b = T(40, 36, 'Two numbers about dividends', { size: 16, weight: 700 });
+  // yield
+  b += T(24, 70, 'Dividend yield', { size: 14, weight: 700 }) + T(24, 89, 'annual dividend ÷ share price', { size: 12.5, fill: C.muted });
+  b += waffle(40, 106, 3) + waffle(204, 106, 4);
+  b += T(40, 240, 'Price €200', { size: 13, weight: 700 }) + T(40, 258, '€6 ÷ €200 = 3%', { size: 13, weight: 600, fill: C.muted });
+  b += T(204, 240, 'Price falls to €150', { size: 13, weight: 700 }) + T(204, 258, '€6 ÷ €150 = 4%', { size: 13, weight: 700, fill: C.redText });
+  b += T(24, 292, 'Same €6 dividend: the yield rose', { size: 12.5, fill: C.muted }) + T(24, 310, 'only because the price fell.', { size: 12.5, fill: C.muted });
+  b += L(372, 60, 372, 316, { stroke: C.grid, w: 1.5 });
+  // payout ratio
+  const x0 = 396;
+  const bw = 340;
+  b += T(x0, 70, 'Payout ratio', { size: 14, weight: 700 }) + T(x0, 89, 'dividend ÷ profit', { size: 12.5, fill: C.muted });
+  b += T(x0, 124, 'Profit per share: €4.00', { size: 12.5, weight: 600, fill: C.muted });
+  b += R(x0, 134, bw * 0.4 - 2, 48, C.teal, { rx: 6 }) + R(x0 + bw * 0.4 + 1, 134, bw * 0.6 - 1, 48, C.light, { rx: 6 });
+  b += T(x0 + bw * 0.2, 163, '€1.60 paid out', { anchor: 'middle', size: 12.5, weight: 700, fill: C.white });
+  b += T(x0 + bw * 0.7, 163, '€2.40 stays in', { anchor: 'middle', size: 12.5, weight: 700, fill: C.text });
+  b += T(x0 + bw * 0.2, 202, '40%', { anchor: 'middle', size: 13, weight: 700 }) + T(x0 + bw * 0.7, 202, '60%', { anchor: 'middle', size: 13, weight: 700 });
+  b += T(x0, 240, 'Payout ratio = €1.60 ÷ €4.00 = 40%', { size: 13, weight: 700 });
+  b += T(x0, 258, 'The other 60% stays in the company.', { size: 13, weight: 600, fill: C.muted });
+  b += T(x0, 292, 'Above 100%, a company pays out more', { size: 12.5, fill: C.muted }) + T(x0, 310, 'than it earns: not possible for ever.', { size: 12.5, fill: C.muted });
+  write('G', 'dividend-yield-payout.svg', doc(W, H, b, 'Dividend yield: a €6 dividend on a €200 share is 3%, and 4% if the price falls to €150, although the dividend is the same. Payout ratio: of €4.00 profit per share, €1.60 is paid out (40%) and €2.40 stays in the company (60%)'));
+}
+
+// ---- G: capital gains in euros and percent (lesson: capital-gains-and-losses) -------------------
+{
+  const W = 760;
+  const H = 320;
+  let b = T(40, 36, 'Gains and losses: in euros and in percent', { size: 16, weight: 700 });
+  // euros
+  b += T(24, 70, 'In euros', { size: 14, weight: 700 }) + T(24, 89, '50 shares bought at €80, sold at €100', { size: 12.5, fill: C.muted });
+  const row = (y, l, v, o = {}) => T(24, y, l, { size: 13, weight: o.bold ? 700 : 500 }) + T(350, y, v, { anchor: 'end', size: o.bold ? 15 : 13, weight: 700 });
+  b += R(24, 106, 334, 128, C.pale, { rx: 10 });
+  b += row(136, 'Price gain: 50 × €20', '€1,000') + row(166, 'Fees', '−€4');
+  b += L(40, 184, 342, 184, { stroke: C.navy, w: 1.2 });
+  b += row(214, 'Gain before tax', '€996', { bold: true });
+  b += T(24, 266, 'A gain is only on paper (unrealised)', { size: 12.5, fill: C.muted }) + T(24, 284, 'until you sell; then it counts for tax.', { size: 12.5, fill: C.muted });
+  b += L(372, 60, 372, 300, { stroke: C.grid, w: 1.5 });
+  // percent
+  b += T(396, 70, 'In percent', { size: 14, weight: 700 }) + T(396, 89, 'the same €20, measured from a different start', { size: 12.5, fill: C.muted });
+  const pts = [[440, 136, '€80'], [566, 232, '€60'], [692, 136, '€80']];
+  b += L(420, 136, 712, 136, { stroke: C.grid, w: 1, dash: '3 4' });
+  b += P(`M${pts.map(([x, y]) => `${x} ${y}`).join(' L')}`, { stroke: C.navy, w: 2.5 });
+  pts.forEach(([x, y, l], i) => (b += `<circle cx="${x}" cy="${y}" r="6" fill="${C.white}" stroke="${C.navy}" stroke-width="2.5"/>` + T(x, i === 1 ? y + 26 : y - 14, l, { anchor: 'middle', size: 13, weight: 700 })));
+  b += T(496, 192, '−€20 = −25%', { anchor: 'end', size: 13, weight: 700 });
+  b += T(636, 192, '+€20 = +33%', { size: 13, weight: 700, fill: C.redText });
+  b += T(396, 290, 'Back to €80 needs +33%, not +25%.', { size: 12.5, fill: C.muted });
+  write('G', 'capital-gains-euros-percent.svg', doc(W, H, b, '50 shares bought at €80 and sold at €100: a price gain of €1,000, minus €4 fees, is €996 before tax. In percent, a fall from €80 to €60 is −25%, but getting back from €60 to €80 needs +33%'));
+}
+
 // ---- H: how an ETF works (lesson: how-etfs-work) -----------------------------------------------
 {
   const W = 760;
@@ -137,6 +383,32 @@ function write(topic, name, svg) {
   b += T(530, 294, 'Redemption ↑', { anchor: 'end', size: 12.5, weight: 700, fill: C.slate }) + T(530, 310, 'units in, basket out', { anchor: 'end', size: 12, fill: C.muted });
   b += T(40, 252, 'Arbitrage by authorised', { size: 12, fill: C.muted }) + T(40, 270, 'participants keeps the ETF', { size: 12, fill: C.muted }) + T(40, 288, 'price close to its value (NAV)', { size: 12, fill: C.muted });
   write('H', 'how-an-etf-works.svg', doc(W, H, b, 'How an ETF works: investors buy and sell existing ETF units on the exchange all day; authorised participants create new units by delivering a basket of securities to the fund, or redeem units for the basket, which keeps the price close to the fund\'s value', defs));
+}
+
+// ---- H: three ways to weight an index (lesson: what-is-an-index) --------------------------------
+{
+  const W = 760;
+  const H = 310;
+  const x0 = 214;
+  const bw = 300;
+  const rows = [
+    ['Market-cap weighted', 'bigger companies count more', 0.9, '+1%'],
+    ['Price weighted', 'expensive shares count more', 20 / 220, 'about +9%'],
+    ['Equal weighted', 'every member counts the same', 0.5, '+5%'],
+  ];
+  let b = T(40, 36, 'Two companies, three ways to weight an index', { size: 16, weight: 700 });
+  b += T(548, 72, 'If Small AG rises 10%,', { size: 12.5, weight: 600, fill: C.muted }) + T(548, 89, 'the index rises', { size: 12.5, weight: 600, fill: C.muted });
+  rows.forEach(([label, sub, big, result], i) => {
+    const y = 104 + i * 56;
+    b += T(24, y + 16, label, { size: 13.5, weight: 700 }) + T(24, y + 34, sub, { size: 12, fill: C.muted });
+    b += R(x0, y, bw * big - 1.5, 40, C.teal, { rx: 5 }) + R(x0 + bw * big + 1.5, y, bw * (1 - big) - 1.5, 40, C.light, { rx: 5 });
+    const fs = (f) => (bw * f < 44 ? 11 : 12.5);
+    b += T(x0 + (bw * big) / 2, y + 25, `${Math.round(big * 100)}%`, { anchor: 'middle', size: fs(big), weight: 700, fill: C.white });
+    b += T(x0 + bw * big + (bw * (1 - big)) / 2, y + 25, `${Math.round((1 - big) * 100)}%`, { anchor: 'middle', size: fs(1 - big), weight: 700, fill: C.text });
+    b += T(548, y + 26, result, { size: i === 1 ? 15 : 14, weight: 700, fill: i === 1 ? C.redText : C.text });
+  });
+  b += legend(24, 288, [[C.teal, 'Big AG: €20 a share, market value €180m']]) + legend(372, 288, [[C.light, 'Small AG: €200 a share, market value €20m']]);
+  write('H', 'index-weighting-three-ways.svg', doc(W, H, b, 'Big AG (market value €180m, share price €20) and Small AG (€20m, share price €200): market-cap weighted 90% and 10%, price weighted about 9% and 91%, equal weighted 50% each. If Small AG rises 10%, the index rises 1%, about 9% or 5%'));
 }
 
 // ---- I: Alpenrad AG balance sheet (lesson: balance-sheet) -------------------------------------
@@ -260,6 +532,67 @@ function write(topic, name, svg) {
   });
   b += T(40, H - 30, 'Mix:', { weight: 600, fill: C.muted });
   write('M', 'mixes-return-vs-worst-year.svg', doc(W, H, b, 'For share and bond mixes from 100/0 to 0/100 in US data 1928–2025: average yearly returns of 10.0%, 9.3%, 8.3%, 7.2%, 6.0% and 4.5%, and worst calendar years of −43.8%, −35.6%, −27.3%, −19.1%, −17.9% and −17.8%'));
+}
+
+// ---- M: one failure, two portfolios (lesson: diversification) --------------------------------
+{
+  const W = 760;
+  const H = 440;
+  const cols = 25;
+  const rows = 20; // 500 companies
+  const cs = 9;
+  const gap = 2;
+  const gw = cols * (cs + gap) - gap; // 273
+  const gh = rows * (cs + gap) - gap; // 218
+  const ax = 70;
+  const bx = 417;
+  const gy = 116;
+  const failed = (x, y, w, h) => R(x, y, w, h, C.white, { rx: 3, stroke: C.slate, sw: 1.2, dash: '3 3' });
+  let b = T(40, 36, 'The same €20,000, and one company goes bankrupt', { size: 16, weight: 700 });
+  // A: 5 strips of equal size
+  b += T(ax, 76, 'Portfolio A: 5 shares', { weight: 700 }) + T(ax, 95, '€4,000 in each company', { size: 12.5, fill: C.muted });
+  const sw = (gw - 4 * 4) / 5;
+  for (let i = 0; i < 5; i++) b += i === 2 ? failed(ax + i * (sw + 4), gy, sw, gh) : R(ax + i * (sw + 4), gy, sw, gh, C.teal, { rx: 4 });
+  b += T(ax + 2 * (sw + 4) + sw / 2, gy + gh / 2 + 6, '✕', { anchor: 'middle', size: 18, weight: 700, fill: C.slate });
+  // B: 500 cells
+  b += T(bx, 76, 'Portfolio B: a fund with 500 companies', { weight: 700 }) + T(bx, 95, '€40 in each company', { size: 12.5, fill: C.muted });
+  for (let r = 0; r < rows; r++)
+    for (let c = 0; c < cols; c++) {
+      const x = bx + c * (cs + gap);
+      const y = gy + r * (cs + gap);
+      b += r === 9 && c === 12 ? failed(x, y, cs, cs) : R(x, y, cs, cs, C.light, { rx: 1.5 });
+    }
+  b += `<circle cx="${r1(bx + 12 * (cs + gap) + cs / 2)}" cy="${r1(gy + 9 * (cs + gap) + cs / 2)}" r="13" fill="none" stroke="${C.navy}" stroke-width="2"/>`;
+  b += T(ax + gw / 2, gy + gh + 32, 'Loss: €4,000 (20%)', { anchor: 'middle', size: 15, weight: 700 });
+  b += T(bx + gw / 2, gy + gh + 32, 'Loss: €40 (0.2%)', { anchor: 'middle', size: 15, weight: 700 });
+  b += R(180, 382, 400, 40, C.red, { rx: 20 });
+  b += T(380, 407, 'Same failure, a loss 100 times smaller', { anchor: 'middle', size: 14, weight: 700, fill: C.white });
+  write('M', 'diversification-one-failure.svg', doc(W, H, b, 'Two portfolios of €20,000: portfolio A holds 5 shares of €4,000, portfolio B a fund with 500 companies of €40 each. One company goes bankrupt: A loses €4,000 (20%), B loses €40 (0.2%), a loss 100 times smaller'));
+}
+
+// ---- M: steps before you invest (lesson: before-you-invest) -------------------------------------
+{
+  const W = 760;
+  const H = 384;
+  const steps = [
+    ['What is the money for?', 'Define a goal; each goal can have its own pot.'],
+    ['When will you need it?', 'The time horizon decides how much risk can fit.'],
+    ['Build an emergency fund', 'Planners often suggest 3 to 6 months of expenses.'],
+    ['Pay off expensive debt', 'Saving 12% overdraft interest is a sure 12%.'],
+    ['Know yourself', 'How much loss could you afford, and bear?'],
+    ['Only then: choose investments', 'Money needed soon should not be in shares.'],
+  ];
+  let b = T(40, 36, 'Five steps before you choose investments', { size: 16, weight: 700 });
+  steps.forEach(([t1, t2], i) => {
+    const last = i === steps.length - 1;
+    const x = 24 + i * 40;
+    const y = 56 + i * 52;
+    b += R(x, y, 500, 44, last ? C.white : i % 2 ? C.white : C.pale, { rx: 10, stroke: last ? C.red : C.light, sw: last ? 2 : 1.5 });
+    b += `<circle cx="${x + 24}" cy="${y + 22}" r="13" fill="${last ? C.red : C.teal}"/>`;
+    b += T(x + 24, y + 27, last ? '→' : String(i + 1), { anchor: 'middle', size: 13, weight: 700, fill: C.white });
+    b += T(x + 48, y + 19, t1, { size: 13.5, weight: 700, fill: last ? C.redText : C.text }) + T(x + 48, y + 36, t2, { size: 12, fill: C.muted });
+  });
+  write('M', 'steps-before-investing.svg', doc(W, H, b, 'Five steps before choosing investments: decide what the money is for, when you will need it, build an emergency fund of often 3 to 6 months of expenses, pay off expensive debt, and know how much loss you could afford and bear; only then choose investments'));
 }
 
 // ---- N: leverage multiplies results (lesson: leverage-and-margin) ------------------------------
@@ -473,6 +806,33 @@ function write(topic, name, svg) {
     b += T(anchor === 'end' ? x - 12 : x + 12, y + dy, `${name} (${ret.toFixed(1)}%)`, { anchor, size: 12.5, weight: 600 });
   }
   write('U', 'asset-classes-risk-return.svg', doc(W, H, b, 'Scatter chart of US data 1928–2025, compound return against volatility: small company shares 12.0% at 37.9%, large company shares 10.0% at 19.4%, Baa corporate bonds 6.6% at 7.7%, gold 5.6% at 21.5%, 10-year Treasury bonds 4.5% at 7.9%, US real estate 4.2% at 6.2%, 3-month Treasury bills 3.4% at 3.0%'));
+}
+
+// ---- U: cash after tax and inflation (lesson: cash-and-deposits) --------------------------------
+{
+  const W = 760;
+  const H = 330;
+  const x0 = 240;
+  const u = 140; // px per percentage point
+  let b = T(40, 36, '€10,000 in a fixed-term deposit at 2.5% for one year', { size: 16, weight: 700 });
+  const rows = [
+    ['Interest', '€250', 2.5, C.light, '2.5%'],
+    ['After 25% tax', '€187.50', 1.875, C.teal, '1.875%'],
+    ['Inflation', 'prices rise', 3, C.navy, '3%'],
+  ];
+  rows.forEach(([l, s, v, fill, lab], i) => {
+    const y = 64 + i * 58;
+    b += T(x0 - 16, y + 17, l, { anchor: 'end', size: 13.5, weight: 700 }) + T(x0 - 16, y + 34, s, { anchor: 'end', size: 12.5, fill: C.muted });
+    b += R(x0, y, v * u, 40, fill, { rx: 6 });
+    b += T(x0 + v * u + 10, y + 26, lab, { size: 13.5, weight: 700 });
+  });
+  const xa = x0 + 1.875 * u;
+  const xb = x0 + 3 * u;
+  b += L(xa, 160, xa, 248, { stroke: C.slate, w: 1.2, dash: '4 4' });
+  b += P(`M${xa} 250 v8 H${xb} v-8`, { stroke: C.slate, w: 1.5 });
+  b += T((xa + xb) / 2, 276, 'about 1.1% less buying power', { anchor: 'middle', size: 12.5, weight: 700, fill: C.slate });
+  b += R(130, 288, 500, 32, C.red, { rx: 16 }) + T(380, 309, 'After tax, the interest is lower than inflation', { anchor: 'middle', size: 13.5, weight: 700, fill: C.white });
+  write('U', 'cash-after-tax-and-inflation.svg', doc(W, H, b, '€10,000 at 2.5% for one year earns €250 of interest; after 25% tax, €187.50 or 1.875% is left. With inflation at 3%, the money buys about 1.1% less after a year'));
 }
 
 // ---- W: reading one line of a quote page (lesson: reading-a-quote-page) --------------------------

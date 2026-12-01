@@ -55,6 +55,8 @@ Every index has rules that answer three questions:
 >
 > If Small AG rises 10% and Big AG stays flat, the market-cap index rises 1%, the price-weighted index about 9%, and the equal-weighted index 5%.
 
+![Big AG (market value €180m, share price €20) and Small AG (€20m, share price €200): market-cap weighted 90% and 10%, price weighted about 9% and 91%, equal weighted 50% each. If Small AG rises 10%, the index rises 1%, about 9% or 5%](./img/index-weighting-three-ways.svg)
+
 ## Other "smart" weightings
 
 Some indexes are weighted by other rules, such as dividends, revenues or volatility. FINRA calls these **smart beta** approaches and warns that their returns can differ a lot from market-cap weighted indexes and that some are more concentrated (see the lesson on factor ETFs).

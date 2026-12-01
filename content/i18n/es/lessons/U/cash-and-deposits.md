@@ -42,6 +42,8 @@ El efectivo te protege de las oscilaciones de los precios de los activos, no de 
 > - Intereses: 250 €; impuestos al 25 %: 62,50 €; neto: 187,50 € (1,875 %).
 > - Si la inflación es del 3 %, el poder adquisitivo del dinero sigue bajando alrededor de un 1,1 %.
 
+![10.000 € al 2,5 % durante un año dan 250 € de intereses; tras un 25 % de impuestos quedan 187,50 €, un 1,875 %. Con una inflación del 3 %, el dinero compra cerca de un 1,1 % menos al cabo de un año](../../../../lessons/U/img/cash-after-tax-and-inflation.svg)
+
 ## Para qué sirve el efectivo
 
 - Un **fondo de emergencia** y el dinero que vas a necesitar en los próximos años (categoría M).

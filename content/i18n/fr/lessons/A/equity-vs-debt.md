@@ -34,6 +34,8 @@ En tant qu'actionnaire, personne ne vous promet rien. Pas d'intérêts fixes, pa
 >
 > **Si l'entreprise fait faillite :** Lena est dans la file avant Max et peut récupérer une partie ou la totalité de son argent. Max, en tant qu'actionnaire ordinaire, ne reçoit que ce qui reste une fois tous les prêteurs payés, c'est-à-dire souvent rien.
 
+![Lena prête 10 000 € via une obligation à 5 % par an pendant 5 ans ; Max achète des actions pour 10 000 €. Si l’entreprise prospère, Lena reçoit 2 500 € d’intérêts et récupère son argent, tandis que les actions de Max pourraient doubler ; après quelques mauvaises années, Lena est toujours payée, alors que les actions de Max peuvent valoir moins ; en cas de faillite, Lena est payée avant Max, qui ne reçoit souvent rien](../../../../lessons/A/img/lend-or-own.svg)
+
 ## Qui est payé en premier ?
 
 Si une entreprise fait faillite et que ses actifs sont vendus, l'argent est réparti dans un ordre fixé. Les détenteurs d'obligations et les autres prêteurs passent d'abord, puis les détenteurs d'actions de préférence, et les actionnaires ordinaires passent **en dernier**.

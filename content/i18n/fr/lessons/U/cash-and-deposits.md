@@ -42,6 +42,8 @@ Les liquidités vous protègent des fluctuations de prix, pas de la hausse des p
 > - Intérêts : 250 € ; impôt à 25 % : 62,50 € ; net : 187,50 € (1,875 %).
 > - Si l'inflation est de 3 %, le pouvoir d'achat de l'argent baisse quand même d'environ 1,1 %.
 
+![10 000 € à 2,5 % pendant un an rapportent 250 € d’intérêts ; après 25 % d’impôt, il reste 187,50 €, soit 1,875 %. Avec une inflation de 3 %, l’argent achète environ 1,1 % de moins au bout d’un an](../../../../lessons/U/img/cash-after-tax-and-inflation.svg)
+
 ## À quoi servent les liquidités
 
 - Une **épargne de précaution** et l'argent nécessaire dans les prochaines années (catégorie M).

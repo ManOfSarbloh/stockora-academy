@@ -15,6 +15,8 @@ Nur auf den Aktienkurs zu schauen, kann in die Irre führen. Ein Unternehmen, da
 >
 > Gesamtrendite = (86 € − 80 € + 2 €) ÷ 80 € = 8 € ÷ 80 € = **10 %**. Nur am Kurs gemessen sähest du bloß 7,5 %.
 
+![Zwei Balken: Nur nach dem Kurs gewann die Aktie € 6 auf € 80, also 7,5 %; mit der Dividende von € 2 beträgt die Gesamtrendite € 8 auf € 80, also 10 %](../../../../lessons/G/img/total-return-price-plus-dividend.svg)
+
 ## Erträge reinvestieren
 
 **Reinvestierst** du Dividenden (kaufst damit weitere Aktien), werden künftige Renditen auf einen größeren Betrag erzielt. Über viele Jahre macht das einen großen Unterschied: Das ist der Zinseszinseffekt, den die nächste Lektion erklärt. Viele ETFs reinvestieren automatisch („thesaurierende“ Fonds, Kategorie H).

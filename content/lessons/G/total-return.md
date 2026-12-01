@@ -25,6 +25,8 @@ Looking only at the share price can be misleading. A company that pays high divi
 >
 > Total return = (€86 − €80 + €2) ÷ €80 = €8 ÷ €80 = **10%**. Looking at the price alone, you would see only 7.5%.
 
+![Two bars: looking at the price alone, the share gained €6 on €80, or 7.5%; adding the €2 dividend, the total return is €8 on €80, or 10%](./img/total-return-price-plus-dividend.svg)
+
 ## Reinvesting income
 
 If you **reinvest** dividends (buy more shares with them), future returns are earned on a larger amount. Over many years, this makes a big difference: it is the compound effect explained in the next lesson. Many ETFs reinvest automatically ("accumulating" funds, Category H).

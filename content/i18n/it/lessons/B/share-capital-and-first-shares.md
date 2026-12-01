@@ -17,6 +17,8 @@ Quando una società viene costituita, i suoi proprietari vi versano denaro (o a 
 
 Di solito i fondatori firmano anche un **patto parasociale** (in Austria spesso chiamato Syndikatsvertrag). Fissa regole tra i proprietari che vanno oltre la legge, per esempio chi può vendere azioni a chi, che cosa succede se un fondatore se ne va e come si prendono le decisioni importanti.
 
+![Due fondatori versano 50.000 € ciascuno, per 100.000 € di capitale sociale diviso in 100.000 azioni; ciascun fondatore riceve 50.000 azioni e possiede il 50%. Con 10.000 o 1.000.000 azioni, ciascuno possiederebbe comunque il 50%](../../../../lessons/B/img/share-capital-first-shares.svg)
+
 ## Azioni autorizzate ed emesse
 
 Lo statuto di una società può permetterle di creare più azioni di quelle distribuite finora:

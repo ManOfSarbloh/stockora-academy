@@ -26,6 +26,8 @@ Le guide de la SEC indique qu'un portefeuille de seulement quatre ou cinq action
 
 Des entreprises isolées peuvent vraiment disparaître complètement. Wirecard, membre de l'indice allemand DAX 30, a fait faillite en 2020 après avoir annoncé que 1,9 milliard d'euros de sa trésorerie publiée n'existaient pas (AEMF ; catégorie I). En 1873, environ la moitié des sociétés cotées à Vienne ont disparu (Wiener Börse ; catégorie K).
 
+![Deux portefeuilles de 20 000 € : le portefeuille A détient 5 actions de 4 000 €, le portefeuille B un fonds de 500 entreprises de 40 € chacune. Une entreprise fait faillite : A perd 4 000 € (20 %), B perd 40 € (0,2 %), une perte 100 fois plus petite](../../../../lessons/M/img/diversification-one-failure.svg)
+
 ## Se diversifier entre pays
 
 Le marché de votre pays n'est qu'une petite partie du monde. Détenir surtout des actions de son propre pays, ce qu'on appelle le **biais domestique**, lie votre épargne à une seule économie, qui détermine peut-être déjà votre emploi et la valeur de votre logement. Le marché japonais a eu besoin de plus de 34 ans pour retrouver son sommet de 1989 (catégorie K). Les fonds qui couvrent de nombreux pays répartissent ce risque.

@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Chaque transaction a besoin de deux parties : quelqu'un qui achète et quelqu'un qui vend. Qui sont toutes ces personnes et organisations, et pourquoi négocient-elles ?
 
+![Qui participe : investisseurs institutionnels, teneurs de marché, entreprises, courtiers et États autour de la Bourse, sous la surveillance d’autorités comme la FMA ; les particuliers comme vous accèdent à la Bourse via un courtier](../../../../lessons/A/img/who-takes-part.svg)
+
 ## Les investisseurs particuliers
 
 Les **investisseurs particuliers** (aussi appelés investisseurs individuels ou de détail) utilisent leur propre argent pour acheter et vendre des placements pour eux-mêmes. Si vous ouvrez un compte chez un courtier et achetez quelques actions, vous êtes un investisseur particulier. Les particuliers négocient généralement de petits montants et passent par des courtiers pour accéder au marché.

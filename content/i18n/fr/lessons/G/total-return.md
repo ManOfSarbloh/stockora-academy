@@ -15,6 +15,8 @@ Ne regarder que le cours d'une action peut être trompeur. Une entreprise qui ve
 >
 > Rendement total = (86 € − 80 € + 2 €) ÷ 80 € = 8 € ÷ 80 € = **10 %**. En ne regardant que le cours, vous ne verriez que 7,5 %.
 
+![Deux barres : à ne regarder que le cours, l’action a gagné 6 € sur 80 €, soit 7,5 % ; en ajoutant le dividende de 2 €, le rendement total est de 8 € sur 80 €, soit 10 %](../../../../lessons/G/img/total-return-price-plus-dividend.svg)
+
 ## Réinvestir les revenus
 
 Si vous **réinvestissez** les dividendes (en achetant d'autres actions avec), les rendements futurs portent sur un montant plus important. Sur de nombreuses années, cela fait une grande différence : c'est l'effet des intérêts composés, expliqué dans la leçon suivante. Beaucoup d'ETF réinvestissent automatiquement (les fonds « capitalisants », catégorie H).

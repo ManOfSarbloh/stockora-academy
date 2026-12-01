@@ -13,6 +13,8 @@ Privatanleger können nicht einfach zu einer Börse gehen und Aktien kaufen. Bö
 3. **Verwaltet Geld:** führt ein Geldkonto (in Österreich oft Verrechnungskonto genannt) für Käufe, Verkäufe und Dividenden.
 4. **Berichtet:** schickt Bestätigungen, Auszüge und Steuerunterlagen.
 
+![Du gibst eine Order über 20 Aktien auf, dein Broker prüft sie und leitet sie weiter, die Börse führt sie mit einem Verkäufer zusammen und die Aktien werden in dein Depot gebucht; der Broker führt auch ein Verrechnungskonto und schickt Abrechnungen. Die Aktien in deinem Depot gehören dir, nicht dem Broker](../../../../lessons/F/img/what-a-broker-does.svg)
+
 ## Arten von Brokern
 
 | Art | Typische Merkmale |

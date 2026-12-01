@@ -40,6 +40,8 @@ The **payout ratio** tells you how much of its profit a company pays out as divi
 
 A payout ratio above 100% means the company pays out more than it earned, which it cannot do forever without using reserves or borrowing.
 
+![Dividend yield: a €6 dividend on a €200 share is 3%, and 4% if the price falls to €150, although the dividend is the same. Payout ratio: of €4.00 profit per share, €1.60 is paid out (40%) and €2.40 stays in the company (60%)](./img/dividend-yield-payout.svg)
+
 ## Beware the "high-yield trap"
 
 A very high dividend yield can be a warning sign rather than a bargain. Often, the yield is high because the **share price has fallen sharply**, for example because investors expect problems. If the company then cuts its dividend, the high yield disappears and the price may fall further.

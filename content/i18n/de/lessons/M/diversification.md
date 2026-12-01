@@ -26,6 +26,8 @@ Der Leitfaden der SEC sagt, ein Aktienportfolio aus nur vier oder fünf einzelne
 
 Einzelne Unternehmen können wirklich komplett scheitern. Wirecard, Mitglied des deutschen DAX 30, stellte 2020 Insolvenzantrag, nachdem es bekannt gegeben hatte, dass 1,9 Milliarden € seines gemeldeten Geldes nicht existierten (ESMA; Kategorie I). 1873 verschwand etwa die Hälfte der in Wien notierten Unternehmen (Wiener Börse; Kategorie K).
 
+![Zwei Portfolios mit je € 20.000: Portfolio A hält 5 Aktien zu je € 4.000, Portfolio B einen Fonds mit 500 Unternehmen zu je € 40. Ein Unternehmen geht pleite: A verliert € 4.000 (20 %), B verliert € 40 (0,2 %), ein 100-mal kleinerer Verlust](../../../../lessons/M/img/diversification-one-failure.svg)
+
 ## Streuung über Länder
 
 Der Markt deines Wohnlands ist nur ein kleiner Teil der Welt. Vor allem Aktien des eigenen Landes zu halten, den sogenannten **Home Bias**, bindet deine Ersparnisse an eine Volkswirtschaft, die vielleicht schon deinen Job und den Wert deiner Wohnung bestimmt. Der japanische Markt brauchte mehr als 34 Jahre, um sein Hoch von 1989 wieder zu erreichen (Kategorie K). Fonds, die viele Länder abdecken, verteilen dieses Risiko.

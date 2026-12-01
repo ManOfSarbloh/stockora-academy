@@ -20,6 +20,8 @@ Personne ne négocie encore : le vendeur le moins exigeant veut 41 €, l'achete
 
 Le rôle de la Bourse est de recueillir ces ordres et de les rapprocher équitablement. (Le fonctionnement précis, avec les carnets d'ordres et les enchères, est expliqué dans la catégorie D.)
 
+![Carnet d’ordres : les vendeurs veulent au moins 42 €, 41 € et 41 € ; les acheteurs offrent au plus 40 €, 39 € et 38 €, donc personne n’échange. Un nouvel acheteur accepte 41 €, un échange a lieu à 41 € et cela devient le nouveau cours de l’action](../../../../lessons/A/img/price-is-an-agreement.svg)
+
 ## Ce qui fait bouger le cours
 
 Un cours bouge quand l'équilibre entre acheteurs et vendeurs change. Cela arrive quand les gens changent d'avis sur ce que vaudra l'entreprise à l'avenir. Raisons typiques :

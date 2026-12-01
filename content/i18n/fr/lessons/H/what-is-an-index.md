@@ -41,6 +41,8 @@ Chaque indice a des règles qui répondent à trois questions :
 >
 > Si Small AG monte de 10 % et que Big AG reste stable, l'indice pondéré par la capitalisation monte de 1 %, l'indice pondéré par les prix d'environ 9 %, et l'indice équipondéré de 5 %.
 
+![Big AG (valeur de marché 180 M€, cours 20 €) et Small AG (20 M€, cours 200 €) : pondéré par la capitalisation 90 % et 10 %, par le prix environ 9 % et 91 %, équipondéré 50 % chacune. Si Small AG monte de 10 %, l’indice monte de 1 %, d’environ 9 % ou de 5 %](../../../../lessons/H/img/index-weighting-three-ways.svg)
+
 ## D'autres pondérations « intelligentes »
 
 Certains indices sont pondérés selon d'autres règles, comme les dividendes, le chiffre d'affaires ou la volatilité. La FINRA appelle ces approches **smart beta** et avertit que leurs rendements peuvent beaucoup différer de ceux des indices pondérés par la capitalisation et que certaines sont plus concentrées (voir la leçon sur les ETF factoriels).

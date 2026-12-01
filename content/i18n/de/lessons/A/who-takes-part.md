@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Jedes Geschäft braucht zwei Seiten: jemanden, der kauft, und jemanden, der verkauft. Wer sind all diese Menschen und Organisationen, und warum handeln sie?
 
+![Wer mitmacht: institutionelle Anleger, Market Maker, Unternehmen, Broker und Staaten rund um die Börse, beaufsichtigt von Behörden wie der FMA; Privatanleger wie du erreichen die Börse über einen Broker](../../../../lessons/A/img/who-takes-part.svg)
+
 ## Privatanleger
 
 **Privatanleger** (auch Kleinanleger, auf Englisch „retail investors“) kaufen und verkaufen Anlagen mit ihrem eigenen Geld für sich selbst. Eröffnest du ein Konto bei einem Broker und kaufst ein paar Aktien, bist du Privatanleger. Privatanleger handeln meist kleine Beträge und erreichen den Markt über Broker.

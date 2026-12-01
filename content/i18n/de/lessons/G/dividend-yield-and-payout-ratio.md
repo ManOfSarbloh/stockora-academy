@@ -30,6 +30,8 @@ Die **Ausschüttungsquote** sagt dir, wie viel seines Gewinns ein Unternehmen al
 
 Eine Ausschüttungsquote über 100 % heißt, dass das Unternehmen mehr ausschüttet, als es verdient hat, und das kann es nicht ewig tun, ohne Rücklagen anzugreifen oder Geld zu leihen.
 
+![Dividendenrendite: Eine Dividende von € 6 auf eine Aktie zu € 200 sind 3 %, und 4 %, wenn der Kurs auf € 150 fällt, obwohl die Dividende gleich bleibt. Ausschüttungsquote: Von € 4,00 Gewinn je Aktie werden € 1,60 ausgeschüttet (40 %) und € 2,40 bleiben im Unternehmen (60 %)](../../../../lessons/G/img/dividend-yield-payout.svg)
+
 ## Vorsicht vor der „Hochrenditefalle“
 
 Eine sehr hohe Dividendenrendite kann eher ein Warnsignal als ein Schnäppchen sein. Oft ist die Rendite hoch, weil **der Aktienkurs stark gefallen ist**, etwa weil Anleger Probleme erwarten. Kürzt das Unternehmen dann seine Dividende, verschwindet die hohe Rendite, und der Kurs fällt vielleicht weiter.
