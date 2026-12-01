@@ -1,7 +1,7 @@
 ---
 title: "Schwellen- und Grenzmärkte: Chancen und Risiken"
 summary: Schwellenländer bieten Zugang zu Volkswirtschaften, die sich schneller verändern, bringen aber eigene Risiken mit, von Währungsschwankungen und Kapitalverkehrskontrollen bis zu schwächerem Schutz von Minderheitsaktionären. Was die Kriterien der Indexanbieter verraten.
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 **Schwellenländer** (Emerging Markets) sind Länder, deren Volkswirtschaften und Kapitalmärkte sich in Richtung der Standards entwickelter Märkte entwickeln. **Grenzmärkte** (Frontier Markets) sind noch kleiner und schwerer zugänglich. Anleger reizt das Wachstumspotenzial und die Streuung, aber die Risiken sind andere als zu Hause.
@@ -29,6 +29,9 @@ Das Rahmenwerk von MSCI bewertet ähnlich die **Marktzugänglichkeit**, wie inte
 | **Liquidität** | Weniger Käufer und Verkäufer; größere Spreads; schwer zu verkaufen in einer Krise (Kategorie P). |
 | **Information** | Andere Rechnungslegungsstandards, weniger Analystenabdeckung. |
 | **Konzentration** | Ein Schwellenländerindex kann von wenigen Ländern oder Branchen dominiert sein. |
+
+> [!EXAMPLE] Ein gutes Jahr, das keines war
+> Ein erfundener Schwellenländer-Index steigt in einem Jahr in Landeswährung um 10 %, aber die Landeswährung verliert 8 % gegenüber dem Euro. Für eine Anlegerin in Euro werden aus 1.000 € dann 1.000 € × 1,10 × 0,92 = **1.012 €**: ein Plus von nur 1,2 %. Wäre die Währung stattdessen um 5 % gestiegen, wären es 1.000 € × 1,10 × 1,05 = 1.155 € gewesen. Währungsbewegungen können so viel ausmachen wie die Aktien selbst.
 
 ## Schwankungen und lange Phasen schwacher Entwicklung
 

@@ -1,7 +1,7 @@
 ---
 title: "Delisting und Insolvenz: wenn eine Aktie die Börse verlässt"
 summary: Eine Aktie kann durch ein Delisting, einen Squeeze-out oder eine Insolvenz von der Börse verschwinden. In Österreich folgt ein Delisting-Angebot an die Aktionäre den Regeln für Pflichtangebote, mit einem Mindestpreis. In der Insolvenz kommen Aktionäre zuletzt und verlieren oft alles.
-translatedFrom: 2026-10-14
+translatedFrom: 2026-12-01
 ---
 
 ## Delisting
@@ -34,6 +34,9 @@ Kann ein Unternehmen seine Schulden nicht bezahlen, kann es in ein Insolvenzverf
 - **Liquidation** (Chapter 7): Das Unternehmen stellt den Betrieb ein; sein Vermögen wird verkauft und das Geld zur Bezahlung der Schulden verwendet.
 
 Österreich hat ein eigenes Insolvenzrecht, aber der Grundsatz ist derselbe: **Gläubiger werden vor den Aktionären bezahlt**. Aktionäre bekommen nur etwas, wenn nach allen Schulden Geld übrig bleibt, und das ist selten (Kategorie A, Eigenkapital und Fremdkapital).
+
+> [!EXAMPLE] Wer bei einer Liquidation was bekommt
+> Ein erfundenes Unternehmen wird aufgelöst, sein Vermögen bringt 60 Millionen €. Besicherte Kreditgeber haben 40 Millionen € zugute und werden voll bezahlt. Die übrigen 20 Millionen € gehen an ungesicherte Gläubiger, denen 30 Millionen € zustehen: Sie bekommen etwa 67 Cent pro Euro. Die Aktionäre kommen zuletzt, und für sie bleibt nichts: Ihre Aktien sind **0 €** wert. (Vereinfacht: In echten Verfahren gibt es auch Kosten und weitere Ränge von Forderungen.)
 
 > [!WARNING] Handelsaussetzungen und „billige“ Aktien
 > Rund um wichtige Mitteilungen oder Kapitalmaßnahmen kann der Handel ausgesetzt werden, und alle Aufträge im Orderbuch werden gelöscht (Wiener Börse). Wird nach schlechten Nachrichten wieder gehandelt, kann der Kurs stark gefallen sein. Aktien insolventer Unternehmen können um wenige Cent gehandelt werden und wild schwanken; sie zu kaufen ist reine Spekulation.

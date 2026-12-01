@@ -6,7 +6,7 @@ level: beginner
 summary: "\"World\" does not always mean the whole world. A quick guide to the main global and regional index families, what they include, and how to check a fund's country weights."
 readingTime: 6
 tags: [MSCI World, MSCI ACWI, FTSE All-World, emerging markets index, regional index, country weights]
-lastReviewed: 2026-10-12
+lastReviewed: 2026-12-01
 sources:
   - title: "MSCI Market Classification (MSCI)"
     url: https://www.msci.com/indexes/index-resources/market-classification
@@ -42,6 +42,9 @@ Most global indexes weight countries by the market value of their listed compani
 
 > [!MISTAKE] "I own a World fund, so I'm in every country"
 > A developed-markets "World" index leaves out emerging markets entirely, and a global index may have only small weights in many countries.
+
+> [!EXAMPLE] Why one heavyweight moves the whole index
+> Imagine a made-up index of three companies worth €600 billion, €300 billion and €100 billion. Weighted by market value, they make up 60%, 30% and 10% of the index. If only the biggest company rises 10%, the index rises 6%; if only the smallest rises 10%, the index rises 1%. Global indexes work the same way, with countries: the biggest stock market dominates. (Made-up figures.)
 
 ## Key takeaways
 

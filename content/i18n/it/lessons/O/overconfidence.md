@@ -1,7 +1,7 @@
 ---
 title: "Eccesso di fiducia e trading eccessivo"
 summary: "La maggior parte delle persone pensa di essere migliore della media, anche negli investimenti. La ricerca su decine di migliaia di conti reali presso broker mostra che gli investitori troppo sicuri di sé operano troppo, e lo pagano."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 L'**eccesso di fiducia** consiste nel credere che le proprie conoscenze o capacità siano migliori di quanto siano. Negli investimenti si manifesta nella convinzione di saper scegliere le azioni vincenti o azzeccare i tempi del mercato, e nell'operare più di quanto faccia bene.
@@ -31,6 +31,9 @@ In un secondo studio («Boys Will Be Boys», 2001), con i dati di oltre **35.000
 1. **Ogni operazione ha dei costi**, e molte operazioni non migliorano il portafoglio (categoria G).
 2. **Vendere un'azione per comprarne un'altra** aiuta solo se la nuova fa meglio di più dei costi. In uno studio sui clienti di un broker discount («Do Investors Trade Too Much?», 1999), Terrance Odean ha rilevato che, in media, le azioni che gli investitori **compravano facevano peggio** di quelle che vendevano, anche al lordo dei costi.
 3. **Più attività, più errori.** L'AMF ha rilevato che i clienti di CFD e forex che operavano di più perdevano di più (categoria N).
+
+> [!EXAMPLE] Quanto costa operare ogni settimana
+> Lena ha 20.000 € e fa un acquisto e una vendita ogni settimana: 104 operazioni all’anno. Con 5 € a operazione più uno spread di circa lo 0,1% su 2.000 € a operazione (2 €), sono 104 × 7 € = **728 € all’anno**, cioè il 3,6% del suo denaro. Prima di guadagnare qualcosa, le sue scelte devono battere il semplice mantenimento del 3,6% all’anno, e gli studi citati mostrano quanto sia difficile. (Cifre inventate, prima delle tasse.)
 
 ## Forme di eccesso di fiducia
 

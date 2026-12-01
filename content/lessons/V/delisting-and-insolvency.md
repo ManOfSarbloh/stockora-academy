@@ -6,7 +6,7 @@ level: intermediate
 summary: A share can disappear from the exchange through a delisting, a squeeze-out or insolvency. In Austria, a delisting offer to shareholders follows the rules for mandatory offers, with a minimum price. In insolvency, shareholders come last and often lose everything.
 readingTime: 6
 tags: [delisting, insolvency, bankruptcy, delisting offer, trading suspension, ÜbG § 27e]
-lastReviewed: 2026-10-14
+lastReviewed: 2026-12-01
 sources:
   - title: "Delisting (Wiener Börse, Börsenlexikon, in German)"
     url: https://www.wienerborse.at/wissen/boersenlexikon/buchstabe-d/delisting/
@@ -50,6 +50,9 @@ When a company cannot pay its debts, it may enter insolvency proceedings. Invest
 - **Liquidation** (Chapter 7): the company stops operating; its assets are sold and the money is used to pay debts.
 
 Austria has its own insolvency law, but the principle is the same: **creditors are paid before shareholders**. Shareholders receive something only if money is left after all debts, which is rare (Category A, equity versus debt).
+
+> [!EXAMPLE] Who gets what in a liquidation
+> A made-up company is liquidated and its assets are sold for €60 million. Secured lenders are owed €40 million and are paid in full. The remaining €20 million goes to unsecured creditors, who are owed €30 million: they get about 67 cents per euro. Shareholders come last, and nothing is left for them: their shares are worth **€0**. (Simplified: real proceedings also have costs and other ranks of claims.)
 
 > [!WARNING] Trading suspensions and "cheap" shares
 > Around important announcements or capital measures, trading can be suspended, and all orders in the order book are deleted (Wiener Börse). When trading resumes after bad news, the price may have fallen sharply. Shares of insolvent companies can trade at a few cents and swing wildly; buying them is pure speculation.

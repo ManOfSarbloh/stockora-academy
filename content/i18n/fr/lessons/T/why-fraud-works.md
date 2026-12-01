@@ -1,7 +1,7 @@
 ---
 title: "La fraude à l'investissement : l'ampleur du problème, et pourquoi elle fonctionne"
 summary: "Rien qu'en 2025, la FMA a reçu 843 signalements de fraude à l'investissement, pour 20 millions d'euros de pertes. Les fraudeurs utilisent les réseaux sociaux, les groupes de discussion et des contenus générés par l'IA pour paraître professionnels. Pourquoi des gens intelligents se laissent prendre."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 > [!WARNING] Cette catégorie peut vous faire économiser beaucoup d'argent
@@ -29,6 +29,9 @@ La fraude exploite les mêmes biais que ceux expliqués dans la catégorie O :
 
 > [!NOTE] Tout le monde peut être victime
 > Les fraudeurs ciblent des personnes de tous âges, de tous niveaux d'études et de tous revenus. La prudence n'est pas une question d'intelligence ; elle consiste à suivre à chaque fois quelques vérifications fixes (leçon 3).
+
+> [!EXAMPLE] Ce que « 10 % par mois » signifie vraiment
+> Un escroc promet 10 % « sûrs » par mois. Avec les intérêts composés, cela fait 1,10 puissance 12 = **3,14** : 1 000 € deviendraient environ 3 138 € en un an et environ 304 000 € en cinq ans (1,10 puissance 60). Aucun vrai placement ne fait cela longtemps ; de telles promesses ne peuvent être payées, un temps, qu’avec l’argent de nouveaux investisseurs. (Simple calcul.)
 
 ## À retenir
 

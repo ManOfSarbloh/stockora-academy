@@ -1,7 +1,7 @@
 ---
 title: "Le processus d'introduction en Bourse étape par étape"
 summary: "De la décision d'entrer en Bourse jusqu'au prix final de l'action, une introduction en Bourse suit une séquence d'étapes fixée, avec des banques, des avocats, des autorités de surveillance et des investisseurs."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Une introduction en Bourse (IPO) est un projet qui dure de nombreux mois et mobilise toute une équipe : la direction de l'entreprise, des banques d'investissement, des avocats, des commissaires aux comptes, l'autorité de surveillance et la Bourse. La Bourse de Vienne la décrit en trois phases : **préparation**, **structuration** et **placement**.
@@ -34,6 +34,9 @@ L'offre est annoncée et la **période de souscription** commence. La direction 
 ## 6. La fixation du prix et l'allocation
 
 Après la période de souscription, le livre d'ordres est analysé et le **prix d'offre définitif** est fixé : les banques recommandent un prix, et l'entreprise décide. S'il y a plus d'ordres que d'actions (l'offre est **sursouscrite**), les actions sont **allouées** : les investisseurs peuvent ne recevoir qu'une partie de ce qu'ils ont demandé.
+
+> [!EXAMPLE] Fixer le prix à partir du livre d’ordres
+> Une offre inventée : 10 millions d’actions, fourchette de prix de 20 à 24 €. Les ordres des investisseurs représentent 6 millions d’actions à 24 €, 9 millions à 23 €, 12 millions à 22 € et 15 millions à 21 €. Le prix le plus élevé auquel la demande couvre toute l’offre est **22 €** : l’offre est sursouscrite 1,2 fois et l’entreprise lève 10 millions × 22 € = **220 millions d’euros** avant frais. Les investisseurs qui ont demandé 12 millions d’actions s’en partagent 10 millions : beaucoup reçoivent moins que demandé.
 
 ## 7. Le greenshoe et la stabilisation
 

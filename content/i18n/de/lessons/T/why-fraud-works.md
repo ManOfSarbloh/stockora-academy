@@ -1,7 +1,7 @@
 ---
 title: "Anlagebetrug: wie groß das Problem ist und warum er funktioniert"
 summary: Allein 2025 erhielt die FMA 843 Meldungen über Anlagebetrug mit 20 Mio. € Schaden. Betrüger nutzen soziale Medien, Chatgruppen und KI-generierte Inhalte, um professionell zu wirken. Warum auch kluge Menschen darauf hereinfallen.
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 > [!WARNING] Diese Kategorie kann dir viel Geld sparen
@@ -29,6 +29,9 @@ Betrug nutzt dieselben Denkfehler, die Kategorie O erklärt:
 
 > [!NOTE] Jeder kann Opfer werden
 > Betrüger nehmen Menschen jeden Alters, jeder Bildung und jedes Einkommens ins Visier. Vorsicht hat nichts mit Intelligenz zu tun, sondern damit, jedes Mal ein paar feste Prüfungen durchzugehen (Lektion 3).
+
+> [!EXAMPLE] Was „10 % im Monat“ wirklich bedeutet
+> Ein Betrüger verspricht „sichere“ 10 % im Monat. Mit Zinseszins sind das 1,10 hoch 12 = **3,14**: Aus 1.000 € würden in einem Jahr etwa 3.138 € und in fünf Jahren etwa 304.000 € (1,10 hoch 60). Keine echte Anlage schafft das lange; solche Versprechen lassen sich nur eine Zeit lang mit dem Geld neuer Anleger bezahlen. (Nur eine Rechnung.)
 
 ## Das Wichtigste in Kürze
 

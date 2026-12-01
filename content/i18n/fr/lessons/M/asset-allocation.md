@@ -1,7 +1,7 @@
 ---
 title: "L'allocation d'actifs : le mélange qui détermine vos résultats"
 summary: "La façon dont vous répartissez votre argent entre actions, obligations et liquidités compte plus pour votre risque que le choix de telle ou telle action. Voyez comment différents mélanges se sont comportés sur près d'un siècle de données américaines."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 L'**allocation d'actifs** consiste à répartir un portefeuille entre différentes catégories d'actifs, comme les actions, les obligations et les liquidités (SEC). La SEC qualifie le choix de ce mélange de « très personnel », dépendant en grande partie de votre **horizon de placement** et de votre **tolérance au risque** (leçons 1 et 2).
@@ -48,6 +48,9 @@ Ce que montre le tableau :
 
 > [!WARNING] Un seul pays, une seule période
 > C'est l'histoire américaine, en dollars. D'autres pays, d'autres périodes et d'autres devises donnent d'autres chiffres, et l'avenir peut encore différer. Utilisez le tableau pour comprendre les compromis, pas pour prédire des rendements.
+
+> [!EXAMPLE] Rééquilibrer un portefeuille 60/40 après 2008
+> Vous commencez l’année avec 10 000 € : 6 000 € en actions et 4 000 € en obligations. Avec les rendements de 2008 du tableau, les actions ont baissé de 36,5 % à 3 810 € et les obligations ont monté de 20,1 % à 4 804 €, soit 8 614 € au total (−13,9 %). Les actions ne représentaient plus que 44 %. **Rééquilibrer** à 60/40, c’est transférer environ 1 358 € des obligations vers les actions (pour arriver à 5 168 € et 3 446 €). Acheter ce qui vient de baisser paraît contre-intuitif, mais cela conserve la répartition choisie. (Illustration avec des données américaines en dollars, traitées comme des euros ; avant frais et impôts.)
 
 ## Choisir un mélange
 

@@ -1,7 +1,7 @@
 ---
 title: "Wenn eine Bank scheitert: Abwicklung und Bail-in"
 summary: Seit der Finanzkrise sollen EU-Regeln verhindern, dass scheiternde Banken mit Steuergeld gerettet werden. Zuerst tragen Aktionäre und dann Gläubiger die Verluste. Was das für Bankaktien und -anleihen und für deine Einlagen bedeutet.
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 In der Krise 2008 haben viele Regierungen Banken mit öffentlichem Geld gerettet (Kategorie K). Seither hat die EU einen Rahmen aufgebaut, damit zuerst die Eigentümer und Gläubiger einer scheiternden Bank die Verluste tragen.
@@ -36,6 +36,9 @@ In Österreich ist die **FMA** die nationale Abwicklungsbehörde (Lektion 1).
 - **Einlagen** bei österreichischen Banken sind durch die Einlagensicherung bis **100.000 € pro Person und Bank** geschützt (Einlagensicherung AUSTRIA; Kategorie F).
 - **Wertpapiere** in deinem Depot bleiben **dein Eigentum** und gehören nicht zum Vermögen der Bank. Können sie nicht geliefert werden, deckt die Anlegerentschädigung bis zu **20.000 €** (Kategorie P).
 - Dieser Schutz ist getrennt von den Verlusten, die Aktionäre und Anleihegläubiger der Bank selbst erleiden können.
+
+> [!EXAMPLE] 130.000 € bei einer Bank
+> Anna hat 130.000 € Ersparnisse bei einer österreichischen Bank. Geht die Bank pleite, deckt die Einlagensicherung **100.000 €**; die übrigen **30.000 €** sind davon nicht gedeckt. Auf zwei verschiedene Banken aufgeteilt (nicht zwei Marken derselben Bank), je 65.000 €, läge alles unter der Grenze. Anders ist es mit ihren ETF-Anteilen im Depot bei derselben Bank: Sie bleiben ihr Eigentum und gehören nicht zum Vermögen der Bank.
 
 ## Das Wichtigste in Kürze
 

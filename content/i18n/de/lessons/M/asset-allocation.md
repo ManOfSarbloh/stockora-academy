@@ -1,7 +1,7 @@
 ---
 title: "Asset-Allokation: die Mischung, die deine Ergebnisse bestimmt"
 summary: Wie du dein Geld auf Aktien, Anleihen und Bargeld aufteilst, zählt für dein Risiko mehr als die Wahl einer einzelnen Aktie. Sieh, wie sich verschiedene Mischungen über fast ein Jahrhundert an US-Daten verhalten haben.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 **Asset-Allokation** (Vermögensaufteilung) heißt, ein Portfolio auf verschiedene Anlageklassen wie Aktien, Anleihen und Bargeld aufzuteilen (SEC). Die SEC nennt die Wahl der Mischung „eine sehr persönliche“, die vor allem von deinem **Anlagehorizont** und deiner **Risikotoleranz** abhängt (Lektionen 1 und 2).
@@ -48,6 +48,9 @@ Was die Tabelle zeigt:
 
 > [!WARNING] Ein Land, ein Zeitraum
 > Das ist US-Geschichte in Dollar. Andere Länder, Zeiträume und Währungen ergeben andere Zahlen, und die Zukunft kann wieder anders sein. Nutze die Tabelle, um Abwägungen zu verstehen, nicht um Renditen vorherzusagen.
+
+> [!EXAMPLE] Eine 60/40-Mischung nach 2008 neu ausrichten
+> Zu Jahresbeginn liegen 10.000 € im Depot: 6.000 € in Aktien und 4.000 € in Anleihen. Mit den Renditen von 2008 aus der Tabelle fielen die Aktien um 36,5 % auf 3.810 €, die Anleihen stiegen um 20,1 % auf 4.804 €, zusammen 8.614 € (−13,9 %). Aktien machten jetzt nur noch 44 % aus. **Rebalancing** zurück auf 60/40 heißt, etwa 1.358 € von Anleihen in Aktien umzuschichten (auf 5.168 € und 3.446 €). Das zu kaufen, was gerade gefallen ist, fühlt sich falsch an, aber so bleibt die gewählte Mischung erhalten. (Veranschaulichung mit US-Daten in Dollar, als Euro behandelt; vor Kosten und Steuern.)
 
 ## Eine Mischung wählen
 

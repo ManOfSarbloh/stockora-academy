@@ -1,7 +1,7 @@
 ---
 title: "Índices globales y regionales"
 summary: "«World» no siempre significa todo el mundo. Una guía rápida de las principales familias de índices globales y regionales, qué incluyen y cómo comprobar los pesos por país de un fondo."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 Los nombres de los índices pueden engañar. La categoría H presentó los principales índices; esta lección mira cómo se reparten el mundo.
@@ -28,6 +28,9 @@ La mayoría de los índices globales ponderan los países por el valor de mercad
 
 > [!MISTAKE] «Tengo un fondo World, así que estoy en todos los países»
 > Un índice «World» de mercados desarrollados deja fuera por completo los mercados emergentes, y un índice global puede tener solo pesos pequeños en muchos países.
+
+> [!EXAMPLE] Por qué un gigante mueve todo el índice
+> Imagina un índice inventado de tres empresas que valen 600.000, 300.000 y 100.000 millones de €. Ponderadas por valor de mercado, suponen el 60 %, el 30 % y el 10 % del índice. Si solo la mayor sube un 10 %, el índice sube un 6 %; si solo sube un 10 % la más pequeña, el índice sube un 1 %. Los índices globales funcionan igual, con países: domina el mayor mercado bursátil. (Cifras inventadas).
 
 ## Ideas clave
 

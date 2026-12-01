@@ -1,7 +1,7 @@
 ---
 title: "Asignación de activos: la combinación que determina tus resultados"
 summary: Cómo repartes el dinero entre acciones, bonos y efectivo importa más para tu riesgo que qué acción concreta eliges. Mira cómo se comportaron distintas combinaciones en casi un siglo de datos de EE. UU.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 La **asignación de activos** consiste en repartir una cartera entre distintas categorías de activos, como acciones, bonos y efectivo (SEC). La SEC dice que elegir la combinación es una decisión «muy personal» que depende sobre todo de tu **horizonte temporal** y tu **tolerancia al riesgo** (lecciones 1 y 2).
@@ -48,6 +48,9 @@ Lo que muestra la tabla:
 
 > [!WARNING] Un país, un periodo
 > Es la historia de EE. UU. en dólares. Otros países, periodos y divisas dan cifras distintas, y el futuro puede volver a ser distinto. Usa la tabla para entender las disyuntivas, no para predecir rentabilidades.
+
+> [!EXAMPLE] Reequilibrar una cartera 60/40 después de 2008
+> Empiezas el año con 10.000 €: 6.000 € en acciones y 4.000 € en bonos. Con las rentabilidades de 2008 de la tabla, las acciones cayeron un 36,5 % hasta 3.810 € y los bonos subieron un 20,1 % hasta 4.804 €, así que la cartera valía 8.614 € (−13,9 %). Las acciones ya solo eran el 44 %. **Reequilibrar** a 60/40 significa pasar unos 1.358 € de bonos a acciones (hasta 5.168 € y 3.446 €). Comprar lo que acaba de caer parece un error, pero así mantienes la combinación que elegiste. (Ilustración con datos de EE. UU. en dólares, tratados como euros; antes de costes e impuestos).
 
 ## Elegir una combinación
 

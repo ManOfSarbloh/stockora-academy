@@ -1,7 +1,7 @@
 ---
 title: "CFDs: warum die Aufsicht sie beschränkt hat"
 summary: Mit Differenzkontrakten wettet man mit hohem Hebel auf Kursbewegungen. Nachdem sie festgestellt hatte, dass die meisten Privatkundenkonten Geld verlieren, beschränkte die ESMA sie 2018, und die österreichische FMA machte die Regeln 2019 dauerhaft. Was die Regeln besagen.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Ein **Differenzkontrakt (CFD, Contract for Difference)** ist eine Vereinbarung zwischen dir und einem Anbieter, die Differenz im Preis eines Basiswerts, etwa einer Aktie, eines Index, eines Währungspaars oder von Gold, zwischen Eröffnung und Schließung des Kontrakts auszutauschen. Den Basiswert besitzt du nie. CFDs werden meist mit **Hebel** gehandelt, also kontrolliert eine kleine Einzahlung eine große Position (Lektion 3).
@@ -32,6 +32,9 @@ Die Maßnahmen der ESMA, angewendet ab **1. August 2018**, bestanden aus fünf E
 5. Ein standardisierter **Risikohinweis**, der angibt, wie viel Prozent der Privatkundenkonten des Anbieters Geld verlieren.
 
 Die ESMA **verbot** außerdem den Verkauf **binärer Optionen** an Privatanleger, mit Verweis auf eine strukturell negative erwartete Rendite und einen eingebauten Interessenkonflikt zwischen Anbietern und Kunden.
+
+> [!EXAMPLE] Wie schnell die Glattstellungsregel greift
+> Du hinterlegst 1.000 € Sicherheitsleistung (Margin) für einen CFD auf eine einzelne Aktie. Beim höchsten erlaubten Hebel von 5:1 (20 % Margin) steuerst du damit eine Position im Wert von 5.000 €. Fällt die Aktie um 10 %, verliert die Position 500 €: Die Hälfte deines Geldes ist weg, deine Mittel liegen bei 50 % der erforderlichen Margin, und der Anbieter muss die Position schließen. Eine Bewegung der Aktie um nur 10 % hat dich 50 % gekostet. (Veranschaulichung, vor Spreads, Finanzierungskosten und Gebühren.)
 
 > [!AUSTRIA] Dauerhafte Regeln in Österreich
 > Die Maßnahmen der ESMA konnten jeweils nur für drei Monate verhängt werden. Um den Schutz zu erhalten, erließ die FMA die **FMA-Produktinterventionsverordnung (FMA-PIV)**, in Kraft seit **15. Mai 2019**. Sie **verbietet** Vermarktung, Vertrieb und Verkauf binärer Optionen an Privatkunden und **beschränkt** CFDs **stark**, mit Hebelgrenzen, Glattstellungsregel, Negativsaldoschutz, einem Verbot von Anreizen und klaren Risikohinweisen. Die konsolidierte Fassung im RIS nennt dieselben Mindest-Margins wie die Tabelle oben.

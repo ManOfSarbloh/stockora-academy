@@ -1,7 +1,7 @@
 ---
 title: El proceso de una OPV paso a paso
 summary: Desde la decisión de salir a bolsa hasta el precio final de la acción, una OPV sigue una secuencia fija de pasos en la que participan bancos, abogados, supervisores e inversores.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Una OPV es un proyecto que dura muchos meses y en el que participa todo un equipo: la dirección de la empresa, bancos de inversión, abogados, auditores, el supervisor y la bolsa. La Bolsa de Viena la describe en tres fases: **preparación**, **estructuración** y **colocación**.
@@ -34,6 +34,9 @@ Se anuncia la oferta y empieza el **periodo de suscripción**. La dirección pre
 ## 6. Fijación del precio y adjudicación
 
 Tras el periodo de suscripción, se analiza el libro de órdenes y se fija el **precio final de la oferta**: los bancos recomiendan un precio y la empresa decide. Si hay más órdenes que acciones (la oferta está **sobresuscrita**), las acciones se **adjudican**: los inversores pueden recibir solo una parte de lo que pidieron.
+
+> [!EXAMPLE] Fijar el precio a partir del libro de órdenes
+> Una oferta inventada: 10 millones de acciones, rango de precio de 20 a 24 €. Las órdenes de los inversores suman 6 millones de acciones a 24 €, 9 millones a 23 €, 12 millones a 22 € y 15 millones a 21 €. El precio más alto al que la demanda cubre toda la oferta es **22 €**: la oferta está sobresuscrita 1,2 veces y la empresa obtiene 10 millones × 22 € = **220 millones de €** antes de comisiones. Los inversores que pidieron 12 millones de acciones se reparten 10 millones, así que muchos reciben menos de lo que pidieron.
 
 ## 7. Greenshoe y estabilización
 

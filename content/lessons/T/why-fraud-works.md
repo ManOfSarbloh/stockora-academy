@@ -6,7 +6,7 @@ level: beginner
 summary: In 2025 alone, the FMA received 843 reports of investment fraud with €20 million in losses. Fraudsters use social media, chat groups and AI-generated content to look professional. Why smart people fall for it.
 readingTime: 5
 tags: [investment fraud, scams, FMA, chat groups, AI, psychology]
-lastReviewed: 2026-10-12
+lastReviewed: 2026-12-01
 sources:
   - title: "Von der Chat-Gruppe in die Betrugsfalle (FMA press release, 30 September 2026, in German)"
     url: https://www.fma.gv.at/von-der-chat-gruppe-in-die-betrugsfalle-die-fma-erklaert-wie-sich-verbraucherinnen-vor-anlagebetrug-schuetzen-koennen/
@@ -41,6 +41,9 @@ Fraud exploits the same biases explained in Category O:
 
 > [!NOTE] Anyone can be a victim
 > Fraudsters target people of every age, education level and income. Being careful is not about intelligence; it is about following a few fixed checks every time (lesson 3).
+
+> [!EXAMPLE] What "10% a month" really means
+> A fraudster promises a "safe" 10% a month. Compounded, that is 1.10 to the power of 12 = **3.14**: €1,000 would grow to about €3,138 in one year and to about €304,000 in five (1.10 to the power of 60). No real investment does that for long; such promises can only be paid, for a while, out of newer investors' money. (Calculation only.)
 
 ## Key takeaways
 

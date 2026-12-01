@@ -1,7 +1,7 @@
 ---
 title: "Globale und regionale Indizes"
 summary: "„Welt“ heißt nicht immer die ganze Welt. Ein kurzer Überblick über die wichtigsten globalen und regionalen Indexfamilien, was sie enthalten und wie du die Ländergewichte eines Fonds prüfst."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 Indexnamen können irreführen. Kategorie H hat die wichtigsten Indizes vorgestellt; diese Lektion zeigt, wie sie die Welt aufteilen.
@@ -28,6 +28,9 @@ Die meisten globalen Indizes gewichten Länder nach dem Marktwert ihrer börsenn
 
 > [!MISTAKE] „Ich habe einen World-Fonds, also bin ich in jedem Land investiert“
 > Ein „World“-Index nur aus entwickelten Märkten lässt Schwellenländer ganz weg, und ein globaler Index hat in vielen Ländern vielleicht nur kleine Gewichte.
+
+> [!EXAMPLE] Warum ein Schwergewicht den ganzen Index bewegt
+> Stell dir einen erfundenen Index aus drei Unternehmen vor, die 600 Mrd. €, 300 Mrd. € und 100 Mrd. € wert sind. Nach Marktwert gewichtet machen sie 60 %, 30 % und 10 % des Index aus. Steigt nur das größte Unternehmen um 10 %, steigt der Index um 6 %; steigt nur das kleinste um 10 %, steigt der Index um 1 %. Globale Indizes funktionieren genauso, mit Ländern: Der größte Aktienmarkt dominiert. (Erfundene Zahlen.)
 
 ## Das Wichtigste in Kürze
 

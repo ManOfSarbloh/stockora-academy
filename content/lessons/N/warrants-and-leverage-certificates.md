@@ -6,7 +6,7 @@ level: advanced
 summary: In Austria and Germany, leverage products are often sold as warrants and certificates issued by banks. They behave like options but add the issuer's credit risk and product-specific terms. How to read them before buying.
 readingTime: 6
 tags: [warrant, Optionsschein, certificate, leverage product, issuer risk, KID, risk indicator]
-lastReviewed: 2026-10-11
+lastReviewed: 2026-12-01
 sources:
   - title: "Optionsschein (Warrant): Definition (Wiener Börse Börsenlexikon, in German)"
     url: https://www.wienerborse.at/wissen/boersenlexikon/buchstabe-o/optionsschein/
@@ -40,6 +40,9 @@ Banks offer many types of leverage certificates, with names and mechanics that v
 
 - the **Key Information Document (KID)**, which every such product for retail investors must have (Category H);
 - the **final terms** of the specific issue.
+
+> [!EXAMPLE] A knock-out certificate, step by step
+> A made-up example: a share costs €100 and a long knock-out certificate on it has its barrier at €90, so it costs about €10 (the distance to the barrier, plus the issuer's fee). If the share rises 5% to €105, the certificate is worth about €15: **+50%**. If the share falls to €90, the barrier is hit and the certificate ends: depending on its terms you get nothing or a small residual value, even if the share recovers the next day. The exact rules are in the product's KID and terms.
 
 ## Using the KID
 

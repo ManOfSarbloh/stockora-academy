@@ -1,7 +1,7 @@
 ---
 title: "Exclusión de cotización e insolvencia: cuando una acción sale de la bolsa"
 summary: Una acción puede desaparecer de la bolsa por una exclusión de cotización, una exclusión de minoritarios o una insolvencia. En Austria, la oferta de exclusión a los accionistas sigue las normas de las ofertas obligatorias, con un precio mínimo. En una insolvencia, los accionistas son los últimos y a menudo lo pierden todo.
-translatedFrom: 2026-10-14
+translatedFrom: 2026-12-01
 ---
 
 ## La exclusión de cotización
@@ -34,6 +34,9 @@ Cuando una empresa no puede pagar sus deudas, puede entrar en un procedimiento d
 - **Liquidación** (capítulo 7): la empresa deja de operar; sus activos se venden y el dinero se usa para pagar las deudas.
 
 Austria tiene su propia ley de insolvencia, pero el principio es el mismo: **los acreedores cobran antes que los accionistas**. Los accionistas solo reciben algo si queda dinero después de pagar todas las deudas, lo que es raro (categoría A, capital propio frente a deuda).
+
+> [!EXAMPLE] Quién recibe qué en una liquidación
+> Una empresa inventada se liquida y sus activos se venden por 60 millones de €. A los acreedores con garantía se les deben 40 millones de € y cobran todo. Los 20 millones de € restantes van a los acreedores sin garantía, a los que se deben 30 millones de €: reciben unos 67 céntimos por euro. Los accionistas son los últimos y no queda nada para ellos: sus acciones valen **0 €**. (Simplificado: los procedimientos reales también tienen costes y otros rangos de créditos).
 
 > [!WARNING] Suspensiones de la negociación y acciones «baratas»
 > En torno a anuncios importantes u operaciones de capital, la negociación puede suspenderse, y se borran todas las órdenes del libro de órdenes (Wiener Börse). Cuando se reanuda la negociación tras una mala noticia, el precio puede haber caído con fuerza. Las acciones de empresas insolventes pueden cotizar a unos céntimos y oscilar sin control; comprarlas es pura especulación.

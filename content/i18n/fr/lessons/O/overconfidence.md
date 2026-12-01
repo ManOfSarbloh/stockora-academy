@@ -1,7 +1,7 @@
 ---
 title: "Excès de confiance et surtrading"
 summary: "La plupart des gens se croient meilleurs que la moyenne, y compris en investissement. Les recherches menées sur des dizaines de milliers de vrais comptes de courtage montrent que les investisseurs trop confiants négocient trop, et le paient."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 L'**excès de confiance** consiste à croire que vos connaissances ou vos capacités sont meilleures qu'elles ne le sont. En investissement, il se manifeste par la conviction de pouvoir choisir les actions gagnantes ou de savoir quand entrer sur le marché et en sortir, et par une activité de trading plus intense que ce qui vous est profitable.
@@ -31,6 +31,9 @@ Dans une seconde étude (« Boys Will Be Boys », 2001), portant sur plus de **3
 1. **Chaque opération a un coût**, et beaucoup d'opérations n'améliorent pas le portefeuille (catégorie G).
 2. **Vendre une action pour en acheter une autre** n'est utile que si la nouvelle fait mieux d'un écart supérieur aux coûts. Dans une étude sur des clients de courtiers à bas prix (« Do Investors Trade Too Much? », 1999), Terrance Odean a constaté qu'en moyenne, les actions que les investisseurs **achetaient faisaient moins bien** que celles qu'ils vendaient, même avant coûts.
 3. **Plus d'activité, plus d'erreurs.** L'AMF a constaté que les clients CFD et forex qui négociaient le plus perdaient le plus (catégorie N).
+
+> [!EXAMPLE] Le coût d’une transaction chaque semaine
+> Lena dispose de 20 000 € et fait un achat et une vente chaque semaine : 104 transactions par an. À 5 € par transaction plus un écart d’environ 0,1 % sur 2 000 € par transaction (2 €), cela fait 104 × 7 € = **728 € par an**, soit 3,6 % de son argent. Avant de gagner quoi que ce soit, ses choix doivent battre la simple détention de 3,6 % par an, et les études ci-dessus montrent à quel point c’est difficile. (Chiffres inventés, avant impôts.)
 
 ## Les formes de l'excès de confiance
 

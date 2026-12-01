@@ -1,7 +1,7 @@
 ---
 title: "Le frodi negli investimenti: quanto è grande il problema, e perché funzionano"
 summary: "Solo nel 2025 la FMA ha ricevuto 843 segnalazioni di frodi negli investimenti, con 20 milioni di euro di perdite. I truffatori usano social media, gruppi di chat e contenuti generati dall'intelligenza artificiale per sembrare professionali. Perché ci cascano anche persone intelligenti."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 > [!WARNING] Questa categoria potrebbe farti risparmiare molto denaro
@@ -29,6 +29,9 @@ Le frodi sfruttano gli stessi bias spiegati nella categoria O:
 
 > [!NOTE] Chiunque può essere una vittima
 > I truffatori prendono di mira persone di ogni età, livello di istruzione e reddito. Essere prudenti non è questione di intelligenza; è questione di seguire ogni volta alcune verifiche fisse (lezione 3).
+
+> [!EXAMPLE] Che cosa significa davvero «10% al mese»
+> Un truffatore promette un 10% «sicuro» al mese. Con l’interesse composto fa 1,10 alla 12ª = **3,14**: 1.000 € diventerebbero circa 3.138 € in un anno e circa 304.000 € in cinque anni (1,10 alla 60ª). Nessun investimento reale lo fa a lungo; promesse simili si possono pagare solo per un po’, con i soldi di investitori più recenti. (Solo un calcolo.)
 
 ## Punti chiave
 

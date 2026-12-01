@@ -1,7 +1,7 @@
 ---
 title: "Exceso de confianza y exceso de operaciones"
 summary: La mayoría de la gente cree que está por encima de la media, también al invertir. La investigación con decenas de miles de cuentas de valores reales muestra que los inversores con exceso de confianza operan demasiado, y lo pagan.
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 El **exceso de confianza** consiste en creer que tus conocimientos o tus capacidades son mejores de lo que son. Al invertir se nota en la creencia de que puedes elegir las acciones ganadoras o acertar el momento del mercado, y en operar más de lo que te conviene.
@@ -31,6 +31,9 @@ En un segundo estudio («Boys Will Be Boys», 2001), con datos de más de **35.0
 1. **Cada operación tiene costes**, y muchas operaciones no mejoran la cartera (categoría G).
 2. **Vender una acción para comprar otra** solo ayuda si a la nueva le va mejor por más de lo que cuestan los costes. En un estudio de clientes de un bróker de descuento («Do Investors Trade Too Much?», 1999), Terrance Odean halló que, de media, a las acciones que **compraban** los inversores les iba **peor** que a las que vendían, incluso antes de costes.
 3. **Más actividad, más errores.** La AMF halló que los clientes de CFD y forex que más operaban eran los que más perdían (categoría N).
+
+> [!EXAMPLE] Lo que cuesta operar cada semana
+> Lena tiene 20.000 € y hace una compra y una venta cada semana: 104 operaciones al año. A 5 € por operación más un diferencial de alrededor del 0,1 % sobre 2.000 € por operación (2 €), son 104 × 7 € = **728 € al año**, o el 3,6 % de su dinero. Antes de ganar nada, sus elecciones tienen que superar en un 3,6 % anual a simplemente mantener, y los estudios citados muestran lo difícil que es. (Cifras inventadas, antes de impuestos).
 
 ## Formas del exceso de confianza
 

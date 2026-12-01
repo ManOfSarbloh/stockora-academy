@@ -6,7 +6,7 @@ level: intermediate
 summary: How you divide money between shares, bonds and cash matters more for your risk than which individual share you pick. See how different mixes behaved over nearly a century of US data.
 readingTime: 8
 tags: [asset allocation, stocks and bonds, 60/40, risk and return, portfolio]
-lastReviewed: 2026-10-11
+lastReviewed: 2026-12-01
 sources:
   - title: "Beginners' Guide to Asset Allocation, Diversification, and Rebalancing (Investor.gov, U.S. SEC)"
     url: https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset
@@ -58,6 +58,9 @@ What the table shows:
 
 > [!WARNING] One country, one period
 > This is US history in dollars. Other countries, periods and currencies give different numbers, and the future may differ again. Use the table to understand trade-offs, not to predict returns.
+
+> [!EXAMPLE] Rebalancing a 60/40 mix after 2008
+> Start the year with €10,000: €6,000 in shares and €4,000 in bonds. With the 2008 returns from the table, shares fell 36.5% to €3,810 and bonds rose 20.1% to €4,804, so the portfolio was worth €8,614 (−13.9%). Shares were now only 44% of it. **Rebalancing** back to 60/40 means moving about €1,358 from bonds to shares (to €5,168 and €3,446). Buying what just fell feels wrong, but it keeps the mix you chose. (Illustration with US data in dollars, treated as euros; before costs and taxes.)
 
 ## Choosing a mix
 

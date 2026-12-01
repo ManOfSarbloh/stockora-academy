@@ -1,7 +1,7 @@
 ---
 title: "L'asset allocation: il mix che determina i tuoi risultati"
 summary: "Come dividi il denaro tra azioni, obbligazioni e liquidità conta per il tuo rischio più di quale singola azione scegli. Guarda come si sono comportati mix diversi in quasi un secolo di dati statunitensi."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 L'**asset allocation** consiste nel dividere un portafoglio tra diverse categorie di attività, come azioni, obbligazioni e liquidità (SEC). La SEC definisce la scelta del mix «molto personale», perché dipende in gran parte dal tuo **orizzonte temporale** e dalla tua **tolleranza al rischio** (lezioni 1 e 2).
@@ -48,6 +48,9 @@ Che cosa mostra la tabella:
 
 > [!WARNING] Un solo Paese, un solo periodo
 > Questa è la storia statunitense in dollari. Altri Paesi, periodi e valute danno numeri diversi, e il futuro può differire ancora. Usa la tabella per capire i compromessi, non per prevedere i rendimenti.
+
+> [!EXAMPLE] Ribilanciare un portafoglio 60/40 dopo il 2008
+> Inizi l’anno con 10.000 €: 6.000 € in azioni e 4.000 € in obbligazioni. Con i rendimenti del 2008 della tabella, le azioni sono scese del 36,5% a 3.810 € e le obbligazioni sono salite del 20,1% a 4.804 €: in tutto 8.614 € (−13,9%). Le azioni ora erano solo il 44%. **Ribilanciare** a 60/40 significa spostare circa 1.358 € dalle obbligazioni alle azioni (fino a 5.168 € e 3.446 €). Comprare ciò che è appena sceso sembra sbagliato, ma così mantieni la ripartizione scelta. (Illustrazione con dati USA in dollari, trattati come euro; prima di costi e tasse.)
 
 ## Scegliere un mix
 

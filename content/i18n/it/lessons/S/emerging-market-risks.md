@@ -1,7 +1,7 @@
 ---
 title: "Mercati emergenti e di frontiera: opportunità e rischi"
 summary: "I mercati emergenti offrono esposizione a economie in rapido cambiamento, ma comportano rischi specifici, dalle oscillazioni valutarie e dai controlli sui capitali a una tutela più debole degli azionisti di minoranza. Che cosa rivelano i criteri dei fornitori di indici."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 I **mercati emergenti** sono Paesi le cui economie e i cui mercati dei capitali si stanno avvicinando agli standard dei mercati sviluppati. I **mercati di frontiera** sono ancora più piccoli e meno accessibili. Gli investitori ne sono attratti per il potenziale di crescita e la diversificazione, ma i rischi sono diversi da quelli di casa.
@@ -29,6 +29,9 @@ Lo schema di MSCI considera in modo simile l'**accessibilità del mercato** per 
 | **Liquidità** | Meno compratori e venditori; spread più ampi; difficoltà a vendere in una crisi (categoria P). |
 | **Informazione** | Principi contabili diversi, minore copertura degli analisti. |
 | **Concentrazione** | Un indice dei mercati emergenti può essere dominato da pochi Paesi o settori. |
+
+> [!EXAMPLE] Un buon anno che non lo era
+> Un indice emergente inventato sale del 10% in valuta locale in un anno, ma la valuta locale perde l’8% rispetto all’euro. Per chi investe in euro, 1.000 € diventano 1.000 € × 1,10 × 0,92 = **1.012 €**: un guadagno di appena l’1,2%. Se la valuta fosse salita del 5%, il risultato sarebbe stato 1.000 € × 1,10 × 1,05 = 1.155 €. I movimenti della valuta possono contare quanto le azioni stesse.
 
 ## Volatilità e lunghi periodi di risultati deludenti
 

@@ -1,7 +1,7 @@
 ---
 title: "El fraude de inversión: lo grande que es el problema y por qué funciona"
 summary: Solo en 2025, la FMA recibió 843 denuncias de fraude de inversión con 20 millones de euros en pérdidas. Los estafadores usan las redes sociales, los grupos de chat y contenidos generados con IA para parecer profesionales. Por qué caen personas inteligentes.
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 > [!WARNING] Esta categoría podría ahorrarte mucho dinero
@@ -29,6 +29,9 @@ El fraude explota los mismos sesgos que explica la categoría O:
 
 > [!NOTE] Cualquiera puede ser víctima
 > Los estafadores se dirigen a personas de todas las edades, niveles de estudios e ingresos. Tener cuidado no es cuestión de inteligencia, sino de seguir unas pocas comprobaciones fijas cada vez (lección 3).
+
+> [!EXAMPLE] Lo que significa de verdad «un 10 % al mes»
+> Un estafador promete un 10 % «seguro» al mes. Con interés compuesto, eso es 1,10 elevado a 12 = **3,14**: 1.000 € se convertirían en unos 3.138 € en un año y en unos 304.000 € en cinco (1,10 elevado a 60). Ninguna inversión real hace eso durante mucho tiempo; esas promesas solo pueden pagarse, durante un tiempo, con el dinero de inversores más nuevos. (Solo un cálculo).
 
 ## Ideas clave
 

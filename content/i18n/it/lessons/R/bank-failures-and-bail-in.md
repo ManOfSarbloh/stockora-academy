@@ -1,7 +1,7 @@
 ---
 title: "Quando una banca fallisce: risoluzione e bail-in"
 summary: "Dalla crisi finanziaria, le regole UE mirano a evitare che le banche in dissesto vengano salvate con il denaro dei contribuenti. Azionisti e poi creditori sopportano per primi le perdite. Che cosa significa per azioni e obbligazioni bancarie, e per i tuoi depositi."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 Nella crisi del 2008 molti governi salvarono le banche con denaro pubblico (categoria K). Da allora l'UE ha costruito un quadro di regole in base al quale i proprietari e i creditori di una banca in dissesto sopportano per primi le perdite.
@@ -36,6 +36,9 @@ In Austria la **FMA** è l'autorità nazionale di risoluzione (lezione 1).
 - I **depositi** presso le banche austriache sono tutelati dalla garanzia dei depositi fino a **100.000 € per persona e per banca** (Einlagensicherung AUSTRIA; categoria F).
 - I **titoli** nel tuo conto titoli restano **di tua proprietà** e non fanno parte del patrimonio della banca. Se non possono essere consegnati, l'indennizzo degli investitori copre fino a **20.000 €** (categoria P).
 - Queste tutele sono distinte dalle perdite che possono subire gli azionisti e gli obbligazionisti della banca stessa.
+
+> [!EXAMPLE] 130.000 € in una sola banca
+> Anna ha 130.000 € di risparmi in una banca austriaca. Se la banca fallisce, la garanzia dei depositi copre **100.000 €**; gli altri **30.000 €** non sono coperti. Divisi tra due banche diverse (non due marchi della stessa banca), 65.000 € ciascuna, tutto resterebbe sotto il limite. Le sue quote di ETF nel conto titoli della stessa banca sono un’altra cosa: restano di sua proprietà e non fanno parte del patrimonio della banca.
 
 ## Punti chiave
 

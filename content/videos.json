@@ -14,7 +14,8 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "foundations/what-is-a-stock",
-      "foundations/what-is-the-stock-market"
+      "foundations/what-is-the-stock-market",
+      "foundations/why-prices-move"
     ]
   },
   {
@@ -31,7 +32,8 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "foundations/what-is-a-stock",
-      "foundations/shareholder-rights"
+      "foundations/shareholder-rights",
+      "how-stocks-are-made/share-capital-and-first-shares"
     ]
   },
   {
@@ -85,7 +87,8 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "how-stocks-are-made/funding-rounds",
-      "how-stocks-are-made/cap-table-and-dilution"
+      "how-stocks-are-made/cap-table-and-dilution",
+      "how-stocks-are-made/from-idea-to-company"
     ]
   },
   {
@@ -186,7 +189,8 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "market-structure/order-book-and-matching",
-      "market-structure/auctions-and-continuous-trading"
+      "market-structure/auctions-and-continuous-trading",
+      "foundations/why-prices-move"
     ]
   },
   {
@@ -267,7 +271,9 @@
     "whyGood": "A one-minute introduction to dividends from a well-known financial education site.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "returns-and-costs/dividends-and-key-dates"
+      "returns-and-costs/dividends-and-key-dates",
+      "returns-and-costs/dividend-yield-and-payout-ratio",
+      "returns-and-costs/total-return"
     ]
   },
   {
@@ -283,7 +289,8 @@
     "whyGood": "Works through the arithmetic of compound interest step by step, from the non-profit Khan Academy.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "returns-and-costs/compound-growth"
+      "returns-and-costs/compound-growth",
+      "investing-strategies/savings-plans-and-lump-sums"
     ]
   },
   {
@@ -316,7 +323,9 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "indexes-etfs-funds/what-is-an-index",
-      "indexes-etfs-funds/funds-basics"
+      "indexes-etfs-funds/funds-basics",
+      "indexes-etfs-funds/major-indexes",
+      "world-markets/global-indexes"
     ]
   },
   {
@@ -867,7 +876,8 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "investing-strategies/risk-tolerance",
-      "investing-strategies/asset-allocation"
+      "investing-strategies/asset-allocation",
+      "foundations/risk-and-return"
     ]
   },
   {
@@ -883,7 +893,8 @@
     "whyGood": "Sal Khan explains why riskier investments must offer higher expected returns, using simple examples.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "investing-strategies/risk-tolerance"
+      "investing-strategies/risk-tolerance",
+      "foundations/risk-and-return"
     ]
   },
   {
@@ -900,7 +911,9 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "investing-strategies/asset-allocation",
-      "investing-strategies/lifecycle-investing"
+      "investing-strategies/lifecycle-investing",
+      "investing-strategies/before-you-invest",
+      "investing-strategies/investment-plan"
     ]
   },
   {
@@ -1096,7 +1109,8 @@
     "whyGood": "A short overview of the different kinds of financial risk people face and how to think about managing them.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "risk-management/types-of-risk"
+      "risk-management/types-of-risk",
+      "risk-management/risk-checklist"
     ]
   },
   {
@@ -1296,7 +1310,8 @@
     "whyGood": "The FINRA Investor Education Foundation explains one of the classic red flags of fraud: the lure of unrealistic wealth.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "scams-safety/red-flags"
+      "scams-safety/red-flags",
+      "scams-safety/ponzi-and-pyramid-schemes"
     ]
   },
   {
@@ -1312,7 +1327,9 @@
     "whyGood": "FINRA's discussion of deepfakes, voice cloning and synthetic identities in investment fraud, and how the underlying playbook of urgency and emotion stays the same.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "scams-safety/why-fraud-works"
+      "scams-safety/why-fraud-works",
+      "psychology/finfluencers-and-social-media",
+      "scams-safety/chat-groups-and-pump-and-dump"
     ]
   },
   {
@@ -1424,7 +1441,8 @@
     "whyGood": "A short news-desk explainer of how stock splits work and why companies do them, without trading tips.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "corporate-actions/splits-and-bonus-shares"
+      "corporate-actions/splits-and-bonus-shares",
+      "corporate-actions/what-are-corporate-actions"
     ]
   },
   {
@@ -1440,7 +1458,8 @@
     "whyGood": "Presents the arguments for and against share buybacks in under five minutes, useful context for judging a buyback.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "corporate-actions/share-buybacks"
+      "corporate-actions/share-buybacks",
+      "corporate-actions/what-are-corporate-actions"
     ]
   },
   {
@@ -1489,7 +1508,8 @@
     "whyGood": "A short news report from December 2025 on Nasdaq's request to add a 9 p.m.–4 a.m. ET session, before the plan was approved.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "trading-times/overnight-trading"
+      "trading-times/overnight-trading",
+      "trading-times/regular-trading-hours"
     ]
   },
   {
@@ -1540,7 +1560,9 @@
     "language": "de",
     "whyGood": "A short German explainer from Deutsche Börse on what an exchange does and how trading there works.",
     "lastChecked": "2026-10-18",
-    "lessons": []
+    "lessons": [
+      "world-markets/major-exchanges"
+    ]
   },
   {
     "id": "044AulFjKFU",
@@ -1752,7 +1774,8 @@
     "whyGood": "ASX shows how an order is placed, which order types exist and how orders are processed.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "brokers-accounts-orders/market-and-limit-orders"
+      "brokers-accounts-orders/market-and-limit-orders",
+      "brokers-accounts-orders/what-a-broker-does"
     ]
   },
   {
@@ -1768,7 +1791,9 @@
     "language": "it",
     "whyGood": "Italy's securities regulator explains in Italian what the Commissione Nazionale per le Società e la Borsa does.",
     "lastChecked": "2026-10-18",
-    "lessons": []
+    "lessons": [
+      "regulation-law-ethics/who-regulates"
+    ]
   },
   {
     "id": "8LwDZb85-cg",
@@ -1783,6 +1808,9 @@
     "language": "fr",
     "whyGood": "France's market regulator (AMF) and the national consumer institute explain in French how the AMF protects investors.",
     "lastChecked": "2026-10-18",
-    "lessons": []
+    "lessons": [
+      "regulation-law-ethics/who-regulates",
+      "regulation-law-ethics/complaints-and-redress"
+    ]
   }
 ]

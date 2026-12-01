@@ -1,7 +1,7 @@
 ---
 title: Der Börsengang Schritt für Schritt
 summary: Von der Entscheidung, an die Börse zu gehen, bis zum endgültigen Aktienpreis folgt ein IPO einer festen Abfolge von Schritten, mit Banken, Anwälten, Aufsicht und Anlegern.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Ein Börsengang ist ein Projekt, das viele Monate dauert und ein ganzes Team braucht: das Management des Unternehmens, Investmentbanken, Anwälte, Wirtschaftsprüfer, die Aufsichtsbehörde und die Börse. Die Wiener Börse beschreibt ihn in drei Phasen: **Vorbereitung**, **Strukturierung** und **Platzierung**.
@@ -34,6 +34,9 @@ Das Angebot wird angekündigt, und die **Zeichnungsfrist** beginnt. Das Manageme
 ## 6. Preisfestsetzung und Zuteilung
 
 Nach der Zeichnungsfrist wird das Orderbuch ausgewertet und der **endgültige Angebotspreis** festgelegt: Die Banken empfehlen einen Preis, und das Unternehmen entscheidet. Gibt es mehr Orders als Aktien (das Angebot ist **überzeichnet**), werden die Aktien **zugeteilt**: Anleger bekommen vielleicht nur einen Teil dessen, was sie bestellt haben.
+
+> [!EXAMPLE] Den Preis aus dem Orderbuch ableiten
+> Ein erfundenes Angebot: 10 Millionen Aktien, Preisspanne 20 bis 24 €. Die Orders der Investoren summieren sich auf 6 Millionen Aktien bei 24 €, 9 Millionen bei 23 €, 12 Millionen bei 22 € und 15 Millionen bei 21 €. Der höchste Preis, zu dem die Nachfrage das ganze Angebot deckt, ist **22 €**: Das Angebot ist 1,2-fach überzeichnet, und das Unternehmen nimmt 10 Millionen × 22 € = **220 Millionen €** vor Gebühren ein. Die Investoren, die zusammen 12 Millionen Aktien bestellt haben, teilen sich 10 Millionen, viele bekommen also weniger, als sie wollten.
 
 ## 7. Greenshoe und Stabilisierung
 

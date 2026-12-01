@@ -1,7 +1,7 @@
 ---
 title: "Marchés émergents et frontières : opportunités et risques"
 summary: "Les marchés émergents donnent accès à des économies en mutation plus rapide, mais comportent des risques spécifiques, des fluctuations de change et du contrôle des capitaux à une protection plus faible des actionnaires minoritaires. Ce que révèlent les critères des fournisseurs d'indices."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 Les **marchés émergents** sont des pays dont l'économie et les marchés de capitaux se développent vers les standards des marchés développés. Les **marchés frontières** sont plus petits et encore moins accessibles. Les investisseurs sont attirés par le potentiel de croissance et la diversification, mais les risques diffèrent de ceux du marché national.
@@ -29,6 +29,9 @@ Le cadre de MSCI pèse de même l'**accessibilité du marché** telle que la viv
 | **Liquidité** | Moins d'acheteurs et de vendeurs ; fourchettes plus larges ; difficulté à vendre en période de crise (catégorie P). |
 | **Information** | Normes comptables différentes, moins de suivi par les analystes. |
 | **Concentration** | Un indice des marchés émergents peut être dominé par quelques pays ou secteurs. |
+
+> [!EXAMPLE] Une bonne année… qui n’en était pas une
+> Un indice émergent inventé monte de 10 % en monnaie locale sur un an, mais la monnaie locale perd 8 % face à l’euro. Pour un investisseur en euros, 1 000 € deviennent 1 000 € × 1,10 × 0,92 = **1 012 €** : un gain de seulement 1,2 %. Si la monnaie avait monté de 5 %, le résultat aurait été 1 000 € × 1,10 × 1,05 = 1 155 €. Les mouvements de change peuvent peser autant que les actions elles-mêmes.
 
 ## Volatilité et longues périodes de sous-performance
 

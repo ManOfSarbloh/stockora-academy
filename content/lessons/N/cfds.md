@@ -6,7 +6,7 @@ level: intermediate
 summary: Contracts for difference let you bet on price moves with high leverage. After finding that most retail accounts lose money, ESMA restricted them in 2018, and Austria's FMA made the rules permanent in 2019. What the rules say.
 readingTime: 7
 tags: [CFD, contract for difference, leverage limits, negative balance protection, ESMA, FMA-PIV, binary options]
-lastReviewed: 2026-10-11
+lastReviewed: 2026-12-01
 sources:
   - title: "ESMA agrees to prohibit binary options and restrict CFDs to protect retail investors (ESMA press release, 27 March 2018)"
     url: https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors
@@ -46,6 +46,9 @@ ESMA's measures, applied from **1 August 2018**, consisted of five elements:
 5. A standardised **risk warning** stating the percentage of the provider's retail accounts that lose money.
 
 ESMA also **banned** the sale of **binary options** to retail investors, citing a structural expected negative return and an embedded conflict of interest between providers and clients.
+
+> [!EXAMPLE] How fast the close-out rule kicks in
+> You put €1,000 of margin into a CFD on a single share. At the maximum leverage of 5:1 (20% margin), that controls a position worth €5,000. If the share falls 10%, the position loses €500: half of your money is gone, your funds are at 50% of the required margin, and the provider must close the position. A move of just 10% in the share cost you 50%. (Illustration, before spreads, financing costs and fees.)
 
 > [!AUSTRIA] Permanent rules in Austria
 > ESMA's measures could only be imposed for three months at a time. To keep the protection in place, the FMA issued the **FMA Product Intervention Regulation (FMA-PIV)**, in force since **15 May 2019**. It **prohibits** marketing, distributing or selling binary options to private clients and **severely restricts** CFDs with leverage limits, a close-out rule, negative balance protection, a ban on incentives and clear risk warnings. The consolidated text in the RIS lists the same minimum margins as the table above.

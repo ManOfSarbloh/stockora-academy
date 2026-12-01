@@ -1,7 +1,7 @@
 ---
 title: "Los CFD: por qué los restringieron los supervisores"
 summary: Los contratos por diferencias permiten apostar por movimientos del precio con un apalancamiento alto. Tras comprobar que la mayoría de las cuentas minoristas pierden dinero, la ESMA los restringió en 2018, y la FMA austriaca hizo permanentes las normas en 2019. Qué dicen las normas.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Un **contrato por diferencias (CFD)** es un acuerdo entre tú y un proveedor para intercambiar la diferencia del precio de un subyacente, como una acción, un índice, un par de divisas o el oro, entre la apertura y el cierre del contrato. Nunca eres dueño del subyacente. Los CFD suelen negociarse con **apalancamiento**, así que un pequeño depósito controla una posición grande (lección 3).
@@ -32,6 +32,9 @@ Las medidas de la ESMA, aplicables desde el **1 de agosto de 2018**, tenían cin
 5. Una **advertencia de riesgo** normalizada que indica el porcentaje de cuentas minoristas del proveedor que pierden dinero.
 
 La ESMA también **prohibió** vender **opciones binarias** a los inversores minoristas, por su rentabilidad esperada estructuralmente negativa y por el conflicto de intereses incorporado entre los proveedores y sus clientes.
+
+> [!EXAMPLE] Qué rápido actúa la regla de cierre
+> Depositas 1.000 € de margen en un CFD sobre una acción. Con el apalancamiento máximo de 5:1 (margen del 20 %), controlas una posición de 5.000 €. Si la acción cae un 10 %, la posición pierde 500 €: la mitad de tu dinero ha desaparecido, tus fondos están al 50 % del margen exigido y el proveedor debe cerrar la posición. Un movimiento de solo el 10 % en la acción te ha costado el 50 %. (Ilustración, antes de diferenciales, costes de financiación y comisiones).
 
 > [!AUSTRIA] Normas permanentes en Austria
 > Las medidas de la ESMA solo podían imponerse durante tres meses cada vez. Para mantener la protección, la FMA dictó el **Reglamento de Intervención de Productos de la FMA (FMA-PIV)**, vigente desde el **15 de mayo de 2019**. **Prohíbe** comercializar, distribuir o vender opciones binarias a clientes particulares y **restringe severamente** los CFD con límites de apalancamiento, una regla de cierre, protección frente a saldo negativo, la prohibición de incentivos y advertencias de riesgo claras. El texto consolidado del RIS recoge los mismos márgenes mínimos que la tabla de arriba.

@@ -6,7 +6,7 @@ level: intermediate
 summary: From the decision to go public to the final share price, an IPO follows a set sequence of steps, with banks, lawyers, regulators and investors involved.
 readingTime: 9
 tags: [IPO, prospectus, bookbuilding, underwriter, greenshoe, lock-up]
-lastReviewed: 2026-10-11
+lastReviewed: 2026-12-01
 sources:
   - title: "Preparatory phase, Implementation phase and Placement phase (Wiener Börse)"
     url: https://www.wienerborse.at/en/listing/going-public-ipo/process/the-initial-public-offering-and-share-placement/
@@ -56,6 +56,9 @@ The offer is announced and the **subscription period** begins. Management presen
 ## 6. Pricing and allocation
 
 After the subscription period, the order book is evaluated and the **final offer price** is set: the banks recommend a price, and the company decides. If there are more orders than shares (the offer is **oversubscribed**), the shares are **allocated**: investors may get only part of what they ordered.
+
+> [!EXAMPLE] Setting the price from the order book
+> A made-up offer: 10 million shares, price range €20 to €24. Investors' orders add up to 6 million shares at €24, 9 million at €23, 12 million at €22 and 15 million at €21. The highest price at which demand covers the whole offer is **€22**: the offer is 1.2 times oversubscribed, and the company raises 10 million × €22 = **€220 million** before fees. Investors who ordered 12 million shares share 10 million between them, so many receive fewer than they asked for.
 
 ## 7. Greenshoe and stabilisation
 

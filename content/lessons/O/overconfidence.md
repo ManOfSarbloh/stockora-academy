@@ -6,7 +6,7 @@ level: intermediate
 summary: Most people think they are better than average, including at investing. Research on tens of thousands of real brokerage accounts shows that overconfident investors trade too much, and pay for it.
 readingTime: 6
 tags: [overconfidence, overtrading, illusion of control, trading costs, Barber and Odean]
-lastReviewed: 2026-10-12
+lastReviewed: 2026-12-01
 sources:
   - title: "Trading Is Hazardous to Your Wealth (Barber and Odean, Journal of Finance, 2000, PDF)"
     url: https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/Individual_Investor_Performance_Final.pdf
@@ -45,6 +45,9 @@ In a second study ("Boys Will Be Boys", 2001), using data for more than **35,000
 1. **Every trade has costs**, and many trades do not improve the portfolio (Category G).
 2. **Selling one share to buy another** only helps if the new one does better by more than the costs. In a study of discount brokerage customers ("Do Investors Trade Too Much?", 1999), Terrance Odean found that, on average, the shares investors **bought did worse** than the shares they sold, even before costs.
 3. **More activity, more mistakes.** The AMF found that the CFD and forex clients who traded most lost the most (Category N).
+
+> [!EXAMPLE] The cost of trading every week
+> Lena has €20,000 and makes one purchase and one sale every week: 104 trades a year. At €5 per trade plus a spread of about 0.1% on €2,000 per trade (€2), that is 104 × €7 = **€728 a year**, or 3.6% of her money. Before she earns anything, her picks must beat simply holding by 3.6% a year, and the studies above show how hard that is. (Made-up figures, before taxes.)
 
 ## Forms of overconfidence
 

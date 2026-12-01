@@ -1,7 +1,7 @@
 ---
 title: "Cuando quiebra un banco: resolución y recapitalización interna"
 summary: Desde la crisis financiera, las normas de la UE buscan evitar que los bancos en crisis se rescaten con el dinero de los contribuyentes. Primero soportan las pérdidas los accionistas y después los acreedores. Qué significa para las acciones y los bonos de los bancos, y para tus depósitos.
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 En la crisis de 2008, muchos gobiernos rescataron bancos con dinero público (categoría K). Desde entonces, la UE ha construido un marco para que sean los propietarios y los acreedores de un banco en crisis quienes soporten primero las pérdidas.
@@ -36,6 +36,9 @@ En Austria, la **FMA** es la autoridad nacional de resolución (lección 1).
 - Los **depósitos** en bancos austriacos están protegidos por la garantía de depósitos hasta **100.000 € por persona y banco** (Einlagensicherung AUSTRIA; categoría F).
 - Los **valores** de tu cuenta de custodia siguen siendo **tuyos** y no forman parte del patrimonio del banco. Si no pueden entregarse, la indemnización a los inversores cubre hasta **20.000 €** (categoría P).
 - Estas protecciones son independientes de las pérdidas que pueden sufrir los accionistas y los bonistas del propio banco.
+
+> [!EXAMPLE] 130.000 € en un solo banco
+> Anna tiene 130.000 € de ahorros en un banco austriaco. Si el banco quiebra, la garantía de depósitos cubre **100.000 €**; los otros **30.000 €** no están cubiertos por ella. Repartidos entre dos bancos distintos (no dos marcas del mismo banco), 65.000 € en cada uno, todo quedaría por debajo del límite. Sus participaciones en ETF en la cuenta de valores del mismo banco son otra cosa: siguen siendo de su propiedad y no forman parte del patrimonio del banco.
 
 ## Ideas clave
 

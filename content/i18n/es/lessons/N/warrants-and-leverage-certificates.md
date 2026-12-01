@@ -1,7 +1,7 @@
 ---
 title: "Warrants y certificados apalancados"
 summary: En Austria y Alemania, los productos apalancados se venden a menudo como warrants y certificados emitidos por bancos. Se comportan como opciones, pero añaden el riesgo de crédito del emisor y condiciones propias de cada producto. Cómo leerlos antes de comprar.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Los inversores particulares de Austria rara vez negocian directamente opciones en bolsa. El apalancamiento se ofrece más a menudo a través de productos **titulizados** emitidos por bancos: **warrants** y diversos **certificados apalancados**. Pueden comprarse con una cuenta de valores corriente, lo que los hace fáciles de conseguir, y fáciles de subestimar.
@@ -26,6 +26,9 @@ Los bancos ofrecen muchos tipos de certificados apalancados, con nombres y mecan
 
 - el **documento de datos fundamentales (KID)**, que debe tener todo producto de este tipo para inversores minoristas (categoría H);
 - las **condiciones finales** de la emisión concreta.
+
+> [!EXAMPLE] Un certificado knock-out, paso a paso
+> Un ejemplo inventado: una acción cuesta 100 € y un certificado knock-out alcista sobre ella tiene la barrera en 90 €, así que cuesta unos 10 € (la distancia hasta la barrera más la comisión del emisor). Si la acción sube un 5 % hasta 105 €, el certificado vale unos 15 €: **+50 %**. Si la acción cae a 90 €, se toca la barrera y el certificado termina: según sus condiciones, no recibes nada o un pequeño valor residual, aunque la acción se recupere al día siguiente. Las reglas exactas están en el KID y en las condiciones del producto.
 
 ## Usar el KID
 

@@ -1,7 +1,7 @@
 ---
 title: "Warrants et certificats à effet de levier"
 summary: "En Autriche et en Allemagne, les produits à effet de levier sont souvent vendus sous forme de warrants et de certificats émis par des banques. Ils se comportent comme des options mais ajoutent le risque de crédit de l'émetteur et des conditions propres à chaque produit. Comment les lire avant d'acheter."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Les investisseurs privés en Autriche négocient rarement des options en bourse directement. L'effet de levier est plus souvent proposé au moyen de produits **titrisés** émis par des banques : les **warrants** et divers **certificats à effet de levier**. On peut les acheter sur un compte-titres ordinaire, ce qui les rend faciles d'accès, et faciles à sous-estimer.
@@ -26,6 +26,9 @@ Les banques proposent de nombreux types de certificats à effet de levier, dont 
 
 - le **document d'informations clés (DIC)**, que tout produit de ce type destiné aux particuliers doit avoir (catégorie H) ;
 - les **conditions définitives** de l'émission concernée.
+
+> [!EXAMPLE] Un certificat knock-out, étape par étape
+> Un exemple inventé : une action vaut 100 € et un certificat knock-out haussier sur cette action a sa barrière à 90 €, il coûte donc environ 10 € (l’écart jusqu’à la barrière plus les frais de l’émetteur). Si l’action monte de 5 % à 105 €, le certificat vaut environ 15 € : **+50 %**. Si l’action tombe à 90 €, la barrière est touchée et le certificat prend fin : selon ses conditions, vous ne recevez rien ou une petite valeur résiduelle, même si l’action remonte le lendemain. Les règles exactes figurent dans le KID et les conditions du produit.
 
 ## Utiliser le DIC
 

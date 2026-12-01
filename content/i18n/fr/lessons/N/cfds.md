@@ -1,7 +1,7 @@
 ---
 title: "Les CFD : pourquoi les régulateurs les ont restreints"
 summary: "Les contrats sur différence permettent de parier sur les variations de cours avec un fort effet de levier. Après avoir constaté que la plupart des comptes de particuliers perdent de l'argent, l'ESMA les a restreints en 2018, et la FMA autrichienne a rendu les règles permanentes en 2019. Ce que disent les règles."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Un **contrat sur différence (CFD)** est un accord entre vous et un fournisseur pour échanger la différence de cours d'un sous-jacent, comme une action, un indice, une paire de devises ou l'or, entre l'ouverture et la clôture du contrat. Vous ne détenez jamais le sous-jacent. Les CFD se négocient généralement avec **effet de levier**, si bien qu'un petit dépôt contrôle une position importante (leçon 3).
@@ -32,6 +32,9 @@ Les mesures de l'ESMA, appliquées à partir du **1er août 2018**, comportaient
 5. Un **avertissement sur les risques** standardisé indiquant le pourcentage de comptes de particuliers du fournisseur qui perdent de l'argent.
 
 L'ESMA a aussi **interdit** la vente d'**options binaires** aux particuliers, en invoquant un rendement attendu structurellement négatif et un conflit d'intérêts intégré entre les fournisseurs et les clients.
+
+> [!EXAMPLE] La règle de clôture intervient très vite
+> Vous déposez 1 000 € de marge sur un CFD portant sur une action. Avec l’effet de levier maximal de 5:1 (marge de 20 %), vous contrôlez une position de 5 000 €. Si l’action baisse de 10 %, la position perd 500 € : la moitié de votre argent a disparu, vos fonds sont à 50 % de la marge exigée et le prestataire doit clôturer la position. Une baisse de seulement 10 % de l’action vous a coûté 50 %. (Illustration, avant écarts de prix, frais de financement et commissions.)
 
 > [!AUSTRIA] Des règles permanentes en Autriche
 > Les mesures de l'ESMA ne pouvaient être imposées que pour trois mois à la fois. Pour maintenir la protection, la FMA a adopté le **règlement d'intervention sur les produits de la FMA (FMA-PIV)**, en vigueur depuis le **15 mai 2019**. Il **interdit** la commercialisation, la distribution et la vente d'options binaires aux clients privés et **restreint fortement** les CFD avec des limites de levier, une règle de clôture, une protection contre le solde négatif, une interdiction des incitations et des avertissements clairs sur les risques. Le texte consolidé dans le RIS indique les mêmes marges minimales que le tableau ci-dessus.

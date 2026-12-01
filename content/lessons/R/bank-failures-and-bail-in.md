@@ -6,7 +6,7 @@ level: advanced
 summary: Since the financial crisis, EU rules aim to stop failing banks from being rescued with taxpayers' money. Shareholders and then creditors bear the losses first. What that means for bank shares and bonds, and for your deposits.
 readingTime: 6
 tags: [bank resolution, bail-in, bail-out, SRB, BRRD, deposit guarantee, bank shares]
-lastReviewed: 2026-10-12
+lastReviewed: 2026-12-01
 sources:
   - title: "Resolution tools (Single Resolution Board)"
     url: https://www.srb.europa.eu/en/content/tasks-tools
@@ -50,6 +50,9 @@ In Austria, the **FMA** is the national resolution authority (lesson 1).
 - **Deposits** at Austrian banks are protected by the deposit guarantee up to **€100,000 per person and bank** (Einlagensicherung AUSTRIA; Category F).
 - **Securities** in your custody account remain **your property** and are not part of the bank's assets. If they cannot be delivered, investor compensation covers up to **€20,000** (Category P).
 - These protections are separate from the losses that shareholders and bondholders of the bank itself can face.
+
+> [!EXAMPLE] €130,000 at one bank
+> Anna keeps €130,000 in savings at one Austrian bank. If the bank fails, the deposit guarantee covers **€100,000**; the other **€30,000** is not covered by it. Split between two different banks (not two brands of the same bank), €65,000 at each, everything would be under the limit. Her ETF shares in the custody account at the same bank are a different matter: they remain her property and are not part of the bank's assets.
 
 ## Key takeaways
 

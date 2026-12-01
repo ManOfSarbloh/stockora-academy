@@ -1,7 +1,7 @@
 ---
 title: "Selbstüberschätzung und zu viel Handeln"
 summary: Die meisten Menschen halten sich für besser als den Durchschnitt, auch beim Investieren. Forschung zu zehntausenden echten Depots zeigt, dass Anleger mit Selbstüberschätzung zu viel handeln und dafür bezahlen.
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 **Selbstüberschätzung** (Overconfidence) heißt, das eigene Wissen oder Können für besser zu halten, als es ist. Beim Investieren zeigt sie sich im Glauben, Gewinneraktien auswählen oder den Markt timen zu können, und darin, mehr zu handeln, als gut für einen ist.
@@ -31,6 +31,9 @@ In einer zweiten Studie („Boys Will Be Boys“, 2001) mit Daten von mehr als *
 1. **Jedes Geschäft hat Kosten**, und viele Geschäfte verbessern das Portfolio nicht (Kategorie G).
 2. **Eine Aktie verkaufen, um eine andere zu kaufen**, hilft nur, wenn die neue um mehr als die Kosten besser abschneidet. In einer Studie mit Kunden von Discount-Brokern („Do Investors Trade Too Much?“, 1999) stellte Terrance Odean fest, dass die **gekauften Aktien** im Schnitt **schlechter abschnitten** als die verkauften, schon vor Kosten.
 3. **Mehr Aktivität, mehr Fehler.** Die AMF stellte fest, dass die CFD- und Devisenkunden, die am meisten handelten, am meisten verloren (Kategorie N).
+
+> [!EXAMPLE] Was wöchentliches Handeln kostet
+> Lena hat 20.000 € und kauft und verkauft jede Woche einmal: 104 Trades im Jahr. Bei 5 € pro Trade plus einem Spread von etwa 0,1 % auf je 2.000 € (2 €) sind das 104 × 7 € = **728 € im Jahr** oder 3,6 % ihres Geldes. Bevor sie etwas verdient, muss ihre Auswahl das einfache Halten um 3,6 % pro Jahr schlagen, und die Studien oben zeigen, wie schwer das ist. (Erfundene Zahlen, vor Steuern.)
 
 ## Formen der Selbstüberschätzung
 

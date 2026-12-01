@@ -6,7 +6,7 @@ level: intermediate
 summary: Emerging markets offer exposure to faster-changing economies, but come with specific risks, from currency swings and capital controls to weaker protection of minority shareholders. What the index providers' criteria reveal.
 readingTime: 7
 tags: [emerging markets, frontier markets, country risk, currency risk, capital controls, minority shareholders]
-lastReviewed: 2026-10-12
+lastReviewed: 2026-12-01
 sources:
   - title: "FTSE Equity Country Classification Process, October 2026 (FTSE Russell, PDF)"
     url: https://www.lseg.com/content/dam/ftse-russell/en_us/documents/country-classification/ftse-equity-country-classification-paper.pdf
@@ -43,6 +43,9 @@ MSCI's framework similarly weighs **market accessibility** as experienced by int
 | **Liquidity** | Fewer buyers and sellers; wider spreads; difficulty selling in a crisis (Category P). |
 | **Information** | Different accounting standards, less analyst coverage. |
 | **Concentration** | An emerging market index can be dominated by a few countries or sectors. |
+
+> [!EXAMPLE] A good year that wasn't
+> A made-up emerging-market index rises 10% in its local currency over a year, but the local currency loses 8% against the euro. For a euro investor, €1,000 becomes €1,000 × 1.10 × 0.92 = **€1,012**: a gain of just 1.2%. Had the currency risen 5% instead, the result would have been €1,000 × 1.10 × 1.05 = €1,155. Currency moves can matter as much as the shares.
 
 ## Volatility and long periods of underperformance
 

@@ -1,7 +1,7 @@
 ---
 title: "Les indices mondiaux et régionaux"
 summary: "« Monde » ne signifie pas toujours le monde entier. Un guide rapide des principales familles d'indices mondiaux et régionaux, de ce qu'elles contiennent, et de la manière de vérifier les pondérations par pays d'un fonds."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 Les noms d'indices peuvent tromper. La catégorie H a présenté les principaux indices ; cette leçon examine comment ils découpent le monde.
@@ -28,6 +28,9 @@ La plupart des indices mondiaux pondèrent les pays selon la valeur de marché d
 
 > [!MISTAKE] « J'ai un fonds World, donc je suis présent dans tous les pays »
 > Un indice « World » des marchés développés laisse entièrement de côté les marchés émergents, et un indice mondial peut n'accorder que de faibles poids à de nombreux pays.
+
+> [!EXAMPLE] Pourquoi un poids lourd fait bouger tout l’indice
+> Imaginez un indice inventé de trois entreprises valant 600, 300 et 100 milliards d’euros. Pondérées par leur valeur de marché, elles représentent 60 %, 30 % et 10 % de l’indice. Si seule la plus grande monte de 10 %, l’indice monte de 6 % ; si seule la plus petite monte de 10 %, l’indice monte de 1 %. Les indices mondiaux fonctionnent de la même façon, avec des pays : le plus grand marché boursier domine. (Chiffres inventés.)
 
 ## À retenir
 

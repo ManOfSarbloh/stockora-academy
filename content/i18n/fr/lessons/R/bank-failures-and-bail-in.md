@@ -1,7 +1,7 @@
 ---
 title: "Quand une banque fait faillite : résolution et renflouement interne"
 summary: "Depuis la crise financière, les règles de l'UE visent à éviter que les banques défaillantes soient sauvées avec l'argent des contribuables. Les actionnaires, puis les créanciers, supportent d'abord les pertes. Ce que cela signifie pour les actions et les obligations bancaires, et pour vos dépôts."
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 Lors de la crise de 2008, de nombreux gouvernements ont sauvé des banques avec de l'argent public (catégorie K). Depuis, l'UE a mis en place un cadre pour que les propriétaires et les créanciers d'une banque défaillante supportent d'abord les pertes.
@@ -36,6 +36,9 @@ En Autriche, la **FMA** est l'autorité nationale de résolution (leçon 1).
 - **Les dépôts** dans les banques autrichiennes sont protégés par la garantie des dépôts jusqu'à **100 000 € par personne et par banque** (Einlagensicherung AUSTRIA ; catégorie F).
 - **Les titres** de votre compte-titres restent **votre propriété** et ne font pas partie des actifs de la banque. S'ils ne peuvent pas être livrés, l'indemnisation des investisseurs couvre jusqu'à **20 000 €** (catégorie P).
 - Ces protections sont distinctes des pertes que peuvent subir les actionnaires et les détenteurs d'obligations de la banque elle-même.
+
+> [!EXAMPLE] 130 000 € dans une seule banque
+> Anna a 130 000 € d’épargne dans une banque autrichienne. Si la banque fait faillite, la garantie des dépôts couvre **100 000 €** ; les **30 000 €** restants ne sont pas couverts par elle. Répartis entre deux banques différentes (et non deux marques de la même banque), 65 000 € dans chacune, tout serait sous la limite. Ses parts d’ETF sur le compte-titres de la même banque sont une autre affaire : elles restent sa propriété et ne font pas partie des actifs de la banque.
 
 ## À retenir
 

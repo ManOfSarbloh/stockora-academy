@@ -1,7 +1,7 @@
 ---
 title: "Delisting e insolvenza: quando un'azione lascia la Borsa"
 summary: "Un'azione può sparire dalla Borsa a causa di un delisting, di uno squeeze-out o di un'insolvenza. In Austria un'offerta di delisting agli azionisti segue le regole delle offerte obbligatorie, con un prezzo minimo. In caso di insolvenza gli azionisti vengono per ultimi e spesso perdono tutto."
-translatedFrom: 2026-10-14
+translatedFrom: 2026-12-01
 ---
 
 ## Il delisting
@@ -34,6 +34,9 @@ Quando una società non può pagare i propri debiti, può entrare in una procedu
 - **Liquidazione** (Chapter 7): la società cessa l'attività; i suoi beni vengono venduti e il ricavato serve a pagare i debiti.
 
 L'Austria ha una propria legge sull'insolvenza, ma il principio è lo stesso: **i creditori vengono pagati prima degli azionisti**. Gli azionisti ricevono qualcosa solo se resta denaro dopo tutti i debiti, il che è raro (categoria A, capitale proprio contro debito).
+
+> [!EXAMPLE] Chi riceve cosa in una liquidazione
+> Una società inventata viene liquidata e i suoi beni vengono venduti per 60 milioni di €. I creditori garantiti vantano 40 milioni di € e vengono pagati per intero. I restanti 20 milioni di € vanno ai creditori non garantiti, a cui spettano 30 milioni di €: ricevono circa 67 centesimi per euro. Gli azionisti vengono per ultimi e per loro non resta nulla: le loro azioni valgono **0 €**. (Semplificato: nelle procedure reali ci sono anche costi e altri gradi di crediti.)
 
 > [!WARNING] Sospensioni delle negoziazioni e azioni «a buon mercato»
 > In occasione di annunci importanti o di operazioni sul capitale, le negoziazioni possono essere sospese, e tutti gli ordini nel book di negoziazione vengono cancellati (Wiener Börse). Quando le negoziazioni riprendono dopo cattive notizie, il prezzo può essere crollato. Le azioni di società insolventi possono essere scambiate a pochi centesimi e oscillare violentemente; comprarle è pura speculazione.

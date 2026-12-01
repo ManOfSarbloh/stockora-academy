@@ -1,7 +1,7 @@
 ---
 title: "I CFD: perché le autorità li hanno limitati"
 summary: "I contratti per differenza permettono di scommettere sui movimenti di prezzo con una leva elevata. Dopo aver constatato che la maggior parte dei conti al dettaglio perde denaro, l'ESMA li ha limitati nel 2018, e la FMA austriaca ha reso permanenti le regole nel 2019. Che cosa dicono le regole."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Un **contratto per differenza (CFD)** è un accordo tra te e un fornitore per scambiarsi la differenza di prezzo di un sottostante, come un'azione, un indice, una coppia di valute o l'oro, tra l'apertura e la chiusura del contratto. Non possiedi mai il sottostante. I CFD si negoziano di solito con la **leva finanziaria**, quindi un piccolo deposito controlla una posizione grande (lezione 3).
@@ -32,6 +32,9 @@ Le misure dell'ESMA, applicate dal **1° agosto 2018**, erano composte da cinque
 5. Un'**avvertenza sui rischi** standardizzata che indica la percentuale dei conti al dettaglio del fornitore che perdono denaro.
 
 L'ESMA ha anche **vietato** la vendita di **opzioni binarie** agli investitori al dettaglio, citando un rendimento atteso strutturalmente negativo e un conflitto di interessi intrinseco tra fornitori e clienti.
+
+> [!EXAMPLE] Quanto in fretta scatta la regola di chiusura
+> Versi 1.000 € di margine su un CFD su una singola azione. Con la leva massima di 5:1 (margine del 20%), controlli una posizione da 5.000 €. Se l’azione scende del 10%, la posizione perde 500 €: metà del tuo denaro è sparita, i tuoi fondi sono al 50% del margine richiesto e il fornitore deve chiudere la posizione. Un movimento di appena il 10% dell’azione ti è costato il 50%. (Illustrazione, prima di spread, costi di finanziamento e commissioni.)
 
 > [!AUSTRIA] Regole permanenti in Austria
 > Le misure dell'ESMA potevano essere imposte solo per tre mesi alla volta. Per mantenere la tutela, la FMA ha emanato il **regolamento sugli interventi sui prodotti della FMA (FMA-PIV)**, in vigore dal **15 maggio 2019**. **Vieta** di commercializzare, distribuire o vendere opzioni binarie ai clienti privati e **limita fortemente** i CFD con limiti di leva, una regola di chiusura, la protezione dal saldo negativo, il divieto di incentivi e chiare avvertenze sui rischi. Il testo consolidato nel RIS riporta gli stessi margini minimi della tabella qui sopra.

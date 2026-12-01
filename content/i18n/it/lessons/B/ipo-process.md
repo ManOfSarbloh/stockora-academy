@@ -1,7 +1,7 @@
 ---
 title: "L'IPO passo dopo passo"
 summary: "Dalla decisione di quotarsi al prezzo finale delle azioni, un'IPO segue una sequenza di passi precisa, che coinvolge banche, avvocati, autorità di vigilanza e investitori."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Un'IPO è un progetto che dura molti mesi e coinvolge un'intera squadra: la direzione dell'impresa, banche d'investimento, avvocati, revisori, l'autorità di vigilanza e la Borsa. La Borsa di Vienna la descrive in tre fasi: **preparazione**, **strutturazione** e **collocamento**.
@@ -34,6 +34,9 @@ L'offerta viene annunciata e inizia il **periodo di sottoscrizione**. La direzio
 ## 6. Fissazione del prezzo e assegnazione
 
 Al termine del periodo di sottoscrizione, il libro degli ordini viene esaminato e viene fissato il **prezzo di offerta definitivo**: le banche raccomandano un prezzo e l'impresa decide. Se gli ordini superano le azioni disponibili (l'offerta è **sovrascritta**), le azioni vengono **assegnate**: gli investitori possono ricevere solo una parte di ciò che hanno ordinato.
+
+> [!EXAMPLE] Fissare il prezzo dal libro ordini
+> Un’offerta inventata: 10 milioni di azioni, forchetta di prezzo da 20 a 24 €. Gli ordini degli investitori arrivano a 6 milioni di azioni a 24 €, 9 milioni a 23 €, 12 milioni a 22 € e 15 milioni a 21 €. Il prezzo più alto al quale la domanda copre tutta l’offerta è **22 €**: l’offerta è sottoscritta 1,2 volte e la società raccoglie 10 milioni × 22 € = **220 milioni di €** prima delle commissioni. Gli investitori che hanno chiesto 12 milioni di azioni se ne dividono 10 milioni, quindi molti ricevono meno di quanto chiesto.
 
 ## 7. Greenshoe e stabilizzazione
 

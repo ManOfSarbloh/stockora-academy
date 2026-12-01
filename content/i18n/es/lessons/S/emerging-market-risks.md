@@ -1,7 +1,7 @@
 ---
 title: "Mercados emergentes y frontera: oportunidades y riesgos"
 summary: Los mercados emergentes ofrecen exposición a economías que cambian más deprisa, pero tienen riesgos propios, desde las oscilaciones de las divisas y los controles de capitales hasta una menor protección de los accionistas minoritarios. Lo que revelan los criterios de los proveedores de índices.
-translatedFrom: 2026-10-12
+translatedFrom: 2026-12-01
 ---
 
 Los **mercados emergentes** son países cuyas economías y mercados de capitales evolucionan hacia los estándares de los mercados desarrollados. Los **mercados frontera** son todavía más pequeños y menos accesibles. Atraen a los inversores por su potencial de crecimiento y su diversificación, pero los riesgos son distintos de los de casa.
@@ -29,6 +29,9 @@ El marco de MSCI pondera de forma parecida la **accesibilidad del mercado** tal 
 | **Liquidez** | Menos compradores y vendedores; diferenciales más amplios; dificultad para vender en una crisis (categoría P). |
 | **Información** | Normas contables distintas, menos cobertura de analistas. |
 | **Concentración** | Un índice de mercados emergentes puede estar dominado por unos pocos países o sectores. |
+
+> [!EXAMPLE] Un buen año que no lo fue
+> Un índice emergente inventado sube un 10 % en su moneda local en un año, pero la moneda local pierde un 8 % frente al euro. Para un inversor en euros, 1.000 € se convierten en 1.000 € × 1,10 × 0,92 = **1.012 €**: una ganancia de solo el 1,2 %. Si la moneda hubiera subido un 5 %, el resultado habría sido 1.000 € × 1,10 × 1,05 = 1.155 €. Los movimientos de la moneda pueden pesar tanto como las propias acciones.
 
 ## Volatilidad y largos periodos por detrás
 

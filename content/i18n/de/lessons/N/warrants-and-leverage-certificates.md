@@ -1,7 +1,7 @@
 ---
 title: "Optionsscheine und Hebelzertifikate"
 summary: In Österreich und Deutschland werden Hebelprodukte oft als Optionsscheine und Zertifikate von Banken ausgegeben. Sie verhalten sich wie Optionen, kommen aber mit dem Kreditrisiko des Emittenten und produktspezifischen Bedingungen. Wie man sie vor dem Kauf liest.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 Privatanleger in Österreich handeln selten direkt mit Börsenoptionen. Hebel wird öfter über **verbriefte** Produkte angeboten, die Banken ausgeben: **Optionsscheine** und verschiedene **Hebelzertifikate**. Sie lassen sich über ein gewöhnliches Depot kaufen, was sie leicht zugänglich macht, und leicht zu unterschätzen.
@@ -26,6 +26,9 @@ Banken bieten viele Arten von Hebelzertifikaten an, mit Namen und Mechanismen, d
 
 - das **Basisinformationsblatt (BIB)**, das jedes solche Produkt für Privatanleger haben muss (Kategorie H);
 - die **endgültigen Bedingungen** der konkreten Emission.
+
+> [!EXAMPLE] Ein Knock-out-Zertifikat Schritt für Schritt
+> Ein erfundenes Beispiel: Eine Aktie kostet 100 €, ein Long-Knock-out-Zertifikat darauf hat seine Schwelle (Barriere) bei 90 € und kostet daher etwa 10 € (der Abstand zur Schwelle plus die Gebühr des Emittenten). Steigt die Aktie um 5 % auf 105 €, ist das Zertifikat etwa 15 € wert: **+50 %**. Fällt die Aktie auf 90 €, wird die Schwelle berührt und das Zertifikat endet: Je nach Bedingungen bekommst du nichts oder einen kleinen Restwert, selbst wenn sich die Aktie am nächsten Tag erholt. Die genauen Regeln stehen im KID und in den Bedingungen des Produkts.
 
 ## Das BIB nutzen
 

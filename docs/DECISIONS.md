@@ -532,6 +532,13 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Facts | All counts are taken from the content at build time; percentages and numbers are formatted in the page's language |
 | Texts | Keys home.* (badge, title, lead, start, tryIt, chip.*, strip.title, try.*, q.*, slice.*, journey.*, play.*, more, trust.*, end.*) in all languages including ru.ts; the first version's home.w.* keys were removed |
 
+## More worked examples and videos (2026-12-01)
+
+| Decision | Detail |
+|---|---|
+| Examples | Ten more lessons got a worked example, in all five languages: rebalancing a 60/40 mix after 2008 (asset allocation, figures from the lesson's own table), the CFD close-out rule at 5:1 leverage (CFDs, limits from the lesson), a knock-out certificate (warrants and leverage certificates), €130,000 at one bank and the €100,000 deposit guarantee (bank failures and bail-in), setting the IPO price from the order book (IPO process), currency versus share gains (emerging-market risks), what "10% a month" compounds to (why fraud works), the cost of trading every week (overconfidence), a liquidation waterfall (delisting and insolvency) and cap weighting (global indexes). Made-up figures are labelled as such; 158 → 168 lessons now have one |
+| Videos | 25 links from 20 already-vetted library videos to 21 beginner lessons that had none (e.g. Khan Academy on risk and return, the regulators' own videos on who regulates, FINRA on social-media fraud); 83 → 104 of 196 lessons now suggest a video. No new videos were added: new ones need checking first |
+
 ## "Where do I start?" check (2026-12-01)
 
 | Decision | Detail |

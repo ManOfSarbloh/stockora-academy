@@ -1,7 +1,7 @@
 ---
 title: "Warrant e certificati a leva"
 summary: "In Austria e in Germania i prodotti a leva vengono spesso venduti come warrant e certificati emessi da banche. Si comportano come opzioni ma aggiungono il rischio di credito dell'emittente e condizioni specifiche del prodotto. Come leggerli prima di comprare."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-01
 ---
 
 I piccoli investitori in Austria negoziano raramente opzioni di Borsa direttamente. La leva viene offerta più spesso tramite prodotti **cartolarizzati** emessi dalle banche: **warrant** e vari **certificati a leva**. Si possono comprare tramite un normale conto titoli, il che li rende facili da raggiungere, e facili da sottovalutare.
@@ -26,6 +26,9 @@ Le banche offrono molti tipi di certificati a leva, con nomi e meccanismi che va
 
 - il **documento contenente le informazioni chiave (KID)**, obbligatorio per ogni prodotto di questo tipo destinato agli investitori al dettaglio (categoria H);
 - le **condizioni definitive** della specifica emissione.
+
+> [!EXAMPLE] Un certificato knock-out, passo dopo passo
+> Un esempio inventato: un’azione costa 100 € e un certificato knock-out long su di essa ha la barriera a 90 €, quindi costa circa 10 € (la distanza dalla barriera più la commissione dell’emittente). Se l’azione sale del 5% a 105 €, il certificato vale circa 15 €: **+50%**. Se l’azione scende a 90 €, la barriera viene toccata e il certificato termina: a seconda delle condizioni non ricevi nulla o un piccolo valore residuo, anche se l’azione risale il giorno dopo. Le regole esatte sono nel KID e nelle condizioni del prodotto.
 
 ## Usare il KID
 
