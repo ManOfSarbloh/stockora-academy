@@ -37,6 +37,8 @@ Les deux solutions rapportent de l'argent, mais leur coût est différent.
 >
 > Si les nouvelles boutiques connaissent un énorme succès, le prêt était le choix le moins cher. Si elles ont du mal, la vente d'actions était plus sûre pour la boulangerie.
 
+![Une boulangerie a besoin de 300 000 €. Un prêt à 6 % coûte 18 000 € d’intérêts chaque année et doit être remboursé ; vendre une part de 25 % ne coûte pas d’intérêts et il n’y a rien à rembourser, mais un quart de tous les bénéfices futurs revient à l’investisseur. Si les boutiques marchent très bien, le prêt était moins cher ; si elles peinent, vendre des parts était plus sûr](../../../../lessons/A/img/loan-or-shares-bakery.svg)
+
 ## Quand une entreprise reçoit-elle de l'argent de ses actions ?
 
 Seulement lorsqu'elle **émet de nouvelles actions** : quand les fondateurs apportent de l'argent, quand des investisseurs entrent au capital de façon privée, ou quand elle vend des actions au public, par exemple lors d'une introduction en Bourse (IPO). C'est ce qu'on appelle le **marché primaire**.

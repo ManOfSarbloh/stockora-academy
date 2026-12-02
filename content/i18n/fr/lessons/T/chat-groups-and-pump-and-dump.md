@@ -28,6 +28,8 @@ Ces montages portent souvent sur de petites actions peu échangées, dont le cou
 > [!EXAMPLE] Comment les derniers arrivés perdent
 > Un promoteur achète 1 million d'actions à 0,10 €. On parle au groupe d'une « percée secrète ». Les membres achètent et font monter le cours à 0,40 €. Le promoteur vend tout autour de 0,40 € et empoche environ 300 000 €. Les achats se tarissent et le cours retombe vers 0,10 €, voire plus bas. Les membres qui ont acheté entre 0,30 € et 0,40 € perdent l'essentiel de leur argent.
 
+![Pump and dump : un promoteur achète 1 million d’actions à 0,10 €, on parle à un groupe de discussion d’une percée secrète, les membres achètent et poussent le cours à 0,40 €, le promoteur vend à environ 0,40 € et gagne environ 300 000 €, puis le cours retombe vers 0,10 € ou plus bas et les membres qui ont acheté à 0,30 €–0,40 perdent l’essentiel de leur argent](../../../../lessons/T/img/pump-and-dump.svg)
+
 ## Les tuyaux boursiers des réseaux sociaux et les finfluenceurs
 
 Tous les tuyaux ne sont pas des fraudes, mais la FMA conseille de vérifier qui se cache derrière une recommandation, ses qualifications et s'il a un **intérêt financier**, par exemple via le marketing d'affiliation (catégorie O). « Finfluenceur » n'est pas un titre protégé, et il y a des fraudeurs parmi eux.

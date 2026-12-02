@@ -34,6 +34,8 @@ Cuando la víctima intenta retirar el dinero, siempre hay un obstáculo. Investo
 > Semana 10: depósitos de 20.000 €; el saldo muestra 38.000 €.
 > Semana 12: se pide una retirada. «Primero paga un 20 % de impuestos: 7.600 €». El contacto desaparece tras el pago.
 
+![Una estafa sentimental típica: semanas 1 a 6 de charlas amistosas; en la semana 7 el desconocido dice que ganó un 30 % el mes pasado; en la semana 8 un primer depósito de 500 €, y la app muestra 650 € una semana después; en la semana 10 depósitos de 20.000 €, y la app muestra 38.000 €; en la semana 12 la víctima pide retirar y le dicen que pague un 20 % de impuestos, 7600 €, y después el contacto desaparece](../../../../lessons/T/img/long-con-timeline.svg)
+
 ## Protégete
 
 Investor.gov recomienda:

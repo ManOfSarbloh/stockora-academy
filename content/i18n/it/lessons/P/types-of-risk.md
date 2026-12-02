@@ -28,6 +28,8 @@ Investor.gov definisce il **rischio** in finanza come il grado di **incertezza e
 > - Il farmaco principale di una singola società farmaceutica fallisce: le sue azioni potrebbero perdere il 50%. In un portafoglio di 500 società, l'effetto è minimo.
 > - Una recessione profonda: la maggior parte delle azioni scende insieme. Scende anche un portafoglio di 500 azioni.
 
+![Un portafoglio di 500 aziende: se il farmaco principale di un'azienda fallisce e le sue azioni scendono del 50%, il portafoglio perde solo circa lo 0,1% (rischio specifico). In una recessione profonda quasi tutte le azioni scendono insieme e scende anche il portafoglio (rischio di mercato). Diversificare tra molte azioni riduce il rischio specifico, non quello di mercato](../../../../lessons/P/img/specific-vs-market-risk.svg)
+
 ## I rischi della custodia dei tuoi investimenti
 
 Anche il tuo conto comporta alcuni rischi:

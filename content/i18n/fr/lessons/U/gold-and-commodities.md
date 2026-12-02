@@ -29,6 +29,8 @@ Dans les données en dollars américains de Damodaran (leçon 1) :
 > [!NOTE] Un rendement sans revenu
 > La valeur d'une action repose sur les bénéfices de l'entreprise ; celle d'une obligation sur les paiements d'intérêts. Le rendement de l'or ne vient que des variations de son prix, fixé par ce que le prochain acheteur est prêt à payer.
 
+![10 000 $ en 2008 : entièrement dans le S&P 500 (−36,6 %), ils sont tombés à 6 340 $ ; avec 80 % dans le S&P 500 et 20 % en or (+4,3 %), à 5 072 $ + 2 086 $ = 7 158 $. D’autres années, comme 1988–1992, c’est l’or qui a perdu](../../../../lessons/U/img/gold-2008-mix.svg)
+
 ## Les autres matières premières
 
 Les **matières premières** sont des produits de base comme le pétrole, le gaz, les métaux industriels et les produits agricoles. Les investisseurs privés les détiennent rarement physiquement. L'exposition passe généralement par :

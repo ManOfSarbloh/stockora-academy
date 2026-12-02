@@ -41,6 +41,8 @@ Los sesgos no son simples curiosidades. En un estudio de 66.465 hogares de EE. U
 > [!TIP] El consejo de la FMA
 > Antes de tomar una decisión de inversión, la FMA recomienda ser consciente de estas trampas, para al menos suavizar las decisiones gravemente equivocadas o, idealmente, evitarlas.
 
+![10.000 € durante cinco años: con la rentabilidad del mercado, un 17,9 % anual, crecen hasta unos 22.780 €; con el 11,4 % anual que obtuvieron los hogares que más operaban, hasta unos 17.160 €. La diferencia de más de 5600 € se debió sobre todo a los costes de operar](../../../../lessons/O/img/trading-costs-gap.svg)
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

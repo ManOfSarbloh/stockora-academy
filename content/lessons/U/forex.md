@@ -48,6 +48,8 @@ Exchange rates are quoted as pairs. The ECB publishes daily reference rates with
 
 Exchange rates move with interest rates, inflation, trade, economic news and risk sentiment (Category L). Short-term moves are very hard to predict.
 
+![EUR/USD moves from 1.10 to 1.12: one euro now buys $1.12 instead of $1.10, so the euro is stronger, and $1,000 of US shares is worth €892.86 instead of €909.09](./img/eur-usd-change.svg)
+
 ## Retail forex trading
 
 Private individuals who "trade forex" usually do so through **CFDs** or similar leveraged products, not by exchanging currencies (Category N).

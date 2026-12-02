@@ -51,6 +51,8 @@ Compare the **total** cost for the way you actually invest:
 >
 > Buying costs €1 + 0.5% × €3,000 = **€16** at A, and €9 + 0.1% × €3,000 = **€12** at B. When you sell, the dollars are converted back, so the currency fee is charged again. For this way of investing, the broker with the cheaper commission is the more expensive one. Try your own figures in the [broker cost comparison](/tools/broker-costs).
 
+![Buying €3,000 of a US share: broker A charges €1 commission plus 0.5% currency conversion, €16 in total; broker B charges €9 plus 0.1%, €12 in total. The currency fee is charged again when you sell](./img/broker-costs-two-lists.svg)
+
 ## 4. Product range and markets
 
 Does the broker offer the exchanges, shares, ETFs and order types you need? Can you set up savings plans? Does it offer complex or risky products you do not want to be pushed towards?

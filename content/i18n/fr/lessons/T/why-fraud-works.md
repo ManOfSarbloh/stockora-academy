@@ -33,6 +33,8 @@ La fraude exploite les mêmes biais que ceux expliqués dans la catégorie O :
 > [!EXAMPLE] Ce que « 10 % par mois » signifie vraiment
 > Un escroc promet 10 % « sûrs » par mois. Avec les intérêts composés, cela fait 1,10 puissance 12 = **3,14** : 1 000 € deviendraient environ 3 138 € en un an et environ 304 000 € en cinq ans (1,10 puissance 60). Aucun vrai placement ne fait cela longtemps ; de telles promesses ne peuvent être payées, un temps, qu’avec l’argent de nouveaux investisseurs. (Simple calcul.)
 
+![10 % par mois promis, composés, font 3,14 fois la mise par an : 1 000 € deviendraient environ 3 138 € en un an et environ 304 000 € en cinq ans. Aucun vrai placement ne fait cela longtemps ; ces promesses sont payées, un temps, avec l’argent de nouveaux investisseurs](../../../../lessons/T/img/ten-percent-a-month.svg)
+
 ## À retenir
 
 > [!TAKEAWAYS]

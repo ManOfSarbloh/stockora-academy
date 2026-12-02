@@ -34,6 +34,8 @@ Will das Opfer abheben, gibt es immer ein Hindernis. Investor.gov beschreibt, wi
 > Woche 10: Einzahlungen von 20.000 €; der Kontostand zeigt 38.000 €.
 > Woche 12: Auszahlung beantragt. „Zuerst 20 % Steuer zahlen: 7.600 €.“ Nach der Zahlung verschwindet der Kontakt.
 
+![Ein typischer Beziehungsbetrug: Wochen 1 bis 6 freundliche Chats; in Woche 7 behauptet die fremde Person, letzten Monat 30 % gemacht zu haben; in Woche 8 eine erste Einzahlung von € 500, und die App zeigt eine Woche später € 650; in Woche 10 Einzahlungen von € 20.000, und die App zeigt € 38.000; in Woche 12 will das Opfer Geld abheben und soll zuerst 20 % Steuer zahlen, € 7.600, danach verschwindet der Kontakt](../../../../lessons/T/img/long-con-timeline.svg)
+
 ## Schütz dich
 
 Investor.gov empfiehlt:

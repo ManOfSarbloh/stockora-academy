@@ -37,6 +37,8 @@ Las dos opciones aportan dinero, pero tienen costes distintos.
 >
 > Si las tiendas nuevas son un gran éxito, el préstamo era la opción más barata. Si les cuesta arrancar, la venta de acciones era más segura para la panadería.
 
+![Una panadería necesita 300.000 €. Un préstamo al 6 % cuesta 18.000 € de intereses cada año y hay que devolverlo; vender una participación del 25 % no cuesta intereses ni hay que devolver nada, pero una cuarta parte de todos los beneficios futuros va al inversor. Si las tiendas van muy bien, el préstamo salía más barato; si van mal, vender acciones era más seguro](../../../../lessons/A/img/loan-or-shares-bakery.svg)
+
 ## ¿Cuándo recibe dinero una empresa por sus acciones?
 
 Solo cuando **emite acciones nuevas**: cuando los fundadores aportan dinero, cuando unos inversores entran en la empresa de forma privada o cuando vende acciones al público, por ejemplo en una oferta pública inicial (OPV, en inglés IPO). Esto se llama **mercado primario**.

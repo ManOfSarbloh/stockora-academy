@@ -41,6 +41,8 @@ I bias non sono semplici curiosità. In uno studio su 66.465 famiglie statuniten
 > [!TIP] Il consiglio della FMA
 > Prima di prendere una decisione d'investimento, la FMA raccomanda di prendere coscienza di queste trappole, per almeno attenuare le decisioni gravemente sbagliate o, idealmente, evitarle.
 
+![10.000 € in cinque anni: al rendimento di mercato del 17,9% annuo crescono a circa 22.780 €; all'11,4% annuo ottenuto dalle famiglie che hanno operato di più, a circa 17.160 €. Il divario di oltre 5600 € veniva soprattutto dai costi di negoziazione](../../../../lessons/O/img/trading-costs-gap.svg)
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

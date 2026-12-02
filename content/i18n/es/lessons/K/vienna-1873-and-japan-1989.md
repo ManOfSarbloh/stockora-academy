@@ -35,6 +35,8 @@ El índice no cerró por encima de su máximo de 1989 hasta el **22 de febrero d
 > [!NOTE] Índice de precios frente a rentabilidad total
 > El Nikkei 225 es un índice de precios: no incluye los dividendos. Un inversor que reinvirtió los dividendos lo hizo algo mejor de lo que sugiere el índice de precios, pero aun así esperó muchísimo tiempo.
 
+![Nikkei 225: un récord de 38.915 yenes a finales de 1989, menos de 20.000 en marzo de 1992, unos 14.000 en agosto de 1992 y 12.879 en octubre de 1998; no cerró por encima de su máximo de 1989 hasta el 22 de febrero de 2024, más de 34 años después](../../../../lessons/K/img/nikkei-1989-2024.svg)
+
 ## Lo que enseñan estos casos
 
 1. **El «largo plazo» puede ser más largo que tu horizonte de inversión.** Alguien que invirtió en acciones japonesas a finales de 1989 con 40 años habría tenido 74 antes de que el índice de precios volviera a su punto de partida.

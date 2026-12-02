@@ -42,6 +42,8 @@ Such schemes often involve small, thinly traded shares, where a little buying mo
 > [!EXAMPLE] How the latecomers lose
 > A promoter buys 1 million shares at €0.10. The group is told about a "secret breakthrough". Members buy, pushing the price to €0.40. The promoter sells everything at around €0.40, earning about €300,000. Buying dries up, and the price falls back towards €0.10, or lower. The members who bought at €0.30–0.40 lose most of their money.
 
+![Pump and dump: a promoter buys 1 million shares at €0.10, a chat group is told about a secret breakthrough, members buy and push the price to €0.40, the promoter sells at about €0.40 and earns about €300,000, then the price falls back towards €0.10 or lower and the members who bought at €0.30–0.40 lose most of their money](./img/pump-and-dump.svg)
+
 ## Social media stock tips and finfluencers
 
 Not every tip is fraud, but the FMA advises checking who is behind a recommendation, their qualifications and whether they have a **financial interest**, for example through affiliate marketing (Category O). "Finfluencer" is not a protected title, and there are fraudsters among them.

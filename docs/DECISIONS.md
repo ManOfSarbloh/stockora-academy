@@ -657,6 +657,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Colours | Same rule as before: blue and white carry the picture, brand red marks only the one moment it clicks (ISIN unique worldwide, B ends lower, preferred paid first, your slice also +5%, market value, the dividend to come, NAV per unit, the stress-test question, the realised €100, your €1,000 back, the meeting day, +18.0% for 2020). Losses stay slate or dashed, never red |
 | Translations | 169 new strings in content/i18n/<lang>/figures.json, using the terms of the translated lessons (Cum-Tag/Ex-Tag/Record Date/Zahltag, Nachweisstichtag, valeur liquidative, record date in Italian). Checked in all four languages for text that does not fit; French shortened where needed ("Comme en 2008") |
 
+## Pictures for a third set of 12 beginner lessons (2026-12-02)
+
+| Topic | Decision |
+|---|---|
+| Lessons | New diagrams in why-companies-need-money, lunch-breaks-asia, choosing-a-broker, vienna-1873-and-japan-1989, behavioural-finance-basics, types-of-risk, chat-groups-and-pump-and-dump, relationship-and-crypto-scams, why-fraud-works, forex, gold-and-commodities and reading-market-news, each after the section it draws, in all five languages |
+| Numbers | From the lesson or simple arithmetic on it (yearly steps of €10,000 at 11.4% and 17.9%, $1,000 ÷ 1.10 and ÷ 1.12, 1.10 to the power of 12 × years, about 0.1% for one of 500 equal holdings). The Nikkei picture shows only the dates and levels the lesson gives, as separate bars marked "not a time scale", not an invented price path; the pump-and-dump curve is labelled as an illustration |
+| Colours | Same rule: red only for the moment it clicks (the answer depends on the shops, Vienna opens 09:00, cheaper commission is dearer, back above the 1989 high, the €5,600 gap, the diversification rule, the promoter's €300,000, the "tax" trap, year 5 of "10% a month", fewer euros, gold softened the fall, convert to percent). Losses stay slate or dashed |
+| Translations | 134 new strings in content/i18n/<lang>/figures.json, using the translated lessons' words (Promoter, panificio, estafa sentimental). Spoken lines in the scam timeline are italic instead of quoted, so no language ends up with mismatched quotation marks. Checked in all four languages for text that does not fit |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

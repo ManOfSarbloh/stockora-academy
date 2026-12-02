@@ -46,6 +46,8 @@ When the victim tries to withdraw, there is always an obstacle. Investor.gov des
 > Week 10: deposits of €20,000; the balance shows €38,000.
 > Week 12: withdrawal requested. "First pay 20% tax: €7,600." The contact disappears after the payment.
 
+![A typical relationship scam: weeks 1 to 6 of friendly chats; in week 7 the stranger claims 30% last month; in week 8 a first deposit of €500, and the app shows €650 a week later; in week 10 deposits of €20,000, and the app shows €38,000; in week 12 the victim asks to withdraw and is told to pay 20% tax, €7,600, after which the contact disappears](./img/long-con-timeline.svg)
+
 ## Protect yourself
 
 Investor.gov recommends:

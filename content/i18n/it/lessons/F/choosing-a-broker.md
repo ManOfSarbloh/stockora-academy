@@ -39,6 +39,8 @@ Confronta il costo **totale** per il modo in cui investi davvero:
 >
 > L'acquisto costa 1 € + 0,5% × 3.000 € = **16 €** da A e 9 € + 0,1% × 3.000 € = **12 €** da B. Quando vendi, i dollari vengono riconvertiti, quindi la commissione di cambio si paga di nuovo. Per questo modo di investire, il broker con la commissione per ordine più bassa è il più caro. Prova i tuoi numeri nel [confronto dei costi del broker](/tools/broker-costs).
 
+![Comprare 3000 € di un'azione USA: il broker A chiede 1 € di commissione più lo 0,5% per il cambio valuta, 16 € in totale; il broker B chiede 9 € più lo 0,1%, 12 € in totale. La commissione di cambio si paga di nuovo alla vendita](../../../../lessons/F/img/broker-costs-two-lists.svg)
+
 ## 4. Gamma di prodotti e mercati
 
 Il broker offre le Borse, le azioni, gli ETF e i tipi di ordine di cui hai bisogno? Puoi impostare piani di accumulo? Offre prodotti complessi o rischiosi verso cui non vuoi essere spinto?

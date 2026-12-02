@@ -47,6 +47,8 @@ Both options bring in money, but they come with different costs.
 >
 > If the new shops are a huge success, the loan was the cheaper choice. If they struggle, the share sale was safer for the bakery.
 
+![A bakery needs €300,000. A loan at 6% costs €18,000 interest every year and must be repaid; selling a 25% stake costs no interest and nothing is repaid, but a quarter of all future profits goes to the investor. If the shops do very well the loan was cheaper; if they struggle, selling shares was safer](./img/loan-or-shares-bakery.svg)
+
 ## When does a company get money from its shares?
 
 Only when it **issues new shares**: when founders put money in, when investors buy into the company privately, or when it sells shares to the public, for example in an initial public offering (IPO). This is called the **primary market**.

@@ -34,6 +34,8 @@ Les taux de change sont cotés par paires. La BCE publie chaque jour des taux de
 
 Les taux de change évoluent avec les taux d'intérêt, l'inflation, le commerce, l'actualité économique et l'appétit pour le risque (catégorie L). Les mouvements à court terme sont très difficiles à prévoir.
 
+![L’EUR/USD passe de 1,10 à 1,12 : un euro achète maintenant 1,12 $ au lieu de 1,10 $, l’euro est donc plus fort, et 1 000 $ d’actions américaines valent 892,86 € au lieu de 909,09 €](../../../../lessons/U/img/eur-usd-change.svg)
+
 ## Le trading de devises des particuliers
 
 Les particuliers qui « tradent le forex » le font généralement via des **CFD** ou des produits à effet de levier similaires, et non en échangeant réellement des devises (catégorie N).

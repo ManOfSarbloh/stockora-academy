@@ -28,6 +28,8 @@ Investor.gov definiert **Risiko** im Finanzbereich als das Maß an **Unsicherhei
 > - Das wichtigste Medikament eines einzelnen Pharmaunternehmens scheitert: Seine Aktien fallen vielleicht um 50 %. In einem Portfolio aus 500 Unternehmen ist die Wirkung winzig.
 > - Eine tiefe Rezession: Die meisten Aktien fallen gemeinsam. Auch ein Portfolio aus 500 Aktien fällt.
 
+![Ein Portfolio aus 500 Unternehmen: Scheitert das wichtigste Medikament eines Unternehmens und fällt seine Aktie um 50 %, verliert das Portfolio nur rund 0,1 % (spezifisches Risiko). In einer tiefen Rezession fallen die meisten Aktien gemeinsam, und das Portfolio fällt mit (Marktrisiko). Streuung über viele Aktien senkt das spezifische Risiko, nicht das Marktrisiko](../../../../lessons/P/img/specific-vs-market-risk.svg)
+
 ## Risiken bei der Verwahrung deiner Anlagen
 
 Auch dein Depot selbst birgt einige Risiken:

@@ -29,6 +29,8 @@ En comparación, el S&P 500 tuvo una volatilidad del 17,0 % en 1972–2025. El o
 > [!NOTE] Rentabilidad sin ingresos
 > El valor de una acción se basa en los beneficios de la empresa; el de un bono, en los pagos de intereses. La rentabilidad del oro procede solo de los cambios de su precio, que fija lo que esté dispuesto a pagar el siguiente comprador.
 
+![10.000 $ durante 2008: todo en el S&P 500 (−36,6 %) cayeron a 6340 $; con un 80 % en el S&P 500 y un 20 % en oro (+4,3 %) cayeron a 5072 $ + 2086 $ = 7158 $. En otros años, como 1988–1992, el oro perdió dinero](../../../../lessons/U/img/gold-2008-mix.svg)
+
 ## Otras materias primas
 
 Las **materias primas** son productos básicos como el petróleo, el gas, los metales industriales y los productos agrícolas. Los inversores particulares rara vez las tienen físicamente. La exposición suele llegar a través de:

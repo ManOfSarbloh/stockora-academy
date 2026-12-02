@@ -16,6 +16,8 @@ I movimenti degli indici vengono spesso riportati in **punti**. I punti hanno se
 
 La Wiener Börse osserva che i giornali confrontano spesso l'ATX con altri indici, il che aiuta a valutare il clima generale, e che gli azionisti possono usare i movimenti degli indici per vedere se il proprio investimento è andato meglio o peggio del mercato. Confronta grandezze omogenee: percentuale con percentuale, e indice di prezzo con indice di prezzo, non con un indice di rendimento totale (categoria G).
 
+![Un indice a 4.000 che perde 80 punti scende del 2,0%; un indice a 40.000 che perde 80 punti scende dello 0,2%. Converti sempre in percentuale prima di confrontare](../../../../lessons/W/img/points-vs-percent.svg)
+
 ## «Le azioni sono scese perché…»
 
 I resoconti quotidiani di mercato danno di solito una ragione: tassi d'interesse, la pubblicazione di un dato, un rendiconto trimestrale, la geopolitica. A volte la causa è chiara, per esempio quando una società pubblica risultati sorprendenti (categoria L). Spesso, però, i prezzi sono mossi da molti compratori e venditori con motivi diversi, e la spiegazione viene scelta **dopo** il movimento. Considera il «perché» di un resoconto quotidiano una storia plausibile, non una causa dimostrata.

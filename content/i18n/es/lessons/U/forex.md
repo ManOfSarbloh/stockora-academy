@@ -34,6 +34,8 @@ Los tipos de cambio se cotizan en pares. El BCE publica cada día tipos de refer
 
 Los tipos de cambio se mueven con los tipos de interés, la inflación, el comercio, las noticias económicas y el apetito por el riesgo (categoría L). Los movimientos a corto plazo son muy difíciles de predecir.
 
+![El EUR/USD pasa de 1,10 a 1,12: un euro compra ahora 1,12 $ en lugar de 1,10 $, así que el euro está más fuerte, y 1000 $ en acciones de EE. UU. valen 892,86 € en lugar de 909,09 €](../../../../lessons/U/img/eur-usd-change.svg)
+
 ## El trading minorista de divisas
 
 Los particulares que «hacen forex» lo hacen normalmente con **CFD** o productos apalancados parecidos, no cambiando divisas (categoría N).

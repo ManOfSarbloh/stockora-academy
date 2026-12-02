@@ -33,6 +33,8 @@ Le frodi sfruttano gli stessi bias spiegati nella categoria O:
 > [!EXAMPLE] Che cosa significa davvero «10% al mese»
 > Un truffatore promette un 10% «sicuro» al mese. Con l’interesse composto fa 1,10 alla 12ª = **3,14**: 1.000 € diventerebbero circa 3.138 € in un anno e circa 304.000 € in cinque anni (1,10 alla 60ª). Nessun investimento reale lo fa a lungo; promesse simili si possono pagare solo per un po’, con i soldi di investitori più recenti. (Solo un calcolo.)
 
+![Un 10% al mese promesso, composto, moltiplica per 3,14 in un anno: 1000 € diventerebbero circa 3138 € in un anno e circa 304.000 € in cinque. Nessun investimento reale lo fa a lungo; queste promesse si pagano, per un po', con i soldi di nuovi investitori](../../../../lessons/T/img/ten-percent-a-month.svg)
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

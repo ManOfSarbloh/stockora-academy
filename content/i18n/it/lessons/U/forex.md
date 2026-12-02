@@ -34,6 +34,8 @@ I tassi di cambio si quotano in coppie. La BCE pubblica ogni giorno tassi di rif
 
 I tassi di cambio si muovono con tassi d'interesse, inflazione, commercio, notizie economiche e propensione al rischio (categoria L). I movimenti di breve periodo sono molto difficili da prevedere.
 
+![L'EUR/USD passa da 1,10 a 1,12: un euro ora compra 1,12 $ invece di 1,10 $, quindi l'euro è più forte, e 1000 $ di azioni USA valgono 892,86 € invece di 909,09 €](../../../../lessons/U/img/eur-usd-change.svg)
+
 ## Il trading forex al dettaglio
 
 I privati che «fanno trading forex» lo fanno di solito tramite **CFD** o prodotti simili con leva, non cambiando valute (categoria N).

@@ -16,6 +16,8 @@ Indexbewegungen werden oft in **Punkten** gemeldet. Punkte bedeuten nur im Verh�
 
 Die Wiener Börse weist darauf hin, dass Zeitungen den ATX oft mit anderen Indizes vergleichen, was hilft, die allgemeine Stimmung einzuschätzen, und dass Aktionäre anhand von Indexbewegungen sehen können, ob ihre eigene Anlage besser oder schlechter als der Markt gelaufen ist. Vergleiche Gleiches mit Gleichem: Prozent mit Prozent und Kursindex mit Kursindex, nicht mit einem Performanceindex (Kategorie G).
 
+![Ein Index bei 4.000, der 80 Punkte fällt, verliert 2,0 %; ein Index bei 40.000, der 80 Punkte fällt, verliert 0,2 %. Vor dem Vergleichen immer in Prozent umrechnen](../../../../lessons/W/img/points-vs-percent.svg)
+
 ## „Die Aktien fielen, weil …“
 
 Tägliche Marktberichte nennen meist einen Grund: Zinsen, eine Datenveröffentlichung, ein Quartalsbericht, Geopolitik. Manchmal ist die Ursache klar, etwa wenn ein Unternehmen überraschende Ergebnisse veröffentlicht (Kategorie L). Oft werden Kurse aber von vielen Käufern und Verkäufern mit unterschiedlichen Gründen bewegt, und die Erklärung wird **nach** der Bewegung gewählt. Behandle ein „weil“ in einem Tagesbericht als plausible Geschichte, nicht als bewiesene Ursache.

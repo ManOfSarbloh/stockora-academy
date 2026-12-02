@@ -39,6 +39,8 @@ Vergleiche die **Gesamtkosten** für die Art, wie du tatsächlich investierst:
 >
 > Der Kauf kostet bei A 1 € + 0,5 % × 3.000 € = **16 €** und bei B 9 € + 0,1 % × 3.000 € = **12 €**. Beim Verkauf werden die Dollar zurückgetauscht, die Umtauschgebühr fällt also noch einmal an. Für diese Art zu investieren ist der Broker mit der billigeren Ordergebühr der teurere. Probiere deine eigenen Zahlen im [Brokerkosten-Vergleich](/tools/broker-costs) aus.
 
+![Kauf einer US-Aktie um € 3.000: Broker A verlangt € 1 Provision plus 0,5 % für den Währungstausch, insgesamt € 16; Broker B verlangt € 9 plus 0,1 %, insgesamt € 12. Die Währungsgebühr fällt beim Verkauf noch einmal an](../../../../lessons/F/img/broker-costs-two-lists.svg)
+
 ## 4. Produktauswahl und Märkte
 
 Bietet der Broker die Börsen, Aktien, ETFs und Orderarten, die du brauchst? Kannst du Sparpläne einrichten? Bietet er komplexe oder riskante Produkte, zu denen du nicht gedrängt werden willst?

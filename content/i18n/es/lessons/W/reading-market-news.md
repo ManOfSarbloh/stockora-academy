@@ -16,6 +16,8 @@ Los movimientos de los índices se dan a menudo en **puntos**. Los puntos solo s
 
 La Wiener Börse señala que los periódicos suelen comparar el ATX con otros índices, lo que ayuda a valorar el ánimo general, y que los accionistas pueden usar los movimientos de los índices para ver si su inversión lo hizo mejor o peor que el mercado. Compara lo comparable: porcentaje con porcentaje, e índice de precios con índice de precios, no con un índice de rentabilidad total (categoría G).
 
+![Un índice en 4000 que cae 80 puntos pierde un 2,0 %; un índice en 40.000 que cae 80 puntos pierde un 0,2 %. Pasa siempre a porcentaje antes de comparar](../../../../lessons/W/img/points-vs-percent.svg)
+
 ## «Las acciones cayeron porque…»
 
 Las crónicas diarias del mercado suelen dar un motivo: los tipos de interés, la publicación de un dato, unos resultados, la geopolítica. A veces la causa está clara, por ejemplo cuando una empresa publica unos resultados sorprendentes (categoría L). Pero a menudo los precios los mueven muchos compradores y vendedores con motivos distintos, y la explicación se elige **después** del movimiento. Toma el «porque» de una crónica diaria como una historia verosímil, no como una causa demostrada.

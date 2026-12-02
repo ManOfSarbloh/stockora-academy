@@ -45,6 +45,8 @@ Fraud exploits the same biases explained in Category O:
 > [!EXAMPLE] What "10% a month" really means
 > A fraudster promises a "safe" 10% a month. Compounded, that is 1.10 to the power of 12 = **3.14**: €1,000 would grow to about €3,138 in one year and to about €304,000 in five (1.10 to the power of 60). No real investment does that for long; such promises can only be paid, for a while, out of newer investors' money. (Calculation only.)
 
+![A promised 10% a month, compounded, is 3.14 times a year: €1,000 would grow to about €3,138 in one year and about €304,000 in five. No real investment does that for long; such promises are paid, for a while, out of newer investors' money](./img/ten-percent-a-month.svg)
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

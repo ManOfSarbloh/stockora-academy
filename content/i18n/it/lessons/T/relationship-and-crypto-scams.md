@@ -34,6 +34,8 @@ Quando la vittima prova a prelevare, c'è sempre un ostacolo. Investor.gov descr
 > Settimana 10: versamenti per 20.000 €; il saldo mostra 38.000 €.
 > Settimana 12: richiesta di prelievo. «Prima paga il 20% di imposte: 7.600 €.» Dopo il pagamento il contatto sparisce.
 
+![Una tipica truffa sentimentale: settimane da 1 a 6 di chiacchierate amichevoli; nella settimana 7 lo sconosciuto dice di aver guadagnato il 30% il mese scorso; nella settimana 8 un primo versamento di 500 €, e l'app mostra 650 € una settimana dopo; nella settimana 10 versamenti per 20.000 €, e l'app mostra 38.000 €; nella settimana 12 la vittima chiede di prelevare e deve prima pagare il 20% di tasse, 7600 €, dopodiché il contatto sparisce](../../../../lessons/T/img/long-con-timeline.svg)
+
 ## Proteggiti
 
 Investor.gov raccomanda di:

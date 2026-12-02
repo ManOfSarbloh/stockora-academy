@@ -34,6 +34,8 @@ Quand la victime tente de retirer son argent, il y a toujours un obstacle. Inves
 > Semaine 10 : dépôts de 20 000 € ; le solde affiche 38 000 €.
 > Semaine 12 : demande de retrait. « Payez d'abord 20 % d'impôt : 7 600 €. » Le contact disparaît après le paiement.
 
+![Une arnaque sentimentale typique : semaines 1 à 6, conversations amicales ; semaine 7, l’inconnu affirme avoir gagné 30 % le mois dernier ; semaine 8, premier dépôt de 500 €, et l’appli affiche 650 € une semaine plus tard ; semaine 10, dépôts de 20 000 €, et l’appli affiche 38 000 € ; semaine 12, la victime veut retirer et doit d’abord payer 20 % d’impôt, 7 600 €, puis le contact disparaît](../../../../lessons/T/img/long-con-timeline.svg)
+
 ## Protégez-vous
 
 Investor.gov recommande de :

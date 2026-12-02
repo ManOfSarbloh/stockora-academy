@@ -1207,4 +1207,327 @@ function write(topic, name, svg) {
   write('K', 'covid-2020-timeline.svg', doc(W, H, b, 'US shares (S&P 500) fell 34% from their February 2020 high to 23 March 2020, but 2020 as a whole ended +18.0% including dividends. Timeline: market high and recession begins in February; the Fed cuts rates on 3 and 15 March to near zero; circuit breakers halt trading three times in March; market low on 23 March, when the Fed says it will buy bonds in the amounts needed; the recession ends in April'));
 }
 
+// ---- A: borrow or sell shares (lesson: why-companies-need-money) ---------------------------------
+{
+  const W = 760;
+  const H = 330;
+  const pie = (cx, cy, r, quarter) =>
+    `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${C.teal}"/>` +
+    (quarter ? `<path d="M${cx} ${cy} L${cx} ${cy - r} A${r} ${r} 0 0 1 ${cx + r} ${cy} Z" fill="${C.light}" stroke="${C.white}" stroke-width="2"/>` : '');
+  const card = (x, head, lines, pieLabel, quarter) => {
+    let s = R(x, 56, 344, 180, C.white, { rx: 12, stroke: C.light });
+    s += T(x + 16, 84, head, { size: 14, weight: 700 });
+    s += pie(x + 62, 150, 42, quarter) + T(x + 20, 216, pieLabel, { size: 12, fill: C.muted });
+    lines.forEach(([t, bold], i) => (s += T(x + 124, 118 + i * 20, t, { size: bold ? 13 : 12.5, weight: bold ? 700 : 500, fill: bold ? C.text : C.muted })));
+    return s;
+  };
+  let b = T(40, 36, 'A bakery needs €300,000 for two new shops', { size: 16, weight: 700 });
+  b += card(24, 'Option 1: a loan at 6% a year', [['€18,000 interest', true], ['every year, whether the', false], ['shops do well or not', false], ['€300,000 repaid later', true]], 'owners keep 100%', false);
+  b += card(392, 'Option 2: sell a 25% stake', [['No interest,', true], ['nothing to repay', true], ['but a quarter of all future', false], ['profits goes to the investor', false]], 'investor gets 25%', true);
+  b += R(24, 252, 712, 58, C.pale, { rx: 10 });
+  b += T(40, 276, 'Which is cheaper depends on how the shops do:', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(40, 296, 'if they do very well, the loan was cheaper; if they struggle, selling shares was safer.', { size: 12.5, fill: C.muted });
+  write('A', 'loan-or-shares-bakery.svg', doc(W, H, b, 'A bakery needs €300,000. A loan at 6% costs €18,000 interest every year and must be repaid; selling a 25% stake costs no interest and nothing is repaid, but a quarter of all future profits goes to the investor. If the shops do very well the loan was cheaper; if they struggle, selling shares was safer'));
+}
+
+// ---- E: Tokyo's trading day in Vienna time (lesson: lunch-breaks-asia) ---------------------------
+{
+  const W = 760;
+  const H = 286;
+  const x = (h) => 150 + h * 56;
+  let b = T(40, 36, "Tokyo's trading day, seen from Vienna", { size: 16, weight: 700 });
+  for (let h = 0; h <= 10; h++) b += L(x(h), 78, x(h), 190, { stroke: C.grid, w: 1 }) + T(x(h), 210, `${String(h).padStart(2, '0')}:00`, { anchor: 'middle', size: 11.5, fill: C.muted });
+  b += T(24, 210, 'Vienna time', { size: 12, weight: 600, fill: C.muted });
+  const row = (y, label, sub, start) => {
+    let s = T(24, y + 17, label, { size: 13.5, weight: 700 }) + T(24, y + 34, sub, { size: 12, fill: C.muted });
+    s += R(x(start), y, x(start + 2.5) - x(start) - 2, 40, C.teal, { rx: 6 });
+    s += R(x(start + 2.5) + 1, y, x(start + 3.5) - x(start + 2.5) - 3, 40, C.white, { rx: 6, stroke: C.light, dash: '4 3' });
+    s += R(x(start + 3.5), y, x(start + 6.5) - x(start + 3.5), 40, C.teal, { rx: 6 });
+    s += T((x(start) + x(start + 2.5)) / 2, y + 25, '09:00–11:30', { anchor: 'middle', size: 12, weight: 700, fill: C.white });
+    s += T((x(start + 2.5) + x(start + 3.5)) / 2, y + 25, 'break', { anchor: 'middle', size: 11.5, fill: C.muted });
+    s += T((x(start + 3.5) + x(start + 6.5)) / 2, y + 25, '12:30–15:30', { anchor: 'middle', size: 12, weight: 700, fill: C.white });
+    return s;
+  };
+  b += row(84, 'Winter', 'Tokyo is 8 hours ahead', 1) + row(138, 'Summer', 'Tokyo is 7 hours ahead', 2);
+  b += L(x(9), 70, x(9), 190, { stroke: C.red, w: 2.5 });
+  b += T(x(9), 62, 'Vienna opens 09:00', { anchor: 'middle', size: 12.5, weight: 700, fill: C.redText });
+  b += T(24, 246, 'Times inside the bars are Tokyo time. Japan has no daylight saving time,', { size: 12.5, fill: C.muted });
+  b += T(24, 264, 'so the gap changes when Vienna moves its clocks. By 09:00 in Vienna, Tokyo has closed.', { size: 12.5, fill: C.muted });
+  write('E', 'tokyo-from-vienna.svg', doc(W, H, b, "Tokyo trades 09:00–11:30 and 12:30–15:30 local time. In Vienna time that is 01:00–07:30 in winter and 02:00–08:30 in summer, with the lunch break in between, so Tokyo has closed by the time Vienna opens at 09:00"));
+}
+
+// ---- F: same trade, two price lists (lesson: choosing-a-broker) -------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const x0 = 250;
+  const k = 20; // px per euro
+  const bar = (y, comm, fx, total) => {
+    let s = R(x0, y, comm * k - 1.5, 40, C.slate, { rx: 5 }) + R(x0 + comm * k + 1.5, y, fx * k - 1.5, 40, C.light, { rx: 5 });
+    s += T(x0 + (comm * k) / 2, y + 25, eur(comm), { anchor: 'middle', size: comm * k < 30 ? 10.5 : 12.5, weight: 700, fill: C.white });
+    s += T(x0 + comm * k + (fx * k) / 2, y + 25, eur(fx), { anchor: 'middle', size: 12.5, weight: 700 });
+    s += T(x0 + (comm + fx) * k + 12, y + 26, `= ${eur(total)}`, { size: 15, weight: 700 });
+    return s;
+  };
+  let b = T(40, 36, 'Buying €3,000 of a US share at two brokers', { size: 16, weight: 700 });
+  b += legend(x0, 64, [[C.slate, 'Commission']]) + legend(x0 + 150, 64, [[C.light, 'Currency conversion']]);
+  b += T(24, 102, 'Broker A', { size: 13.5, weight: 700 }) + T(24, 120, '€1 a trade + 0.5% currency', { size: 12, fill: C.muted });
+  b += bar(84, 1, 15, 16);
+  b += T(24, 166, 'Broker B', { size: 13.5, weight: 700 }) + T(24, 184, '€9 a trade + 0.1% currency', { size: 12, fill: C.muted });
+  b += bar(148, 9, 3, 12);
+  b += R(24, 214, 712, 66, C.pale, { rx: 10 });
+  b += T(40, 240, 'Here the broker with the cheaper commission is the more expensive one.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(40, 262, 'When you sell, the dollars are converted back, so the currency fee is charged again.', { size: 12.5, fill: C.muted });
+  write('F', 'broker-costs-two-lists.svg', doc(W, H, b, 'Buying €3,000 of a US share: broker A charges €1 commission plus 0.5% currency conversion, €16 in total; broker B charges €9 plus 0.1%, €12 in total. The currency fee is charged again when you sell'));
+}
+
+// ---- K: Japan, 34 years below the 1989 high (lesson: vienna-1873-and-japan-1989) ------------------
+{
+  const W = 760;
+  const H = 344;
+  const base = 250;
+  const k = 160 / 40000;
+  const bars = [
+    [110, 38915, 'End of 1989', 'record high', '38,915'],
+    [235, 20000, 'March 1992', 'almost half', 'below 20,000'],
+    [360, 14000, 'August 1992', '', 'about 14,000'],
+    [485, 12879, 'October 1998', 'banking crisis', '12,879'],
+    [650, 38915, '22 Feb 2024', 'back above the high', 'above 38,915'],
+  ];
+  let b = T(40, 36, 'Japan: more than 34 years to get back to the 1989 high', { size: 16, weight: 700 });
+  b += T(40, 62, 'Nikkei 225 in yen, at a few dates (not a time scale)', { size: 12.5, fill: C.muted });
+  b += L(60, base - 38915 * k, 700, base - 38915 * k, { stroke: C.slate, w: 1.2, dash: '5 4' });
+  bars.forEach(([x, v, d, sub, label], i) => {
+    const last = i === bars.length - 1;
+    b += R(x - 40, base - v * k, 80, v * k, last ? C.red : i ? C.light : C.teal, { rx: 6 });
+    b += T(x, base - v * k - 8, label, { anchor: 'middle', size: 12.5, weight: 700, fill: last ? C.redText : C.text });
+    b += T(x, base + 20, d, { anchor: 'middle', size: 12.5, weight: 700, fill: last ? C.redText : C.text });
+    if (sub) b += T(x, base + 37, sub, { anchor: 'middle', size: 12, fill: C.muted });
+  });
+  b += T(567, base - 60, '…', { anchor: 'middle', size: 22, weight: 700, fill: C.slate });
+  b += L(40, base, 720, base, { stroke: C.navy, w: 1.5 });
+  b += P(`M110 ${base + 52} v6 H650 v-6`, { stroke: C.slate });
+  b += T(380, base + 76, 'more than 34 years below the 1989 high', { anchor: 'middle', size: 13, weight: 700 });
+  write('K', 'nikkei-1989-2024.svg', doc(W, H, b, 'Nikkei 225: a record 38,915 yen at the end of 1989, below 20,000 in March 1992, about 14,000 in August 1992 and 12,879 in October 1998; it first closed above its 1989 high on 22 February 2024, more than 34 years later'));
+}
+
+// ---- O: the cost of trading too much (lesson: behavioural-finance-basics) -------------------------
+{
+  const W = 760;
+  const H = 316;
+  const xs = [76, 152, 228, 304, 380, 456];
+  const y = (v) => 262 - (v - 10000) * (180 / 14000);
+  const path = (r) => xs.map((_, i) => 10000 * (1 + r) ** i);
+  const M = path(0.179);
+  const A = path(0.114);
+  let b = T(40, 36, '€10,000 over five years: the market and the most active traders', { size: 16, weight: 700 });
+  b += legend(76, 64, [[C.teal, 'Market: 17.9% a year']]) + legend(286, 64, [[C.navy, 'Traded the most: 11.4% a year']]);
+  for (const v of [10000, 15000, 20000]) b += L(66, y(v), 466, y(v), { stroke: C.grid, w: 1 }) + T(60, y(v) + 4, eur(v), { anchor: 'end', size: 11.5, fill: C.muted });
+  const line = (vals, color) =>
+    P(`M${vals.map((v, i) => `${xs[i]} ${r1(y(v))}`).join(' L')}`, { stroke: color, w: 2.5 }) +
+    vals.map((v, i) => `<circle cx="${xs[i]}" cy="${r1(y(v))}" r="4.5" fill="${C.white}" stroke="${color}" stroke-width="2.5"/>`).join('');
+  b += line(M, C.teal) + line(A, C.navy);
+  b += T(468, y(M[5]) + 5, 'about €22,780', { size: 13, weight: 700 }) + T(468, y(A[5]) + 5, 'about €17,160', { size: 13, weight: 700 });
+  ['Start', 'Year 1', 'Year 2', 'Year 3', 'Year 4', 'Year 5'].forEach((l, i) => (b += T(xs[i], 284, l, { anchor: 'middle', size: 12, fill: C.muted })));
+  b += P(`M588 ${r1(y(M[5]))} h8 V${r1(y(A[5]))} h-8`, { stroke: C.red, w: 2.5 });
+  b += T(606, (y(M[5]) + y(A[5])) / 2 - 4, 'more than €5,600', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(606, (y(M[5]) + y(A[5])) / 2 + 14, 'mainly trading costs', { size: 12, fill: C.muted });
+  b += T(40, 306, 'Barber and Odean: 66,465 US households, 1991–1996. Illustration only: past returns do not repeat.', { size: 11.5, fill: C.muted });
+  write('O', 'trading-costs-gap.svg', doc(W, H, b, '€10,000 over five years: at the market return of 17.9% a year it grows to about €22,780; at the 11.4% a year earned by the households that traded the most, to about €17,160. The gap of more than €5,600 came mainly from trading costs'));
+}
+
+// ---- P: specific risk and market risk (lesson: types-of-risk) ---------------------------------------
+{
+  const W = 760;
+  const H = 352;
+  const grid = (x0, y0, fill, oneOff) => {
+    let s = '';
+    for (let i = 0; i < 500; i++) {
+      const cx = x0 + (i % 25) * 8.6;
+      const cy = y0 + Math.floor(i / 25) * 8.6;
+      s += R(cx, cy, 6.6, 6.6, oneOff !== undefined && i === oneOff ? C.navy : fill, { rx: 1.2 });
+    }
+    return s;
+  };
+  let b = T(40, 36, 'Two kinds of bad news for 500 companies in one portfolio', { size: 16, weight: 700 });
+  b += T(24, 72, "A company's key drug fails", { size: 14, weight: 700 }) + T(24, 90, 'specific risk', { size: 12.5, fill: C.muted });
+  b += grid(86, 104, C.light, 287);
+  const fx = 86 + (287 % 25) * 8.6 + 3.3;
+  const fy = 104 + Math.floor(287 / 25) * 8.6 + 3.3;
+  b += `<circle cx="${r1(fx)}" cy="${r1(fy)}" r="11" fill="none" stroke="${C.navy}" stroke-width="2"/>`;
+  b += T(24, 296, 'Its shares might fall 50%. Spread over 500 companies,', { size: 12.5, fill: C.muted });
+  b += T(24, 314, 'that is about −0.1% for the portfolio: tiny.', { size: 12.5, weight: 700 });
+  b += L(380, 60, 380, 320, { stroke: C.grid, w: 1.5 });
+  b += T(396, 72, 'A deep recession', { size: 14, weight: 700 }) + T(396, 90, 'market risk', { size: 12.5, fill: C.muted });
+  b += grid(458, 104, C.slate);
+  b += T(396, 296, 'Most shares fall together.', { size: 12.5, fill: C.muted });
+  b += T(396, 314, 'The portfolio of 500 falls too.', { size: 12.5, weight: 700 });
+  b += T(24, 342, 'Diversifying across many shares reduces specific risk, not market risk.', { size: 13.5, weight: 700, fill: C.redText });
+  write('P', 'specific-vs-market-risk.svg', doc(W, H, b, 'A portfolio of 500 companies: if one company\'s key drug fails and its shares fall 50%, the portfolio loses only about 0.1% (specific risk). In a deep recession most shares fall together and the portfolio falls too (market risk). Diversifying across shares reduces specific risk, not market risk'));
+}
+
+// ---- T: pump and dump (lesson: chat-groups-and-pump-and-dump) ----------------------------------------
+{
+  const W = 760;
+  const H = 330;
+  const y = (p) => 250 - p * (170 / 0.45);
+  const pts = [[80, 0.1], [150, 0.1], [210, 0.2], [260, 0.33], [300, 0.4], [350, 0.4], [400, 0.22], [450, 0.1]];
+  let b = T(40, 36, 'Pump and dump: how the latecomers lose', { size: 16, weight: 700 });
+  b += T(40, 60, 'Share price (illustration)', { size: 12.5, fill: C.muted });
+  for (const p of [0.1, 0.2, 0.3, 0.4]) b += L(66, y(p), 490, y(p), { stroke: C.grid, w: 1 }) + T(60, y(p) + 4, eur(p, 2), { anchor: 'end', size: 11.5, fill: C.muted });
+  b += R(230, y(0.4) - 6, 120, y(0.3) - y(0.4) + 6, C.pale, { rx: 6 });
+  b += T(262, y(0.4) - 14, 'members buy here', { anchor: 'middle', size: 12, weight: 600, fill: C.slate });
+  b += P(`M${pts.map(([x, p]) => `${x} ${r1(y(p))}`).join(' L')}`, { stroke: C.navy, w: 2.5 });
+  b += P(`M450 ${r1(y(0.1))} L490 ${r1(y(0.06))}`, { stroke: C.navy, w: 2.5, dash: '4 5' });
+  const num = (n, x, p, dy = -16) => `<circle cx="${x}" cy="${r1(y(p) + dy)}" r="11" fill="${n === 3 ? C.red : C.teal}"/>` + T(x, y(p) + dy + 4.5, String(n), { anchor: 'middle', size: 12, weight: 700, fill: C.white });
+  b += num(1, 115, 0.1) + num(2, 196, 0.27, 0) + num(3, 374, 0.4, -20) + num(4, 462, 0.1, 22);
+  const rx = 518;
+  const steps = [
+    ['Promoter buys 1 million', 'shares at €0.10'],
+    ['The chat group hears of a', '"secret breakthrough"'],
+    ['Members buy; the promoter', 'sells at about €0.40'],
+    ['Buying dries up: back', 'towards €0.10, or lower'],
+  ];
+  steps.forEach(([a, c], i) => {
+    const yy = 84 + i * 46;
+    b += `<circle cx="${rx + 10}" cy="${yy}" r="10" fill="${i === 2 ? C.red : C.teal}"/>` + T(rx + 10, yy + 4.5, String(i + 1), { anchor: 'middle', size: 11.5, weight: 700, fill: C.white });
+    b += T(rx + 28, yy + 4, a, { size: 12.5, weight: 600 }) + T(rx + 28, yy + 21, c, { size: 12.5, fill: C.muted });
+  });
+  b += R(24, 268, 712, 50, C.pale, { rx: 10 });
+  b += T(40, 289, 'The promoter earns about €300,000.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(40, 307, 'Members who bought at €0.30–0.40 lose most of their money.', { size: 12.5, fill: C.muted });
+  write('T', 'pump-and-dump.svg', doc(W, H, b, 'Pump and dump: a promoter buys 1 million shares at €0.10, a chat group is told about a secret breakthrough, members buy and push the price to €0.40, the promoter sells at about €0.40 and earns about €300,000, then the price falls back towards €0.10 or lower and the members who bought at €0.30–0.40 lose most of their money'));
+}
+
+// ---- T: the long con, week by week (lesson: relationship-and-crypto-scams) ----------------------------
+{
+  const W = 760;
+  const H = 356;
+  const ty = 192;
+  const k = 100 / 38000;
+  let b = T(40, 36, 'A typical relationship scam, week by week', { size: 16, weight: 700 });
+  b += R(40, 54, 14, 14, C.pale, { rx: 3, stroke: C.slate, dash: '3 2', sw: 1 }) + T(62, 66, 'Balance shown in the app (fake)', { size: 12.5, fill: C.muted });
+  b += L(40, ty, 720, ty, { stroke: C.navy, w: 2 });
+  b += R(48, ty - 6, 156, 12, C.light, { rx: 6 });
+  const ev = [
+    [126, 'Weeks 1–6', 'friendly chats', 'with a stranger'],
+    [290, 'Week 7', 'I made 30%', 'last month', null, true],
+    [400, 'Week 8', 'first deposit:', '€500'],
+    [520, 'Week 10', 'deposits:', '€20,000'],
+    [655, 'Week 12', 'asks to withdraw:', 'First pay 20% tax:', '€7,600', true],
+  ];
+  ev.forEach(([x, t1, t2, t3, t4, said], i) => {
+    const last = i === ev.length - 1;
+    if (i) b += `<circle cx="${x}" cy="${ty}" r="7" fill="${C.white}" stroke="${last ? C.red : C.teal}" stroke-width="3"/>`;
+    b += T(x, ty + 30, t1, { anchor: 'middle', size: 13, weight: 700, fill: last ? C.redText : C.text });
+    b += T(x, ty + 48, t2, { anchor: 'middle', size: 12, fill: C.muted, italic: said && !t4 }) + T(x, ty + 64, t3, { anchor: 'middle', size: 12, fill: C.muted, italic: said });
+    if (t4) b += T(x, ty + 80, t4, { anchor: 'middle', size: 12, fill: C.muted, italic: said });
+  });
+  const fake = (x, v, label) => {
+    const h = Math.max(3, v * k);
+    return R(x - 30, ty - 12 - h, 60, h, C.pale, { rx: 4, stroke: C.slate, dash: '4 3', sw: 1.2 }) + T(x, ty - 20 - h, label, { anchor: 'middle', size: 12.5, weight: 700 });
+  };
+  b += fake(400, 650, 'shows €650') + fake(520, 38000, 'shows €38,000');
+  b += R(24, 294, 712, 50, C.pale, { rx: 10 });
+  b += T(40, 315, 'The "tax" is one more payment to the fraudsters; then the contact disappears.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(40, 333, 'The balance was never real: the money went straight to the scammers.', { size: 12.5, fill: C.muted });
+  write('T', 'long-con-timeline.svg', doc(W, H, b, 'A typical relationship scam: weeks 1 to 6 of friendly chats; in week 7 the stranger claims 30% last month; in week 8 a first deposit of €500, and the app shows €650 a week later; in week 10 deposits of €20,000, and the app shows €38,000; in week 12 the victim asks to withdraw and is told to pay 20% tax, €7,600, after which the contact disappears'));
+}
+
+// ---- T: what "10% a month" means (lesson: why-fraud-works) -------------------------------------------
+{
+  const W = 760;
+  const H = 320;
+  const base = 240;
+  const k = 170 / 304482;
+  let b = T(40, 36, 'What "10% a month" would mean for €1,000', { size: 16, weight: 700 });
+  b += T(40, 60, 'Compounded: 1.10 to the power of 12 = 3.14 a year (calculation only)', { size: 12.5, fill: C.muted });
+  for (let i = 0; i <= 5; i++) {
+    const v = 1000 * 1.1 ** (12 * i);
+    const x = 110 + i * 110;
+    const last = i === 5;
+    const h = Math.max(2, v * k);
+    b += R(x - 32, base - h, 64, h, last ? C.red : C.teal, { rx: h > 8 ? 6 : 1 });
+    b += T(x, base - h - 8, eur(Math.round(v)), { anchor: 'middle', size: 12.5, weight: 700, fill: last ? C.redText : C.text });
+    b += T(x, base + 20, i ? `Year ${i}` : 'Start', { anchor: 'middle', size: 12, fill: C.muted });
+  }
+  b += L(60, base, 700, base, { stroke: C.navy, w: 1.5 });
+  b += R(24, 266, 712, 46, C.pale, { rx: 10 });
+  b += T(40, 285, 'No real investment does that for long. Such promises can only be paid,', { size: 12.5, fill: C.muted });
+  b += T(40, 302, "for a while, out of newer investors' money.", { size: 12.5, fill: C.muted });
+  write('T', 'ten-percent-a-month.svg', doc(W, H, b, 'A promised 10% a month, compounded, is 3.14 times a year: €1,000 would grow to about €3,138 in one year and about €304,000 in five. No real investment does that for long; such promises are paid, for a while, out of newer investors\' money'));
+}
+
+// ---- U: a rate change for a euro investor (lesson: forex) --------------------------------------------
+{
+  const W = 760;
+  const H = 286;
+  const defs = arrowDef('fx', C.slate);
+  const tile = (x, y, val, o = {}) => R(x, y, 140, 52, C.white, { rx: 10, stroke: o.stroke ?? C.light, sw: o.sw ?? 1.5 }) + T(x + 70, y + 33, val, { anchor: 'middle', size: 18, weight: 700, fill: o.fill ?? C.text });
+  let b = T(40, 36, 'EUR/USD moves from 1.10 to 1.12', { size: 16, weight: 700 });
+  b += T(250, 66, 'before', { anchor: 'middle', size: 12, weight: 600, fill: C.muted }) + T(490, 66, 'after', { anchor: 'middle', size: 12, weight: 600, fill: C.muted });
+  b += T(24, 102, 'One euro buys', { size: 13.5, weight: 700 });
+  b += tile(180, 76, '$1.10') + L(328, 102, 412, 102, { stroke: C.slate, w: 2, arrow: 'fx' }) + tile(420, 76, '$1.12');
+  b += T(576, 98, 'the euro is', { size: 12.5, fill: C.muted }) + T(576, 116, 'stronger ↑', { size: 13, weight: 700 });
+  b += T(24, 164, '$1,000 of US shares', { size: 13.5, weight: 700 }) + T(24, 182, 'is worth, in euros', { size: 12, fill: C.muted });
+  b += tile(180, 144, '€909.09') + L(328, 170, 412, 170, { stroke: C.slate, w: 2, arrow: 'fx' }) + tile(420, 144, '€892.86', { stroke: C.red, sw: 2, fill: C.redText });
+  b += T(576, 166, 'fewer euros', { size: 13, weight: 700, fill: C.redText }) + T(576, 184, 'for the same shares', { size: 12.5, fill: C.muted });
+  b += R(24, 214, 712, 52, C.pale, { rx: 10 });
+  b += T(40, 236, 'Even if the US share price does not move, its value in euros changes', { size: 12.5, fill: C.muted });
+  b += T(40, 254, 'with the exchange rate: a stronger euro means fewer euros for dollar assets.', { size: 12.5, fill: C.muted });
+  write('U', 'eur-usd-change.svg', doc(W, H, b, 'EUR/USD moves from 1.10 to 1.12: one euro now buys $1.12 instead of $1.10, so the euro is stronger, and $1,000 of US shares is worth €892.86 instead of €909.09', defs));
+}
+
+// ---- U: 2008 with and without gold (lesson: gold-and-commodities) ------------------------------------
+{
+  const W = 760;
+  const H = 316;
+  const base = 250;
+  const k = 180 / 10000;
+  let b = T(40, 36, '$10,000 through 2008, with and without gold', { size: 16, weight: 700 });
+  b += legend(70, 62, [[C.teal, 'S&P 500']]) + legend(190, 62, [[C.light, 'Gold']]);
+  const col = (x, label, sub, parts, total) => {
+    let s = '';
+    let top = base;
+    if (total < 10000) s += R(x, base - 10000 * k, 100, (10000 - total) * k - 3, C.white, { rx: 6, stroke: C.slate, dash: '5 4', sw: 1.2 });
+    for (const [v, fill, tf] of parts) {
+      s += R(x, top - v * k, 100, v * k - (parts.length > 1 ? 1.5 : 0), fill, { rx: 6 });
+      s += T(x + 50, top - (v * k) / 2 + 5, `$${v.toLocaleString('en-GB')}`, { anchor: 'middle', size: 12.5, weight: 700, fill: tf });
+      top -= v * k;
+    }
+    s += T(x + 50, base + 20, label, { anchor: 'middle', size: 12.5, weight: 700 }) + T(x + 50, base + 37, sub, { anchor: 'middle', size: 12, fill: C.muted });
+    return s;
+  };
+  b += col(40, 'Start', '', [[10000, C.teal, C.white]], 10000);
+  b += col(190, 'All in the S&P 500', 'end of 2008', [[6340, C.teal, C.white]], 6340);
+  b += col(340, '80% S&P 500, 20% gold', 'end of 2008', [[5072, C.teal, C.white], [2086, C.light, C.text]], 7158);
+  b += T(390, base - 7158 * k - 10, '$7,158', { anchor: 'middle', size: 14, weight: 700, fill: C.redText });
+  b += L(30, base, 460, base, { stroke: C.navy, w: 1.5 });
+  const rx = 490;
+  b += T(rx, 104, 'In 2008:', { size: 13.5, weight: 700 });
+  b += T(rx, 126, 'S&P 500 −36.6%', { size: 12.5, fill: C.muted }) + T(rx, 144, 'gold +4.3%', { size: 12.5, fill: C.muted });
+  b += T(rx, 182, 'Gold softened the fall:', { size: 13.5, weight: 700, fill: C.redText }) + T(rx, 200, '$818 more that year', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(rx, 236, 'In other years, such as', { size: 12.5, fill: C.muted }) + T(rx, 254, '1988–1992, gold lost money.', { size: 12.5, fill: C.muted });
+  write('U', 'gold-2008-mix.svg', doc(W, H, b, '$10,000 through 2008: entirely in the S&P 500 (−36.6%) it fell to $6,340; with 80% in the S&P 500 and 20% in gold (+4.3%) it fell to $5,072 + $2,086 = $7,158. In other years, such as 1988–1992, gold lost money'));
+}
+
+// ---- W: points or percent? (lesson: reading-market-news) ---------------------------------------------
+{
+  const W = 760;
+  const H = 262;
+  const x0 = 220;
+  const bw = 480;
+  const row = (y, level, share, result) => {
+    let s = T(24, y + 18, `Index at ${level}`, { size: 13.5, weight: 700 }) + T(24, y + 36, 'falls 80 points', { size: 12, fill: C.muted });
+    s += R(x0, y, bw * (1 - share) - 1.5, 40, C.light, { rx: 5 }) + R(x0 + bw * (1 - share) + 0.5, y, Math.max(1.5, bw * share - 0.5), 40, C.navy, { rx: 1 });
+    s += T(x0 + bw, y + 58, result, { anchor: 'end', size: 13.5, weight: 700 });
+    return s;
+  };
+  let b = T(40, 36, 'The same 80 points, two very different moves', { size: 16, weight: 700 });
+  b += T(x0, 66, 'Each bar is the whole index; the dark slice is the 80 points.', { size: 12, fill: C.muted });
+  b += row(78, '4,000', 0.02, '80 points = −2.0%') + row(156, '40,000', 0.002, '80 points = −0.2%');
+  b += T(24, 248, 'Always convert to percent before comparing markets or days.', { size: 13.5, weight: 700, fill: C.redText });
+  write('W', 'points-vs-percent.svg', doc(W, H, b, 'An index at 4,000 that falls 80 points loses 2.0%; an index at 40,000 that falls 80 points loses 0.2%. Always convert to percent before comparing'));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

@@ -37,6 +37,8 @@ Entrambe le strade portano denaro, ma con costi diversi.
 >
 > Se i nuovi negozi hanno un grande successo, il prestito era la scelta più economica. Se vanno male, la vendita di azioni era più sicura per il panificio.
 
+![Un panificio ha bisogno di 300.000 €. Un prestito al 6% costa 18.000 € di interessi ogni anno e va restituito; vendere una quota del 25% non costa interessi e non c'è nulla da restituire, ma un quarto di tutti gli utili futuri va all'investitore. Se i negozi vanno molto bene, il prestito costava meno; se faticano, vendere quote era più sicuro](../../../../lessons/A/img/loan-or-shares-bakery.svg)
+
 ## Quando un'impresa riceve denaro dalle sue azioni?
 
 Solo quando **emette nuove azioni**: quando i fondatori versano denaro, quando degli investitori entrano privatamente nell'impresa o quando vende azioni al pubblico, per esempio con un'offerta pubblica iniziale (IPO). È il **mercato primario**.

@@ -29,6 +29,8 @@ Zum Vergleich: Der S&P 500 hatte 1972–2025 eine Volatilität von 17,0 %. Gold 
 > [!NOTE] Rendite ohne Ertrag
 > Der Wert einer Aktie beruht auf Unternehmensgewinnen, der einer Anleihe auf Zinszahlungen. Die Rendite von Gold kommt nur aus Preisänderungen, bestimmt dadurch, was der nächste Käufer zu zahlen bereit ist.
 
+![$ 10.000 im Jahr 2008: komplett im S&P 500 (−36,6 %) fielen sie auf $ 6.340; mit 80 % im S&P 500 und 20 % in Gold (+4,3 %) fielen sie auf $ 5.072 + $ 2.086 = $ 7.158. In anderen Jahren, etwa 1988–1992, verlor Gold an Wert](../../../../lessons/U/img/gold-2008-mix.svg)
+
 ## Andere Rohstoffe
 
 **Rohstoffe** sind Grundstoffe wie Öl, Gas, Industriemetalle und Agrarprodukte. Privatanleger halten sie selten physisch. Ein Engagement läuft meist über:

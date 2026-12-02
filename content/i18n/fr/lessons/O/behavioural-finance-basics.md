@@ -41,6 +41,8 @@ Les biais ne sont pas de simples curiosités. Dans une étude portant sur 66 465
 > [!TIP] Le conseil de la FMA
 > Avant de prendre une décision d'investissement, la FMA recommande de prendre conscience de ces pièges, pour au moins atténuer les graves erreurs de décision, voire idéalement les éviter.
 
+![10 000 € sur cinq ans : au rendement du marché de 17,9 % par an, ils deviennent environ 22 780 € ; aux 11,4 % par an obtenus par les ménages qui ont le plus négocié, environ 17 160 €. L’écart de plus de 5 600 € venait surtout des frais de transaction](../../../../lessons/O/img/trading-costs-gap.svg)
+
 ## À retenir
 
 > [!TAKEAWAYS]

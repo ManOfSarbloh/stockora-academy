@@ -37,6 +37,8 @@ Beide Wege bringen Geld, aber mit unterschiedlichen Kosten.
 >
 > Werden die neuen Filialen ein großer Erfolg, war der Kredit die günstigere Wahl. Laufen sie schlecht, war der Aktienverkauf für die Bäckerei sicherer.
 
+![Eine Bäckerei braucht € 300.000. Ein Kredit zu 6 % kostet jedes Jahr € 18.000 Zinsen und muss zurückgezahlt werden; der Verkauf eines Anteils von 25 % kostet keine Zinsen und nichts muss zurückgezahlt werden, aber ein Viertel aller künftigen Gewinne geht an den Investor. Laufen die Filialen sehr gut, war der Kredit billiger; laufen sie schlecht, war der Verkauf von Anteilen sicherer](../../../../lessons/A/img/loan-or-shares-bakery.svg)
+
 ## Wann bekommt ein Unternehmen Geld aus seinen Aktien?
 
 Nur wenn es **neue Aktien ausgibt**: wenn Gründer Geld einbringen, wenn Investoren sich privat beteiligen oder wenn es Aktien öffentlich verkauft, zum Beispiel bei einem Börsengang (IPO). Das nennt man den **Primärmarkt**.

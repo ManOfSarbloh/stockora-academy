@@ -33,6 +33,8 @@ El fraude explota los mismos sesgos que explica la categoría O:
 > [!EXAMPLE] Lo que significa de verdad «un 10 % al mes»
 > Un estafador promete un 10 % «seguro» al mes. Con interés compuesto, eso es 1,10 elevado a 12 = **3,14**: 1.000 € se convertirían en unos 3.138 € en un año y en unos 304.000 € en cinco (1,10 elevado a 60). Ninguna inversión real hace eso durante mucho tiempo; esas promesas solo pueden pagarse, durante un tiempo, con el dinero de inversores más nuevos. (Solo un cálculo).
 
+![Un 10 % al mes prometido, compuesto, multiplica por 3,14 al año: 1000 € crecerían hasta unos 3138 € en un año y unos 304.000 € en cinco. Ninguna inversión real hace eso mucho tiempo; esas promesas se pagan, durante un tiempo, con el dinero de inversores nuevos](../../../../lessons/T/img/ten-percent-a-month.svg)
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

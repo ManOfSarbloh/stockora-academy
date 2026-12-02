@@ -28,6 +28,8 @@ Estos esquemas suelen usar acciones pequeñas y poco negociadas, en las que unas
 > [!EXAMPLE] Cómo pierden los que llegan tarde
 > Un promotor compra 1 millón de acciones a 0,10 €. Al grupo se le habla de un «avance secreto». Los miembros compran y llevan el precio a 0,40 €. El promotor lo vende todo a unos 0,40 € y gana unos 300.000 €. Las compras se agotan y el precio vuelve a bajar hacia 0,10 €, o más abajo. Los miembros que compraron a 0,30–0,40 € pierden la mayor parte de su dinero.
 
+![Pump and dump: un promotor compra 1 millón de acciones a 0,10 €, a un grupo de chat se le habla de un avance secreto, los miembros compran y llevan el precio a 0,40 €, el promotor vende a unos 0,40 € y gana unos 300.000 €; luego el precio vuelve hacia 0,10 € o menos y los miembros que compraron a 0,30 €–0,40 pierden la mayor parte de su dinero](../../../../lessons/T/img/pump-and-dump.svg)
+
 ## Los chivatazos bursátiles en las redes sociales y los finfluencers
 
 No todo consejo es un fraude, pero la FMA aconseja comprobar quién está detrás de una recomendación, su cualificación y si tiene un **interés económico**, por ejemplo mediante el marketing de afiliación (categoría O). «Finfluencer» no es un título protegido, y entre ellos hay estafadores.

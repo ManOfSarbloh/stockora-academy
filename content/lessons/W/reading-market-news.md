@@ -28,6 +28,8 @@ Index moves are often reported in **points**. Points only mean something relativ
 
 The Wiener Börse notes that newspapers often compare the ATX with other indexes, which helps judge the general mood, and that shareholders can use index moves to see whether their own investment did better or worse than the market. Compare like with like: percent with percent, and price index with price index, not with a total return index (Category G).
 
+![An index at 4,000 that falls 80 points loses 2.0%; an index at 40,000 that falls 80 points loses 0.2%. Always convert to percent before comparing](./img/points-vs-percent.svg)
+
 ## "Shares fell because…"
 
 Daily market reports usually give a reason: interest rates, a data release, an earnings report, geopolitics. Sometimes the cause is clear, for example when a company publishes surprising results (Category L). Often, though, prices are driven by many buyers and sellers with different reasons, and the explanation is chosen **after** the move. Treat "because" in a daily report as a plausible story, not a proven cause.

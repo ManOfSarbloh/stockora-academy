@@ -28,6 +28,8 @@ Investor.gov define el **riesgo** en finanzas como el grado de **incertidumbre y
 > - Fracasa el medicamento clave de una sola farmacéutica: sus acciones podrían caer un 50 %. En una cartera de 500 empresas, el efecto es minúsculo.
 > - Una recesión profunda: la mayoría de las acciones caen juntas. Una cartera de 500 acciones también cae.
 
+![Una cartera de 500 empresas: si fracasa el medicamento clave de una empresa y sus acciones caen un 50 %, la cartera solo pierde cerca de un 0,1 % (riesgo específico). En una recesión profunda la mayoría de las acciones caen a la vez y la cartera también (riesgo de mercado). Diversificar entre acciones reduce el riesgo específico, no el de mercado](../../../../lessons/P/img/specific-vs-market-risk.svg)
+
 ## Los riesgos de tener tus inversiones
 
 Tu propia cuenta conlleva algunos riesgos:

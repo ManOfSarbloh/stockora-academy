@@ -50,6 +50,8 @@ Asian markets mostly trade while Europe sleeps or has its breakfast:
 > [!MISTAKE] "Asian markets are open all day like the US"
 > Not necessarily: an order sent during the midday break waits for the afternoon session. And because of the time difference, most Asian trading happens during the European night.
 
+![Tokyo trades 09:00–11:30 and 12:30–15:30 local time. In Vienna time that is 01:00–07:30 in winter and 02:00–08:30 in summer, with the lunch break in between, so Tokyo has closed by the time Vienna opens at 09:00](./img/tokyo-from-vienna.svg)
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

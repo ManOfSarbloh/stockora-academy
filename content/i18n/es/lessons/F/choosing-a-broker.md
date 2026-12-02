@@ -39,6 +39,8 @@ Compara el coste **total** según la forma en que inviertes realmente:
 >
 > La compra cuesta 1 € + 0,5 % × 3.000 € = **16 €** en A, y 9 € + 0,1 % × 3.000 € = **12 €** en B. Al vender, los dólares se vuelven a cambiar, así que la comisión de cambio se cobra otra vez. Para esta forma de invertir, el bróker con la comisión por orden más barata es el más caro. Prueba tus propias cifras en el [comparador de costes de bróker](/tools/broker-costs).
 
+![Comprar 3000 € de una acción de EE. UU.: el bróker A cobra 1 € de comisión más un 0,5 % por el cambio de divisa, 16 € en total; el bróker B cobra 9 € más un 0,1 %, 12 € en total. La comisión de cambio se cobra de nuevo al vender](../../../../lessons/F/img/broker-costs-two-lists.svg)
+
 ## 4. Gama de productos y mercados
 
 ¿Ofrece el bróker las bolsas, acciones, ETF y tipos de orden que necesitas? ¿Puedes crear planes de ahorro? ¿Ofrece productos complejos o arriesgados hacia los que no quieres que te empujen?

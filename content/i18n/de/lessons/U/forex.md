@@ -34,6 +34,8 @@ Wechselkurse werden als Paare notiert. Die EZB veröffentlicht täglich Referenz
 
 Wechselkurse bewegen sich mit Zinsen, Inflation, Handel, Wirtschaftsnachrichten und Risikostimmung (Kategorie L). Kurzfristige Bewegungen sind sehr schwer vorherzusagen.
 
+![EUR/USD steigt von 1,10 auf 1,12: Ein Euro kauft jetzt $ 1,12 statt $ 1,10, der Euro ist also stärker, und US-Aktien um $ 1.000 sind € 892,86 statt € 909,09 wert](../../../../lessons/U/img/eur-usd-change.svg)
+
 ## Privater Devisenhandel
 
 Privatpersonen, die „Forex traden“, tun das meist über **CFDs** oder ähnliche gehebelte Produkte, nicht durch den Tausch von Währungen (Kategorie N).

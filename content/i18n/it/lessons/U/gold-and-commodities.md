@@ -29,6 +29,8 @@ Per confronto, l'S&P 500 ha avuto una volatilità del 17,0% nel 1972–2025. L'o
 > [!NOTE] Rendimento senza reddito
 > Il valore di un'azione si basa sugli utili della società; quello di un'obbligazione sui pagamenti di interessi. Il rendimento dell'oro deriva solo dalle variazioni del suo prezzo, fissato da quanto il prossimo compratore è disposto a pagare.
 
+![10.000 $ nel 2008: tutto nell'S&P 500 (−36,6%) sono scesi a 6340 $; con l'80% nell'S&P 500 e il 20% in oro (+4,3%) sono scesi a 5072 $ + 2086 $ = 7158 $. In altri anni, come il 1988–1992, l'oro ha perso](../../../../lessons/U/img/gold-2008-mix.svg)
+
 ## Le altre materie prime
 
 Le **materie prime** sono beni primari come petrolio, gas, metalli industriali e prodotti agricoli. I piccoli investitori le detengono raramente in forma fisica. L'esposizione di solito passa attraverso:

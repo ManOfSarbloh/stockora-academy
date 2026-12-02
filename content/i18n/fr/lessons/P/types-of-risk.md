@@ -28,6 +28,8 @@ Investor.gov définit le **risque** en finance comme le degré d'**incertitude e
 > - Le médicament phare d'une entreprise pharmaceutique échoue : ses actions pourraient baisser de 50 %. Dans un portefeuille de 500 entreprises, l'effet est minime.
 > - Une récession profonde : la plupart des actions baissent ensemble. Un portefeuille de 500 actions baisse lui aussi.
 
+![Un portefeuille de 500 entreprises : si le médicament phare d’une entreprise échoue et que son action chute de 50 %, le portefeuille ne perd qu’environ 0,1 % (risque spécifique). Dans une récession profonde, la plupart des actions baissent ensemble et le portefeuille aussi (risque de marché). Diversifier entre de nombreuses actions réduit le risque spécifique, pas le risque de marché](../../../../lessons/P/img/specific-vs-market-risk.svg)
+
 ## Les risques liés à la conservation de vos placements
 
 Votre compte lui-même comporte quelques risques :

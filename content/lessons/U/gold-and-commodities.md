@@ -43,6 +43,8 @@ For comparison, the S&P 500 had a volatility of 17.0% over 1972–2025. Gold als
 > [!NOTE] Return without income
 > A share's value rests on company profits; a bond's on interest payments. Gold's return comes only from changes in its price, set by what the next buyer is willing to pay.
 
+![$10,000 through 2008: entirely in the S&P 500 (−36.6%) it fell to $6,340; with 80% in the S&P 500 and 20% in gold (+4.3%) it fell to $5,072 + $2,086 = $7,158. In other years, such as 1988–1992, gold lost money](./img/gold-2008-mix.svg)
+
 ## Other commodities
 
 **Commodities** are raw materials such as oil, gas, industrial metals and agricultural products. Private investors rarely hold them physically. Exposure usually comes through:

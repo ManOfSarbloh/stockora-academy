@@ -36,6 +36,8 @@ I mercati asiatici negoziano soprattutto mentre l'Europa dorme o fa colazione:
 > [!MISTAKE] «I mercati asiatici sono aperti tutto il giorno come quelli statunitensi»
 > Non necessariamente: un ordine inviato durante la pausa di metà giornata attende la seduta pomeridiana. E a causa del fuso orario, la maggior parte della negoziazione asiatica avviene durante la notte europea.
 
+![Tokyo negozia dalle 09:00 alle 11:30 e dalle 12:30 alle 15:30 ora locale. In ora di Vienna sono le 01:00–07:30 d'inverno e le 02:00–08:30 d'estate, con la pausa pranzo in mezzo, quindi Tokyo ha già chiuso quando Vienna apre alle 09:00](../../../../lessons/E/img/tokyo-from-vienna.svg)
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

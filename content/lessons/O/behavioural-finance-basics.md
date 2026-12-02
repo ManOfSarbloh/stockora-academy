@@ -55,6 +55,8 @@ Biases are not just curiosities. In a study of 66,465 US households with account
 > [!TIP] The FMA's advice
 > Before you make an investment decision, the FMA recommends becoming aware of these traps, to at least soften serious wrong decisions or ideally avoid them.
 
+![€10,000 over five years: at the market return of 17.9% a year it grows to about €22,780; at the 11.4% a year earned by the households that traded the most, to about €17,160. The gap of more than €5,600 came mainly from trading costs](./img/trading-costs-gap.svg)
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

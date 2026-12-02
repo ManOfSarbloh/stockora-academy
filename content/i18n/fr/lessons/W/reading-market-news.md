@@ -16,6 +16,8 @@ Les variations d'indice sont souvent exprimées en **points**. Les points n'ont 
 
 La Wiener Börse note que les journaux comparent souvent l'ATX à d'autres indices, ce qui aide à juger l'humeur générale, et que les actionnaires peuvent utiliser les variations d'indice pour voir si leur propre placement a fait mieux ou moins bien que le marché. Comparez ce qui est comparable : pourcentage avec pourcentage, et indice de prix avec indice de prix, pas avec un indice de rendement total (catégorie G).
 
+![Un indice à 4 000 qui perd 80 points recule de 2,0 % ; un indice à 40 000 qui perd 80 points recule de 0,2 %. Convertissez toujours en pourcentage avant de comparer](../../../../lessons/W/img/points-vs-percent.svg)
+
 ## « Les actions ont baissé parce que… »
 
 Les comptes rendus quotidiens donnent généralement une raison : les taux d'intérêt, une publication de données, des résultats d'entreprise, la géopolitique. Parfois la cause est claire, par exemple quand une entreprise publie des résultats surprenants (catégorie L). Souvent pourtant, les cours sont portés par de nombreux acheteurs et vendeurs aux motivations diverses, et l'explication est choisie **après** le mouvement. Considérez le « parce que » d'un compte rendu quotidien comme une histoire plausible, pas comme une cause prouvée.

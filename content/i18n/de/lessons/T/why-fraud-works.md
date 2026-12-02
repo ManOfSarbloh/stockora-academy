@@ -33,6 +33,8 @@ Betrug nutzt dieselben Denkfehler, die Kategorie O erklärt:
 > [!EXAMPLE] Was „10 % im Monat“ wirklich bedeutet
 > Ein Betrüger verspricht „sichere“ 10 % im Monat. Mit Zinseszins sind das 1,10 hoch 12 = **3,14**: Aus 1.000 € würden in einem Jahr etwa 3.138 € und in fünf Jahren etwa 304.000 € (1,10 hoch 60). Keine echte Anlage schafft das lange; solche Versprechen lassen sich nur eine Zeit lang mit dem Geld neuer Anleger bezahlen. (Nur eine Rechnung.)
 
+![Versprochene 10 % im Monat ergeben mit Zinseszins das 3,14-Fache pro Jahr: € 1.000 würden in einem Jahr auf rund € 3.138 wachsen und in fünf auf rund € 304.000. Keine echte Anlage schafft das lange; solche Versprechen werden eine Zeit lang aus dem Geld neuer Anleger bezahlt](../../../../lessons/T/img/ten-percent-a-month.svg)
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

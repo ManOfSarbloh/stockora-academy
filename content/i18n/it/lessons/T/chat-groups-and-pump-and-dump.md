@@ -28,6 +28,8 @@ Questi schemi riguardano spesso azioni piccole e poco scambiate, dove pochi acqu
 > [!EXAMPLE] Come perdono gli ultimi arrivati
 > Un promotore compra 1 milione di azioni a 0,10 €. Al gruppo viene raccontata una «svolta segreta». I membri comprano, spingendo il prezzo a 0,40 €. Il promotore vende tutto intorno a 0,40 €, guadagnando circa 300.000 €. Gli acquisti si esauriscono e il prezzo torna verso 0,10 €, o più in basso. I membri che hanno comprato a 0,30–0,40 € perdono gran parte del loro denaro.
 
+![Pump and dump: un promotore compra 1 milione di azioni a 0,10 €, a un gruppo di chat viene raccontata una svolta segreta, i membri comprano e spingono il prezzo a 0,40 €, il promotore vende a circa 0,40 € e guadagna circa 300.000 €, poi il prezzo torna verso 0,10 € o più in basso e i membri che hanno comprato a 0,30 €–0,40 perdono gran parte dei loro soldi](../../../../lessons/T/img/pump-and-dump.svg)
+
 ## Dritte sulle azioni sui social media e finfluencer
 
 Non ogni dritta è una frode, ma la FMA consiglia di verificare chi c'è dietro una raccomandazione, quali qualifiche ha e se ha un **interesse economico**, per esempio tramite l'affiliate marketing (categoria O). «Finfluencer» non è una qualifica protetta, e tra loro ci sono truffatori.

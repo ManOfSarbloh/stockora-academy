@@ -36,6 +36,8 @@ Asiatische Märkte handeln meist, während Europa schläft oder frühstückt:
 > [!MISTAKE] „Asiatische Märkte haben wie die USA den ganzen Tag offen“
 > Nicht unbedingt: Eine in der Mittagspause abgeschickte Order wartet auf die Nachmittagssitzung. Und wegen des Zeitunterschieds findet der meiste asiatische Handel während der europäischen Nacht statt.
 
+![Tokio handelt von 09:00–11:30 und 12:30–15:30 Ortszeit. In Wiener Zeit ist das im Winter 01:00–07:30 und im Sommer 02:00–08:30, mit der Mittagspause dazwischen; wenn Wien um 09:00 öffnet, hat Tokio bereits geschlossen](../../../../lessons/E/img/tokyo-from-vienna.svg)
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

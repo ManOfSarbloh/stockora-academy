@@ -39,6 +39,8 @@ Comparez le coût **total** pour votre façon d'investir réelle :
 >
 > L'achat coûte 1 € + 0,5 % × 3 000 € = **16 €** chez A, et 9 € + 0,1 % × 3 000 € = **12 €** chez B. À la vente, les dollars sont reconvertis : les frais de change sont donc facturés une seconde fois. Pour cette façon d'investir, le courtier au courtage le moins cher est le plus coûteux. Essayez vos propres chiffres dans le [comparateur de frais de courtage](/tools/broker-costs).
 
+![Acheter pour 3 000 € d’une action américaine : le courtier A prend 1 € de commission plus 0,5 % de conversion de devises, soit 16 € ; le courtier B prend 9 € plus 0,1 %, soit 12 €. Les frais de change sont prélevés à nouveau à la vente](../../../../lessons/F/img/broker-costs-two-lists.svg)
+
 ## 4. La gamme de produits et les marchés
 
 Le courtier propose-t-il les Bourses, les actions, les ETF et les types d'ordres dont vous avez besoin ? Pouvez-vous mettre en place des plans d'épargne ? Propose-t-il des produits complexes ou risqués vers lesquels vous ne voulez pas être poussé ?

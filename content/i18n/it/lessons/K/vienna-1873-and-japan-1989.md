@@ -35,6 +35,8 @@ L'indice non chiuse sopra il massimo del 1989 fino al **22 febbraio 2024**, più
 > [!NOTE] Indice di prezzo e rendimento totale
 > Il Nikkei 225 è un indice di prezzo: non include i dividendi. Un investitore che reinvestiva i dividendi ha fatto un po' meglio di quanto suggerisca l'indice di prezzo, ma ha comunque aspettato moltissimo.
 
+![Nikkei 225: un record di 38.915 yen a fine 1989, sotto 20.000 a marzo 1992, circa 14.000 ad agosto 1992 e 12.879 a ottobre 1998; ha chiuso sopra il massimo del 1989 solo il 22 febbraio 2024, oltre 34 anni dopo](../../../../lessons/K/img/nikkei-1989-2024.svg)
+
 ## Che cosa insegnano questi casi
 
 1. **Il «lungo periodo» può essere più lungo del tuo orizzonte d'investimento.** Chi avesse investito in azioni giapponesi a fine 1989 a 40 anni ne avrebbe avuti 74 prima che l'indice di prezzo tornasse al punto di partenza.

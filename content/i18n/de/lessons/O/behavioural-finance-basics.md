@@ -41,6 +41,8 @@ Verzerrungen sind nicht nur Kuriositäten. In einer Studie mit 66.465 US-Haushal
 > [!TIP] Der Rat der FMA
 > Bevor du eine Anlageentscheidung triffst, empfiehlt die FMA, dir dieser Fallen bewusst zu werden, um schwere Fehlentscheidungen zumindest abzuschwächen oder im besten Fall zu vermeiden.
 
+![€ 10.000 über fünf Jahre: Mit der Marktrendite von 17,9 % pro Jahr wachsen sie auf rund € 22.780; mit den 11,4 % pro Jahr der Haushalte, die am meisten handelten, auf rund € 17.160. Die Lücke von mehr als € 5.600 kam vor allem von den Handelskosten](../../../../lessons/O/img/trading-costs-gap.svg)
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

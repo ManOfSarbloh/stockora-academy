@@ -40,6 +40,8 @@ Investor.gov defines **risk** in finance as the degree of **uncertainty and/or p
 > - A single pharmaceutical company's key drug fails: its shares might fall 50%. In a portfolio of 500 companies, the effect is tiny.
 > - A deep recession: most shares fall together. A portfolio of 500 shares falls too.
 
+![A portfolio of 500 companies: if one company's key drug fails and its shares fall 50%, the portfolio loses only about 0.1% (specific risk). In a deep recession most shares fall together and the portfolio falls too (market risk). Diversifying across shares reduces specific risk, not market risk](./img/specific-vs-market-risk.svg)
+
 ## Risks of holding your investments
 
 Your account itself carries some risks:

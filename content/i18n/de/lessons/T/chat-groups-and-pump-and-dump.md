@@ -28,6 +28,8 @@ Solche Maschen betreffen oft kleine, wenig gehandelte Aktien, bei denen schon we
 > [!EXAMPLE] Wie die Nachzügler verlieren
 > Ein Promoter kauft 1 Million Aktien zu 0,10 €. Der Gruppe wird von einem „geheimen Durchbruch“ erzählt. Mitglieder kaufen und treiben den Kurs auf 0,40 €. Der Promoter verkauft alles um etwa 0,40 € und verdient rund 300.000 €. Die Käufe versiegen, und der Kurs fällt Richtung 0,10 € zurück, oder tiefer. Die Mitglieder, die zu 0,30–0,40 € gekauft haben, verlieren den Großteil ihres Geldes.
 
+![Pump and Dump: Ein Promoter kauft 1 Million Aktien zu € 0,10, einer Chatgruppe wird von einem geheimen Durchbruch erzählt, die Mitglieder kaufen und treiben den Kurs auf € 0,40, der Promoter verkauft zu rund € 0,40 und verdient rund € 300.000, dann fällt der Kurs zurück Richtung € 0,10 oder tiefer, und die Mitglieder, die zu € 0,30–0,40 gekauft haben, verlieren den Großteil ihres Geldes](../../../../lessons/T/img/pump-and-dump.svg)
+
 ## Aktientipps in sozialen Medien und Finfluencer
 
 Nicht jeder Tipp ist Betrug, aber die FMA rät zu prüfen, wer hinter einer Empfehlung steht, welche Qualifikationen die Person hat und ob sie ein **finanzielles Interesse** hat, etwa durch Affiliate-Marketing (Kategorie O). „Finfluencer“ ist kein geschützter Titel, und es gibt Betrüger unter ihnen.
