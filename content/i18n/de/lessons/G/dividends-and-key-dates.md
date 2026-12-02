@@ -31,6 +31,8 @@ Am Ex-Tag sinkt der Wert des Unternehmens um das Geld, das es gleich auszahlt, a
 >
 > Am Ex-Tag eröffnet die Aktie bei etwa **38,80 €** (bei sonst gleichen Bedingungen). Hast du am Vortag gekauft, besitzt du eine Aktie im Wert von 38,80 € plus einen Anspruch auf 1,20 €: zusammen immer noch etwa 40 €. Die Dividende hat kein Geld aus dem Nichts geschaffen.
 
+![Vier Termine: Der Cum-Tag ist der letzte Tag, um mit Dividende zu kaufen, der Ex-Tag der erste Tag, an dem die Aktie ohne sie gehandelt wird, der Bestand am Record Date entscheidet, wer bezahlt wird, und am Zahltag wird die Dividende ausgezahlt. Eine Aktie, die am Cum-Tag bei € 40,00 schließt, eröffnet am Ex-Tag bei rund € 38,80, dazu kommen € 1,20 Dividende: insgesamt immer noch rund € 40](../../../../lessons/G/img/dividend-key-dates.svg)
+
 ## Arten von Dividenden
 
 - **Ordentliche Dividenden:** aus Gewinnen nach einem regelmäßigen Zeitplan gezahlt.

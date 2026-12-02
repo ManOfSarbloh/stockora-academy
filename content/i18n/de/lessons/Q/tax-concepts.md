@@ -26,6 +26,8 @@ In Österreich beschreibt das BMF den steuerpflichtigen Gewinn aus einem Verkauf
 > [!EXAMPLE] Buchgewinn und echter Gewinn
 > Du kaufst eine Aktie um 1.000 €. Ein Jahr später ist sie 1.300 € wert: ein **unrealisierter** Gewinn von 300 €. Verkaufst du um 1.300 €, werden die 300 € **realisiert** und steuerpflichtig. Hältst du weiter und der Kurs fällt auf 1.100 € zurück, würden beim Verkauf nur 100 € realisiert.
 
+![Du kaufst eine Aktie um € 1.000; ein Jahr später ist sie € 1.300 wert, ein unrealisierter Gewinn von € 300, der nur auf dem Papier steht. Sie fällt auf € 1.100 zurück und du verkaufst: € 100 sind realisiert, und das wird versteuert](../../../../lessons/Q/img/paper-vs-real-gain.svg)
+
 ## Abzugsteuer oder Steuererklärung?
 
 Es gibt zwei Wege, wie Steuer erhoben werden kann:

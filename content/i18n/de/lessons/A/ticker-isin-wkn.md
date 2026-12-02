@@ -31,6 +31,8 @@ Die ISIN einer österreichischen Aktie sieht also so aus: `AT` + neun Zeichen + 
 
 Die **WKN** (Wertpapierkennnummer) ist ein sechsstelliger Code aus Deutschland. Sie ist älter als die ISIN, die sie weitgehend ersetzt hat, aber bei Banken und Brokern im deutschsprachigen Raum, auch in Österreich, siehst du sie noch sehr oft. Bei in Deutschland registrierten Wertpapieren ist die WKN Teil der ISIN.
 
+![Die ISIN hat 12 Zeichen: einen Ländercode aus zwei Buchstaben wie AT für Österreich, eine neunstellige Basisnummer, die in Österreich die OeKB vergibt, und eine Prüfziffer, die Tippfehler erkennt. Ein Ticker ist ein Kurzcode, den jede Börse selbst festlegt, und nicht eindeutig; die WKN ist ein sechsstelliger deutscher Code; die ISIN ist weltweit eindeutig](../../../../lessons/A/img/isin-anatomy.svg)
+
 ## Warum das für dich wichtig ist
 
 Dasselbe Unternehmen kann mehrere verschiedene Wertpapiere haben: Stamm- und Vorzugsaktien, in verschiedenen Ländern notierte Aktien, Anleihen und von Banken ausgegebene Produkte, die die Aktie bloß *nachbilden*. Ihre Namen können fast gleich aussehen, aber jedes hat seine eigene ISIN.

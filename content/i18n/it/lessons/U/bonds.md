@@ -13,6 +13,8 @@ Investor.gov descrive un'**obbligazione** come un **titolo di debito, simile a u
 > - Ogni anno ricevi 30 € di interessi.
 > - Dopo cinque anni ricevi indietro 1.000 €, se l'emittente può pagare.
 
+![Un'obbligazione a 5 anni con valore nominale di 1000 € e cedola del 3%: presti 1000 € oggi, ricevi 30 € di interessi ogni anno e 1000 € indietro dopo cinque anni, 1150 € in totale, se l'emittente può pagare](../../../../lessons/U/img/bond-cash-flows.svg)
+
 ## Perché gli investitori comprano obbligazioni
 
 Secondo Investor.gov, le obbligazioni:

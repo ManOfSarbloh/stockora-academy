@@ -26,6 +26,8 @@ In Austria il BMF descrive la plusvalenza imponibile su una vendita come la **di
 > [!EXAMPLE] Plusvalenza sulla carta e plusvalenza reale
 > Compri un'azione per 1.000 €. Un anno dopo vale 1.300 €: una plusvalenza **non realizzata** di 300 €. Se vendi a 1.300 €, i 300 € diventano **realizzati** e imponibili. Se tieni l'azione e il prezzo torna a 1.100 €, alla vendita verrebbero realizzati solo 100 €.
 
+![Compri un'azione a 1000 €; un anno dopo vale 1300 €, una plusvalenza non realizzata di 300 € che esiste solo sulla carta. Scende di nuovo a 1100 € e vendi: si realizzano 100 €, ed è questo che viene tassato](../../../../lessons/Q/img/paper-vs-real-gain.svg)
+
 ## Ritenuta o dichiarazione dei redditi?
 
 L'imposta può essere riscossa in due modi:

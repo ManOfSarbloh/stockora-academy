@@ -40,6 +40,8 @@ Le **azioni privilegiate** scambiano alcuni diritti con altri. Tipicamente:
 >
 > In un anno negativo con soli 150.000 € da distribuire, gli azionisti privilegiati prenderebbero tutto e gli azionisti ordinari non riceverebbero nulla.
 
+![Un'azienda distribuisce 1.000.000 €: 100.000 azioni privilegiate ricevono per prime 2 € ciascuna (200.000 €) e i 800.000 € restanti fanno 2 € per ognuna delle 400.000 azioni ordinarie. In un anno cattivo con 150.000 €, va tutto alle azioni privilegiate e le ordinarie non ricevono nulla](../../../../lessons/C/img/preferred-paid-first.svg)
+
 ## Le azioni privilegiate nelle start-up
 
 Nei round di venture capital (categoria B), anche gli investitori ricevono di solito azioni privilegiate, ma con un insieme di diritti molto più ricco, come una preferenza di liquidazione e voti speciali sulle decisioni importanti. «Privilegiata» può quindi significare cose molto diverse a seconda della società.

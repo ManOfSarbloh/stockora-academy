@@ -11,6 +11,8 @@ Manche Aktien kosten Hunderte oder sogar Tausende Euro pro Stück. Mit **Aktienb
 >
 > Mit Bruchteilen kaufst du 100 € ÷ 1.000 € = **0,1 Aktien**. Steigt die Aktie um 5 % auf 1.050 €, sind deine 0,1 Aktien **105 €** wert.
 
+![Eine Aktie kostet € 1.000 und du legst € 100 an, also kaufst du 0,1 Aktien. Steigt die Aktie um 5 % auf € 1.050, sind deine 0,1 Aktien € 105 wert](../../../../lessons/C/img/fractional-share.svg)
+
 ## Wie es meist funktioniert
 
 - Du kannst Orders oft als **Geldbetrag** („kaufe um 100 €“) oder als **Stückzahl** („kaufe 0,25 Aktien“) aufgeben.

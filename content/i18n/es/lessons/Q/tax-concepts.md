@@ -26,6 +26,8 @@ En Austria, el BMF describe la ganancia imponible de una venta como la **diferen
 > [!EXAMPLE] Ganancia sobre el papel y ganancia real
 > Compras una acción por 1.000 €. Un año después vale 1.300 €: una ganancia **no realizada** de 300 €. Si vendes por 1.300 €, los 300 € pasan a estar **realizados** y tributan. Si la mantienes y el precio vuelve a bajar a 1.100 €, solo se realizarían 100 € al vender.
 
+![Compras una acción por 1000 €; un año después vale 1300 €, una ganancia no realizada de 300 € que solo existe sobre el papel. Vuelve a bajar a 1100 € y vendes: se realizan 100 €, y eso es lo que tributa](../../../../lessons/Q/img/paper-vs-real-gain.svg)
+
 ## ¿Retención o declaración de la renta?
 
 El impuesto puede cobrarse de dos formas:

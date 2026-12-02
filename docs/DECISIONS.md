@@ -648,6 +648,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Translations | 167 new strings in content/i18n/<lang>/figures.json; French uses a narrow no-break space before : ; ? and the ’ apostrophe, like the other French figures. Spanish names follow the lesson (Grande AG, Pequeña AG), German too (Groß AG, Klein AG) |
 | German numbers | Plain numbers in German figures now use a dot for thousands (1.000, 182.000), like the lesson texts; money keeps the Austrian format (€ 1.250). This also updated four older German figures |
 
+## Pictures for 12 more beginner lessons (2026-12-02)
+
+| Topic | Decision |
+|---|---|
+| Lessons | New diagrams in ticker-isin-wkn, risk-and-return, common-vs-preferred, fractional-shares, company-size-penny-meme, dividends-and-key-dates, funds-basics, risk-tolerance, tax-concepts, bonds, general-meeting-and-voting and covid-crash-2020, each placed after the section it draws, in all five languages |
+| Numbers | Every number comes from the lesson itself or is simple arithmetic on it (for example €100 growing at the lesson's yearly returns, €0.10 × 2,000,000,000 shares, 27 March as 28 days before 24 April). The ISIN picture shows the structure only, not a real ISIN. The 2020 picture shows the two figures the lesson gives (−34% from the February high, +18.0% for the year) as separate bars, not an invented price path |
+| Colours | Same rule as before: blue and white carry the picture, brand red marks only the one moment it clicks (ISIN unique worldwide, B ends lower, preferred paid first, your slice also +5%, market value, the dividend to come, NAV per unit, the stress-test question, the realised €100, your €1,000 back, the meeting day, +18.0% for 2020). Losses stay slate or dashed, never red |
+| Translations | 169 new strings in content/i18n/<lang>/figures.json, using the terms of the translated lessons (Cum-Tag/Ex-Tag/Record Date/Zahltag, Nachweisstichtag, valeur liquidative, record date in Italian). Checked in all four languages for text that does not fit; French shortened where needed ("Comme en 2008") |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

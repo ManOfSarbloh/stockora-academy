@@ -38,6 +38,8 @@ La Wiener Börse décrit l'**assemblée générale** (*Hauptversammlung*) comme 
 > - Demandez une attestation de dépôt à votre banque ; elle doit parvenir à la société au plus tard le troisième jour ouvrable avant l'assemblée.
 > - 24 avril : participez en personne, ou utilisez les modalités de vote proposées dans la convocation (par exemple une procuration).
 
+![Assemblée générale fictive d’Alpenrad AG le 24 avril : la convocation est publiée le 20 mars (au moins 28 jours avant, donc le 27 mars au plus tard) ; la date d’enregistrement est la fin du 14 avril, dixième jour avant ; une attestation de dépôt de votre banque doit parvenir à la société au plus tard le troisième jour ouvrable avant l’assemblée](../../../../lessons/V/img/agm-timeline.svg)
+
 ## Est-ce utile pour un petit actionnaire ?
 
 Un petit actionnaire change rarement l'issue d'un vote. Mais l'assemblée est l'occasion d'entendre la direction, de lire les documents et de poser des questions, et chaque voix compte dans le résultat. La convocation et les documents, publiés à l'avance, sont une lecture utile même si vous n'y assistez pas (catégorie W).

@@ -56,6 +56,8 @@ The Wiener Börse describes the **general meeting** (*Hauptversammlung*) as the 
 > - Ask your bank for a deposit confirmation; it must reach the company by the third working day before the meeting.
 > - 24 April: attend in person, or use the voting options offered in the notice (for example a proxy).
 
+![Fictional general meeting of Alpenrad AG on 24 April: the notice is published on 20 March (at least 28 days before, so 27 March at the latest); the record date is the end of 14 April, the tenth day before; a deposit confirmation from your bank must reach the company by the third working day before the meeting](./img/agm-timeline.svg)
+
 ## Is it worth it for a small shareholder?
 
 One small shareholder rarely changes a vote. But the meeting is a chance to hear management, read the documents and ask questions, and every vote counts in the result. The notice and documents, published in advance, are useful reading even if you don't attend (Category W).

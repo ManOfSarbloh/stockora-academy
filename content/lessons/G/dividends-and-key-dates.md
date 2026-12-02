@@ -47,6 +47,8 @@ On the ex-date, the company's value goes down by the cash it is about to pay out
 >
 > On the ex-date, the share opens at around **€38.80** (all other things equal). If you bought the day before, you own a share worth €38.80 plus a right to €1.20: still about €40 in total. The dividend did not create money out of nothing.
 
+![Four dates: the cum date is the last day to buy with the dividend, the ex-date the first day the share trades without it, holdings on the record date decide who is paid, and the dividend is paid on the payment date. A share closing at €40.00 on the cum date opens around €38.80 on the ex-date, plus a €1.20 dividend to come: still about €40 in total](./img/dividend-key-dates.svg)
+
 ## Types of dividends
 
 - **Ordinary (regular) dividends:** paid from profits on a regular schedule.

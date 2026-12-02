@@ -40,6 +40,8 @@ In Austria, the BMF describes the taxable gain on a sale as the **difference bet
 > [!EXAMPLE] Paper gain and real gain
 > You buy a share for €1,000. A year later it is worth €1,300: an **unrealised** gain of €300. If you sell for €1,300, the €300 becomes **realised** and taxable. If you hold on and the price falls back to €1,100, only €100 would be realised when you sell.
 
+![You buy a share for €1,000; a year later it is worth €1,300, an unrealised gain of €300 that is only on paper. It falls back to €1,100 and you sell: €100 is realised, and that is what is taxed](./img/paper-vs-real-gain.svg)
+
 ## Withholding or tax return?
 
 There are two ways tax can be collected:

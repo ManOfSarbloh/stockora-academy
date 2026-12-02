@@ -37,6 +37,8 @@ Die Aktien mit den niedrigsten Kursen heißen **Pennystocks**. Laut SEC haben so
 >
 > Stimmt, aber ein niedriger Aktienkurs sagt nichts über den Wert (denk daran: Kurs × Anzahl der Aktien = Marktkapitalisierung). Ein Unternehmen mit 2 Milliarden Aktien zu 0,05 € wird mit 100 Millionen € bewertet, und vielleicht verdient es gar nichts. Billig je Aktie ist nicht dasselbe wie billig.
 
+![Eine Aktie zu € 0,05 bei 2.000.000.000 Aktien ergibt einen Börsenwert von € 100.000.000. Damit sich der Kurs auf € 0,10 verdoppelt, muss das ganze Unternehmen € 200.000.000 wert sein](../../../../lessons/C/img/penny-price-vs-value.svg)
+
 ## Meme-Aktien
 
 Im Jänner 2021 stiegen die Aktienkurse mehrerer Unternehmen dramatisch, als begeisterte Privatanleger einstiegen und sich über soziale Medien abstimmten. Diese Aktien wurden als **Meme-Aktien** bekannt; die berühmteste war GameStop. Laut SEC hatten diese Aktien gemeinsam: große Kursbewegungen, stark schwankende Handelsvolumina, hohe Leerverkaufsquoten, häufige Erwähnungen auf Reddit und viel Medienberichterstattung. Als die Kurse dann fielen, verloren viele späte Käufer viel Geld. (Der Short Squeeze bei GameStop ist eine Fallstudie in Kategorie N.)

@@ -52,6 +52,8 @@ Not all shares of a company are the same. The two main kinds are **common shares
 >
 > In a bad year with only €150,000 to distribute, the preferred shareholders would take all of it and common shareholders would get nothing.
 
+![A company distributes €1,000,000: 100,000 preferred shares get €2 each first (€200,000), and the €800,000 left is €2 for each of 400,000 common shares. In a bad year with €150,000, all of it goes to the preferred shares and the common shares get nothing](./img/preferred-paid-first.svg)
+
 ## Preferred shares in start-ups
 
 In venture capital rounds (Category B), investors usually receive preferred shares too, but with a much richer set of rights, such as a liquidation preference and special votes on major decisions. "Preferred" can therefore mean quite different things depending on the company.

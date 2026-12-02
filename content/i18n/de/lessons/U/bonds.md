@@ -13,6 +13,8 @@ Investor.gov beschreibt eine **Anleihe** als **Schuldverschreibung, ähnlich ein
 > - Jedes Jahr bekommst du 30 € Zinsen.
 > - Nach fünf Jahren bekommst du 1.000 € zurück, sofern der Emittent zahlen kann.
 
+![Eine Anleihe mit 5 Jahren Laufzeit, € 1.000 Nennwert und 3 % Kupon: Du leihst heute € 1.000, bekommst jedes Jahr € 30 Zinsen und nach fünf Jahren € 1.000 zurück, insgesamt € 1.150, wenn der Emittent zahlen kann](../../../../lessons/U/img/bond-cash-flows.svg)
+
 ## Warum Anleger Anleihen kaufen
 
 Laut Investor.gov:

@@ -31,6 +31,8 @@ Alla data di stacco il valore della società diminuisce della liquidità che sta
 >
 > Alla data di stacco l'azione apre intorno a **38,80 €** (a parità di altre condizioni). Se hai comprato il giorno prima, possiedi un'azione che vale 38,80 € più un diritto a 1,20 €: sempre circa 40 € in totale. Il dividendo non ha creato denaro dal nulla.
 
+![Quattro date: la data cum è l'ultimo giorno per comprare con il dividendo, la data di stacco il primo giorno in cui l'azione è scambiata senza, le posizioni alla record date decidono chi viene pagato e il dividendo è versato alla data di pagamento. Un'azione che chiude a 40,00 € alla data cum apre a circa 38,80 € alla data di stacco, più 1,20 € di dividendo in arrivo: sempre circa 40 € in totale](../../../../lessons/G/img/dividend-key-dates.svg)
+
 ## Tipi di dividendo
 
 - **Dividendi ordinari:** pagati con regolarità a partire dagli utili.

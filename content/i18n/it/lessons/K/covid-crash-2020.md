@@ -34,6 +34,8 @@ La Fed agì in fretta e su scala enorme (Fed di New York):
 > [!NOTE] Non tutti i crolli si riprendono così in fretta
 > La velocità della ripresa del 2020 derivò da una combinazione specifica: uno shock improvviso esterno al sistema finanziario, e una risposta molto rapida e molto ampia della banca centrale e del governo. Le lezioni 4 e 5 mostrano crolli in cui la ripresa richiese decenni.
 
+![Le azioni USA (S&P 500) sono scese del 34% dal massimo di febbraio 2020 al 23 marzo 2020, ma il 2020 nel complesso si è chiuso a +18,0% dividendi inclusi. Cronologia: massimo del mercato e inizio della recessione a febbraio; la Fed taglia i tassi il 3 e il 15 marzo fin quasi a zero; i circuit breaker fermano le contrattazioni tre volte a marzo; minimo del mercato il 23 marzo, quando la Fed annuncia acquisti di obbligazioni nelle quantità necessarie; la recessione finisce ad aprile](../../../../lessons/K/img/covid-2020-timeline.svg)
+
 ## Che cosa insegna
 
 1. **Nessuno previde i tempi.** Lo shock arrivò dall'esterno del sistema finanziario.

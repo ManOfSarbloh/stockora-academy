@@ -15,6 +15,8 @@ Un fondo calcula su **valor liquidativo (NAV)**, normalmente cada día hábil: e
 >
 > Valor liquidativo por participación = (10.000.000 € − 50.000 €) ÷ 1.000.000 = **9,95 €**.
 
+![Un fondo tiene activos por 10.000.000 € y 50.000 € de pasivos, así que su patrimonio neto es de 9.950.000 €; dividido entre 1.000.000 participaciones, el valor liquidativo es de 9,95 € por participación](../../../../lessons/H/img/nav-per-unit.svg)
+
 ## Activos y pasivos
 
 | | Fondo activo | Fondo pasivo (indexado) |

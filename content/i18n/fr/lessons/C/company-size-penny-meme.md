@@ -37,6 +37,8 @@ Les actions au cours le plus bas sont appelées **penny stocks**. Selon la SEC, 
 >
 > C'est vrai, mais un cours bas ne dit rien de la valeur (rappel : cours × nombre d'actions = capitalisation boursière). Une entreprise de 2 milliards d'actions à 0,05 € est valorisée 100 millions d'euros, et elle peut ne rien gagner du tout. Bon marché par action ne veut pas dire bon marché.
 
+![Une action à 0,05 € avec 2 000 000 000 actions donne une valeur boursière de 100 000 000 €. Pour que le cours double à 0,10 €, toute l’entreprise doit valoir 200 000 000 €](../../../../lessons/C/img/penny-price-vs-value.svg)
+
 ## Les actions mèmes
 
 En janvier 2021, les cours de plusieurs entreprises ont grimpé de façon spectaculaire, portés par une ruée d'investisseurs particuliers enthousiastes qui se coordonnaient sur les réseaux sociaux. On les a appelées **actions mèmes** (meme stocks) ; la plus célèbre était GameStop. Selon la SEC, ces actions avaient en commun de fortes variations de cours, de fortes variations du volume d'échanges, des positions vendeuses élevées, de nombreuses mentions sur Reddit et une forte couverture médiatique. Quand les cours sont ensuite retombés, beaucoup d'acheteurs tardifs ont perdu beaucoup d'argent. (Le short squeeze de GameStop est une étude de cas de la catégorie N.)

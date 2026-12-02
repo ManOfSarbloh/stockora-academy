@@ -38,6 +38,8 @@ Die Wiener Börse beschreibt die **Hauptversammlung** als das Organ, über das d
 > - Bei der Bank eine Depotbestätigung anfordern; sie muss der Gesellschaft spätestens am dritten Werktag vor der Versammlung zugehen.
 > - 24. April: persönlich teilnehmen oder die in der Einberufung angebotenen Möglichkeiten zur Stimmabgabe nutzen (zum Beispiel eine Vollmacht).
 
+![Erfundene Hauptversammlung der Alpenrad AG am 24. April: Die Einberufung wird am 20. März veröffentlicht (mindestens 28 Tage vorher, also spätestens am 27. März); Nachweisstichtag ist das Ende des 14. April, des zehnten Tages davor; eine Depotbestätigung deiner Bank muss der Gesellschaft spätestens am dritten Werktag vor der Versammlung zugehen](../../../../lessons/V/img/agm-timeline.svg)
+
 ## Lohnt es sich für Kleinaktionäre?
 
 Ein einzelner Kleinaktionär entscheidet selten eine Abstimmung. Aber die Versammlung ist eine Gelegenheit, den Vorstand zu hören, die Unterlagen zu lesen und Fragen zu stellen, und jede Stimme zählt im Ergebnis. Die vorab veröffentlichte Einberufung und die Unterlagen sind auch dann nützliche Lektüre, wenn du nicht teilnimmst (Kategorie W).

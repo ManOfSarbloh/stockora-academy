@@ -15,6 +15,8 @@ Ein Fonds berechnet seinen **Nettoinventarwert (NAV)**, typischerweise an jedem 
 >
 > NAV je Anteil = (10.000.000 € − 50.000 €) ÷ 1.000.000 = **9,95 €**.
 
+![Ein Fonds hält Vermögen von € 10.000.000 und hat € 50.000 Verbindlichkeiten, sein Nettovermögen beträgt also € 9.950.000; geteilt durch 1.000.000 Anteile ergibt das einen NAV von € 9,95 je Anteil](../../../../lessons/H/img/nav-per-unit.svg)
+
 ## Aktiv und passiv
 
 | | Aktiver Fonds | Passiver (Index-)Fonds |

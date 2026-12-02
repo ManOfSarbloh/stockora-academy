@@ -38,6 +38,8 @@ La Wiener Börse descrive l'**assemblea degli azionisti** (*Hauptversammlung*) c
 > - Chiedi alla tua banca un'attestazione di deposito; deve arrivare alla società entro il terzo giorno lavorativo prima dell'assemblea.
 > - 24 aprile: partecipa di persona, o usa le modalità di voto previste nella convocazione (per esempio una delega).
 
+![Assemblea immaginaria di Alpenrad AG il 24 aprile: la convocazione è pubblicata il 20 marzo (almeno 28 giorni prima, quindi entro il 27 marzo); la record date è la fine del 14 aprile, decimo giorno prima; un'attestazione di deposito della tua banca deve arrivare alla società entro il terzo giorno lavorativo prima dell'assemblea](../../../../lessons/V/img/agm-timeline.svg)
+
 ## Ne vale la pena per un piccolo azionista?
 
 Un singolo piccolo azionista raramente cambia l'esito di un voto. Ma l'assemblea è un'occasione per ascoltare il management, leggere i documenti e porre domande, e ogni voto conta nel risultato. La convocazione e i documenti, pubblicati in anticipo, sono una lettura utile anche se non partecipi (categoria W).

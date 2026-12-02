@@ -19,6 +19,8 @@ Some shares cost hundreds or even thousands of euros each. **Fractional share in
 >
 > With fractional shares, you buy €100 ÷ €1,000 = **0.1 shares**. If the share rises 5% to €1,050, your 0.1 shares are worth **€105**.
 
+![A share costs €1,000 and you invest €100, so you buy 0.1 shares. If the share rises 5% to €1,050, your 0.1 shares are worth €105](./img/fractional-share.svg)
+
 ## How it usually works
 
 - You can often place orders in **money amounts** ("buy €100 worth") or in **share amounts** ("buy 0.25 shares").

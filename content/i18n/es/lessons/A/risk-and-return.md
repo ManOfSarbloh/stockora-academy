@@ -44,6 +44,8 @@ Aquí tienes dos inversiones inventadas durante cuatro años. Las dos tienen una
 
 La inversión B es mucho más volátil. Si hubieras necesitado tu dinero al final del año 2 o del año 4, podrías haber tenido mala suerte. Y como las pérdidas pesan más que ganancias iguales (un −15 % seguido de un +15 % no te devuelve al punto de partida), el crecimiento *real* de B en los cuatro años es menor que el de A, pese a tener la misma media.
 
+![100 € en dos inversiones inventadas que de media ganan un +5 % al año: A gana un 5 % cada año y acaba en 121,55 €; B gana un 25 %, pierde un 15 %, gana un 20 % y pierde un 10 %, y acaba más abajo, en 114,75 €](../../../../lessons/A/img/same-average-two-paths.svg)
+
 ## El tiempo cambia la imagen
 
 El riesgo se siente muy distinto según **cuándo necesites el dinero**:

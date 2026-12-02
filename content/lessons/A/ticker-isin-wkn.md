@@ -43,6 +43,8 @@ So an Austrian share's ISIN looks like `AT` + nine characters + one check digit.
 
 The **WKN** (Wertpapierkennnummer, "securities identification number") is a six-character code from Germany. It is older than the ISIN, which has largely replaced it, but you will still see it very often at banks and brokers in German-speaking countries, including Austria. For securities registered in Germany, the WKN is part of the ISIN.
 
+![The ISIN has 12 characters: a two-letter country code such as AT for Austria, a nine-character basic number assigned in Austria by the OeKB, and a check digit that catches typing mistakes. A ticker is a short code set by each exchange and is not unique; the WKN is a six-character German code; the ISIN is unique worldwide](./img/isin-anatomy.svg)
+
 ## Why this matters to you
 
 The same company can have several different securities: ordinary and preferred shares, shares listed in different countries, bonds, and products issued by banks that merely *track* the company's share. Their names can look almost identical, but each has its own ISIN.

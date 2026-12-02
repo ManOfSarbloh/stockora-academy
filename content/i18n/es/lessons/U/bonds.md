@@ -13,6 +13,8 @@ Investor.gov describe un **bono** como un **valor de deuda, parecido a un pagar�
 > - Cada año recibes 30 € de intereses.
 > - Al cabo de cinco años te devuelven 1.000 €, si el emisor puede pagar.
 
+![Un bono a 5 años con un valor nominal de 1000 € y un cupón del 3 %: prestas 1000 € hoy, recibes 30 € de intereses cada año y 1000 € de vuelta al cabo de cinco años, 1150 € en total, si el emisor puede pagar](../../../../lessons/U/img/bond-cash-flows.svg)
+
 ## Por qué compran bonos los inversores
 
 Según Investor.gov, los bonos:

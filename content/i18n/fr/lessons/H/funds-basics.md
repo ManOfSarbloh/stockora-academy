@@ -15,6 +15,8 @@ Un fonds calcule sa **valeur liquidative** (VL, ou NAV en anglais), généraleme
 >
 > Valeur liquidative par part = (10 000 000 € − 50 000 €) ÷ 1 000 000 = **9,95 €**.
 
+![Un fonds détient 10 000 000 € d’actifs et a 50 000 € de dettes : son actif net est donc de 9 950 000 € ; divisé par 1 000 000 parts, la valeur liquidative est de 9,95 € par part](../../../../lessons/H/img/nav-per-unit.svg)
+
 ## Actif et passif
 
 | | Fonds actif | Fonds passif (indiciel) |

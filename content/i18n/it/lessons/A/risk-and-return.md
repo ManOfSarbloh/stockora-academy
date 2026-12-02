@@ -44,6 +44,8 @@ Ecco due investimenti inventati su quattro anni. Entrambi rendono in media il +5
 
 L'investimento B è molto più volatile. Se avessi avuto bisogno del tuo denaro alla fine del secondo o del quarto anno, avresti potuto essere sfortunato. E poiché le perdite pesano più dei guadagni di pari entità (un −15% seguito da un +15% non ti riporta al punto di partenza), la crescita *effettiva* di B nei quattro anni è inferiore a quella di A, nonostante la stessa media.
 
+![100 € in due investimenti inventati che rendono entrambi in media il +5% l'anno: A guadagna il 5% ogni anno e finisce a 121,55 €; B guadagna il 25%, perde il 15%, guadagna il 20% e perde il 10%, e finisce più in basso, a 114,75 €](../../../../lessons/A/img/same-average-two-paths.svg)
+
 ## Il tempo cambia il quadro
 
 Il rischio si percepisce in modo molto diverso a seconda di **quando ti serve il denaro**:

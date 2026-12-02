@@ -28,6 +28,8 @@ Riguarda la psicologia. Molte persone sopravvalutano la propria tolleranza quand
 >
 > Terresti duro, venderesti o compreresti di più? Se pensi onestamente che venderesti nel panico, una quota di azioni più bassa potrebbe essere più adatta a te, perché vendere sul fondo trasforma un calo temporaneo in una perdita permanente.
 
+![50.000 € investiti interamente in azioni: un anno come il 2008 (−36,6%) lascia circa 31.700 €, un anno come il 1931 (−43,8%) circa 28.100 €. Terresti duro, venderesti o compreresti di più?](../../../../lessons/M/img/stress-test-50000.svg)
+
 ## Abbinare rischio e rendimento
 
 La guida della SEC è diretta: tutti gli investimenti comportano qualche rischio, e la ricompensa per assumersi il rischio è la possibilità di un rendimento maggiore. Un investitore aggressivo accetta la possibilità di perdite in cambio di risultati migliori; un investitore prudente preferisce preservare l'investimento iniziale.

@@ -40,6 +40,8 @@ Les **actions de préférence** échangent certains droits contre d'autres. En g
 >
 > Une mauvaise année, avec seulement 150 000 € à distribuer, les détenteurs d'actions de préférence prendraient tout et les actionnaires ordinaires ne recevraient rien.
 
+![Une entreprise distribue 1 000 000 € : 100 000 actions de préférence reçoivent d’abord 2 € chacune (200 000 €), et les 800 000 € restants font 2 € pour chacune des 400 000 actions ordinaires. Une année difficile, avec 150 000 €, tout va aux actions de préférence et les actions ordinaires ne reçoivent rien](../../../../lessons/C/img/preferred-paid-first.svg)
+
 ## Les actions de préférence dans les start-up
 
 Lors des tours de capital-risque (catégorie B), les investisseurs reçoivent généralement aussi des actions de préférence, mais avec des droits bien plus étendus, comme une préférence de liquidation et des votes spéciaux sur les grandes décisions. « De préférence » peut donc signifier des choses assez différentes selon l'entreprise.

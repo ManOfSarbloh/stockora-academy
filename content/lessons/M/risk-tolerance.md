@@ -42,6 +42,8 @@ This is about psychology. Many people overestimate their tolerance when markets 
 >
 > Would you hold on, sell, or buy more? If you honestly think you would sell in panic, a lower share of stocks may suit you better, because selling at the bottom turns a temporary fall into a permanent loss.
 
+![€50,000 invested entirely in shares: a year like 2008 (−36.6%) leaves about €31,700, a year like 1931 (−43.8%) about €28,100. Would you hold on, sell, or buy more?](./img/stress-test-50000.svg)
+
 ## Matching risk and return
 
 The SEC's guide is blunt: all investments involve some risk, and the reward for taking on risk is the potential for greater return. An aggressive investor accepts the chance of losses for better results; a conservative investor prefers to preserve the original investment.

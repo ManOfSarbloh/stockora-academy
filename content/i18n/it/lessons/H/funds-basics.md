@@ -15,6 +15,8 @@ Un fondo calcola il proprio **valore patrimoniale netto (NAV)**, di solito ogni 
 >
 > NAV per quota = (10.000.000 € − 50.000 €) ÷ 1.000.000 = **9,95 €**.
 
+![Un fondo detiene attività per 10.000.000 € e ha 50.000 € di passività, quindi il suo patrimonio netto è 9.950.000 €; diviso per 1.000.000 quote, il NAV è 9,95 € per quota](../../../../lessons/H/img/nav-per-unit.svg)
+
 ## Gestione attiva e passiva
 
 | | Fondo a gestione attiva | Fondo passivo (indicizzato) |

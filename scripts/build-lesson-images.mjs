@@ -865,4 +865,346 @@ function write(topic, name, svg) {
   write('W', 'quote-line-annotated.svg', doc(W, H, b, 'A fictional quote line: Alpenrad AG, Prime Market, high 31.40, low 30.10, close 30.20 eD, −3.8%, volume 182,000, turnover €5.5 million; eD means ex-dividend, so most of the fall is the €1.10 dividend deduction'));
 }
 
+// ---- A: how a share is identified (lesson: ticker-isin-wkn) -------------------------------------
+{
+  const W = 760;
+  const H = 380;
+  const bx = 40;
+  const by = 84;
+  const s = 40;
+  const cx = (i) => bx + i * (s + 6);
+  let b = T(40, 36, 'How a share is identified', { size: 16, weight: 700 });
+  b += T(40, 70, 'The ISIN always has 12 characters', { size: 14, weight: 700 });
+  for (let i = 0; i < 12; i++) {
+    const country = i < 2;
+    const check = i === 11;
+    b += R(cx(i), by, s, 46, country ? C.teal : check ? C.white : C.pale, { rx: 6, stroke: country ? C.teal : check ? C.navy : C.light, sw: check ? 2 : 1.5 });
+    if (country) b += T(cx(i) + s / 2, by + 30, 'AT'[i], { anchor: 'middle', size: 18, weight: 700, fill: C.white });
+  }
+  b += T(cx(11) + s / 2, by + 29, '0–9', { anchor: 'middle', size: 12, weight: 700, fill: C.navy });
+  const part = (i1, i2, lines) => {
+    const x1 = cx(i1);
+    const x2 = cx(i2) + s;
+    const m = (x1 + x2) / 2;
+    return P(`M${x1} ${by + 56} v6 H${x2} v-6`, { stroke: C.slate }) + lines.map((l, j) => T(m, by + 84 + j * 17, l, { anchor: 'middle', size: j ? 12 : 13, weight: j ? 500 : 700, fill: j ? C.muted : C.text })).join('');
+  };
+  b += part(0, 1, ['Country code', 'AT = Austria', 'DE = Germany']);
+  b += part(2, 10, ['Basic number', '9 letters or digits, assigned', 'in Austria by the OeKB']);
+  b += part(11, 11, ['Check digit', 'catches typing', 'mistakes']);
+  b += T(40, 240, 'Three codes you will meet', { size: 14, weight: 700 });
+  const cards = [
+    ['Ticker', 'Short code from each', 'exchange; not unique'],
+    ['WKN', '6 characters; German', 'code, common in Austria'],
+    ['ISIN', '12 characters; one security,', 'unique worldwide'],
+  ];
+  cards.forEach(([t1, t2, t3], i) => {
+    const x = 40 + i * 232;
+    const isin = i === 2;
+    b += R(x, 254, 216, 82, C.white, { rx: 10, stroke: isin ? C.red : C.light, sw: isin ? 2 : 1.5 });
+    b += T(x + 16, 280, t1, { size: 14, weight: 700, fill: isin ? C.redText : C.text });
+    b += T(x + 16, 301, t2, { size: 12.5, fill: C.muted }) + T(x + 16, 319, t3, { size: 12.5, weight: isin ? 700 : 500, fill: isin ? C.text : C.muted });
+  });
+  b += T(40, 364, "Before you buy, compare the ISIN with the one on the company's investor-relations page.", { size: 12.5, fill: C.muted });
+  write('A', 'isin-anatomy.svg', doc(W, H, b, 'The ISIN has 12 characters: a two-letter country code such as AT for Austria, a nine-character basic number assigned in Austria by the OeKB, and a check digit that catches typing mistakes. A ticker is a short code set by each exchange and is not unique; the WKN is a six-character German code; the ISIN is unique worldwide'));
+}
+
+// ---- A: same average, different path (lesson: risk-and-return) ---------------------------------
+{
+  const W = 760;
+  const H = 320;
+  const A = [100, 105, 110.25, 115.7625, 121.550625];
+  const B = [100, 125, 106.25, 127.5, 114.75];
+  const xs = [76, 162, 248, 334, 420];
+  const y = (v) => 270 - (v - 95) * (190 / 35);
+  let b = T(40, 36, '€100 in two investments that both average +5% a year', { size: 16, weight: 700 });
+  b += legend(80, 64, [[C.teal, 'A: +5% every year']]) + legend(290, 64, [[C.navy, 'B: +25%, −15%, +20%, −10%']]);
+  for (const v of [100, 110, 120, 130]) b += L(66, y(v), 430, y(v), { stroke: C.grid, w: 1 }) + T(62, y(v) + 4, eur(v), { anchor: 'end', size: 11.5, fill: C.muted });
+  const line = (vals, color) =>
+    P(`M${vals.map((v, i) => `${xs[i]} ${r1(y(v))}`).join(' L')}`, { stroke: color, w: 2.5 }) +
+    vals.map((v, i) => `<circle cx="${xs[i]}" cy="${r1(y(v))}" r="4.5" fill="${C.white}" stroke="${color}" stroke-width="2.5"/>`).join('');
+  b += line(A, C.teal) + line(B, C.navy);
+  b += T(432, y(A[4]) + 5, `A: ${eur(A[4], 2)}`, { size: 13, weight: 700 });
+  b += T(432, y(B[4]) + 5, `B: ${eur(B[4], 2)}`, { size: 13, weight: 700 });
+  ['Start', 'Year 1', 'Year 2', 'Year 3', 'Year 4'].forEach((l, i) => (b += T(xs[i], 294, l, { anchor: 'middle', size: 12, fill: C.muted })));
+  const rx = 536;
+  b += R(rx - 16, 84, 216, 198, C.pale, { rx: 12 });
+  b += T(rx, 110, 'Same average:', { size: 13, weight: 700 }) + T(rx, 128, '+5% a year', { size: 13, weight: 700 });
+  b += T(rx, 148, 'B swings far more.', { size: 12.5, fill: C.muted });
+  b += T(rx, 182, 'After four years', { size: 12.5, fill: C.muted });
+  b += T(rx, 201, 'B ends lower:', { size: 14, weight: 700, fill: C.redText });
+  b += T(rx, 220, '€114.75 vs €121.55', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(rx, 252, 'After −15%, +15% is not', { size: 12.5, fill: C.muted }) + T(rx, 270, 'enough to get back.', { size: 12.5, fill: C.muted });
+  write('A', 'same-average-two-paths.svg', doc(W, H, b, '€100 in two made-up investments that both average +5% a year: A gains 5% every year and ends at €121.55; B gains 25%, loses 15%, gains 20% and loses 10%, and ends lower at €114.75'));
+}
+
+// ---- C: preferred shares are paid first (lesson: common-vs-preferred) -----------------------------
+{
+  const W = 760;
+  const H = 320;
+  const x0 = 230;
+  const bw = 480; // €1,000,000
+  let b = T(40, 36, 'Who is paid first when profit is distributed?', { size: 16, weight: 700 });
+  b += legend(x0, 64, [[C.teal, 'Preferred shares']]) + legend(x0 + 180, 64, [[C.light, 'Common shares']]);
+  b += T(24, 100, 'Good year', { size: 13.5, weight: 700 }) + T(24, 118, '€1,000,000 to distribute', { size: 12, fill: C.muted });
+  b += R(x0, 82, bw * 0.2 - 1.5, 44, C.teal, { rx: 6 }) + R(x0 + bw * 0.2 + 1.5, 82, bw * 0.8 - 1.5, 44, C.light, { rx: 6 });
+  b += T(x0 + bw * 0.1, 109, '€200,000', { anchor: 'middle', size: 12.5, weight: 700, fill: C.white });
+  b += T(x0 + bw * 0.6, 109, '€800,000', { anchor: 'middle', size: 12.5, weight: 700 });
+  b += T(x0, 146, '100,000 preferred × €2', { size: 12, fill: C.muted }) + T(x0 + bw, 146, '400,000 common shares: €2 each', { anchor: 'end', size: 12, fill: C.muted });
+  b += T(24, 192, 'Bad year', { size: 13.5, weight: 700 }) + T(24, 210, '€150,000 to distribute', { size: 12, fill: C.muted });
+  b += R(x0, 174, bw * 0.15 - 1.5, 44, C.teal, { rx: 6 }) + R(x0 + bw * 0.15 + 1.5, 174, bw * 0.85 - 1.5, 44, C.white, { rx: 6, stroke: C.light, dash: '5 4' });
+  b += T(x0 + bw * 0.075, 201, '€150,000', { anchor: 'middle', size: 11.5, weight: 700, fill: C.white });
+  b += T(x0 + bw * 0.575, 201, 'nothing left for common shares', { anchor: 'middle', size: 12.5, weight: 600, fill: C.muted });
+  b += T(x0, 238, 'all of it goes to the preferred shares', { size: 12, fill: C.muted });
+  b += R(24, 256, 712, 50, C.pale, { rx: 10 });
+  b += T(40, 277, 'Preferred shares are paid first.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(40, 296, 'Common shares get what is left, but usually carry the vote and the full upside.', { size: 12.5, fill: C.muted });
+  write('C', 'preferred-paid-first.svg', doc(W, H, b, 'A company distributes €1,000,000: 100,000 preferred shares get €2 each first (€200,000), and the €800,000 left is €2 for each of 400,000 common shares. In a bad year with €150,000, all of it goes to the preferred shares and the common shares get nothing'));
+}
+
+// ---- C: a slice of a share (lesson: fractional-shares) ---------------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const x0 = 220;
+  const slices = (y, w, label, fill) => {
+    let s = '';
+    for (let i = 0; i < 10; i++) s += R(x0 + i * w, y, w - 2, 44, i === 0 ? fill : C.pale, { rx: 4, stroke: i === 0 ? fill : C.light, sw: 1 });
+    return s + T(x0 + (w - 2) / 2, y + 27, label, { anchor: 'middle', size: 12, weight: 700, fill: C.white });
+  };
+  let b = T(40, 36, '€100 in a €1,000 share', { size: 16, weight: 700 });
+  b += T(24, 92, 'One share: €1,000', { size: 13.5, weight: 700 }) + T(24, 110, 'you invest €100', { size: 12, fill: C.muted });
+  b += slices(74, 44, '€100', C.teal);
+  b += T(x0, 142, '€100 ÷ €1,000 = 0.1 shares', { size: 13, weight: 700 });
+  b += T(24, 192, 'The share rises 5%', { size: 13.5, weight: 700 }) + T(24, 210, 'to €1,050', { size: 12, fill: C.muted });
+  b += slices(174, 44 * 1.05, '€105', C.red);
+  b += T(x0, 242, 'Your 0.1 shares are now worth €105: also +5%', { size: 13, weight: 700, fill: C.redText });
+  b += T(24, 282, 'A fraction is not cheaper than a whole share: what matters is how much money you invest.', { size: 12.5, fill: C.muted });
+  write('C', 'fractional-share.svg', doc(W, H, b, 'A share costs €1,000 and you invest €100, so you buy 0.1 shares. If the share rises 5% to €1,050, your 0.1 shares are worth €105'));
+}
+
+// ---- C: price per share is not value (lesson: company-size-penny-meme) ---------------------------
+{
+  const W = 760;
+  const H = 320;
+  const tile = (x, y, w, top, val, o = {}) =>
+    R(x, y, w, 64, C.white, { rx: 10, stroke: o.stroke ?? C.light, sw: o.sw ?? 1.5 }) +
+    T(x + w / 2, y + 24, top, { anchor: 'middle', size: 12, fill: C.muted }) +
+    T(x + w / 2, y + 50, val, { anchor: 'middle', size: 18, weight: 700, fill: o.valFill ?? C.text });
+  const op = (x, y, s) => T(x, y + 40, s, { anchor: 'middle', size: 20, weight: 700, fill: C.slate });
+  const row = (y, price, value, o) =>
+    tile(40, y, 160, 'Share price', price) + op(220, y, '×') + tile(240, y, 220, 'Number of shares', '2,000,000,000') + op(480, y, '=') + tile(500, y, 236, 'Market value', value, o);
+  let b = T(40, 36, 'A low share price says nothing about value', { size: 16, weight: 700 });
+  b += T(40, 68, 'Market value = share price × number of shares', { size: 13, weight: 600, fill: C.muted });
+  b += row(82, '€0.05', '€100,000,000', { stroke: C.red, sw: 2, valFill: C.redText });
+  b += T(40, 190, 'To double to €0.10, the company must be worth twice as much:', { size: 13, weight: 600 });
+  b += row(204, '€0.10', '€200,000,000');
+  b += T(40, 300, 'Cheap per share is not the same as cheap, and the company may earn nothing at all.', { size: 12.5, fill: C.muted });
+  write('C', 'penny-price-vs-value.svg', doc(W, H, b, 'A share at €0.05 with 2,000,000,000 shares means a market value of €100,000,000. For the price to double to €0.10, the whole company must be worth €200,000,000'));
+}
+
+// ---- G: the key dates of a dividend (lesson: dividends-and-key-dates) -----------------------------
+{
+  const W = 760;
+  const H = 344;
+  const defs = arrowDef('dd', C.slate);
+  const marks = [
+    [100, 'Cum date', 'last day to buy', 'with the dividend'],
+    [268, 'Ex-date', 'first day trading', 'without it'],
+    [436, 'Record date', 'holdings on this day', 'decide who is paid'],
+    [640, 'Payment date', 'the dividend', 'is paid out'],
+  ];
+  let b = T(40, 36, 'Four dates decide who gets the dividend', { size: 16, weight: 700 });
+  b += L(60, 100, 486, 100, { stroke: C.navy, w: 2 }) + L(486, 100, 600, 100, { stroke: C.navy, w: 2, dash: '4 6' }) + L(600, 100, 700, 100, { stroke: C.navy, w: 2 });
+  marks.forEach(([x, t1, t2, t3]) => {
+    b += `<circle cx="${x}" cy="100" r="7" fill="${C.white}" stroke="${C.teal}" stroke-width="3"/>`;
+    b += T(x, 80, t1, { anchor: 'middle', size: 13.5, weight: 700 });
+    b += T(x, 126, t2, { anchor: 'middle', size: 12, fill: C.muted }) + T(x, 142, t3, { anchor: 'middle', size: 12, fill: C.muted });
+  });
+  b += R(40, 170, 250, 92, C.pale, { rx: 10 });
+  b += T(60, 198, 'Cum date: the share closes at', { size: 12.5, fill: C.muted });
+  b += T(60, 236, '€40.00', { size: 22, weight: 700 });
+  b += L(298, 216, 366, 216, { stroke: C.slate, w: 2, arrow: 'dd' });
+  b += R(376, 170, 344, 92, C.pale, { rx: 10 });
+  b += T(396, 198, 'Ex-date: it opens around', { size: 12.5, fill: C.muted });
+  b += T(396, 236, '€38.80', { size: 22, weight: 700 });
+  b += T(486, 235, '+ €1.20 dividend to come', { size: 14, weight: 700, fill: C.redText });
+  b += R(24, 280, 712, 44, C.white, { rx: 10, stroke: C.light });
+  b += T(40, 307, 'Still about €40 in total: the dividend does not create money out of nothing.', { size: 13, weight: 600 });
+  write('G', 'dividend-key-dates.svg', doc(W, H, b, 'Four dates: the cum date is the last day to buy with the dividend, the ex-date the first day the share trades without it, holdings on the record date decide who is paid, and the dividend is paid on the payment date. A share closing at €40.00 on the cum date opens around €38.80 on the ex-date, plus a €1.20 dividend to come: still about €40 in total', defs));
+}
+
+// ---- H: net asset value per unit (lesson: funds-basics) ----------------------------------------------
+{
+  const W = 760;
+  const H = 312;
+  const tile = (x, w, top, val, o = {}) =>
+    R(x, 80, w, 70, C.white, { rx: 10, stroke: o.stroke ?? C.light, sw: o.sw ?? 1.5 }) +
+    T(x + w / 2, 104, top, { anchor: 'middle', size: 12, fill: C.muted }) +
+    T(x + w / 2, 134, val, { anchor: 'middle', size: 18, weight: 700, fill: o.valFill ?? C.text });
+  const op = (x, s) => T(x, 123, s, { anchor: 'middle', size: 20, weight: 700, fill: C.slate });
+  let b = T(40, 36, 'What one fund unit is worth: the NAV', { size: 16, weight: 700 });
+  b += T(40, 64, 'NAV per unit = (assets − liabilities) ÷ number of units', { size: 13, weight: 600, fill: C.muted });
+  b += tile(24, 150, 'Assets', '€10,000,000') + op(190, '−') + tile(206, 120, 'Liabilities', '€50,000') + op(346, '÷') + tile(366, 150, 'Units', '1,000,000');
+  b += op(536, '=') + tile(556, 180, 'NAV per unit', '€9.95', { stroke: C.red, sw: 2, valFill: C.redText });
+  b += P('M24 160 v6 H326 v-6', { stroke: C.slate });
+  b += T(175, 186, 'net assets: €9,950,000', { anchor: 'middle', size: 12.5, weight: 600, fill: C.muted });
+  b += R(24, 208, 712, 84, C.pale, { rx: 10 });
+  b += T(40, 234, 'Each unit is an equal slice of the whole portfolio.', { size: 13, weight: 700 });
+  b += T(40, 256, 'The NAV is usually calculated every business day.', { size: 12.5, fill: C.muted });
+  b += T(40, 276, 'Traditional funds are bought and sold at a price based on it.', { size: 12.5, fill: C.muted });
+  write('H', 'nav-per-unit.svg', doc(W, H, b, 'A fund holds assets of €10,000,000 and has €50,000 of liabilities, so its net assets are €9,950,000; divided by 1,000,000 units, the NAV is €9.95 per unit'));
+}
+
+// ---- M: a stress test with real history (lesson: risk-tolerance) ---------------------------------
+{
+  const W = 760;
+  const H = 344;
+  const base = 280;
+  const full = 190;
+  const bars = [
+    ['Start', 50000, null],
+    ['A year like 2008', 31700, '−36.6%'],
+    ['A year like 1931', 28100, '−43.8%'],
+  ];
+  let b = T(40, 36, '€50,000 in shares, in the worst years of the past', { size: 16, weight: 700 });
+  bars.forEach(([label, v, loss], i) => {
+    const x = 44 + i * 150;
+    const h = (v / 50000) * full;
+    if (loss) {
+      b += R(x, base - full, 90, full - h - 3, C.white, { rx: 6, stroke: C.slate, dash: '5 4', sw: 1.2 });
+      b += T(x + 45, base - full + (full - h) / 2 + 4, loss, { anchor: 'middle', size: 13, weight: 700, fill: C.slate });
+    }
+    b += R(x, base - h, 90, h, C.teal, { rx: 6 });
+    if (loss) b += T(x + 45, base - h + 22, 'about', { anchor: 'middle', size: 11.5, fill: C.white });
+    b += T(x + 45, base - h + (loss ? 40 : 26), eur(v), { anchor: 'middle', size: 13.5, weight: 700, fill: C.white });
+    b += T(x + 45, base + 20, label, { anchor: 'middle', size: 12.5, weight: 600 });
+  });
+  b += T(44, 330, 'Calendar-year returns of US shares (Damodaran)', { size: 11.5, fill: C.muted });
+  const rx = 470;
+  b += T(rx, 84, 'Ability: can you afford it?', { size: 13.5, weight: 700 });
+  b += T(rx, 104, 'Time until you need the money,', { size: 12.5, fill: C.muted }) + T(rx, 122, 'income, emergency fund', { size: 12.5, fill: C.muted });
+  b += T(rx, 158, 'Willingness: can you stand it?', { size: 13.5, weight: 700 });
+  b += T(rx, 178, 'The real test comes in a crash,', { size: 12.5, fill: C.muted }) + T(rx, 196, 'when the news is frightening.', { size: 12.5, fill: C.muted });
+  b += T(rx, 236, 'Would you hold on,', { size: 14, weight: 700, fill: C.redText }) + T(rx, 256, 'sell, or buy more?', { size: 14, weight: 700, fill: C.redText });
+  b += T(rx, 292, 'Selling at the bottom turns a temporary', { size: 12.5, fill: C.muted }) + T(rx, 310, 'fall into a permanent loss.', { size: 12.5, fill: C.muted });
+  write('M', 'stress-test-50000.svg', doc(W, H, b, '€50,000 invested entirely in shares: a year like 2008 (−36.6%) leaves about €31,700, a year like 1931 (−43.8%) about €28,100. Would you hold on, sell, or buy more?'));
+}
+
+// ---- Q: unrealised and realised gains (lesson: tax-concepts) ---------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const y = (v) => 240 - (v - 1000) * (140 / 300);
+  const pts = [[90, 1000], [280, 1300], [470, 1100]];
+  let b = T(40, 36, 'A gain is taxed when it is realised', { size: 16, weight: 700 });
+  b += L(50, y(1000), 500, y(1000), { stroke: C.grid, w: 1.2, dash: '3 4' });
+  b += L(280, y(1000), 280, y(1300) + 9, { stroke: C.teal, w: 2.5, dash: '5 4' });
+  b += T(270, 176, '€300', { anchor: 'end', size: 13, weight: 700, fill: C.teal });
+  b += R(466, y(1100) + 1, 8, y(1000) - y(1100) - 1, C.red, { rx: 2 });
+  b += T(482, 224, '€100', { size: 13, weight: 700, fill: C.redText });
+  b += P(`M${pts.map(([x, v]) => `${x} ${r1(y(v))}`).join(' L')}`, { stroke: C.navy, w: 2.5 });
+  pts.forEach(([x, v]) => (b += `<circle cx="${x}" cy="${r1(y(v))}" r="6" fill="${C.white}" stroke="${C.navy}" stroke-width="2.5"/>`));
+  b += T(90, 266, 'You buy: €1,000', { anchor: 'middle', size: 13, weight: 700 });
+  b += T(280, 86, 'A year later: €1,300', { anchor: 'middle', size: 13, weight: 700 });
+  b += T(470, 266, 'You sell: €1,100', { anchor: 'middle', size: 13, weight: 700 });
+  const rx = 552;
+  b += R(rx, 92, 14, 4, C.teal, { rx: 2 }) + T(rx + 22, 98, '€300 unrealised', { size: 13, weight: 700 });
+  b += T(rx, 118, 'only on paper; not taxed', { size: 12.5, fill: C.muted }) + T(rx, 136, 'while you hold', { size: 12.5, fill: C.muted });
+  b += R(rx, 168, 14, 14, C.red, { rx: 3 }) + T(rx + 22, 180, '€100 realised', { size: 13, weight: 700, fill: C.redText });
+  b += T(rx, 200, 'when you sell: this is', { size: 12.5, fill: C.muted }) + T(rx, 218, 'what is taxed', { size: 12.5, fill: C.muted });
+  b += T(rx, 254, 'Selling at €1,300 would', { size: 12.5, fill: C.muted }) + T(rx, 272, 'have realised all €300.', { size: 12.5, fill: C.muted });
+  write('Q', 'paper-vs-real-gain.svg', doc(W, H, b, 'You buy a share for €1,000; a year later it is worth €1,300, an unrealised gain of €300 that is only on paper. It falls back to €1,100 and you sell: €100 is realised, and that is what is taxed'));
+}
+
+// ---- U: what a bond pays (lesson: bonds) -------------------------------------------------------------
+{
+  const W = 760;
+  const H = 348;
+  const axis = 236;
+  const k = 0.15; // px per euro
+  const xs = [250, 340, 430, 520, 610];
+  const bw = 64;
+  const c = 30 * k;
+  let b = T(40, 36, 'A 5-year bond: €1,000 at a 3% coupon', { size: 16, weight: 700 });
+  b += box(24, 128, 170, 70, ['Today', 'you lend €1,000'], { fill: C.white, stroke: C.slate });
+  b += T(24, 226, 'Paid only if the', { size: 12, fill: C.muted }) + T(24, 243, 'issuer can pay.', { size: 12, fill: C.muted });
+  b += L(214, axis, 660, axis, { stroke: C.navy, w: 1.5 });
+  xs.forEach((x, i) => {
+    b += R(x - bw / 2, axis - c, bw, c, C.teal, { rx: 1.5 });
+    b += T(x, axis + 20, `Year ${i + 1}`, { anchor: 'middle', size: 12.5, fill: C.muted });
+    if (i < 4) b += T(x, axis - c - 8, '€30', { anchor: 'middle', size: 13, weight: 700 });
+  });
+  const ph = 1000 * k;
+  const top = axis - c - 2 - ph;
+  b += R(xs[4] - bw / 2, top, bw, ph, C.red, { rx: 6 });
+  b += T(xs[4], top + 30, '€1,000', { anchor: 'middle', size: 13, weight: 700, fill: C.white }) + T(xs[4], top + 47, 'back', { anchor: 'middle', size: 12, weight: 600, fill: C.white });
+  b += T(xs[4], top - 10, '€1,030', { anchor: 'middle', size: 14, weight: 700 });
+  b += legend(250, 280, [[C.teal, 'Interest: 3% of €1,000 = €30 a year'], [C.red, 'At the end: your €1,000 back']]);
+  b += T(250, 334, 'In total: €150 interest + €1,000 back = €1,150', { size: 13.5, weight: 700 });
+  write('U', 'bond-cash-flows.svg', doc(W, H, b, 'A 5-year bond with a face value of €1,000 and a 3% coupon: you lend €1,000 today, receive €30 interest each year and €1,000 back after five years, €1,150 in total, if the issuer can pay'));
+}
+
+// ---- V: the dates of a general meeting (lesson: general-meeting-and-voting) -----------------------
+{
+  const W = 760;
+  const H = 300;
+  const x = (d) => 60 + d * (600 / 35);
+  const ty = 112;
+  const mark = (d, stroke) => `<circle cx="${r1(x(d))}" cy="${ty}" r="7" fill="${C.white}" stroke="${stroke}" stroke-width="3"/>`;
+  let b = T(40, 36, "Alpenrad AG's general meeting (fictional): the key dates", { size: 16, weight: 700 });
+  b += L(x(0), ty, x(35), ty, { stroke: C.navy, w: 2 });
+  b += L(x(7), ty - 10, x(7), ty + 10, { stroke: C.slate, w: 2 });
+  b += mark(0, C.teal) + mark(25, C.teal) + mark(35, C.red);
+  b += T(x(0), 90, '20 March', { anchor: 'middle', size: 13.5, weight: 700 });
+  b += T(x(0), 138, 'notice', { anchor: 'middle', size: 12, fill: C.muted }) + T(x(0), 154, 'published', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(x(7), 90, '27 March', { anchor: 'middle', size: 12.5, weight: 600, fill: C.slate });
+  b += L(x(7), ty + 12, x(7), 162, { stroke: C.slate, w: 1, dash: '2 3' });
+  b += T(x(7), 180, 'latest day for the notice', { anchor: 'middle', size: 12, fill: C.muted }) + T(x(7), 196, '(at least 28 days before)', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(x(25), 90, '14 April', { anchor: 'middle', size: 13.5, weight: 700 });
+  b += T(x(25), 138, 'record date, end of day:', { anchor: 'middle', size: 12, fill: C.muted }) + T(x(25), 154, 'your holding counts', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(x(35), 90, '24 April', { anchor: 'middle', size: 13.5, weight: 700, fill: C.redText }) + T(x(35), 138, 'general meeting', { anchor: 'middle', size: 13, weight: 700, fill: C.redText });
+  b += P(`M${r1(x(25))} 182 v6 H${r1(x(35))} v-6`, { stroke: C.slate });
+  b += T(x(35), 210, 'Ask your bank for a deposit confirmation;', { anchor: 'end', size: 12.5, fill: C.muted });
+  b += T(x(35), 228, 'it must reach the company by the 3rd working day before.', { anchor: 'end', size: 12.5, fill: C.muted });
+  b += T(40, 266, 'Shares bought after the record date give no right to attend;', { size: 12.5, fill: C.muted });
+  b += T(40, 284, "shares sold after it don't take the right away.", { size: 12.5, fill: C.muted });
+  write('V', 'agm-timeline.svg', doc(W, H, b, 'Fictional general meeting of Alpenrad AG on 24 April: the notice is published on 20 March (at least 28 days before, so 27 March at the latest); the record date is the end of 14 April, the tenth day before; a deposit confirmation from your bank must reach the company by the third working day before the meeting'));
+}
+
+// ---- K: 2020 in two numbers and a timeline (lesson: covid-crash-2020) -----------------------------
+{
+  const W = 760;
+  const H = 344;
+  const zero = 190;
+  const k = 3; // px per percentage point
+  let b = T(40, 36, '2020: a record-fast fall, then a fast rebound', { size: 16, weight: 700 });
+  b += T(40, 66, 'US shares (S&P 500)', { size: 12.5, weight: 600, fill: C.muted });
+  b += R(60, zero, 110, 34 * k, C.slate, { rx: 6 });
+  b += T(115, zero + 34 * k - 14, '−34%', { anchor: 'middle', size: 16, weight: 700, fill: C.white });
+  b += T(115, 160, 'From the February', { anchor: 'middle', size: 12, fill: C.muted }) + T(115, 176, 'high to 23 March', { anchor: 'middle', size: 12, fill: C.muted });
+  b += R(200, zero - 18 * k, 110, 18 * k, C.red, { rx: 6 });
+  b += T(255, zero - 18 * k - 10, '+18.0%', { anchor: 'middle', size: 16, weight: 700, fill: C.redText });
+  b += T(255, 210, 'All of 2020,', { anchor: 'middle', size: 12, fill: C.muted }) + T(255, 226, 'incl. dividends', { anchor: 'middle', size: 12, fill: C.muted });
+  b += L(40, zero, 330, zero, { stroke: C.navy, w: 1.5 });
+  b += T(40, 330, 'Sources: New York Fed, NBER, Damodaran', { size: 11.5, fill: C.muted });
+  const ev = [
+    ['Feb', 'Market high; US recession begins'],
+    ['3 Mar', 'Fed cuts its rate by 0.5 points'],
+    ['15 Mar', 'Another 1 point, to near zero'],
+    ['Mar', 'Trading halted 3 times by circuit breakers'],
+    ['23 Mar', 'Market low: 34% below the high'],
+    ['23 Mar', 'Fed to buy bonds "in the amounts needed"'],
+    ['Apr', 'US recession ends (NBER)'],
+    ['Dec', 'Year ends +18.0% incl. dividends'],
+  ];
+  b += L(376, 84, 376, 84 + 7 * 30, { stroke: C.grid, w: 2 });
+  ev.forEach(([d, t], i) => {
+    const yy = 84 + i * 30;
+    const last = i === ev.length - 1;
+    b += `<circle cx="376" cy="${yy}" r="5" fill="${last ? C.red : C.teal}"/>`;
+    b += T(392, yy + 4.5, d, { size: 12.5, weight: 700, fill: last ? C.redText : C.text }) + T(462, yy + 4.5, t, { size: 12, fill: last ? C.text : C.muted, weight: last ? 700 : 500 });
+  });
+  write('K', 'covid-2020-timeline.svg', doc(W, H, b, 'US shares (S&P 500) fell 34% from their February 2020 high to 23 March 2020, but 2020 as a whole ended +18.0% including dividends. Timeline: market high and recession begins in February; the Fed cuts rates on 3 and 15 March to near zero; circuit breakers halt trading three times in March; market low on 23 March, when the Fed says it will buy bonds in the amounts needed; the recession ends in April'));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

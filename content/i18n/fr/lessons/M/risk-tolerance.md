@@ -28,6 +28,8 @@ Il s'agit de psychologie. Beaucoup de gens surestiment leur tolérance quand les
 >
 > Tiendriez-vous bon, vendriez-vous ou achèteriez-vous davantage ? Si vous pensez honnêtement que vous vendriez dans la panique, une part d'actions plus faible vous conviendra peut-être mieux, car vendre au plus bas transforme une baisse temporaire en perte définitive.
 
+![50 000 € entièrement investis en actions : une année comme 2008 (−36,6 %) laisse environ 31 700 €, une année comme 1931 (−43,8 %) environ 28 100 €. Tiendriez-vous bon, vendriez-vous ou achèteriez-vous plus ?](../../../../lessons/M/img/stress-test-50000.svg)
+
 ## Accorder risque et rendement
 
 Le guide de la SEC est direct : tout placement comporte un certain risque, et la récompense pour la prise de risque est la possibilité d'un rendement plus élevé. Un investisseur offensif accepte le risque de pertes pour obtenir de meilleurs résultats ; un investisseur prudent préfère préserver la mise de départ.

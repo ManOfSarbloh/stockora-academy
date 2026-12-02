@@ -27,6 +27,8 @@ A fund calculates its **net asset value (NAV)**, typically every business day: t
 >
 > NAV per unit = (€10,000,000 − €50,000) ÷ 1,000,000 = **€9.95**.
 
+![A fund holds assets of €10,000,000 and has €50,000 of liabilities, so its net assets are €9,950,000; divided by 1,000,000 units, the NAV is €9.95 per unit](./img/nav-per-unit.svg)
+
 ## Active and passive
 
 | | Active fund | Passive (index) fund |

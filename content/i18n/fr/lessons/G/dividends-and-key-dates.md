@@ -31,6 +31,8 @@ Le jour du détachement, la valeur de l'entreprise diminue de l'argent qu'elle s
 >
 > Le jour du détachement, l'action ouvre aux alentours de **38,80 €** (toutes choses égales par ailleurs). Si vous l'avez achetée la veille, vous possédez une action qui vaut 38,80 € plus un droit à 1,20 € : toujours environ 40 € au total. Le dividende n'a pas créé d'argent à partir de rien.
 
+![Quatre dates : le dernier jour avec droit est le dernier jour pour acheter avec le dividende, la date de détachement est le premier jour où l’action se négocie sans lui, les positions à la date d’enregistrement décident qui est payé, et le dividende est versé à la date de paiement. Une action qui clôture à 40,00 € le dernier jour avec droit ouvre vers 38,80 € à la date de détachement, plus 1,20 € de dividende à venir : toujours environ 40 € au total](../../../../lessons/G/img/dividend-key-dates.svg)
+
 ## Les types de dividendes
 
 - **Les dividendes ordinaires (réguliers) :** versés à partir des bénéfices selon un calendrier régulier.

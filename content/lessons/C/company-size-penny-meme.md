@@ -51,6 +51,8 @@ The very lowest-priced stocks are called **penny stocks**. According to the SEC,
 >
 > True, but a low share price says nothing about value (remember: price × number of shares = market cap). A company with 2 billion shares at €0.05 is valued at €100 million, and it may earn nothing at all. Cheap per share is not the same as cheap.
 
+![A share at €0.05 with 2,000,000,000 shares means a market value of €100,000,000. For the price to double to €0.10, the whole company must be worth €200,000,000](./img/penny-price-vs-value.svg)
+
 ## Meme stocks
 
 In January 2021, the share prices of several companies rose dramatically as excited individual investors piled in, coordinating on social media. These became known as **meme stocks**; the most famous was GameStop. According to the SEC, these stocks shared large price moves, large swings in trading volume, high short interest, frequent mentions on Reddit and heavy media coverage. As prices then fell, many late buyers lost a lot of money. (The GameStop short squeeze is a case study in Category N.)

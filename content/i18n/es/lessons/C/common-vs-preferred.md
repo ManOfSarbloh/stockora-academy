@@ -40,6 +40,8 @@ Las **acciones preferentes** cambian unos derechos por otros. Normalmente:
 >
 > En un mal año con solo 150.000 € para repartir, los accionistas preferentes se lo llevarían todo y los ordinarios no recibirían nada.
 
+![Una empresa reparte 1.000.000 €: 100.000 acciones preferentes reciben primero 2 € cada una (200.000 €), y los 800.000 € restantes son 2 € para cada una de las 400.000 acciones ordinarias. En un mal año con 150.000 €, todo va a las acciones preferentes y las ordinarias no reciben nada](../../../../lessons/C/img/preferred-paid-first.svg)
+
 ## Acciones preferentes en las startups
 
 En las rondas de capital riesgo (categoría B), los inversores también suelen recibir acciones preferentes, pero con un conjunto de derechos mucho más amplio, como una preferencia de liquidación y votos especiales en decisiones importantes. Así que «preferente» puede significar cosas bastante distintas según la empresa.

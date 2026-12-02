@@ -27,6 +27,8 @@ Investor.gov describes a **bond** as a **debt security, like an IOU**. Borrowers
 > - Each year you receive €30 in interest.
 > - After five years you receive €1,000 back, if the issuer can pay.
 
+![A 5-year bond with a face value of €1,000 and a 3% coupon: you lend €1,000 today, receive €30 interest each year and €1,000 back after five years, €1,150 in total, if the issuer can pay](./img/bond-cash-flows.svg)
+
 ## Why investors buy bonds
 
 According to Investor.gov, bonds:

@@ -37,6 +37,8 @@ Le azioni con il prezzo più basso si chiamano **penny stock**. Secondo la SEC, 
 >
 > Vero, ma un prezzo basso per azione non dice nulla sul valore (ricorda: prezzo × numero di azioni = capitalizzazione di mercato). Una società con 2 miliardi di azioni a 0,05 € vale 100 milioni di euro, e potrebbe non guadagnare nulla. Economica per azione non significa economica.
 
+![Un'azione a 0,05 € con 2.000.000.000 azioni significa un valore di mercato di 100.000.000 €. Perché il prezzo raddoppi a 0,10 €, l'intera azienda deve valere 200.000.000 €](../../../../lessons/C/img/penny-price-vs-value.svg)
+
 ## Le meme stock
 
 Nel gennaio 2021, i prezzi delle azioni di diverse società sono saliti in modo spettacolare quando investitori privati entusiasti si sono riversati su di esse, coordinandosi sui social network. Sono diventate note come **meme stock**; la più famosa era GameStop. Secondo la SEC, queste azioni avevano in comune forti variazioni di prezzo, forti oscillazioni dei volumi, un'elevata quota di vendite allo scoperto, frequenti menzioni su Reddit e un'ampia copertura mediatica. Quando poi i prezzi sono scesi, molti compratori arrivati tardi hanno perso molto denaro. (Lo short squeeze di GameStop è un caso di studio nella categoria N.)

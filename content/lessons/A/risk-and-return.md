@@ -54,6 +54,8 @@ Here are two made-up investments over four years. Both average +5% per year:
 
 Investment B is far more volatile. If you had needed your money at the end of year 2 or year 4, you could have been unlucky. And because losses hurt more than equal gains help (a −15% followed by +15% does not get you back to the start), the *actual* growth of B over the four years is lower than A's, despite the same average.
 
+![€100 in two made-up investments that both average +5% a year: A gains 5% every year and ends at €121.55; B gains 25%, loses 15%, gains 20% and loses 10%, and ends lower at €114.75](./img/same-average-two-paths.svg)
+
 ## Time changes the picture
 
 Risk feels very different depending on **when you need the money**:

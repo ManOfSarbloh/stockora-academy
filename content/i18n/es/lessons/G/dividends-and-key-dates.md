@@ -31,6 +31,8 @@ En la fecha ex-dividendo, el valor de la empresa baja en el efectivo que está a
 >
 > En la fecha ex-dividendo, la acción abre en torno a **38,80 €** (sin otros cambios). Si compraste el día anterior, tienes una acción que vale 38,80 € más un derecho a 1,20 €: sigue siendo unos 40 € en total. El dividendo no ha creado dinero de la nada.
 
+![Cuatro fechas: el último día con derecho es el último día para comprar con el dividendo, la fecha ex-dividendo es el primer día en que la acción cotiza sin él, las posiciones en la fecha de registro deciden quién cobra y el dividendo se paga en la fecha de pago. Una acción que cierra a 40,00 € el último día con derecho abre a unos 38,80 € en la fecha ex-dividendo, más 1,20 € de dividendo por cobrar: sigue siendo unos 40 € en total](../../../../lessons/G/img/dividend-key-dates.svg)
+
 ## Tipos de dividendos
 
 - **Dividendos ordinarios:** se pagan con cargo a los beneficios según un calendario regular.

@@ -40,6 +40,8 @@ Nicht alle Aktien eines Unternehmens sind gleich. Die zwei Hauptarten sind **Sta
 >
 > In einem schlechten Jahr mit nur 150.000 € zum Ausschütten bekämen die Vorzugsaktionäre alles und die Stammaktionäre nichts.
 
+![Ein Unternehmen schüttet € 1.000.000 aus: 100.000 Vorzugsaktien bekommen zuerst je € 2 (€ 200.000), die übrigen € 800.000 ergeben € 2 für jede der 400.000 Stammaktien. In einem schlechten Jahr mit € 150.000 geht alles an die Vorzugsaktien und die Stammaktien bekommen nichts](../../../../lessons/C/img/preferred-paid-first.svg)
+
 ## Vorzugsaktien bei Start-ups
 
 Bei Risikokapitalrunden (Kategorie B) bekommen Investoren meist ebenfalls Vorzugsaktien, aber mit viel mehr Rechten, etwa einer Liquidationspräferenz und besonderen Stimmrechten bei wichtigen Entscheidungen. „Vorzug“ kann also je nach Unternehmen ganz Verschiedenes bedeuten.

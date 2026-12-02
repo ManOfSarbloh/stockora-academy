@@ -34,6 +34,8 @@ La Fed actuó deprisa y a una escala enorme (Reserva Federal de Nueva York):
 > [!NOTE] No todos los cracs se recuperan tan deprisa
 > La rapidez de la recuperación de 2020 se debió a una combinación concreta: un golpe repentino desde fuera del sistema financiero y una respuesta muy rápida y muy grande del banco central y del Gobierno. Las lecciones 4 y 5 muestran cracs en los que la recuperación tardó décadas.
 
+![Las acciones de EE. UU. (S&P 500) cayeron un 34 % desde su máximo de febrero de 2020 hasta el 23 de marzo de 2020, pero el año 2020 en conjunto acabó con un +18,0 % incluidos los dividendos. Cronología: máximo del mercado e inicio de la recesión en febrero; la Fed baja los tipos el 3 y el 15 de marzo hasta casi cero; los circuit breakers detienen la negociación tres veces en marzo; mínimo del mercado el 23 de marzo, cuando la Fed anuncia que comprará bonos en las cantidades necesarias; la recesión termina en abril](../../../../lessons/K/img/covid-2020-timeline.svg)
+
 ## Lo que enseña
 
 1. **Nadie predijo el momento.** El golpe llegó desde fuera del sistema financiero.

@@ -44,6 +44,8 @@ Voici deux placements inventés sur quatre ans. Tous deux affichent une moyenne 
 
 Le placement B est bien plus volatil. Si vous aviez eu besoin de votre argent à la fin de l'année 2 ou de l'année 4, vous auriez pu être malchanceux. Et comme les pertes font plus de mal que des gains équivalents ne font de bien (un −15 % suivi d'un +15 % ne vous ramène pas au point de départ), la croissance *réelle* de B sur les quatre ans est inférieure à celle de A, malgré la même moyenne.
 
+![100 € dans deux placements fictifs qui rapportent tous deux +5 % par an en moyenne : A gagne 5 % chaque année et finit à 121,55 € ; B gagne 25 %, perd 15 %, gagne 20 % puis perd 10 %, et finit plus bas, à 114,75 €](../../../../lessons/A/img/same-average-two-paths.svg)
+
 ## Le temps change la donne
 
 Le risque se vit très différemment selon **le moment où vous avez besoin de l'argent** :

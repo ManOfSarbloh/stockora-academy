@@ -11,6 +11,8 @@ Certaines actions coûtent des centaines, voire des milliers d'euros chacune. L'
 >
 > Avec les fractions d'actions, vous achetez 100 € ÷ 1 000 € = **0,1 action**. Si l'action monte de 5 % à 1 050 €, vos 0,1 action valent **105 €**.
 
+![Une action coûte 1 000 € et vous investissez 100 € : vous achetez donc 0,1 action. Si l’action monte de 5 % à 1 050 €, votre part de 0,1 action vaut 105 €](../../../../lessons/C/img/fractional-share.svg)
+
 ## Comment cela fonctionne généralement
 
 - Vous pouvez souvent passer des ordres en **montants** (« acheter pour 100 € ») ou en **nombre d'actions** (« acheter 0,25 action »).

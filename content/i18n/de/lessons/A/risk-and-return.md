@@ -44,6 +44,8 @@ Hier sind zwei erfundene Anlagen über vier Jahre. Beide bringen im Schnitt +5 %
 
 Anlage B ist viel volatiler. Hättest du dein Geld am Ende von Jahr 2 oder Jahr 4 gebraucht, hättest du Pech haben können. Und weil Verluste stärker schaden, als gleich große Gewinne helfen (−15 % und danach +15 % bringen dich nicht zum Ausgangspunkt zurück), ist das *tatsächliche* Wachstum von B über die vier Jahre trotz desselben Durchschnitts niedriger als das von A.
 
+![€ 100 in zwei erfundenen Anlagen, die beide im Schnitt +5 % pro Jahr bringen: A gewinnt jedes Jahr 5 % und endet bei € 121,55; B gewinnt 25 %, verliert 15 %, gewinnt 20 % und verliert 10 % und endet tiefer, bei € 114,75](../../../../lessons/A/img/same-average-two-paths.svg)
+
 ## Die Zeit verändert das Bild
 
 Risiko fühlt sich ganz anders an, je nachdem, **wann du das Geld brauchst**:

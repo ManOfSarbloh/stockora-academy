@@ -13,6 +13,8 @@ Investor.gov décrit une **obligation** comme un **titre de créance, une sorte 
 > - Chaque année, vous recevez 30 € d'intérêts.
 > - Au bout de cinq ans, vous récupérez 1 000 €, si l'émetteur peut payer.
 
+![Une obligation à 5 ans d’une valeur nominale de 1 000 € avec un coupon de 3 % : vous prêtez 1 000 € aujourd’hui, recevez 30 € d’intérêts chaque année et récupérez 1 000 € au bout de cinq ans, soit 1 150 € au total, si l’émetteur peut payer](../../../../lessons/U/img/bond-cash-flows.svg)
+
 ## Pourquoi les investisseurs achètent des obligations
 
 Selon Investor.gov, les obligations :

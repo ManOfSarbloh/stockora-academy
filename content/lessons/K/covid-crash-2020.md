@@ -48,6 +48,8 @@ The Fed acted fast and on a huge scale (New York Fed):
 > [!NOTE] Not every crash recovers this fast
 > The speed of the 2020 recovery came from a specific mix: a sudden shock from outside the financial system, and a very fast and very large response from the central bank and the government. Lessons 4 and 5 show crashes where recovery took decades.
 
+![US shares (S&P 500) fell 34% from their February 2020 high to 23 March 2020, but 2020 as a whole ended +18.0% including dividends. Timeline: market high and recession begins in February; the Fed cuts rates on 3 and 15 March to near zero; circuit breakers halt trading three times in March; market low on 23 March, when the Fed says it will buy bonds in the amounts needed; the recession ends in April](./img/covid-2020-timeline.svg)
+
 ## What it teaches
 
 1. **Nobody predicted the timing.** The shock came from outside the financial system.

@@ -26,6 +26,8 @@ En Autriche, le BMF décrit la plus-value imposable d'une vente comme la **diff�
 > [!EXAMPLE] Plus-value sur le papier et plus-value réelle
 > Vous achetez une action 1 000 €. Un an plus tard, elle vaut 1 300 € : une plus-value **latente** de 300 €. Si vous vendez à 1 300 €, les 300 € deviennent **réalisés** et imposables. Si vous la conservez et que le cours redescend à 1 100 €, seuls 100 € seraient réalisés lors de la vente.
 
+![Vous achetez une action 1 000 € ; un an plus tard, elle vaut 1 300 €, une plus-value latente de 300 € qui n’existe que sur le papier. Elle retombe à 1 100 € et vous vendez : 100 € sont réalisés, et c’est ce qui est imposé](../../../../lessons/Q/img/paper-vs-real-gain.svg)
+
 ## Retenue à la source ou déclaration ?
 
 L'impôt peut être perçu de deux manières :

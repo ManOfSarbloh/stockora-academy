@@ -31,6 +31,8 @@ Así que el ISIN de una acción austriaca tiene la forma `AT` + nueve caracteres
 
 El **WKN** (Wertpapierkennnummer, «número de identificación de valores») es un código alemán de seis caracteres. Es más antiguo que el ISIN, que lo ha sustituido en gran parte, pero todavía lo verás muy a menudo en bancos y brókeres de los países de habla alemana, también en Austria. En los valores registrados en Alemania, el WKN forma parte del ISIN.
 
+![El ISIN tiene 12 caracteres: un código de país de dos letras, como AT para Austria, un número básico de nueve caracteres que en Austria asigna la OeKB y un dígito de control que detecta errores de tecleo. Un ticker es un código corto que fija cada bolsa y no es único; el WKN es un código alemán de seis caracteres; el ISIN es único en todo el mundo](../../../../lessons/A/img/isin-anatomy.svg)
+
 ## Por qué te importa
 
 Una misma empresa puede tener varios valores distintos: acciones ordinarias y preferentes, acciones que cotizan en distintos países, bonos y productos emitidos por bancos que solo *siguen* la acción de la empresa. Sus nombres pueden parecer casi idénticos, pero cada uno tiene su propio ISIN.

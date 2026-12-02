@@ -28,6 +28,8 @@ Tiene que ver con la psicología. Mucha gente sobrestima su tolerancia cuando lo
 >
 > ¿Aguantarías, venderías o comprarías más? Si crees sinceramente que venderías presa del pánico, quizá te convenga una proporción menor de acciones, porque vender en el fondo convierte una caída temporal en una pérdida permanente.
 
+![50.000 € invertidos por completo en acciones: un año como 2008 (−36,6 %) deja unos 31.700 €, un año como 1931 (−43,8 %), unos 28.100 €. ¿Aguantarías, venderías o comprarías más?](../../../../lessons/M/img/stress-test-50000.svg)
+
 ## Ajustar riesgo y rentabilidad
 
 La guía de la SEC lo dice sin rodeos: toda inversión implica algún riesgo, y la recompensa por asumirlo es la posibilidad de una mayor rentabilidad. Un inversor agresivo acepta la posibilidad de pérdidas a cambio de mejores resultados; uno conservador prefiere preservar la inversión inicial.

@@ -38,6 +38,8 @@ La Wiener Börse describe la **junta general** (*Hauptversammlung*) como el órg
 > - Pide a tu banco una confirmación de depósito; debe llegar a la empresa como muy tarde el tercer día hábil anterior a la junta.
 > - 24 de abril: asiste en persona o usa las opciones de voto que ofrece la convocatoria (por ejemplo, un representante).
 
+![Junta general inventada de Alpenrad AG el 24 de abril: la convocatoria se publica el 20 de marzo (al menos 28 días antes, es decir, como muy tarde el 27 de marzo); la fecha de registro es el final del 14 de abril, el décimo día anterior; una confirmación de depósito de tu banco debe llegar a la empresa como muy tarde el tercer día hábil anterior a la junta](../../../../lessons/V/img/agm-timeline.svg)
+
 ## ¿Le compensa a un pequeño accionista?
 
 Un pequeño accionista rara vez cambia el resultado de una votación. Pero la junta es una ocasión para escuchar a la dirección, leer los documentos y hacer preguntas, y cada voto cuenta en el resultado. La convocatoria y los documentos, que se publican con antelación, son una lectura útil aunque no asistas (categoría W).

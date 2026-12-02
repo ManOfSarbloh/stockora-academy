@@ -28,6 +28,8 @@ Hier geht es um Psychologie. Viele Menschen überschätzen ihre Toleranz, wenn d
 >
 > Würdest du durchhalten, verkaufen oder mehr kaufen? Glaubst du ehrlich, dass du in Panik verkaufen würdest, passt ein kleinerer Aktienanteil vielleicht besser zu dir, denn wer am Tief verkauft, macht aus einem vorübergehenden Rückgang einen dauerhaften Verlust.
 
+![€ 50.000 komplett in Aktien angelegt: Ein Jahr wie 2008 (−36,6 %) lässt rund € 31.700 übrig, ein Jahr wie 1931 (−43,8 %) rund € 28.100. Würdest du halten, verkaufen oder nachkaufen?](../../../../lessons/M/img/stress-test-50000.svg)
+
 ## Risiko und Rendite abstimmen
 
 Der Leitfaden der SEC ist deutlich: Alle Anlagen bergen ein gewisses Risiko, und die Belohnung für das Eingehen von Risiko ist die Möglichkeit einer höheren Rendite. Ein offensiver Anleger nimmt die Möglichkeit von Verlusten für bessere Ergebnisse in Kauf; ein vorsichtiger Anleger will lieber die ursprüngliche Anlage erhalten.
