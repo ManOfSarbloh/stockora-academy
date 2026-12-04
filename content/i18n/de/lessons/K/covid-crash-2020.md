@@ -34,6 +34,13 @@ Die Fed handelte schnell und in riesigem Umfang (New York Fed):
 > [!NOTE] Nicht jeder Crash erholt sich so schnell
 > Die Geschwindigkeit der Erholung 2020 kam aus einer besonderen Mischung: einem plötzlichen Schock von außerhalb des Finanzsystems und einer sehr schnellen und sehr großen Reaktion von Zentralbank und Regierung. Die Lektionen 4 und 5 zeigen Crashs, nach denen die Erholung Jahrzehnte dauerte.
 
+> [!EXAMPLE] 10.000 € durch den Crash von 2020
+> - Am Hoch im Februar 2020 angelegt, waren 10.000 € am 23. März noch rund **6.600 €** wert (−34 %).
+> - Um von dort wieder auf 10.000 € zu kommen, mussten die Kurse um rund **52 %** steigen (10.000 € ÷ 6.600 € = 1,52), nicht um 34 %.
+> - Zu Jahresbeginn 2020 angelegt und bis Jahresende gehalten, wurden aus 10.000 € im S&P 500 mit Dividenden rund **11.800 €** (+18,0 %, Damodaran).
+>
+> Wer nahe am Tief verkauft hätte, hätte aus einem vorübergehenden Rückgang einen dauerhaften Verlust von rund 3.400 € gemacht. (Nur Rechnung; Währungseffekte nicht berücksichtigt.)
+
 ![US-Aktien (S&P 500) fielen vom Hoch im Februar 2020 bis zum 23. März 2020 um 34 %, doch das ganze Jahr 2020 endete mit +18,0 % inklusive Dividenden. Zeitleiste: Markthoch und Beginn der Rezession im Februar; die Fed senkt die Zinsen am 3. und 15. März auf nahe null; Circuit Breaker stoppen den Handel im März dreimal; Markttief am 23. März, als die Fed ankündigt, Anleihen in den nötigen Mengen zu kaufen; die Rezession endet im April](../../../../lessons/K/img/covid-2020-timeline.svg)
 
 ## Was er lehrt

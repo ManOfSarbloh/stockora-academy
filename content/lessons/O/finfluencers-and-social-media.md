@@ -29,6 +29,14 @@ In its January 2025 information on finfluencers, the FMA advises checking, befor
 > [!WARNING] "Finfluencer" is not a protected title
 > The FMA points out that anyone can call themselves a finfluencer, and that there are **fraudulent black sheep** among them. Category T shows how to check whether a person or firm is authorised.
 
+> [!EXAMPLE] The three questions, applied (made-up)
+> A video says: "I turned €1,000 into €10,000 with this app. Use my link and get a free share!"
+> 1. **Who is behind it?** No training or experience is mentioned, only screenshots of gains.
+> 2. **Financial interest?** "Use my link" points to affiliate marketing: the creator may earn a commission on every sign-up.
+> 3. **How credible?** A tenfold gain says nothing about the risk taken or the losses not shown.
+>
+> Three open questions are reason enough to wait. Before signing up anywhere, check the provider in the FMA's company database (Category T).
+
 ## Why social media amplifies biases
 
 Social media combines several biases from this category:

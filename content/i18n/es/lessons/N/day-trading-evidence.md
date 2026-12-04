@@ -17,6 +17,13 @@ El supervisor francés de los mercados, la **AMF**, pidió a los proveedores aut
 
 La AMF concluyó que el estudio confirmaba el riesgo extremadamente alto de estas formas de trading, que no son adecuadas para la inmensa mayoría de los inversores particulares.
 
+> [!EXAMPLE] Media y mediana
+> Cinco clientes inventados terminan cuatro años con resultados de −300 €, −900 €, −1.800 €, −4.000 € y −48.000 €.
+> - La **mediana**, el resultado del medio, es una pérdida de **1.800 €**: dos perdieron menos y dos más.
+> - La **media** es (300 € + 900 € + 1.800 € + 4.000 € + 48.000 €) ÷ 5 = una pérdida de **11.000 €**, arrastrada hacia arriba por una sola pérdida muy grande.
+>
+> Las cifras de la AMF tienen la misma forma: una pérdida mediana de 1.843 €, pero una pérdida media de 10.887 €. Una diferencia así significa que algunos clientes perdieron sumas muy grandes.
+
 ## La UE: pierden entre el 74 % y el 89 % de las cuentas (ESMA, 2018)
 
 Cuando la Autoridad Europea de Valores y Mercados restringió los CFD en 2018, citó análisis de supervisores nacionales de toda la UE: **entre el 74 % y el 89 % de las cuentas minoristas suelen perder dinero** con los CFD, con pérdidas medias por cliente de entre **1.600 € y 29.000 €**. Por eso los proveedores de CFD de la UE deben indicar en una advertencia de riesgo normalizada el porcentaje de sus cuentas minoristas que pierden dinero (lección 7).

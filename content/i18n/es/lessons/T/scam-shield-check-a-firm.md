@@ -40,6 +40,14 @@ La FMA advierte de que los estafadores **clonan** la identidad de empresas auté
 
 La FMA anima a no dudar en contactar directamente con la autoridad competente, con independencia del proveedor y de su web.
 
+> [!EXAMPLE] Cinco comprobaciones de una oferta (inventado)
+> Una «plataforma de inversión» de la que nunca has oído hablar te escribe por una app de mensajería y promete un 3 % a la semana.
+> - **Comprobación 1:** su nombre no figura en la base de datos de empresas de la FMA. Eso ya es motivo para parar.
+> - **Comprobación 2:** tampoco está en la lista de advertencias de la FMA. Eso no la hace segura: cada semana aparecen advertencias nuevas, así que una empresa puede operar sin autorización antes de que nadie haya advertido sobre ella.
+> - **Comprobación 3:** en I-SCAN, el supervisor de otro país ha advertido sobre un sitio web con un nombre casi igual.
+> - **Comprobación 4:** la plataforma menciona un «supervisor» que no aparece entre los supervisores reales.
+> - **Comprobación 5:** envías los datos a la FMA, no tu dinero a la plataforma.
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

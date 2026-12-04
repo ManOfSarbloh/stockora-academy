@@ -31,6 +31,14 @@ Muchas plataformas ofrecen cuentas de **demostración o de operativa simulada** 
 - Dónde saldrás si la operación sale mal.
 - Un **límite para todo el experimento**: «Si el presupuesto cae a la mitad, lo dejo».
 
+> [!EXAMPLE] Tus reglas en números (inventado)
+> Apartas un presupuesto para operar de **2.000 €**: dinero que puedes permitirte perder, separado de tus ahorros a largo plazo.
+> - **Riesgo por operación:** como máximo el 1 % del presupuesto, es decir, **20 €** si una operación sale mal.
+> - **Salida:** vendes si el precio cae un 5 % por debajo de tu precio de compra. Para no perder más de 20 € con una caída del 5 %, una operación puede ser como máximo de 20 € ÷ 5 % = **400 €**.
+> - **Fin del experimento:** si el presupuesto baja a **1.000 €**, paras.
+>
+> Escritas de antemano, estas cifras deciden por ti cuando las emociones se disparan. En mercados rápidos una salida puede ejecutarse a un precio peor del previsto, así que la pérdida real puede ser mayor.
+
 ## 6. Lleva un registro honesto
 
 Apunta cada operación con sus costes. Al cabo de unos meses, compara tu resultado con haber comprado simplemente un fondo indexado amplio. La AMF halló que los clientes que más operaban eran los que **más perdían**, y que **no había efecto de aprendizaje con el tiempo**. Un registro honesto te protege de recordar solo las ganancias.

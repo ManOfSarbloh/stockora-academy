@@ -666,6 +666,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Colours | Same rule: red only for the moment it clicks (the answer depends on the shops, Vienna opens 09:00, cheaper commission is dearer, back above the 1989 high, the €5,600 gap, the diversification rule, the promoter's €300,000, the "tax" trap, year 5 of "10% a month", fewer euros, gold softened the fall, convert to percent). Losses stay slate or dashed |
 | Translations | 134 new strings in content/i18n/<lang>/figures.json, using the translated lessons' words (Promoter, panificio, estafa sentimental). Spoken lines in the scam timeline are italic instead of quoted, so no language ends up with mismatched quotation marks. Checked in all four languages for text that does not fit |
 
+## Worked examples for 10 more lessons (2026-12-04)
+
+| Topic | Decision |
+|---|---|
+| Lessons | covid-crash-2020, vienna-1873-and-japan-1989, black-monday-1987, dot-com-bubble, financial-crisis-2008, protecting-yourself, scam-shield-check-a-firm, filing-and-records, day-trading-evidence and finfluencers-and-social-media, in all five languages |
+| Numbers | Only figures already in the lesson (with their sources) and arithmetic on them, such as €10,000 followed through the published percentages, or the AMF's median and average loss. Made-up cases are labelled "made-up" and use no real firm names |
+| Purpose | The crash examples show the asymmetry of losses and how long recovery took; the others turn a rule or check into concrete steps. 18 lessons, mostly Chart School and governance, still have no worked example |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

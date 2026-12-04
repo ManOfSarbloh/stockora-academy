@@ -35,6 +35,13 @@ Según Federal Reserve History:
 
 En los datos de Damodaran, el S&P 500 con dividendos rindió un **−36,6 % en 2008**, su peor año natural desde 1931, seguido de un **+25,9 % en 2009**. Con los valores de final de año con dividendos, el nivel de finales de 2007 se recuperó a finales de **2012**.
 
+> [!EXAMPLE] Por qué un año de +25,9 % no bastó
+> - 10.000 € en el S&P 500 (con dividendos) a finales de 2007 cayeron a unos **6.340 €** en 2008 (−36,6 %).
+> - En 2009 subieron un 25,9 %, hasta unos **7.980 €**: un año muy bueno, pero aún alrededor de un 20 % por debajo del inicio.
+> - Del máximo de octubre de 2007 al mínimo de marzo de 2009 el índice cayó un 57 %: 10.000 € se habrían quedado en unos 4.300 € y habrían necesitado una subida de alrededor del **133 %** para recuperarse.
+>
+> Con dividendos y valores de cierre de año, el nivel de finales de 2007 no se recuperó hasta finales de 2012. (Solo cálculo; sin tener en cuenta los efectos de divisa.)
+
 ## La respuesta
 
 Aprendiendo de los años treinta, los bancos centrales y los gobiernos actuaron a gran escala:

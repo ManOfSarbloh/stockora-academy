@@ -31,6 +31,14 @@ Molte piattaforme offrono conti **demo o di trading simulato** (categoria J). No
 - Dove uscirai se l'operazione va male.
 - Uno **stop per l'intero esperimento**: «Se il budget scende della metà, smetto».
 
+> [!EXAMPLE] Le tue regole in numeri (inventato)
+> Metti da parte un budget per il trading di **2.000 €**: denaro che puoi permetterti di perdere, separato dai tuoi risparmi di lungo periodo.
+> - **Rischio per operazione:** al massimo l'1% del budget, cioè **20 €** se un'operazione va male.
+> - **Uscita:** vendi se il prezzo scende del 5% sotto il tuo prezzo di acquisto. Per non perdere più di 20 € con un calo del 5%, un'operazione può valere al massimo 20 € ÷ 5% = **400 €**.
+> - **Stop all'esperimento:** se il budget scende a **1.000 €**, ti fermi.
+>
+> Scritti in anticipo, questi numeri decidono per te quando le emozioni salgono. Nei mercati veloci un'uscita può essere eseguita a un prezzo peggiore del previsto, quindi la perdita reale può essere maggiore.
+
 ## 6. Tieni una registrazione onesta
 
 Annota ogni operazione con i costi. Dopo qualche mese, confronta il tuo risultato con quello che avresti ottenuto comprando semplicemente un fondo indicizzato ampio. L'AMF ha rilevato che i clienti che operavano di più **perdevano di più**, e che **non c'era alcun effetto di apprendimento nel tempo**. Una registrazione onesta ti protegge dal ricordare solo le vincite.

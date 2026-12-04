@@ -34,6 +34,13 @@ La Fed agì in fretta e su scala enorme (Fed di New York):
 > [!NOTE] Non tutti i crolli si riprendono così in fretta
 > La velocità della ripresa del 2020 derivò da una combinazione specifica: uno shock improvviso esterno al sistema finanziario, e una risposta molto rapida e molto ampia della banca centrale e del governo. Le lezioni 4 e 5 mostrano crolli in cui la ripresa richiese decenni.
 
+> [!EXAMPLE] 10.000 € attraverso il crollo del 2020
+> - Investiti al massimo di febbraio 2020, 10.000 € valevano circa **6.600 €** il 23 marzo (−34%).
+> - Per tornare a 10.000 € da lì, i prezzi dovevano salire di circa il **52%** (10.000 € ÷ 6.600 € = 1,52), non del 34%.
+> - Investiti all'inizio del 2020 e tenuti fino a fine anno, 10.000 € nell'S&P 500 con i dividendi sono diventati circa **11.800 €** (+18,0%, Damodaran).
+>
+> Vendere vicino al minimo avrebbe trasformato un calo temporaneo in una perdita permanente di circa 3.400 €. (Solo calcolo; effetti valutari non considerati.)
+
 ![Le azioni USA (S&P 500) sono scese del 34% dal massimo di febbraio 2020 al 23 marzo 2020, ma il 2020 nel complesso si è chiuso a +18,0% dividendi inclusi. Cronologia: massimo del mercato e inizio della recessione a febbraio; la Fed taglia i tassi il 3 e il 15 marzo fin quasi a zero; i circuit breaker fermano le contrattazioni tre volte a marzo; minimo del mercato il 23 marzo, quando la Fed annuncia acquisti di obbligazioni nelle quantità necessarie; la recessione finisce ad aprile](../../../../lessons/K/img/covid-2020-timeline.svg)
 
 ## Che cosa insegna

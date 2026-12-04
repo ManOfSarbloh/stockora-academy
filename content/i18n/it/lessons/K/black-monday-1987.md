@@ -35,6 +35,13 @@ Autorità di vigilanza ed economisti individuarono diverse cause probabili (Fede
 - A differenza di molte crisi precedenti, il crollo **non fu seguito da una recessione né da una crisi bancaria**.
 - I mercati si ripresero rapidamente: in due sedute il Dow recuperò il **57%** della perdita del lunedì nero, e i mercati statunitensi superarono i massimi pre-crollo in **meno di due anni**.
 
+> [!EXAMPLE] 10.000 € nel lunedì nero
+> - 10.000 € in azioni scese come il Dow il 19 ottobre 1987 (−22,6%) valevano circa **7.740 €** quella sera: 2.260 € persi in un giorno.
+> - In due sedute il Dow ha recuperato il 57% di quella perdita. Per i nostri 10.000 € sono circa 1.290 €, di nuovo a circa **9.030 €**.
+> - Per recuperare tutto serviva un rialzo di circa il **29%** (10.000 € ÷ 7.740 € = 1,29). I mercati USA hanno superato i massimi di prima del crollo in meno di due anni.
+>
+> (Solo calcolo, seguendo i movimenti del Dow.)
+
 ## Le riforme: i circuit breaker
 
 Dopo il lunedì nero, le autorità armonizzarono la compensazione tra i diversi prodotti e introdussero i **circuit breaker**: regole che sospendono temporaneamente le negoziazioni dopo cali eccezionalmente forti. Federal Reserve History cita l'esempio statunitense attuale: la Borsa di New York sospende le negoziazioni quando l'S&P 500 scende del **7%, 13% e 20%**. Le Borse europee usano meccanismi diversi, come le interruzioni per volatilità della Borsa di Vienna (categoria D).

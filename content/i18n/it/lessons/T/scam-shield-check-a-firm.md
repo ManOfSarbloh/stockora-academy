@@ -40,6 +40,14 @@ La FMA avverte che i truffatori **clonano** l'identità di imprese reali e regis
 
 La FMA invita a non esitare a contattare direttamente l'autorità competente, in modo indipendente dal fornitore e dal suo sito.
 
+> [!EXAMPLE] Cinque verifiche su un'offerta (inventato)
+> Una «piattaforma di investimento» di cui non hai mai sentito parlare ti scrive su un'app di messaggistica e promette il 3% a settimana.
+> - **Verifica 1:** il suo nome non compare nella banca dati delle imprese della FMA. Già questo è un motivo per fermarsi.
+> - **Verifica 2:** non è nemmeno nell'elenco degli avvisi della FMA. Questo non la rende sicura: ogni settimana escono nuovi avvisi, quindi un'impresa può operare senza autorizzazione prima che qualcuno abbia avvisato su di lei.
+> - **Verifica 3:** su I-SCAN, l'autorità di un altro Paese ha pubblicato un avviso su un sito con un nome quasi identico.
+> - **Verifica 4:** la piattaforma cita un'«autorità di vigilanza» che non compare tra le autorità reali.
+> - **Verifica 5:** mandi i dati alla FMA, non i tuoi soldi alla piattaforma.
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

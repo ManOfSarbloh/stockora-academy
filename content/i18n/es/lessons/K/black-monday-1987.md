@@ -35,6 +35,13 @@ Los supervisores y los economistas identificaron varias causas probables (Federa
 - A diferencia de muchas crisis anteriores, al crac **no le siguió una recesión ni una crisis bancaria**.
 - Los mercados se recuperaron deprisa: en dos sesiones, el Dow recuperó el **57 %** de lo perdido el lunes negro, y los mercados de EE. UU. superaron sus máximos anteriores al crac en **menos de dos años**.
 
+> [!EXAMPLE] 10.000 € en el lunes negro
+> - 10.000 € en acciones que cayeran como el Dow el 19 de octubre de 1987 (−22,6 %) valían unos **7.740 €** esa noche: 2.260 € perdidos en un día.
+> - En dos sesiones, el Dow recuperó el 57 % de esa pérdida. Para nuestros 10.000 € son unos 1.290 €, de vuelta a unos **9.030 €**.
+> - Para recuperarlo todo hacía falta una subida de alrededor del **29 %** (10.000 € ÷ 7.740 € = 1,29). Los mercados de EE. UU. superaron sus máximos previos al desplome en menos de dos años.
+>
+> (Solo cálculo, siguiendo los movimientos del Dow.)
+
 ## Reformas: los mecanismos de interrupción
 
 Tras el lunes negro, los supervisores armonizaron la compensación entre productos e introdujeron los **mecanismos de interrupción** (circuit breakers): reglas que detienen temporalmente la negociación tras caídas excepcionalmente grandes. Federal Reserve History da el ejemplo actual de EE. UU.: la Bolsa de Nueva York detiene la negociación cuando el S&P 500 cae un **7 %, un 13 % y un 20 %**. Las bolsas europeas usan otros mecanismos, como las interrupciones por volatilidad de la Bolsa de Viena (categoría D).

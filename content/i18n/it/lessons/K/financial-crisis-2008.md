@@ -35,6 +35,13 @@ Secondo Federal Reserve History:
 
 Nei dati di Damodaran, l'S&P 500 dividendi compresi rese il **−36,6% nel 2008**, il suo peggior anno solare dal 1931, seguito dal **+25,9% nel 2009**. Usando i valori di fine anno con i dividendi, il livello di fine 2007 fu recuperato alla fine del **2012**.
 
+> [!EXAMPLE] Perché un anno a +25,9% non bastò
+> - 10.000 € nell'S&P 500 (con i dividendi) a fine 2007 sono scesi a circa **6.340 €** nel 2008 (−36,6%).
+> - Nel 2009 sono saliti del 25,9%, a circa **7.980 €**: un anno molto buono, ma ancora circa il 20% sotto la partenza.
+> - Dal massimo di ottobre 2007 al minimo di marzo 2009 l'indice è sceso del 57%: 10.000 € sarebbero diventati circa 4.300 € e sarebbe servito un rialzo di circa il **133%** per recuperare.
+>
+> Con i dividendi e i valori di fine anno, il livello di fine 2007 è stato recuperato solo a fine 2012. (Solo calcolo; effetti valutari non considerati.)
+
 ## La risposta
 
 Avendo imparato dagli anni Trenta, banche centrali e governi agirono su larga scala:

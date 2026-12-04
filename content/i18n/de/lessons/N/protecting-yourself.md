@@ -31,6 +31,14 @@ Viele Plattformen bieten **Demo- oder Papierhandelskonten** (Kategorie J). Sie k
 - Wo du aussteigst, wenn der Trade schiefgeht.
 - Ein **Stopp für das ganze Experiment**: „Fällt das Budget auf die Hälfte, höre ich auf.“
 
+> [!EXAMPLE] Deine Regeln in Zahlen (erfunden)
+> Du legst ein Trading-Budget von **2.000 €** beiseite: Geld, dessen Verlust du dir leisten kannst, getrennt von deinen langfristigen Ersparnissen.
+> - **Risiko pro Trade:** höchstens 1 % des Budgets, also **20 €**, wenn ein Trade schiefgeht.
+> - **Ausstieg:** Du verkaufst, wenn der Kurs 5 % unter deinen Kaufkurs fällt. Damit du bei 5 % Rückgang nicht mehr als 20 € verlierst, darf ein Trade höchstens 20 € ÷ 5 % = **400 €** groß sein.
+> - **Stopp für das Experiment:** Fällt das Budget auf **1.000 €**, hörst du auf.
+>
+> Vorher aufgeschrieben, entscheiden diese Zahlen für dich, wenn die Gefühle hochkochen. In schnellen Märkten kann ein Ausstieg zu einem schlechteren Kurs als geplant ausgeführt werden; der echte Verlust kann also größer sein.
+
 ## 6. Führe eine ehrliche Aufzeichnung
 
 Schreib jeden Trade mit seinen Kosten auf. Vergleiche nach ein paar Monaten dein Ergebnis damit, einfach einen breiten Indexfonds gekauft zu haben. Die AMF stellte fest, dass die Kunden, die am meisten handelten, **am meisten verloren** und dass es **keinen Lerneffekt über die Zeit** gab. Eine ehrliche Aufzeichnung schützt dich davor, dich nur an die Gewinne zu erinnern.

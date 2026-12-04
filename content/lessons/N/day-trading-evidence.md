@@ -31,6 +31,13 @@ The French market regulator **AMF** asked authorised providers of forex and CFD 
 
 The AMF concluded that the study confirmed the extremely high risk of these forms of trading, which are unsuitable for the vast majority of private investors.
 
+> [!EXAMPLE] Average and median
+> Five made-up clients end four years with results of −€300, −€900, −€1,800, −€4,000 and −€48,000.
+> - The **median**, the middle result, is a loss of **€1,800**: two lost less, two lost more.
+> - The **average** is (€300 + €900 + €1,800 + €4,000 + €48,000) ÷ 5 = a loss of **€11,000**, pulled up by one very large loss.
+>
+> The AMF's figures have the same shape: a median loss of €1,843 but an average loss of €10,887. A gap like this means that some clients lost very large sums.
+
 ## The EU: 74–89% of accounts lose (ESMA, 2018)
 
 When the European Securities and Markets Authority restricted CFDs in 2018, it cited analyses by national regulators across the EU: **74–89% of retail accounts typically lose money** on CFDs, with average losses per client between **€1,600 and €29,000**. That is why CFD providers in the EU must state the percentage of their retail accounts that lose money in a standard risk warning (lesson 7).

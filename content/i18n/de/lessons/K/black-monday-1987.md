@@ -35,6 +35,13 @@ Aufsichtsbehörden und Ökonomen nannten mehrere wahrscheinliche Ursachen (Feder
 - Anders als bei vielen früheren Krisen folgte auf den Crash **weder eine Rezession noch eine Bankenkrise**.
 - Die Märkte erholten sich schnell: Innerhalb von zwei Handelstagen holte der Dow **57 %** des Verlusts vom Schwarzen Montag wieder auf, und die US-Märkte übertrafen ihre Hochs von vor dem Crash in **weniger als zwei Jahren**.
 
+> [!EXAMPLE] 10.000 € am Schwarzen Montag
+> - 10.000 € in Aktien, die am 19. Oktober 1987 wie der Dow fielen (−22,6 %), waren am Abend noch rund **7.740 €** wert: 2.260 € Verlust an einem Tag.
+> - Innerhalb von zwei Handelstagen holte der Dow 57 % dieses Verlusts wieder auf. Für unsere 10.000 € sind das rund 1.290 €, zurück auf etwa **9.030 €**.
+> - Ganz zurück brauchte es einen Anstieg von rund **29 %** (10.000 € ÷ 7.740 € = 1,29). Die US-Märkte übertrafen ihre Hochs von vor dem Crash in weniger als zwei Jahren.
+>
+> (Nur Rechnung, entlang der Bewegungen des Dow.)
+
 ## Reformen: Circuit Breaker
 
 Nach dem Schwarzen Montag vereinheitlichten die Aufsichtsbehörden die Abwicklung über die Produkte und führten **Circuit Breaker** ein: Regeln, die den Handel nach außergewöhnlich großen Rückgängen vorübergehend anhalten. Federal Reserve History nennt das heutige US-Beispiel: Die New York Stock Exchange unterbricht den Handel, wenn der S&P 500 um **7 %, 13 % und 20 %** fällt. Europäische Börsen nutzen andere Mechanismen, etwa die Volatilitätsunterbrechungen an der Wiener Börse (Kategorie D).

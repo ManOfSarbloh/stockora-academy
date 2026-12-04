@@ -31,6 +31,14 @@ Beaucoup de plateformes proposent des comptes de **démonstration ou de trading 
 - Où vous sortirez si l'opération tourne mal.
 - Un **arrêt pour toute l'expérience** : « Si le budget baisse de moitié, j'arrête. »
 
+> [!EXAMPLE] Vos règles en chiffres (fictif)
+> Vous mettez de côté un budget de trading de **2 000 €** : de l'argent que vous pouvez vous permettre de perdre, séparé de votre épargne à long terme.
+> - **Risque par opération :** au maximum 1 % du budget, soit **20 €** si une opération tourne mal.
+> - **Sortie :** vous vendez si le cours tombe 5 % sous votre prix d'achat. Pour ne pas perdre plus de 20 € sur une baisse de 5 %, une opération peut atteindre au maximum 20 € ÷ 5 % = **400 €**.
+> - **Arrêt de l'expérience :** si le budget tombe à **1 000 €**, vous arrêtez.
+>
+> Écrits à l'avance, ces chiffres décident pour vous quand les émotions montent. Sur un marché rapide, une sortie peut être exécutée à un prix moins bon que prévu : la perte réelle peut donc être plus grande.
+
 ## 6. Tenez un relevé honnête
 
 Notez chaque opération avec ses coûts. Après quelques mois, comparez votre résultat avec le simple achat d'un fonds indiciel large. L'AMF a constaté que les clients qui tradaient le plus **perdaient le plus**, et qu'il n'y avait **aucun effet d'apprentissage avec le temps**. Un relevé honnête vous évite de ne vous souvenir que des gains.

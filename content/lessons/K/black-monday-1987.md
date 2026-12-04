@@ -45,6 +45,13 @@ Regulators and economists identified several likely causes (Federal Reserve Hist
 - Unlike many earlier crises, the crash was **not followed by a recession or a banking crisis**.
 - Markets recovered quickly: within two trading sessions the Dow regained **57%** of the Black Monday loss, and US markets surpassed their pre-crash highs in **less than two years**.
 
+> [!EXAMPLE] €10,000 on Black Monday
+> - €10,000 in shares that fell like the Dow on 19 October 1987 (−22.6%) was worth about **€7,740** that evening: €2,260 lost in one day.
+> - Within two trading sessions the Dow regained 57% of that loss. For our €10,000 that is about €1,290, back to roughly **€9,030**.
+> - Getting all the way back needed a rise of about **29%** (€10,000 ÷ €7,740 = 1.29). US markets passed their pre-crash highs in less than two years.
+>
+> (Calculation only, following the Dow's moves.)
+
 ## Reforms: circuit breakers
 
 After Black Monday, regulators harmonised clearing across products and introduced **circuit breakers**: rules that halt trading temporarily after exceptionally large declines. Federal Reserve History gives the current US example: the New York Stock Exchange halts trading when the S&P 500 falls **7%, 13% and 20%**. European exchanges use different mechanisms, such as the volatility interruptions on the Vienna Stock Exchange (Category D).

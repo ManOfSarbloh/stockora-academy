@@ -35,6 +35,13 @@ Les autorités et les économistes ont identifié plusieurs causes probables (Fe
 - Contrairement à beaucoup de crises antérieures, le krach **n'a été suivi ni d'une récession ni d'une crise bancaire**.
 - Les marchés se sont redressés rapidement : en deux séances, le Dow a regagné **57 %** de la perte du lundi noir, et les marchés américains ont dépassé leurs plus hauts d'avant le krach en **moins de deux ans**.
 
+> [!EXAMPLE] 10 000 € lors du lundi noir
+> - 10 000 € en actions qui auraient baissé comme le Dow le 19 octobre 1987 (−22,6 %) ne valaient plus qu'environ **7 740 €** le soir même : 2 260 € perdus en une journée.
+> - En deux séances, le Dow a regagné 57 % de cette perte. Pour nos 10 000 €, cela fait environ 1 290 €, soit un retour à environ **9 030 €**.
+> - Pour tout récupérer, il fallait une hausse d'environ **29 %** (10 000 € ÷ 7 740 € = 1,29). Les marchés américains ont dépassé leurs sommets d'avant le krach en moins de deux ans.
+>
+> (Simple calcul, d'après les mouvements du Dow.)
+
 ## Les réformes : les coupe-circuits
 
 Après le lundi noir, les autorités ont harmonisé la compensation entre les produits et introduit des **coupe-circuits** : des règles qui suspendent temporairement la négociation après des baisses exceptionnellement fortes. Federal Reserve History donne l'exemple américain actuel : la New York Stock Exchange suspend la négociation quand le S&P 500 baisse de **7 %, 13 % et 20 %**. Les Bourses européennes utilisent d'autres mécanismes, comme les interruptions de volatilité de la Bourse de Vienne (catégorie D).

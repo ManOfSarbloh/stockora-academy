@@ -17,6 +17,14 @@ In ihrer Information zu Finfluencern vom Jänner 2025 rät die FMA, vor dem Befo
 > [!WARNING] „Finfluencer“ ist kein geschützter Titel
 > Die FMA weist darauf hin, dass sich jeder Finfluencer nennen kann und dass es unter ihnen **betrügerische schwarze Schafe** gibt. Kategorie T zeigt, wie du prüfst, ob eine Person oder Firma zugelassen ist.
 
+> [!EXAMPLE] Die drei Fragen, angewendet (erfunden)
+> Ein Video sagt: „Ich habe mit dieser App aus 1.000 € 10.000 € gemacht. Nutz meinen Link und hol dir eine Gratisaktie!“
+> 1. **Wer steckt dahinter?** Ausbildung oder Erfahrung werden nicht genannt, nur Screenshots von Gewinnen.
+> 2. **Finanzielles Interesse?** „Nutz meinen Link“ deutet auf Affiliate-Marketing hin: Die Person verdient womöglich an jeder Anmeldung eine Provision.
+> 3. **Wie glaubwürdig?** Ein Gewinn um das Zehnfache sagt nichts über das eingegangene Risiko oder die nicht gezeigten Verluste.
+>
+> Drei offene Fragen sind Grund genug zu warten. Prüfe vor jeder Anmeldung den Anbieter in der Unternehmensdatenbank der FMA (Kategorie T).
+
 ## Warum soziale Medien Verzerrungen verstärken
 
 Soziale Medien verbinden mehrere Verzerrungen aus dieser Kategorie:

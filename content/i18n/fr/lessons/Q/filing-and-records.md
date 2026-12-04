@@ -31,6 +31,14 @@ Pour les revenus perçus à partir de **2025**, les banques autrichiennes et les
 
 Le BMF ajoute que les totaux ne peuvent être reportés intégralement dans la déclaration que si **tous** les revenus figurant sur le relevé y sont inclus.
 
+> [!EXAMPLE] Deux banques, une déclaration
+> Vous avez des comptes-titres dans deux banques autrichiennes. En 2026, la banque 1 indique une plus-value de 2 000 € avec 550 € de KESt retenus ; la banque 2, une perte de 2 000 € (les chiffres de la leçon 5).
+> 1. Demandez aux deux banques leur **relevé fiscal** ; sur demande, elles doivent le fournir au plus tard le 31 mars 2027.
+> 2. Dans le formulaire **E 1kv**, reportez les montants sous les codes auxquels renvoient les relevés (la plus-value sous 981, la perte sous 891, la KESt retenue sous 899) et demandez la compensation des pertes.
+> 3. Tous les revenus des deux relevés inclus, le résultat net est de 0 €, et les **550 €** de KESt peuvent être remboursés.
+>
+> Conservez les deux relevés avec vos documents.
+
 ## Récupérer une KESt trop élevée
 
 Le BMF décrit un cas fréquent : pour les actions et les fonds achetés entre 2011 et 2012, les banques ont parfois utilisé la valeur de marché au 1er avril 2012 comme coût d'acquisition. Si vos coûts réels étaient plus élevés, trop de KESt a été retenue. Vous pouvez la récupérer dans la déclaration annuelle en indiquant les plus-values (ou moins-values) réelles et la KESt retenue dans le formulaire E 1kv. Le fisc peut vous demander de **prouver** les coûts d'acquisition réels et les dates au moyen de relevés bancaires.

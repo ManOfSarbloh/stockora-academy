@@ -17,6 +17,14 @@ Nelle sue informazioni sui finfluencer del gennaio 2025, la FMA consiglia di ver
 > [!WARNING] «Finfluencer» non è una qualifica protetta
 > La FMA sottolinea che chiunque può definirsi finfluencer, e che tra loro ci sono **pecore nere fraudolente**. La categoria T mostra come verificare se una persona o una società è autorizzata.
 
+> [!EXAMPLE] Le tre domande, applicate (inventato)
+> Un video dice: «Ho trasformato 1.000 € in 10.000 € con questa app. Usa il mio link e ricevi un'azione gratis!»
+> 1. **Chi c'è dietro?** Non si citano formazione né esperienza, solo screenshot di guadagni.
+> 2. **Interesse economico?** «Usa il mio link» fa pensare al marketing di affiliazione: chi pubblica può guadagnare una commissione per ogni iscrizione.
+> 3. **Quanto è credibile?** Un guadagno di dieci volte non dice nulla sul rischio corso né sulle perdite non mostrate.
+>
+> Tre domande senza risposta sono un motivo sufficiente per aspettare. Prima di iscriverti da qualche parte, controlla il fornitore nella banca dati delle imprese della FMA (categoria T).
+
 ## Perché i social media amplificano i bias
 
 I social media combinano diversi bias di questa categoria:

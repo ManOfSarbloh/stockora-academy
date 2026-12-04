@@ -35,6 +35,12 @@ Erst am **22. Februar 2024** schloss der Index wieder über seinem Hoch von 1989
 > [!NOTE] Kursindex und Gesamtrendite
 > Der Nikkei 225 ist ein Kursindex: Er enthält keine Dividenden. Ein Anleger, der Dividenden reinvestiert hat, stand etwas besser da, als der Kursindex vermuten lässt, musste aber trotzdem sehr lange warten.
 
+> [!EXAMPLE] Eine Million Yen am Hoch von 1989
+> - 1.000.000 Yen werden zum Stand von Ende 1989, 38.915 Yen, im Nikkei 225 angelegt.
+> - Im Oktober 1998, bei 12.879 Yen, waren sie nur noch rund **331.000 Yen** wert: ein Minus von rund 67 %.
+> - Von dort musste sich der Index ungefähr **verdreifachen** (+202 %), nur um zum Ausgangswert zurückzukehren.
+> - Erst am 22. Februar 2024 schloss er wieder über dem Hoch von 1989. Dividenden, die der Kursindex nicht enthält, hätten etwas geholfen, aber das Warten dauerte trotzdem Jahrzehnte.
+
 ![Nikkei 225: Rekordstand von 38.915 Yen Ende 1989, unter 20.000 im März 1992, rund 14.000 im August 1992 und 12.879 im Oktober 1998; erst am 22. Februar 2024 schloss er wieder über dem Hoch von 1989, mehr als 34 Jahre später](../../../../lessons/K/img/nikkei-1989-2024.svg)
 
 ## Was diese Fälle lehren

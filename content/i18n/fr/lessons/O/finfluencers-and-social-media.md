@@ -17,6 +17,14 @@ Dans ses informations de janvier 2025 sur les finfluenceurs, la FMA conseille de
 > [!WARNING] « Finfluenceur » n'est pas un titre protégé
 > La FMA souligne que n'importe qui peut se dire finfluenceur, et qu'il existe parmi eux des **brebis galeuses frauduleuses**. La catégorie T montre comment vérifier si une personne ou une société est agréée.
 
+> [!EXAMPLE] Les trois questions, appliquées (fictif)
+> Une vidéo affirme : « J'ai transformé 1 000 € en 10 000 € avec cette appli. Utilisez mon lien et recevez une action gratuite ! »
+> 1. **Qui est derrière ?** Aucune formation ni expérience n'est mentionnée, seulement des captures d'écran de gains.
+> 2. **Un intérêt financier ?** « Utilisez mon lien » renvoie au marketing d'affiliation : l'auteur touche peut-être une commission à chaque inscription.
+> 3. **Quelle crédibilité ?** Un gain multiplié par dix ne dit rien du risque pris ni des pertes non montrées.
+>
+> Trois questions sans réponse suffisent pour attendre. Avant de vous inscrire où que ce soit, vérifiez le prestataire dans la base de données des entreprises de la FMA (catégorie T).
+
 ## Pourquoi les réseaux sociaux amplifient les biais
 
 Les réseaux sociaux combinent plusieurs biais de cette catégorie :

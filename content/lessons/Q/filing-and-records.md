@@ -47,6 +47,14 @@ From income received in **2025**, Austrian banks and crypto service providers mu
 
 The BMF adds that the totals can only be transferred to the tax return in full if **all** income listed in the report is included.
 
+> [!EXAMPLE] Two banks, one tax return
+> You have securities accounts at two Austrian banks. In 2026, bank 1 shows a gain of €2,000 with €550 KESt withheld; bank 2 shows a loss of €2,000 (the figures from lesson 5).
+> 1. Ask both banks for their **tax report**; on request they must provide it by 31 March 2027 at the latest.
+> 2. In form **E 1kv**, enter the amounts under the key figures the reports point to (the gain under 981, the loss under 891, the KESt withheld under 899) and use the loss offset option.
+> 3. With all income from both reports included, the net result is €0, and the **€550** KESt can be refunded.
+>
+> Keep both reports with your records.
+
 ## Reclaiming KESt that was too high
 
 The BMF describes a common case: for shares and funds bought between 2011 and 2012, banks sometimes used the market value on 1 April 2012 as the acquisition cost. If your actual costs were higher, too much KESt was withheld. You can reclaim it in the annual tax return by entering the actual gains (or losses) and the KESt withheld in form E 1kv. The tax office may ask you to **prove** the actual acquisition costs and dates with bank statements.

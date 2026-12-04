@@ -31,6 +31,14 @@ Per i redditi percepiti dal **2025**, le banche austriache e i fornitori di serv
 
 Il BMF aggiunge che i totali possono essere riportati integralmente nella dichiarazione solo se vengono inseriti **tutti** i redditi elencati nel rendiconto.
 
+> [!EXAMPLE] Due banche, una dichiarazione
+> Hai conti titoli presso due banche austriache. Nel 2026 la banca 1 mostra una plusvalenza di 2.000 € con 550 € di KESt trattenuti; la banca 2 una perdita di 2.000 € (le cifre della lezione 5).
+> 1. Chiedi a entrambe le banche il **rendiconto fiscale**; su richiesta devono fornirlo entro il 31 marzo 2027.
+> 2. Nel modulo **E 1kv**, inserisci gli importi nei codici a cui rimandano i rendiconti (la plusvalenza al 981, la perdita all'891, la KESt trattenuta all'899) e usa l'opzione di compensazione delle perdite.
+> 3. Includendo tutti i redditi di entrambi i rendiconti, il risultato netto è 0 €, e i **550 €** di KESt possono essere rimborsati.
+>
+> Conserva entrambi i rendiconti con i tuoi documenti.
+
 ## Recuperare una KESt troppo alta
 
 Il BMF descrive un caso frequente: per azioni e fondi comprati tra il 2011 e il 2012, le banche hanno talvolta usato come costo di acquisto il valore di mercato al 1° aprile 2012. Se i tuoi costi effettivi erano più alti, è stata trattenuta troppa KESt. Puoi recuperarla nella dichiarazione annuale inserendo nel modulo E 1kv le plusvalenze (o le perdite) effettive e la KESt trattenuta. L'ufficio delle imposte può chiederti di **dimostrare** i costi e le date di acquisto effettivi con gli estratti conto.

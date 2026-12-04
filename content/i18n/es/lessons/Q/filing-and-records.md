@@ -31,6 +31,14 @@ Para los rendimientos cobrados desde **2025**, los bancos austriacos y los prove
 
 El BMF añade que los totales solo pueden pasarse íntegros a la declaración si se incluyen **todos** los rendimientos que figuran en el informe.
 
+> [!EXAMPLE] Dos bancos, una declaración
+> Tienes cuentas de valores en dos bancos austriacos. En 2026, el banco 1 muestra una ganancia de 2.000 € con 550 € de KESt retenidos; el banco 2, una pérdida de 2.000 € (las cifras de la lección 5).
+> 1. Pide a ambos bancos su **informe fiscal**; si lo pides, deben entregarlo como muy tarde el 31 de marzo de 2027.
+> 2. En el formulario **E 1kv**, anota los importes en los códigos a los que remiten los informes (la ganancia en el 981, la pérdida en el 891, la KESt retenida en el 899) y usa la opción de compensación de pérdidas.
+> 3. Incluyendo todos los ingresos de ambos informes, el resultado neto es 0 €, y se pueden devolver los **550 €** de KESt.
+>
+> Guarda ambos informes con tus documentos.
+
 ## Recuperar el KESt que fue demasiado alto
 
 El BMF describe un caso frecuente: en las acciones y los fondos comprados entre 2011 y 2012, los bancos usaron a veces como coste de adquisición el valor de mercado a 1 de abril de 2012. Si tus costes reales eran mayores, se retuvo demasiado KESt. Puedes recuperarlo en la declaración anual indicando en el formulario E 1kv las ganancias (o pérdidas) reales y el KESt retenido. Hacienda puede pedirte que **demuestres** los costes y las fechas de adquisición reales con extractos bancarios.

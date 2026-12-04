@@ -35,6 +35,13 @@ Laut Federal Reserve History:
 
 In Damodarans Daten brachte der S&P 500 einschließlich Dividenden **2008 −36,6 %**, sein schlechtestes Kalenderjahr seit 1931, gefolgt von **+25,9 % im Jahr 2009**. Gemessen an Jahresendwerten mit Dividenden war der Stand von Ende 2007 Ende **2012** wieder erreicht.
 
+> [!EXAMPLE] Warum ein Jahr mit +25,9 % nicht reichte
+> - 10.000 € im S&P 500 (mit Dividenden) Ende 2007 fielen 2008 auf rund **6.340 €** (−36,6 %).
+> - 2009 stiegen sie um 25,9 % auf rund **7.980 €**: ein sehr gutes Jahr, aber immer noch rund 20 % unter dem Start.
+> - Vom Hoch im Oktober 2007 bis zum Tief im März 2009 fiel der Index um 57 %: Aus 10.000 € wären rund 4.300 € geworden, und es hätte einen Anstieg von rund **133 %** gebraucht, um aufzuholen.
+>
+> Mit Dividenden und Jahresendwerten war der Stand von Ende 2007 erst Ende 2012 wieder erreicht. (Nur Rechnung; Währungseffekte nicht berücksichtigt.)
+
 ## Die Reaktion
 
 Aus den 1930er-Jahren lernend, handelten Zentralbanken und Regierungen in großem Umfang:

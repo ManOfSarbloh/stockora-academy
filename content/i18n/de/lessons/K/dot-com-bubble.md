@@ -19,6 +19,13 @@ Ende der 1990er-Jahre veränderte das Internet die Wirtschaft und den Alltag. An
 - Der S&P 500, der viele Nicht-Technologieunternehmen enthält, fiel 2000 viel weniger: laut Cleveland Fed etwa **15 %** vom Hoch bis zum Jahresende.
 - Der Rückgang ging weiter: Damodarans Daten zeigen, dass der S&P 500 (mit Dividenden) drei Jahre in Folge Geld verlor: **−9,0 % im Jahr 2000, −11,9 % 2001 und −22,0 % 2002**.
 
+> [!EXAMPLE] Konzentriert oder breit
+> - 10.000 €, die dem Nasdaq Composite ab seinem Hoch im März 2000 folgten, waren Ende 2000 noch rund **5.530 €** wert (−44,7 %).
+> - 10.000 €, die dem S&P 500 folgten, verloren von dessen Hoch bis Ende 2000 rund 15 %: rund **8.500 €**.
+> - Mit Dividenden machte der S&P 500 aus 10.000 € Ende 1999 bis Ende 2002 rund **6.250 €** (−9,0 %, −11,9 % und −22,0 % hintereinander) und lag erst Ende 2006 wieder über dem Ausgangswert.
+>
+> (Nur Rechnung; Währungseffekte nicht berücksichtigt.)
+
 ## Die Wirtschaft
 
 Die USA erlebten von **März bis November 2001** eine Rezession, die der JEC-Bericht als eine der kürzesten der Geschichte beschreibt. Die San Francisco Fed stellte fest, dass der wirtschaftliche Schaden milder war als in einer durchschnittlichen Rezession, vor allem weil die Verbraucher weiter Geld ausgaben, aber **die Unternehmensinvestitionen fielen viel stärker als üblich**: Der Investitionsboom der späten 1990er-Jahre war übers Ziel hinausgeschossen.

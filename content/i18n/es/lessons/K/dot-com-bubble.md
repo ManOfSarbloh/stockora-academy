@@ -19,6 +19,13 @@ A finales de los años noventa, internet estaba transformando los negocios y la 
 - El S&P 500, que incluye muchas empresas no tecnológicas, cayó mucho menos en 2000: alrededor de un **15 %** desde su pico hasta final de año, según la Reserva Federal de Cleveland.
 - La caída continuó: los datos de Damodaran muestran que el S&P 500 (con dividendos) perdió dinero tres años seguidos: **−9,0 % en 2000, −11,9 % en 2001 y −22,0 % en 2002**.
 
+> [!EXAMPLE] Concentrado o amplio
+> - 10.000 € que siguieran al Nasdaq Composite desde su máximo de marzo de 2000 valían unos **5.530 €** a finales de 2000 (−44,7 %).
+> - 10.000 € que siguieran al S&P 500 perdieron alrededor de un 15 % desde su máximo hasta finales de 2000: unos **8.500 €**.
+> - Con dividendos, el S&P 500 convirtió 10.000 € de finales de 1999 en unos **6.250 €** a finales de 2002 (−9,0 %, −11,9 % y −22,0 % seguidos), y no volvió a superar el nivel de partida hasta finales de 2006.
+>
+> (Solo cálculo; sin tener en cuenta los efectos de divisa.)
+
 ## La economía
 
 EE. UU. entró en recesión de **marzo a noviembre de 2001**, que el informe del Comité Económico Conjunto describe como una de las más cortas registradas. La Reserva Federal de San Francisco señaló que el daño económico fue menor que en una recesión media, sobre todo porque los consumidores siguieron gastando, pero que **la inversión empresarial cayó mucho más de lo habitual**: el auge inversor de finales de los noventa se había pasado de frenada.

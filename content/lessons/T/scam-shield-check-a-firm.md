@@ -58,6 +58,14 @@ The FMA warns that fraudsters **clone** the identity of genuine, registered firm
 
 The FMA encourages people not to hesitate to contact the relevant authority directly, independently of the provider and its website.
 
+> [!EXAMPLE] Five checks on one offer (made-up)
+> An "investment platform" you have never heard of writes to you on a messenger app and promises 3% a week.
+> - **Check 1:** its name is not in the FMA's company database. That alone is a reason to stop.
+> - **Check 2:** it is not on the FMA warning list either. That does not make it safe: new warnings appear every week, so a firm can be unauthorised before anyone has warned about it.
+> - **Check 3:** on I-SCAN, another country's regulator has warned about a website with almost the same name.
+> - **Check 4:** the platform names a "regulator" that does not appear among the real supervisors.
+> - **Check 5:** you send the details to the FMA, not your money to the platform.
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

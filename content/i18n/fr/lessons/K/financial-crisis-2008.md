@@ -35,6 +35,13 @@ Selon Federal Reserve History :
 
 Dans les données de Damodaran, le S&P 500 dividendes compris a rapporté **−36,6 % en 2008**, sa pire année civile depuis 1931, puis **+25,9 % en 2009**. En valeurs de fin d'année avec dividendes, le niveau de fin 2007 a été retrouvé fin **2012**.
 
+> [!EXAMPLE] Pourquoi une année à +25,9 % n'a pas suffi
+> - 10 000 € dans le S&P 500 (dividendes compris) fin 2007 sont tombés à environ **6 340 €** en 2008 (−36,6 %).
+> - En 2009, ils ont progressé de 25,9 %, à environ **7 980 €** : une très bonne année, mais encore environ 20 % sous le départ.
+> - Du sommet d'octobre 2007 au point bas de mars 2009, l'indice a chuté de 57 % : 10 000 € seraient tombés à environ 4 300 € et il aurait fallu une hausse d'environ **133 %** pour revenir.
+>
+> Dividendes compris et en valeurs de fin d'année, le niveau de fin 2007 n'a été retrouvé qu'à la fin de 2012. (Simple calcul ; effets de change non pris en compte.)
+
 ## La réponse
 
 Instruits par les années 1930, les banques centrales et les gouvernements ont agi à grande échelle :

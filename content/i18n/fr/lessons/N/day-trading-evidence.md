@@ -17,6 +17,13 @@ Le régulateur français des marchés, l'**AMF**, a demandé aux prestataires ag
 
 L'AMF a conclu que l'étude confirmait le risque extrêmement élevé de ces formes de trading, inadaptées à la grande majorité des investisseurs particuliers.
 
+> [!EXAMPLE] Moyenne et médiane
+> Cinq clients fictifs terminent quatre ans avec des résultats de −300 €, −900 €, −1 800 €, −4 000 € et −48 000 €.
+> - La **médiane**, le résultat du milieu, est une perte de **1 800 €** : deux ont perdu moins, deux ont perdu plus.
+> - La **moyenne** vaut (300 € + 900 € + 1 800 € + 4 000 € + 48 000 €) ÷ 5 = une perte de **11 000 €**, tirée vers le haut par une seule très grosse perte.
+>
+> Les chiffres de l'AMF ont la même forme : une perte médiane de 1 843 €, mais une perte moyenne de 10 887 €. Un tel écart signifie que certains clients ont perdu des sommes très importantes.
+
 ## L'UE : 74 à 89 % des comptes perdent (ESMA, 2018)
 
 Quand l'Autorité européenne des marchés financiers a restreint les CFD en 2018, elle s'est appuyée sur des analyses des régulateurs nationaux de toute l'UE : **74 à 89 % des comptes de particuliers perdent généralement de l'argent** sur les CFD, avec des pertes moyennes par client comprises entre **1 600 € et 29 000 €**. C'est pourquoi les fournisseurs de CFD dans l'UE doivent indiquer, dans un avertissement standard sur les risques, le pourcentage de leurs comptes de particuliers qui perdent de l'argent (leçon 7).

@@ -35,6 +35,12 @@ L'indice n'a clôturé au-dessus de son sommet de 1989 que le **22 février 2024
 > [!NOTE] Indice de prix ou rendement total
 > Le Nikkei 225 est un indice de prix : il n'inclut pas les dividendes. Un investisseur qui réinvestissait ses dividendes s'en est un peu mieux sorti que ne le suggère l'indice de prix, mais il a quand même attendu très longtemps.
 
+> [!EXAMPLE] Un million de yens au sommet de 1989
+> - 1 000 000 de yens sont investis dans le Nikkei 225 à son niveau de fin 1989 : 38 915 yens.
+> - En octobre 1998, à 12 879 yens, ils ne valaient plus qu'environ **331 000 yens** : une baisse d'environ 67 %.
+> - À partir de là, l'indice devait à peu près **tripler** (+202 %) rien que pour revenir au point de départ.
+> - Il n'a clôturé au-dessus du sommet de 1989 que le 22 février 2024. Les dividendes, que l'indice de prix n'inclut pas, auraient un peu aidé, mais l'attente a tout de même duré des décennies.
+
 ![Nikkei 225 : un record de 38 915 yens fin 1989, sous 20 000 en mars 1992, environ 14 000 en août 1992 et 12 879 en octobre 1998 ; il n’a clôturé au-dessus de son sommet de 1989 que le 22 février 2024, plus de 34 ans plus tard](../../../../lessons/K/img/nikkei-1989-2024.svg)
 
 ## Ce que ces cas enseignent

@@ -47,6 +47,13 @@ According to Federal Reserve History:
 
 In Damodaran's data, the S&P 500 including dividends returned **−36.6% in 2008**, its worst calendar year since 1931, followed by **+25.9% in 2009**. Using year-end values with dividends, the end-2007 level was regained at the end of **2012**.
 
+> [!EXAMPLE] Why a +25.9% year was not enough
+> - €10,000 in the S&P 500 (with dividends) at the end of 2007 fell to about **€6,340** in 2008 (−36.6%).
+> - In 2009 it rose 25.9%, to about **€7,980**: a very good year, yet still about 20% below the start.
+> - From the October 2007 peak to the March 2009 trough the index fell 57%: €10,000 would have shrunk to about €4,300 and needed a rise of about **133%** to recover.
+>
+> With dividends and year-end values, the end-2007 level was regained only at the end of 2012. (Calculation only; currency effects ignored.)
+
 ## The response
 
 Learning from the 1930s, central banks and governments acted on a large scale:

@@ -33,6 +33,13 @@ In the late 1990s the internet was transforming business and daily life. Investo
 - The S&P 500, which includes many non-technology companies, fell much less in 2000: about **15%** from its peak to the year-end, according to the Cleveland Fed.
 - The decline continued: Damodaran's data shows the S&P 500 (with dividends) losing money three years in a row: **−9.0% in 2000, −11.9% in 2001 and −22.0% in 2002**.
 
+> [!EXAMPLE] Concentrated or broad
+> - €10,000 that followed the Nasdaq Composite from its March 2000 peak was worth about **€5,530** at the end of 2000 (−44.7%).
+> - €10,000 that followed the S&P 500 lost about 15% from its peak to the end of 2000: about **€8,500**.
+> - With dividends, the S&P 500 turned €10,000 at the end of 1999 into about **€6,250** at the end of 2002 (−9.0%, −11.9% and −22.0% in a row), and was back above the starting level only at the end of 2006.
+>
+> (Calculation only; currency effects ignored.)
+
 ## The economy
 
 The US entered a recession from **March to November 2001**, which the JEC report describes as one of the shortest on record. The San Francisco Fed noted that the economic damage was milder than the average recession, largely because consumers kept spending, but **business investment fell much more than usual**: the investment boom of the late 1990s had overshot.

@@ -34,6 +34,13 @@ La Fed actuó deprisa y a una escala enorme (Reserva Federal de Nueva York):
 > [!NOTE] No todos los cracs se recuperan tan deprisa
 > La rapidez de la recuperación de 2020 se debió a una combinación concreta: un golpe repentino desde fuera del sistema financiero y una respuesta muy rápida y muy grande del banco central y del Gobierno. Las lecciones 4 y 5 muestran cracs en los que la recuperación tardó décadas.
 
+> [!EXAMPLE] 10.000 € durante el desplome de 2020
+> - Invertidos en el máximo de febrero de 2020, 10.000 € valían unos **6.600 €** el 23 de marzo (−34 %).
+> - Para volver a 10.000 € desde ahí, los precios tenían que subir alrededor de un **52 %** (10.000 € ÷ 6.600 € = 1,52), no un 34 %.
+> - Invertidos a principios de 2020 y mantenidos hasta final de año, 10.000 € en el S&P 500 con dividendos se convirtieron en unos **11.800 €** (+18,0 %, Damodaran).
+>
+> Vender cerca del mínimo habría convertido una caída temporal en una pérdida permanente de unos 3.400 €. (Solo cálculo; sin tener en cuenta los efectos de divisa.)
+
 ![Las acciones de EE. UU. (S&P 500) cayeron un 34 % desde su máximo de febrero de 2020 hasta el 23 de marzo de 2020, pero el año 2020 en conjunto acabó con un +18,0 % incluidos los dividendos. Cronología: máximo del mercado e inicio de la recesión en febrero; la Fed baja los tipos el 3 y el 15 de marzo hasta casi cero; los circuit breakers detienen la negociación tres veces en marzo; mínimo del mercado el 23 de marzo, cuando la Fed anuncia que comprará bonos en las cantidades necesarias; la recesión termina en abril](../../../../lessons/K/img/covid-2020-timeline.svg)
 
 ## Lo que enseña

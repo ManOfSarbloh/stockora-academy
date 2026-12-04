@@ -48,6 +48,13 @@ The Fed acted fast and on a huge scale (New York Fed):
 > [!NOTE] Not every crash recovers this fast
 > The speed of the 2020 recovery came from a specific mix: a sudden shock from outside the financial system, and a very fast and very large response from the central bank and the government. Lessons 4 and 5 show crashes where recovery took decades.
 
+> [!EXAMPLE] €10,000 through the 2020 crash
+> - Invested at the February 2020 high, €10,000 was worth about **€6,600** on 23 March (−34%).
+> - To get back to €10,000 from there, prices had to rise by about **52%** (€10,000 ÷ €6,600 = 1.52), not 34%.
+> - Invested at the start of 2020 and held to the end of the year, €10,000 in the S&P 500 including dividends became about **€11,800** (+18.0%, Damodaran).
+>
+> Selling near the low would have turned a temporary fall into a permanent loss of about €3,400. (Calculation only; currency effects ignored.)
+
 ![US shares (S&P 500) fell 34% from their February 2020 high to 23 March 2020, but 2020 as a whole ended +18.0% including dividends. Timeline: market high and recession begins in February; the Fed cuts rates on 3 and 15 March to near zero; circuit breakers halt trading three times in March; market low on 23 March, when the Fed says it will buy bonds in the amounts needed; the recession ends in April](./img/covid-2020-timeline.svg)
 
 ## What it teaches

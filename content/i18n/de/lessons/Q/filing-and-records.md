@@ -31,6 +31,14 @@ Für Einkünfte ab **2025** müssen österreichische Banken und Krypto-Dienstlei
 
 Das BMF ergänzt, dass die Summen nur dann vollständig in die Steuererklärung übernommen werden können, wenn **alle** im Reporting aufgelisteten Einkünfte aufgenommen werden.
 
+> [!EXAMPLE] Zwei Banken, eine Steuererklärung
+> Du hast Depots bei zwei österreichischen Banken. 2026 zeigt Bank 1 einen Gewinn von 2.000 € mit 550 € einbehaltener KESt, Bank 2 einen Verlust von 2.000 € (die Zahlen aus Lektion 5).
+> 1. Fordere bei beiden Banken das **Steuerreporting** an; auf Anfrage müssen sie es spätestens bis 31. März 2027 bereitstellen.
+> 2. Trage in der Beilage **E 1kv** die Beträge bei den Kennzahlen ein, auf die die Reports verweisen (den Gewinn bei 981, den Verlust bei 891, die einbehaltene KESt bei 899), und nutze die Verlustausgleichsoption.
+> 3. Mit allen Einkünften aus beiden Reports ergibt sich netto 0 €, und die **550 €** KESt können erstattet werden.
+>
+> Bewahre beide Reports bei deinen Unterlagen auf.
+
 ## Zu hohe KESt zurückholen
 
 Das BMF beschreibt einen häufigen Fall: Bei Aktien und Fonds, die zwischen 2011 und 2012 gekauft wurden, haben Banken manchmal den Marktwert zum 1. April 2012 als Anschaffungskosten verwendet. Waren deine tatsächlichen Kosten höher, wurde zu viel KESt einbehalten. Du kannst sie in der jährlichen Steuererklärung zurückholen, indem du die tatsächlichen Gewinne (oder Verluste) und die einbehaltene KESt in der Beilage E 1kv angibst. Das Finanzamt kann verlangen, dass du die tatsächlichen Anschaffungskosten und Daten mit Bankabrechnungen **nachweist**.

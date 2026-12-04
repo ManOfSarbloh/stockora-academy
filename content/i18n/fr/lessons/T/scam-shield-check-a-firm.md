@@ -40,6 +40,14 @@ La FMA prévient que des fraudeurs **clonent** l'identité de sociétés réelle
 
 La FMA encourage à ne pas hésiter à contacter directement l'autorité compétente, indépendamment du prestataire et de son site.
 
+> [!EXAMPLE] Cinq vérifications pour une offre (fictif)
+> Une « plateforme d'investissement » dont vous n'avez jamais entendu parler vous écrit sur une messagerie et promet 3 % par semaine.
+> - **Vérification 1 :** son nom ne figure pas dans la base de données des entreprises de la FMA. Cela suffit déjà pour arrêter.
+> - **Vérification 2 :** elle n'est pas non plus sur la liste des mises en garde de la FMA. Cela ne la rend pas sûre : de nouvelles mises en garde paraissent chaque semaine, une entreprise peut donc exercer sans autorisation avant que quiconque ait mis en garde contre elle.
+> - **Vérification 3 :** sur I-SCAN, le régulateur d'un autre pays a mis en garde contre un site au nom presque identique.
+> - **Vérification 4 :** la plateforme cite un « régulateur » qui ne figure pas parmi les vrais superviseurs.
+> - **Vérification 5 :** vous envoyez les informations à la FMA, et non votre argent à la plateforme.
+
 ## À retenir
 
 > [!TAKEAWAYS]

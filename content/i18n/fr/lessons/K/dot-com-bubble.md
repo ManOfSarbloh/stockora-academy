@@ -19,6 +19,13 @@ translatedFrom: 2026-10-11
 - Le S&P 500, qui comprend beaucoup d'entreprises non technologiques, a beaucoup moins baissé en 2000 : environ **15 %** entre son sommet et la fin de l'année, selon la Fed de Cleveland.
 - La baisse a continué : les données de Damodaran montrent que le S&P 500 (dividendes compris) a perdu de l'argent trois années de suite : **−9,0 % en 2000, −11,9 % en 2001 et −22,0 % en 2002**.
 
+> [!EXAMPLE] Concentré ou diversifié
+> - 10 000 € qui auraient suivi le Nasdaq Composite depuis son sommet de mars 2000 ne valaient plus qu'environ **5 530 €** fin 2000 (−44,7 %).
+> - 10 000 € qui auraient suivi le S&P 500 ont perdu environ 15 % de son sommet à la fin de 2000 : environ **8 500 €**.
+> - Dividendes compris, le S&P 500 a transformé 10 000 € de fin 1999 en environ **6 250 €** fin 2002 (−9,0 %, −11,9 % et −22,0 % d'affilée), et n'est repassé au-dessus du niveau de départ qu'à la fin de 2006.
+>
+> (Simple calcul ; effets de change non pris en compte.)
+
 ## L'économie
 
 Les États-Unis sont entrés en récession de **mars à novembre 2001**, l'une des plus courtes jamais enregistrées selon le rapport du JEC. La Fed de San Francisco a noté que les dégâts économiques ont été plus légers que lors d'une récession moyenne, en grande partie parce que les consommateurs ont continué de dépenser, mais que **l'investissement des entreprises a bien plus chuté que d'habitude** : le boom de l'investissement de la fin des années 1990 était allé trop loin.

@@ -40,6 +40,14 @@ Die FMA warnt, dass Betrüger die Identität echter, registrierter Firmen **klon
 
 Die FMA ermutigt dazu, sich nicht zu scheuen, die zuständige Behörde direkt zu kontaktieren, unabhängig vom Anbieter und seiner Website.
 
+> [!EXAMPLE] Fünf Prüfungen für ein Angebot (erfunden)
+> Eine „Investmentplattform“, von der du noch nie gehört hast, schreibt dir über einen Messenger und verspricht 3 % pro Woche.
+> - **Prüfung 1:** Ihr Name steht nicht in der Unternehmensdatenbank der FMA. Schon das ist ein Grund aufzuhören.
+> - **Prüfung 2:** Auf der Warnliste der FMA steht sie auch nicht. Das macht sie nicht sicher: Jede Woche kommen neue Warnungen dazu, ein Anbieter kann also ohne Erlaubnis tätig sein, bevor jemand vor ihm gewarnt hat.
+> - **Prüfung 3:** Auf I-SCAN hat die Aufsicht eines anderen Landes vor einer Website mit fast demselben Namen gewarnt.
+> - **Prüfung 4:** Die Plattform nennt eine „Aufsichtsbehörde“, die unter den echten Aufsichtsbehörden nicht vorkommt.
+> - **Prüfung 5:** Du schickst die Angaben an die FMA, nicht dein Geld an die Plattform.
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

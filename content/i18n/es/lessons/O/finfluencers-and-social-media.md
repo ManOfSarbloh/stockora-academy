@@ -17,6 +17,14 @@ En su información de enero de 2025 sobre los finfluencers, la FMA aconseja comp
 > [!WARNING] «Finfluencer» no es un título protegido
 > La FMA señala que cualquiera puede llamarse finfluencer, y que entre ellos hay **ovejas negras fraudulentas**. La categoría T muestra cómo comprobar si una persona o una empresa está autorizada.
 
+> [!EXAMPLE] Las tres preguntas, aplicadas (inventado)
+> Un vídeo dice: «Convertí 1.000 € en 10.000 € con esta app. ¡Usa mi enlace y llévate una acción gratis!».
+> 1. **¿Quién hay detrás?** No se menciona formación ni experiencia, solo capturas de pantalla de ganancias.
+> 2. **¿Interés económico?** «Usa mi enlace» apunta al marketing de afiliación: quien lo publica puede cobrar una comisión por cada alta.
+> 3. **¿Qué credibilidad tiene?** Multiplicar por diez no dice nada del riesgo asumido ni de las pérdidas que no se muestran.
+>
+> Tres preguntas sin respuesta son motivo suficiente para esperar. Antes de darte de alta en ningún sitio, comprueba el proveedor en la base de datos de empresas de la FMA (categoría T).
+
 ## Por qué las redes sociales amplifican los sesgos
 
 Las redes sociales combinan varios sesgos de esta categoría:

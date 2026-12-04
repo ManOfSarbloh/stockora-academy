@@ -47,6 +47,14 @@ Many platforms offer **demo or paper trading** accounts (Category J). They canno
 - Where you will exit if the trade goes wrong.
 - A **stop for the whole experiment**: "If the budget falls by half, I stop."
 
+> [!EXAMPLE] Your rules in numbers (made-up)
+> You set aside a trading budget of **€2,000**: money you can afford to lose, kept apart from your long-term savings.
+> - **Risk per trade:** at most 1% of the budget, so **€20** if a trade goes wrong.
+> - **Exit:** you sell if the price falls 5% below your buying price. To lose no more than €20 at a 5% fall, a trade can be at most €20 ÷ 5% = **€400**.
+> - **Stop for the experiment:** if the budget falls to **€1,000**, you stop.
+>
+> Written down in advance, these numbers decide for you when emotions run high. In fast markets an exit can be filled at a worse price than planned, so the real loss can be larger.
+
 ## 6. Keep an honest record
 
 Write down every trade with costs. After a few months, compare your result with simply having bought a broad index fund. The AMF found that the clients who traded the most **lost the most**, and that there was **no learning effect over time**. An honest record protects you from remembering only the wins.

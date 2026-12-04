@@ -47,6 +47,12 @@ The index did not close above its 1989 high until **22 February 2024**, more tha
 > [!NOTE] Price index versus total return
 > The Nikkei 225 is a price index: it does not include dividends. An investor who reinvested dividends did somewhat better than the price index suggests, but still waited a very long time.
 
+> [!EXAMPLE] One million yen at the 1989 peak
+> - ¥1,000,000 is invested in the Nikkei 225 at its end-1989 level of 38,915 yen.
+> - In October 1998, at 12,879 yen, it was worth about **¥331,000**: a fall of about 67%.
+> - From there, the index had to roughly **triple** (+202%) just to get back to the start.
+> - It first closed above the 1989 high on 22 February 2024. Dividends, which the price index leaves out, would have helped somewhat, but the wait still lasted decades.
+
 ![Nikkei 225: a record 38,915 yen at the end of 1989, below 20,000 in March 1992, about 14,000 in August 1992 and 12,879 in October 1998; it first closed above its 1989 high on 22 February 2024, more than 34 years later](./img/nikkei-1989-2024.svg)
 
 ## What these cases teach

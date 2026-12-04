@@ -34,6 +34,13 @@ La Fed a agi vite et à une échelle énorme (Fed de New York) :
 > [!NOTE] Tous les krachs ne se rattrapent pas aussi vite
 > La rapidité de la reprise de 2020 tenait à une combinaison particulière : un choc soudain venu de l'extérieur du système financier, et une réponse très rapide et très massive de la banque centrale et du gouvernement. Les leçons 4 et 5 montrent des krachs dont la reprise a pris des décennies.
 
+> [!EXAMPLE] 10 000 € pendant le krach de 2020
+> - Investis au sommet de février 2020, 10 000 € ne valaient plus qu'environ **6 600 €** le 23 mars (−34 %).
+> - Pour revenir à 10 000 € à partir de là, les cours devaient monter d'environ **52 %** (10 000 € ÷ 6 600 € = 1,52), et non de 34 %.
+> - Investis début 2020 et conservés jusqu'à la fin de l'année, 10 000 € dans le S&P 500 dividendes compris sont devenus environ **11 800 €** (+18,0 %, Damodaran).
+>
+> Vendre près du point bas aurait transformé une baisse passagère en perte définitive d'environ 3 400 €. (Simple calcul ; effets de change non pris en compte.)
+
 ![Les actions américaines (S&P 500) ont chuté de 34 % entre leur sommet de février 2020 et le 23 mars 2020, mais l’année 2020 s’est terminée à +18,0 % dividendes compris. Chronologie : sommet du marché et début de la récession en février ; la Fed abaisse ses taux les 3 et 15 mars, presque à zéro ; les coupe-circuits interrompent la cotation trois fois en mars ; point bas le 23 mars, quand la Fed annonce des achats d’obligations dans les quantités nécessaires ; la récession prend fin en avril](../../../../lessons/K/img/covid-2020-timeline.svg)
 
 ## Ce qu'il enseigne
