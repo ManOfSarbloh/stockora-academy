@@ -1,19 +1,31 @@
 ---
 /**
- * Tap to enlarge. Lesson pictures (SVG images inside .prose) shrink with the screen; on a phone their
- * text becomes too small to read. When a picture is shown clearly smaller than it was drawn, an
- * "Enlarge picture" button appears under it. The button (or a tap on the picture) opens it full screen
- * at least at its drawn size, where it can be scrolled sideways and pinch-zoomed. Nothing is stored.
+ * Tap to enlarge. Lesson pictures (SVG images inside .prose) and lesson animations (inline SVG in
+ * figure.anim) shrink with the screen; on a phone their text becomes too small to read. When one is
+ * shown clearly smaller than it was drawn, an "Enlarge picture" button appears under it. The button (or
+ * a tap on the drawing) opens it full screen at least at its drawn size, where it can be scrolled
+ * sideways and pinch-zoomed. An animation is shown as a copy that plays once from the start (the final
+ * frame for visitors who prefer reduced motion), with a button to play it again. Nothing is stored.
  */
 ---
 
 <script>
   import { t } from '@/i18n';
 
-  const imgs = [...document.querySelectorAll<HTMLImageElement>('.prose img[src*=".svg"]')];
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   let dialog: HTMLDialogElement | undefined;
+  let scroll: HTMLElement;
   let big: HTMLImageElement;
+  let stage: HTMLElement;
+  let replay: HTMLButtonElement;
   let opener: HTMLElement | null = null;
+
+  /** Animations run only inside an .anim-armed ancestor; toggling the class starts them again. */
+  function restart() {
+    stage.classList.remove('anim-armed');
+    void stage.offsetWidth;
+    stage.classList.add('anim-armed');
+  }
 
   function getDialog(): HTMLDialogElement {
     if (dialog) return dialog;
@@ -25,62 +37,105 @@
     const hint = document.createElement('p');
     hint.className = 'figure-zoom-hint';
     hint.textContent = t('fig.hint');
+    replay = document.createElement('button');
+    replay.type = 'button';
+    replay.className = 'anim-btn figure-zoom-replay';
+    replay.dataset.state = 'ready';
+    replay.textContent = t('anim.play');
+    replay.addEventListener('click', restart);
     const close = document.createElement('button');
     close.type = 'button';
     close.className = 'btn btn-ghost figure-zoom-close';
     close.textContent = `✕ ${t('fig.close')}`;
     close.addEventListener('click', () => dialog!.close());
-    bar.append(hint, close);
-    const scroll = document.createElement('div');
+    bar.append(hint, replay, close);
+    scroll = document.createElement('div');
     scroll.className = 'figure-zoom-scroll';
     big = document.createElement('img');
     big.decoding = 'async';
-    scroll.append(big);
+    stage = document.createElement('div');
+    stage.className = 'figure-zoom-svg';
+    scroll.append(big, stage);
     dialog.append(bar, scroll);
     // A tap next to the picture closes it, like the close button.
     dialog.addEventListener('click', (e) => {
       if (e.target === dialog || e.target === scroll) dialog!.close();
     });
-    dialog.addEventListener('close', () => opener?.focus());
+    dialog.addEventListener('close', () => {
+      stage.replaceChildren();
+      opener?.focus();
+    });
     document.body.append(dialog);
     return dialog;
   }
 
-  function open(img: HTMLImageElement, from: HTMLElement) {
+  function show(drawn: number, from: HTMLElement, fill: () => void) {
     const d = getDialog();
-    big.src = img.currentSrc || img.src;
-    big.alt = img.alt;
-    big.style.setProperty('--drawn', `${img.getAttribute('width') || 760}px`);
+    scroll.style.setProperty('--drawn', `${drawn}px`);
+    fill();
     opener = from;
     d.showModal();
-    d.querySelector<HTMLElement>('.figure-zoom-scroll')!.scrollTo(0, 0);
+    scroll.scrollTo(0, 0);
   }
 
-  for (const img of imgs) {
-    const drawn = Number(img.getAttribute('width')) || 0;
-    if (!drawn) continue;
-    const frame = document.createElement('span');
-    frame.className = 'figure-zoom-frame';
-    img.replaceWith(frame);
+  const openImage = (img: HTMLImageElement, drawn: number, from: HTMLElement) =>
+    show(drawn, from, () => {
+      big.src = img.currentSrc || img.src;
+      big.alt = img.alt;
+      big.hidden = false;
+      stage.hidden = true;
+      replay.hidden = true;
+    });
+
+  const openAnimation = (svg: SVGSVGElement, drawn: number, from: HTMLElement) =>
+    show(drawn, from, () => {
+      big.hidden = true;
+      big.removeAttribute('src');
+      stage.replaceChildren(svg.cloneNode(true));
+      stage.hidden = false;
+      replay.hidden = reduce.matches;
+      stage.classList.remove('anim-armed');
+      if (!reduce.matches) restart();
+    });
+
+  /** Adds the button under a drawing and opens the dialog when the drawing is shown below 85% of its size. */
+  function attach(target: Element, drawn: number, place: (btn: HTMLButtonElement) => void, onOpen: (btn: HTMLButtonElement) => void) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'figure-zoom-open print-hide';
     btn.setAttribute('aria-haspopup', 'dialog');
     btn.innerHTML = '<span aria-hidden="true">⤢</span> ';
     btn.append(t('fig.enlarge'));
-    frame.append(img, btn);
-    const scaled = () => img.clientWidth > 0 && img.clientWidth < drawn * 0.85;
+    place(btn);
+    const scaled = () => target.clientWidth > 0 && target.clientWidth < drawn * 0.85;
     const update = () => {
       btn.hidden = !scaled();
-      frame.classList.toggle('is-scaled', !btn.hidden);
+      target.classList.toggle('is-scaled', !btn.hidden);
     };
-    btn.addEventListener('click', () => open(img, btn));
-    img.addEventListener('click', () => {
-      if (scaled()) open(img, btn);
+    btn.addEventListener('click', () => onOpen(btn));
+    target.addEventListener('click', () => {
+      if (scaled()) onOpen(btn);
     });
-    if ('ResizeObserver' in window) new ResizeObserver(update).observe(img);
-    img.addEventListener('load', update);
+    if ('ResizeObserver' in window) new ResizeObserver(update).observe(target);
+    target.addEventListener('load', update);
     update();
+  }
+
+  for (const img of document.querySelectorAll<HTMLImageElement>('.prose img[src*=".svg"]')) {
+    const drawn = Number(img.getAttribute('width')) || 0;
+    if (!drawn) continue;
+    const frame = document.createElement('span');
+    frame.className = 'figure-zoom-frame';
+    img.replaceWith(frame);
+    frame.append(img);
+    attach(img, drawn, (btn) => frame.append(btn), (btn) => openImage(img, drawn, btn));
+  }
+
+  for (const svg of document.querySelectorAll<SVGSVGElement>('figure.anim .anim-stage > svg')) {
+    const drawn = svg.viewBox?.baseVal?.width || 0;
+    const caption = svg.closest('figure')?.querySelector('.anim-caption');
+    if (!drawn || !caption) continue;
+    attach(svg, drawn, (btn) => caption.append(btn), (btn) => openAnimation(svg, drawn, btn));
   }
 </script>
 
@@ -92,7 +147,8 @@
   .prose .figure-zoom-frame img {
     margin: 0;
   }
-  .figure-zoom-frame.is-scaled img {
+  .prose img.is-scaled,
+  .anim-stage svg.is-scaled {
     cursor: zoom-in;
   }
   .prose .figure-zoom-open {
@@ -111,8 +167,12 @@
     text-underline-offset: 2px;
     cursor: pointer;
   }
-  .prose .figure-zoom-open[hidden] {
+  .prose .figure-zoom-open[hidden],
+  .figure-zoom [hidden] {
     display: none;
+  }
+  .anim-caption .figure-zoom-open {
+    margin-top: 0;
   }
   dialog.figure-zoom {
     width: 100vw;
@@ -130,20 +190,27 @@
   }
   .figure-zoom-bar {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
+    gap: 0.5rem;
     border-bottom: 1px solid var(--border);
     background: var(--surface);
     padding: 0.6rem 1rem;
   }
   .figure-zoom-hint {
+    flex: 1 1 12rem;
     margin: 0;
     color: var(--muted);
     font-size: 0.875rem;
   }
   .figure-zoom-close {
     flex-shrink: 0;
+    margin-left: auto;
+  }
+  /* With the play button, the hint gets its own row so both buttons fit on a phone. */
+  .figure-zoom-bar:has(.figure-zoom-replay:not([hidden])) .figure-zoom-hint {
+    flex-basis: 100%;
   }
   dialog.figure-zoom[open] {
     display: flex;
@@ -158,7 +225,8 @@
     padding: 1rem;
   }
   /* margin: auto centres the picture without cutting off its left side when it is wider than the screen. */
-  .figure-zoom-scroll img {
+  .figure-zoom-scroll img,
+  .figure-zoom-svg {
     display: block;
     flex-shrink: 0;
     width: 100%;
@@ -167,5 +235,16 @@
     height: auto;
     margin: auto;
     border-radius: 14px;
+  }
+  .figure-zoom-svg svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+  }
+  .figure-zoom-replay {
+    flex-shrink: 0;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.875rem;
   }
 </style>

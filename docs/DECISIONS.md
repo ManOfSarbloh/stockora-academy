@@ -681,6 +681,7 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Problem | Lesson pictures are drawn 760 px wide; on a phone they shrink to about 45%, so their text is 5–6 px |
 | Solution | src/components/FigureZoom.astro (lesson pages and How Stocks Are Made): when a picture inside .prose is shown below 85% of its drawn width, an "Enlarge picture" button appears under it. The button, or a tap on the picture, opens a full-screen dialog with the picture at least at its drawn width, scrollable sideways and pinch-zoomable; Escape, the close button or a tap beside the picture closes it and focus returns to the button. On desktop the button stays hidden. Nothing is stored |
 | Text | Keys fig.enlarge, fig.close, fig.hint, fig.dialog in all languages |
+| Animations (2026-12-06) | The 11 lesson animations get the same button, placed in their caption. The dialog shows a copy of the inline SVG at its drawn width (viewBox) and plays it once from the start by adding .anim-armed; a play button (anim.play) runs it again. With "reduce motion" the copy shows the final frame and the play button is hidden. The copy is removed when the dialog closes. On a phone the hint takes its own row so play and close fit side by side |
 
 ## Open items
 
