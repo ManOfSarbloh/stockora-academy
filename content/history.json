@@ -666,12 +666,11 @@
   {
     "id": "nasdaq-23-5",
     "year": 2026,
-    "date": "6 December 2026 (planned)",
+    "date": "6 December 2026",
     "kind": "technology",
-    "planned": true,
-    "title": "Nasdaq plans trading 23 hours a day",
-    "what": "Nasdaq has scheduled a night session from 9 p.m. to 4 a.m. Eastern Time to start on 6 December 2026, creating near-continuous trading five days a week.",
-    "why": "Investors around the world could trade US shares in their own daytime.",
+    "title": "Nasdaq starts trading 23 hours a day",
+    "what": "On 6 December 2026, Nasdaq moved to trading from 9 p.m. on Sunday to 8 p.m. on Friday, Eastern Time, with a one-hour pause each evening: near-continuous trading five days a week.",
+    "why": "Investors around the world can trade US shares in their own daytime.",
     "lesson": "Being able to trade at any hour does not mean you should: night sessions tend to be thin, with wider spreads.",
     "links": [
       {
@@ -683,6 +682,10 @@
       {
         "title": "23/5 Trading Information Hub (Nasdaq)",
         "url": "https://www.nasdaq.com/products/north-american-markets/market-structure-policy/24-hour-trading-hub"
+      },
+      {
+        "title": "Equity Trader Alert #2026-77: The Nasdaq Stock Market Moves to 23/5 Trading on December 6 (Nasdaq Trader)",
+        "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
       }
     ]
   },

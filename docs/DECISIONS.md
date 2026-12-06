@@ -683,10 +683,18 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Text | Keys fig.enlarge, fig.close, fig.hint, fig.dialog in all languages |
 | Animations (2026-12-06) | The 11 lesson animations get the same button, placed in their caption. The dialog shows a copy of the inline SVG at its drawn width (viewBox) and plays it once from the start by adding .anim-armed; a play button (anim.play) runs it again. With "reduce motion" the copy shows the final frame and the play button is hidden. The copy is removed when the dialog closes. On a phone the hint takes its own row so play and close fit side by side |
 
+## Nasdaq 23/5 trading started (2026-12-06)
+
+| Topic | Decision |
+|---|---|
+| Source | Nasdaq Trader Equity Trader Alert #2026-77 (4 December 2026): the Nasdaq Stock Market moves to 23/5 trading on Sunday 6 December 2026, trading from 9 p.m. Sunday to 8 p.m. Friday with a one-hour pause from 8 to 9 p.m. daily |
+| Updated | overnight-trading lesson (summary, intro, section "What changed in the US", note, takeaway, source, lastReviewed), history event nasdaq-23-5 (no longer planned, now in the timeline), glossary entry overnight-trading and quiz questions E-036, E-037 and E-042, all in five languages. Trading Times models only NYSE sessions, so nothing changed there |
+| Not claimed | Which shares trade overnight and which order types brokers offer at night: the lesson tells readers to check the exchange and their broker |
+
+
 ## Open items
 
 - January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors) and NSE's 2027 Muhurat date (usually announced in October).
-- After 6 December 2026: Nasdaq's 23/5 night session (9 p.m.–4 a.m. ET) was still scheduled for that date on 2026-11-21, subject to SIP readiness and SEC rule changes. Once nasdaq.com confirms the launch (or a delay), update: content/history.json event nasdaq-23-5 (drop planned, past tense) and its four translations, content/lessons/E/overnight-trading.md and its translations, the glossary entry and the quiz questions in content/quizzes/E-trading-times.json that call it planned.
 - Owner to check domains, handles and trademarks (brief §0.1).
 - Russian: translate the glossary (551 terms) to content/i18n/ru/glossary.json, review the existing Russian files, then register `ru` in src/i18n/dictionaries.ts.
 - When English text changes, update the four translations (README, "UI text and translations").

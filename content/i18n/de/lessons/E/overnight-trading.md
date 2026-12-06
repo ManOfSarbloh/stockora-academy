@@ -1,17 +1,17 @@
 ---
 title: Auf dem Weg zum 24-Stunden-Handel
-summary: US-Börsen bereiten sich darauf vor, Aktien an Werktagen fast rund um die Uhr zu handeln. Längere Zeiten bringen Bequemlichkeit, aber auch dünne Märkte in der Nacht.
+summary: Seit Dezember 2026 handelt die Nasdaq Aktien an Werktagen fast rund um die Uhr. Längere Zeiten bringen Bequemlichkeit, aber auch dünne Märkte in der Nacht.
 translatedFrom: 2026-10-11
 ---
 
-Aktienmärkte haben seit Langem feste Handelszeiten, aber in einer immer verfügbaren, globalen Wirtschaft wächst der Druck, länger zu handeln. In den USA bereiten sich Börsen auf den Handel **23 Stunden am Tag, fünf Tage die Woche** („23/5“) vor.
+Aktienmärkte haben seit Langem feste Handelszeiten, aber in einer immer verfügbaren, globalen Wirtschaft wächst der Druck, länger zu handeln. In den USA hat das begonnen: Seit dem **6. Dezember 2026** handelt der Nasdaq Stock Market **23 Stunden am Tag, fünf Tage die Woche** („23/5“).
 
-## Was in den USA geplant ist
+## Was sich in den USA geändert hat
 
-Laut Nasdaq soll der Nasdaq Stock Market am **6. Dezember 2026** eine **Nachtsitzung von 21:00 bis 4:00 Uhr Eastern Time** hinzufügen. Zusammen mit der bestehenden frühen Sitzung (4:00–9:30 Uhr) und der späten Sitzung (16:00–20:00 Uhr) entstünde ein fast durchgehender Handelstag mit einer kurzen Pause jeden Abend. Andere Handelsplätze bereiten ähnliche Sitzungen vor, und die Pläne hängen davon ab, dass Marktdaten- und andere Systeme bereit sind.
+Laut Nasdaq läuft der Handel am Nasdaq Stock Market jetzt von **Sonntag 21:00 Uhr bis Freitag 20:00 Uhr Eastern Time**, mit einer Pause von einer Stunde täglich von 20:00 bis 21:00 Uhr. Neu ist die **Nachtsitzung von 21:00 bis 4:00 Uhr**: Zusammen mit der frühen Sitzung (4:00–9:30 Uhr), der regulären Sitzung (9:30–16:00 Uhr) und der späten Sitzung (16:00–20:00 Uhr) ergibt sie einen fast durchgehenden Handelstag. Andere Handelsplätze bereiten ähnliche Sitzungen vor.
 
 > [!VERIFY]
-> Diese Lektion wurde im Oktober 2026 geschrieben, vor dem geplanten Start. Prüfe die offiziellen Seiten der Börsen für den aktuellen Stand und die genauen Zeiten.
+> Dieser Abschnitt wurde im Dezember 2026 zum Start des 23/5-Handels der Nasdaq aktualisiert. Welche Aktien nachts gehandelt werden und mit welchen Orderarten, hängt von der Börse und deinem Broker ab: Prüfe ihre offiziellen Seiten.
 
 ## Warum längere Zeiten?
 
@@ -35,6 +35,6 @@ Die Warnungen der SEC zum Handel außerhalb der regulären Zeiten gelten mitten 
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]
-> - US-Börsen planen einen fast durchgehenden „23/5“-Handel; die Nachtsitzung der Nasdaq soll am 6. Dezember 2026 starten.
+> - Seit dem 6. Dezember 2026 handelt die Nasdaq an Werktagen fast durchgehend („23/5“): von Sonntag 21 Uhr bis Freitag 20 Uhr Eastern Time, mit einer Stunde Pause jeden Abend.
 > - Nachtsitzungen sind für globale Anleger bequem, aber meist dünn, mit weiteren Spreads und größeren Schwankungen.
 > - Die Risiken des Handels außerhalb der regulären Zeiten laut SEC gelten in der Nacht erst recht.

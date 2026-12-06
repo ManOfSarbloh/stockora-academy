@@ -1,17 +1,17 @@
 ---
 title: Hacia la negociación las 24 horas
-summary: Las bolsas estadounidenses se preparan para negociar acciones casi sin parar los días laborables. Más horas aportan comodidad, pero también mercados poco profundos de noche.
+summary: Desde diciembre de 2026, Nasdaq negocia acciones casi sin parar los días laborables. Más horas aportan comodidad, pero también mercados poco profundos de noche.
 translatedFrom: 2026-10-11
 ---
 
-Los mercados bursátiles han tenido siempre horarios fijos, pero en una economía global que nunca se apaga hay presión para negociar más tiempo. En Estados Unidos, las bolsas se preparan para negociar **23 horas al día, cinco días a la semana** («23/5»).
+Los mercados bursátiles han tenido siempre horarios fijos, pero en una economía global que nunca se apaga hay presión para negociar más tiempo. En Estados Unidos ya ha empezado: desde el **6 de diciembre de 2026**, el Nasdaq Stock Market negocia **23 horas al día, cinco días a la semana** («23/5»).
 
-## Qué está previsto en EE. UU.
+## Qué ha cambiado en EE. UU.
 
-Según Nasdaq, el **6 de diciembre de 2026** el Nasdaq Stock Market tiene previsto añadir una **sesión nocturna de 21:00 a 4:00, hora del Este de EE. UU.** Junto con la sesión temprana ya existente (4:00–9:30) y la sesión tardía (16:00–20:00), esto crearía una jornada de negociación casi continua, con una pausa corta cada tarde. Otros centros preparan sesiones parecidas, y los planes dependen de que estén listos los datos de mercado y otros sistemas.
+Según Nasdaq, la negociación en el Nasdaq Stock Market va ahora desde las **21:00 del domingo hasta las 20:00 del viernes, hora del Este de EE. UU.**, con una pausa de una hora de 20:00 a 21:00 cada día. Lo nuevo es la **sesión nocturna de 21:00 a 4:00**: junto con la sesión temprana (4:00–9:30), la sesión ordinaria (9:30–16:00) y la sesión tardía (16:00–20:00), forma una jornada de negociación casi continua. Otros centros preparan sesiones parecidas.
 
 > [!VERIFY]
-> Esta lección se escribió en octubre de 2026, antes del lanzamiento previsto. Consulta las páginas oficiales de las bolsas para conocer la situación actual y los horarios exactos.
+> Esta sección se actualizó en diciembre de 2026 con el inicio de la negociación 23/5 de Nasdaq. Qué acciones se negocian de noche, y con qué tipos de orden, depende de la bolsa y de tu bróker: consulta sus páginas oficiales.
 
 ## ¿Por qué más horas?
 
@@ -35,6 +35,6 @@ Las advertencias de la SEC sobre la negociación fuera de horario se aplican tod
 ## Ideas clave
 
 > [!TAKEAWAYS]
-> - Las bolsas estadounidenses planean una negociación casi continua «23/5»; la sesión nocturna de Nasdaq tiene previsto empezar el 6 de diciembre de 2026.
+> - Desde el 6 de diciembre de 2026, Nasdaq negocia casi sin parar los días laborables («23/5»): del domingo a las 21:00 al viernes a las 20:00, hora del Este, con una hora de pausa cada tarde.
 > - Las sesiones nocturnas son cómodas para los inversores globales, pero suelen ser poco profundas, con diferenciales más amplios y mayores oscilaciones.
 > - Los riesgos de la negociación fuera de horario que señala la SEC se aplican todavía más de noche.

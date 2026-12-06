@@ -290,10 +290,10 @@
     ]
   },
   "nasdaq-23-5": {
-    "date": "6 décembre 2026 (prévu)",
-    "title": "Le Nasdaq prévoit une négociation 23 heures sur 24",
-    "what": "Le Nasdaq a programmé une séance de nuit de 21 h à 4 h, heure de l’Est des États-Unis, qui doit démarrer le 6 décembre 2026, créant une négociation quasi continue cinq jours par semaine.",
-    "why": "Des investisseurs du monde entier pourraient négocier des actions américaines pendant leur propre journée.",
+    "date": "6 décembre 2026",
+    "title": "Le Nasdaq passe à une négociation 23 heures sur 24",
+    "what": "Le 6 décembre 2026, le Nasdaq est passé à une négociation du dimanche 21 h au vendredi 20 h, heure de l’Est des États-Unis, avec une heure de pause chaque soir : une négociation quasi continue cinq jours par semaine.",
+    "why": "Des investisseurs du monde entier peuvent négocier des actions américaines pendant leur propre journée.",
     "lesson": "Pouvoir négocier à toute heure ne veut pas dire qu’il faut le faire : les séances de nuit sont souvent peu liquides, avec des écarts plus larges.",
     "links": [
       "Vers une négociation 24 heures sur 24"

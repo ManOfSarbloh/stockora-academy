@@ -704,7 +704,7 @@
     "topic": "overnight-trading",
     "difficulty": "intermediate",
     "type": "multiple_choice",
-    "question": "What trading schedule are US exchanges preparing?",
+    "question": "What trading schedule did Nasdaq move to in December 2026?",
     "options": [
       "23 hours a day, five days a week",
       "24 hours a day, seven days a week",
@@ -712,12 +712,13 @@
       "Shorter hours"
     ],
     "answerIndex": 0,
-    "explanation": "They are preparing near-continuous trading 23 hours a day, five days a week (23/5).",
+    "explanation": "Since 6 December 2026, Nasdaq trades 23 hours a day, five days a week (23/5), with a one-hour pause each evening.",
     "lessonLink": "/learn/trading-times/overnight-trading",
     "sources": [
-      "https://www.nasdaq.com/products/north-american-markets/market-structure-policy/24-hour-trading-hub"
+      "https://www.nasdaq.com/products/north-american-markets/market-structure-policy/24-hour-trading-hub",
+      "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
     ],
-    "lastReviewed": "2026-10"
+    "lastReviewed": "2026-12"
   },
   {
     "id": "E-037",
@@ -725,7 +726,7 @@
     "topic": "overnight-trading",
     "difficulty": "advanced",
     "type": "multiple_choice",
-    "question": "According to Nasdaq, when is its new night session (9 p.m.–4 a.m. ET) scheduled to start?",
+    "question": "According to Nasdaq, on what date did its 23/5 trading, with a night session from 9 p.m. to 4 a.m. ET, begin?",
     "options": [
       "6 December 2026",
       "1 January 2025",
@@ -733,12 +734,13 @@
       "11 October 2027"
     ],
     "answerIndex": 0,
-    "explanation": "Nasdaq states that the night session is scheduled to begin on 6 December 2026, pending readiness.",
+    "explanation": "Nasdaq moved to 23/5 trading on 6 December 2026, with trading from 9 p.m. on Sunday to 8 p.m. on Friday ET.",
     "lessonLink": "/learn/trading-times/overnight-trading",
     "sources": [
-      "https://www.nasdaq.com/products/north-american-markets/market-structure-policy/24-hour-trading-hub"
+      "https://www.nasdaq.com/products/north-american-markets/market-structure-policy/24-hour-trading-hub",
+      "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
     ],
-    "lastReviewed": "2026-10"
+    "lastReviewed": "2026-12"
   },
   {
     "id": "E-038",
@@ -821,7 +823,7 @@
     "topic": "overnight-trading",
     "difficulty": "advanced",
     "type": "multiple_choice",
-    "question": "Which hours (Eastern Time) is Nasdaq's planned night session scheduled to cover?",
+    "question": "Which hours (Eastern Time) does Nasdaq's night session cover?",
     "options": [
       "9:00 p.m. to 4:00 a.m.",
       "8:00 p.m. to 9:30 a.m.",
@@ -829,11 +831,12 @@
       "4:00 p.m. to 8:00 p.m."
     ],
     "answerIndex": 0,
-    "explanation": "The night session (9 p.m.–4 a.m. ET) joins the early (4:00–9:30 a.m.) and late (4–8 p.m.) sessions for near-continuous 23/5 trading.",
+    "explanation": "The night session (9 p.m.–4 a.m. ET) joins the early (4:00–9:30 a.m.) and late (4–8 p.m.) sessions for near-continuous 23/5 trading since December 2026.",
     "lessonLink": "/learn/trading-times/overnight-trading",
     "sources": [
-      "https://www.nasdaq.com/products/north-american-markets/market-structure-policy/24-hour-trading-hub"
+      "https://www.nasdaq.com/products/north-american-markets/market-structure-policy/24-hour-trading-hub",
+      "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
     ],
-    "lastReviewed": "2026-10"
+    "lastReviewed": "2026-12"
   }
 ]

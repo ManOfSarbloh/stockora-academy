@@ -290,10 +290,10 @@
     ]
   },
   "nasdaq-23-5": {
-    "date": "6 dicembre 2026 (previsto)",
-    "title": "Il Nasdaq prevede di negoziare 23 ore al giorno",
-    "what": "Il Nasdaq ha programmato una sessione notturna dalle 21 alle 4, ora della costa orientale USA, che dovrebbe partire il 6 dicembre 2026, creando negoziazioni quasi continue cinque giorni alla settimana.",
-    "why": "Investitori di tutto il mondo potrebbero negoziare azioni statunitensi durante il proprio giorno.",
+    "date": "6 dicembre 2026",
+    "title": "Il Nasdaq inizia a negoziare 23 ore al giorno",
+    "what": "Il 6 dicembre 2026 il Nasdaq è passato a negoziare dalle 21 di domenica alle 20 di venerdì, ora della costa orientale USA, con un'ora di pausa ogni sera: negoziazioni quasi continue cinque giorni alla settimana.",
+    "why": "Investitori di tutto il mondo possono negoziare azioni statunitensi durante il proprio giorno.",
     "lesson": "Poter negoziare a qualsiasi ora non significa doverlo fare: le sessioni notturne tendono a essere poco liquide, con spread più ampi.",
     "links": [
       "Verso la negoziazione 24 ore su 24"

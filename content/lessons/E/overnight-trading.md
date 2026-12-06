@@ -3,25 +3,27 @@ title: Towards 24-hour trading
 category: E
 order: 8
 level: advanced
-summary: US exchanges are preparing to trade shares almost around the clock on weekdays. Longer hours bring convenience, but also thin markets at night.
+summary: Since December 2026, Nasdaq trades shares almost around the clock on weekdays. Longer hours bring convenience, but also thin markets at night.
 readingTime: 4
 tags: [overnight trading, 24-hour trading, 23/5, extended hours]
-lastReviewed: 2026-10-11
+lastReviewed: 2026-12-06
 sources:
+  - title: "Equity Trader Alert #2026-77: The Nasdaq Stock Market Moves to 23/5 Trading on December 6 (Nasdaq Trader)"
+    url: https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77
   - title: "23/5 Trading Information Hub (Nasdaq)"
     url: https://www.nasdaq.com/products/north-american-markets/market-structure-policy/24-hour-trading-hub
   - title: "Extended-Hours Trading: Investor Bulletin (Investor.gov)"
     url: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-42
 ---
 
-Stock markets have long had fixed hours, but in an always-on, global economy there is pressure to trade longer. In the United States, exchanges are preparing for trading **23 hours a day, five days a week** ("23/5").
+Stock markets have long had fixed hours, but in an always-on, global economy there is pressure to trade longer. In the United States this has started: since **6 December 2026**, the Nasdaq Stock Market trades **23 hours a day, five days a week** ("23/5").
 
-## What is planned in the US
+## What changed in the US
 
-According to Nasdaq, on **6 December 2026** the Nasdaq Stock Market is scheduled to add a **night session from 9:00 p.m. to 4:00 a.m. Eastern Time**. Together with the existing early session (4:00–9:30 a.m.) and late session (4:00–8:00 p.m.), this would create a near-continuous trading day, with a short pause each evening. Other venues are preparing similar sessions, and the plans depend on market data and other systems being ready.
+According to Nasdaq, trading on the Nasdaq Stock Market now runs from **9:00 p.m. on Sunday to 8:00 p.m. on Friday, Eastern Time**, with a one-hour pause from 8:00 to 9:00 p.m. every day. The new part is the **night session from 9:00 p.m. to 4:00 a.m.**: together with the early session (4:00–9:30 a.m.), the regular session (9:30 a.m.–4:00 p.m.) and the late session (4:00–8:00 p.m.), it makes a near-continuous trading day. Other venues are preparing similar sessions.
 
 > [!VERIFY]
-> This lesson was written in October 2026, before the planned launch. Check the exchanges' official pages for the current status and exact times.
+> This section was updated in December 2026 for the start of Nasdaq's 23/5 trading. Which shares trade at night, and with which order types, depends on the exchange and your broker: check their official pages.
 
 ## Why longer hours?
 
@@ -45,6 +47,6 @@ The SEC's warnings about extended-hours trading apply even more to the middle of
 ## Key takeaways
 
 > [!TAKEAWAYS]
-> - US exchanges plan near-continuous "23/5" trading; Nasdaq's night session is scheduled to start on 6 December 2026.
+> - Since 6 December 2026, Nasdaq trades almost continuously on weekdays ("23/5"): from Sunday 9 p.m. to Friday 8 p.m. Eastern Time, with a one-hour pause each evening.
 > - Night sessions are convenient for global investors but tend to be thin, with wider spreads and bigger swings.
 > - Extended-hours risks from the SEC apply even more at night.
