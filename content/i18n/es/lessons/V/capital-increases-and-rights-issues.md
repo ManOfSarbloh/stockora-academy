@@ -32,6 +32,8 @@ Una **ampliación de capital** aporta nuevos fondos propios a una empresa aument
 > **Valor teórico de un derecho** (un derecho por cada acción antigua):
 > 20 € − 19,20 € = **0,80 €**. Comprobación: 4 derechos (3,20 €) + 16 € = 19,20 €, el precio de una acción nueva.
 
+![Ampliación de capital ficticia de Alpenrad AG, 1 por cada 4 a 16 € con la acción a 20 €: 4 acciones antiguas a 20 € más 1 nueva a 16 € son 96 € por 5 acciones, 19,20 € cada una, el precio teórico tras la ampliación; un derecho de suscripción vale en teoría 0,80 €](../../../../lessons/V/img/rights-issue.svg)
+
 ## Tus tres opciones
 
 Con 400 acciones de Alpenrad (8.000 € antes de la emisión), recibes 400 derechos:

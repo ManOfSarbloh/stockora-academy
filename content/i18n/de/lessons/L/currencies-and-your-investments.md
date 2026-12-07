@@ -32,6 +32,8 @@ Die allgemeine Formel:
 
 **Rendite in Euro = (1 + Rendite in Fremdwährung) × (1 + Veränderung der Fremdwährung gegenüber dem Euro) − 1**
 
+![€ 10.000 in einer US-Aktie, gekauft bei EUR/USD 1,10, sind $ 11.000. Steigt die Aktie um 10 % auf $ 12.100 und wird der Euro stärker (1,21), sind sie € 10.000 wert: 0 % in Euro. Bleibt die Aktie gleich und wird der Euro schwächer (1,00), sind sie € 11.000 wert: +10 % allein durch die Währung](../../../../lessons/L/img/currency-effect-two-cases.svg)
+
 ## Verstecktes Währungsrisiko
 
 - **Fondswährung ist nicht Risikowährung.** Ein ETF auf US-Aktien notiert an einer europäischen Börse vielleicht in Euro, hält aber Dollar-Anlagen. Sein Euro-Kurs bewegt sich mit dem Dollar (Kategorie H).

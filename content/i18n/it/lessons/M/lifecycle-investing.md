@@ -29,6 +29,8 @@ Un percorso pianificato per questo spostamento viene spesso chiamato **glide pat
 >
 > Nel 2022, però, azioni e obbligazioni sono scese insieme, e anche il risparmiatore B avrebbe perso circa il 18%. Ridurre la quota azionaria abbassa il rischio; non lo elimina.
 
+![Due risparmiatori con 200.000 € un anno prima della pensione in un anno come il 2008 (azioni −36,6%, obbligazioni USA a 10 anni +20,1%): al risparmiatore A, con il 100% in azioni, restano circa 126.900 €; al risparmiatore B, con il 30% in azioni e il 70% in obbligazioni, circa 206.200 €. Nel 2022 sono scese entrambe, e anche B avrebbe perso circa il 18%](../../../../lessons/M/img/savers-2008.svg)
+
 ## I fondi target date (ciclo di vita)
 
 Investor.gov descrive un **fondo target date**, detto anche **fondo ciclo di vita**, come un fondo diversificato che **si sposta automaticamente verso un mix più prudente** man mano che si avvicina a un determinato anno futuro, la sua «data obiettivo». Scegli il fondo la cui data obiettivo corrisponde al tuo obiettivo; i gestori prendono le decisioni su asset allocation, diversificazione e ribilanciamento. Il loro nome di solito contiene l'anno, come «Target 2045».

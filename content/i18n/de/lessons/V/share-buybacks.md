@@ -25,6 +25,8 @@ Bei einem **Aktienrückkauf** kauft ein Unternehmen mit eigenem Geld seine Aktie
 >
 > Das Unternehmen hat jetzt aber 50 Mio. € weniger Bargeld. Hätte dieses Geld Zinsen gebracht, würde der Gewinn leicht sinken. Ein höherer EPS heißt nicht automatisch, dass das Unternehmen mehr wert ist.
 
+![Erfundene Alpenrad AG mit € 50 Mio. Gewinn: 10 Mio. Aktien ergeben einen Gewinn je Aktie von € 5,00; nach Rückkauf und Einziehung von 500.000 Aktien zu € 100 ergeben 9,5 Mio. Aktien € 5,26, rund 5,3 % mehr, aber das Unternehmen hat € 50 Mio. weniger Bargeld](../../../../lessons/V/img/buyback-eps.svg)
+
 ## Rückkauf oder Dividende?
 
 Beide geben Geld an die Aktionäre zurück:

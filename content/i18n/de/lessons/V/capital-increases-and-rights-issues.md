@@ -32,6 +32,8 @@ Eine **Kapitalerhöhung** bringt neues Eigenkapital in ein Unternehmen, indem da
 > **Theoretischer Wert eines Bezugsrechts** (ein Bezugsrecht pro alter Aktie):
 > 20 € − 19,20 € = **0,80 €**. Probe: 4 Bezugsrechte (3,20 €) + 16 € = 19,20 €, der Kurs einer neuen Aktie.
 
+![Erfundene Kapitalerhöhung der Alpenrad AG, 1 neue je 4 alte zu € 16 bei einem Aktienkurs von € 20: 4 alte Aktien zu € 20 plus 1 neue zu € 16 ergeben € 96 für 5 Aktien, € 19,20 je Aktie, der theoretische Kurs nach der Kapitalerhöhung; ein Bezugsrecht ist theoretisch € 0,80 wert](../../../../lessons/V/img/rights-issue.svg)
+
 ## Deine drei Möglichkeiten
 
 Mit 400 Alpenrad-Aktien (8.000 € vor der Emission) bekommst du 400 Bezugsrechte:

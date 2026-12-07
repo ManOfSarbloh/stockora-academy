@@ -36,6 +36,8 @@ Les **frais courants (TER)** indiquent les coûts prélevés sur un fonds au cou
 > [!TIP] Essayez avec vos propres chiffres
 > Le [comparateur de frais de fonds](/tools/fund-costs) part de cet exemple. Modifiez les frais, ajoutez des droits d'entrée ou un versement mensuel, et voyez l'écart grandir au fil des ans.
 
+![10 000 € placés pendant 30 ans à 6 % par an avant frais deviennent environ 54 300 € avec un TER de 0,2 % et environ 37 500 € avec un TER de 1,5 % : un écart d’environ 16 800 €, presque un tiers](../../../../lessons/G/img/ter-30-years.svg)
+
 ## Votre droit de connaître les coûts
 
 > [!NOTE]

@@ -36,6 +36,8 @@ Ein **Trailing Stop** setzt den Stoppkurs mit einem festen Betrag oder Prozentsa
 > [!EXAMPLE]
 > Du kaufst zu **20 €** und setzt einen Trailing Stop von **1 €**. Die Aktie steigt auf **24 €**, also wandert der Stop auf **23 €**. Dann fällt der Kurs zurück: Bei 23 € löst der Stop aus, und eine Verkaufsorder wird geschickt.
 
+![Drei Stopps: Eine Verkaufs-Stop-Order bei € 36 wird von einer Kurslücke über Nacht übersprungen und zu etwa € 30 ausgeführt; eine Stop-Limit-Order mit Stopp € 36 und Limit € 35 wird nicht ausgeführt, wenn der Kurs auf € 30 springt; ein Trailing-Stop von € 1 nach einem Kauf zu € 20 folgt dem Kurs bis € 23, wenn dieser € 24 erreicht, und löst aus, wenn der Kurs auf € 23 zurückfällt](../../../../lessons/F/img/stop-orders-three.svg)
+
 ## Was du prüfen solltest
 
 Laut SEC bietet nicht jeder Broker all diese Orderarten an, und Broker können sich darin unterscheiden, was einen Stop auslöst (das letzte Geschäft oder die aktuellen Kursangebote). Kurzfristige Kursschwankungen können außerdem einen Stop auslösen und deine Aktien verkaufen, kurz bevor sich der Kurs erholt.

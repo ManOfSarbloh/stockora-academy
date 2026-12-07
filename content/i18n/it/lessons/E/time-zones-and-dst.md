@@ -32,6 +32,8 @@ Poiché gli Stati Uniti cambiano prima in primavera e dopo in autunno, ci sono a
 
 Queste date sono state calcolate dal database ufficiale dei fusi orari (il database tz dell'IANA, usato dai computer di tutto il mondo), non scritte a mano.
 
+![Nel 2026 il NYSE apre alle 15:30 ora di Vienna, tranne dall'8 al 28 marzo e dal 25 al 31 ottobre, quando apre alle 14:30 e chiude alle 21:00, perché gli Stati Uniti cambiano l'ora in date diverse dall'Europa](../../../../lessons/E/img/nyse-in-vienna-2026.svg)
+
 ## Paesi senza ora legale
 
 Molti Paesi, tra cui Giappone, Cina e India, non usano affatto l'ora legale. La loro differenza con Vienna cambia quindi di un'ora quando è l'*Europa* a cambiare l'ora.

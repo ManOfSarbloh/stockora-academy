@@ -25,6 +25,8 @@ En una **recompra de acciones**, una empresa usa su propio dinero para comprar s
 >
 > Pero la empresa tiene ahora 50 millones de euros menos de efectivo. Si ese efectivo hubiera dado intereses, el beneficio bajaría un poco. Un BPA más alto no significa automáticamente una empresa más valiosa.
 
+![Alpenrad AG ficticia con un beneficio de 50 M€: 10 millones de acciones dan un beneficio por acción de 5,00 €; tras recomprar y amortizar 500.000 acciones a 100 €, 9,5 millones de acciones dan 5,26 €, alrededor de un 5,3 % más, pero la empresa tiene 50 M€ menos de caja](../../../../lessons/V/img/buyback-eps.svg)
+
 ## ¿Recompra o dividendo?
 
 Las dos cosas devuelven dinero a los accionistas:

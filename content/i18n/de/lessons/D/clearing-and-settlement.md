@@ -47,6 +47,8 @@ Warum nicht sofort abwickeln? Banken, Broker und Verwahrer in vielen Ländern br
 > [!MISTAKE] „Das Geschäft ist erledigt, sobald meine Order ausgeführt ist“
 > Die Ausführung ist die Vereinbarung. Abgeschlossen ist das Geschäft erst mit der Abwicklung, einen oder zwei Geschäftstage später. Dein Broker zeigt die neue Position meist sofort an, aber manches, etwa ob dir eine anstehende Dividende zusteht (Kategorie V), hängt von diesen Daten ab.
 
+![Das Settlement eines Geschäfts vom Montag erfolgt bei T+1, dem Zyklus in den USA seit 28. Mai 2024, am Dienstag und bei T+2, dem Zyklus in der EU einschließlich Wien, bis am 11. Oktober 2027 T+1 startet, am Mittwoch](../../../../lessons/D/img/settlement-t1-t2.svg)
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

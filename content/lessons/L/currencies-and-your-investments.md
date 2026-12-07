@@ -42,6 +42,8 @@ The general formula:
 
 **Return in euros = (1 + return in foreign currency) × (1 + change in the foreign currency against the euro) − 1**
 
+![€10,000 in a US share bought at EUR/USD 1.10 is $11,000. If the share rises 10% to $12,100 and the euro strengthens to 1.21, it is worth €10,000: 0% in euros. If the share is flat and the euro weakens to 1.00, it is worth €11,000: +10% purely from the currency](./img/currency-effect-two-cases.svg)
+
 ## Hidden currency exposure
 
 - **Fund currency is not exposure currency.** An ETF on US shares may be quoted in euros on a European exchange, but it holds dollar assets. Its euro price moves with the dollar (Category H).

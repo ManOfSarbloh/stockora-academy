@@ -38,6 +38,8 @@ L'ordine delle voci può variare tra società e principi contabili, ma la logica
 | Imposte sul reddito | −10 |
 | **Utile netto** | **30** |
 
+![Conto economico di Alpenrad AG 2025 in milioni di euro: ricavi 500, meno costo del venduto 300, utile lordo 200; meno vendite, amministrazione e ricerca 120 e ammortamenti 30, risultato operativo (EBIT) 50; meno oneri finanziari netti 10, utile prima delle imposte 40; meno imposte sul reddito 10, utile netto 30](../../../../lessons/I/img/income-staircase.svg)
+
 ## I margini: utile per euro di vendite
 
 Un **margine** esprime una voce di utile in percentuale dei ricavi. Permette di confrontare società di dimensioni diverse, e la stessa società nel corso degli anni.

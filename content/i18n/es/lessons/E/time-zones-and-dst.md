@@ -32,6 +32,8 @@ Como EE. UU. cambia antes en primavera y después en otoño, hay unas semanas al
 
 Estas fechas se calcularon con la base de datos oficial de husos horarios (la base de datos tz de la IANA que usan los ordenadores de todo el mundo), no se teclearon a mano.
 
+![En 2026 la NYSE abre a las 15:30, hora de Viena, salvo del 8 al 28 de marzo y del 25 al 31 de octubre, cuando abre a las 14:30 y cierra a las 21:00, porque EE. UU. cambia la hora en fechas distintas que Europa](../../../../lessons/E/img/nyse-in-vienna-2026.svg)
+
 ## Países sin horario de verano
 
 Muchos países, entre ellos Japón, China e India, no tienen horario de verano. Su diferencia con Viena cambia por tanto una hora cuando *Europa* cambia los relojes.

@@ -46,6 +46,8 @@ Nicht unbedingt. Verwässerung heißt, einen kleineren **Prozentanteil** zu besi
 
 Verwässerung schadet, wenn neue Aktien **zu billig** verkauft werden, also zu einem Preis unter dem, was die bestehenden Aktien wirklich wert sind. Dann wandert Wert von den alten zu den neuen Eigentümern.
 
+![Vorher: Anna hält 600.000 von 1.000.000 Aktien (60 %) und Ben 400.000 (40 %) eines Unternehmens im Wert von € 4 Mio.. Nachdem ein Investor 250.000 neue Aktien um € 1 Mio. kauft: Anna 48 %, Ben 32 %, Investor 20 % eines Unternehmens im Wert von € 5 Mio.. Annas Anteil ist weiterhin € 2,4 Mio. wert](../../../../lessons/B/img/cap-table-dilution.svg)
+
 ## Der Optionspool
 
 Start-ups reservieren oft Aktien für Mitarbeiter, um ihnen **Aktienoptionen** anbieten zu können: das Recht, später Aktien zu einem festen Preis (dem Ausübungspreis) zu kaufen, meist nach einer Vesting-Frist. Die reservierten Aktien heißen **Optionspool** und stehen ebenfalls in der Cap Table. Werden Optionen ausgeübt, werden neue Aktien ausgegeben, was alle anderen verwässert.

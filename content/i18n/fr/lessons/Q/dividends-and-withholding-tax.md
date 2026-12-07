@@ -29,6 +29,8 @@ Le BMF explique que la banque autrichienne peut **imputer** la retenue à la sou
 >
 > Selon le pays et la convention fiscale, les 10 € supplémentaires peuvent parfois être récupérés auprès de l'administration fiscale étrangère. Les procédures, les formulaires et les délais diffèrent d'un pays à l'autre et peuvent prendre du temps.
 
+![Un dividende étranger de 100 € via une banque autrichienne : avec une retenue de 15 % à l’étranger, 15 € d’impôt étranger plus 12,50 € de KESt laissent 72,50 €, comme pour un dividende autrichien ; avec une retenue de 25 %, seuls 15 € sont imputés, donc 25 € plus 12,50 € font 37,50 € d’impôt et 62,50 € sont versés](../../../../lessons/Q/img/dividend-withholding.svg)
+
 ## Les dividendes étrangers via un courtier étranger
 
 Si c'est un établissement **étranger** qui verse le dividende, aucune KESt n'est prélevée. Le BMF précise que ces dividendes doivent figurer dans votre **déclaration de revenus**, imposés séparément au taux spécial de **27,5 %**. La retenue à la source étrangère peut être imputée à hauteur du montant prévu par la **convention fiscale** applicable. La leçon 6 traite des courtiers étrangers.

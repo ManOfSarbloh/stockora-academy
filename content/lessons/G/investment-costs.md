@@ -46,6 +46,8 @@ The **TER** shows the costs charged to a fund over its last financial year, as a
 > [!TIP] Try it with your own numbers
 > The [fund cost comparison](/tools/fund-costs) starts with this example. Change the costs, add an entry fee or a monthly amount, and watch how the gap grows over the years.
 
+![€10,000 invested for 30 years at 6% a year before costs grows to about €54,300 with a TER of 0.2% and to about €37,500 with a TER of 1.5%: a difference of about €16,800, almost a third](./img/ter-30-years.svg)
+
 ## Your right to know the costs
 
 > [!NOTE]

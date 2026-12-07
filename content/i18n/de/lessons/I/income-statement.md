@@ -38,6 +38,8 @@ Die Reihenfolge der Zeilen kann sich je nach Unternehmen und Rechnungslegungssta
 | Ertragsteuern | −10 |
 | **Jahresergebnis** | **30** |
 
+![Gewinn- und Verlustrechnung der Alpenrad AG 2025 in Mio. €: Umsatz 500, minus Herstellungskosten 300, Bruttoergebnis 200; minus Vertrieb, Verwaltung und Forschung 120 sowie Abschreibungen 30, Betriebsergebnis (EBIT) 50; minus Netto-Zinsaufwand 10, Ergebnis vor Steuern 40; minus Ertragsteuern 10, Jahresergebnis 30](../../../../lessons/I/img/income-staircase.svg)
+
 ## Margen: Gewinn je Euro Umsatz
 
 Eine **Marge** drückt eine Gewinnzeile in Prozent des Umsatzes aus. Mit ihr lassen sich Unternehmen verschiedener Größe vergleichen, und dasselbe Unternehmen über die Jahre.

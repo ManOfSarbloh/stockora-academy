@@ -49,6 +49,8 @@ Many physical ETFs also **lend out** some of their securities to other market pa
 > [!MISTAKE] "Synthetic ETFs are scams" or "physical ETFs have no risk"
 > Both structures are regulated and widely used. Synthetic ETFs carry swap counterparty risk; physical ETFs that lend securities carry lending risk. Know which one you have and why.
 
+![Two ETFs worth €10,000 on the same index, whose shares pay 2% dividends: the distributing ETF pays about €200 in cash (minus costs); the accumulating ETF pays nothing out, and its value is about €200 higher instead](./img/etf-dividends.svg)
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

@@ -54,6 +54,8 @@ Not necessarily. Dilution means owning a smaller **percentage**. Whether you are
 
 Dilution hurts when new shares are sold **too cheaply**, that is, at a price below what the existing shares are really worth. Then value moves from the old owners to the new ones.
 
+![Before: Anna holds 600,000 of 1,000,000 shares (60%) and Ben 400,000 (40%) of a company worth €4m. After an investor buys 250,000 new shares for €1m: Anna 48%, Ben 32%, investor 20% of a company worth €5m. Anna’s stake is still worth €2.4m](./img/cap-table-dilution.svg)
+
 ## The option pool
 
 Start-ups often reserve shares for employees, so they can offer them **stock options**: the right to buy shares later at a fixed price (the strike price), usually after a vesting period. The reserved shares are called the **option pool**, and they are shown on the cap table too. When options are exercised, new shares are issued, which dilutes everyone else.

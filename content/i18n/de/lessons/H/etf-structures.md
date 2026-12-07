@@ -37,6 +37,8 @@ Viele physische ETFs **verleihen** auch einen Teil ihrer Wertpapiere gegen Siche
 > [!MISTAKE] „Synthetische ETFs sind Betrug“ oder „physische ETFs haben kein Risiko“
 > Beide Strukturen sind beaufsichtigt und weit verbreitet. Synthetische ETFs tragen das Kontrahentenrisiko des Swaps; physische ETFs, die Wertpapiere verleihen, tragen das Leiherisiko. Wisse, welchen du hast und warum.
 
+![Zwei ETFs im Wert von € 10.000 auf denselben Index, dessen Aktien 2 % Dividende zahlen: Der ausschüttende ETF zahlt rund € 200 in bar (abzüglich Kosten); der thesaurierende ETF zahlt nichts aus, dafür ist sein Wert um rund € 200 höher](../../../../lessons/H/img/etf-dividends.svg)
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

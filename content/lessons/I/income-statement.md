@@ -60,6 +60,8 @@ The order of lines can differ between companies and accounting standards, but th
 | Income tax | −10 |
 | **Net income** | **30** |
 
+![Alpenrad AG income statement 2025 in € millions: revenue 500, minus cost of sales 300, gross profit 200; minus selling, administration and research 120 and depreciation and amortisation 30, operating profit (EBIT) 50; minus net interest 10, profit before tax 40; minus income tax 10, net income 30](./img/income-staircase.svg)
+
 ## Margins: profit per euro of sales
 
 A **margin** expresses a profit line as a percentage of revenue. It lets you compare companies of different sizes, and the same company across years.

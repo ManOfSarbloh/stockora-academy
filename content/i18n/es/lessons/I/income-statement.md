@@ -38,6 +38,8 @@ El orden de las partidas puede variar entre empresas y normas contables, pero la
 | Impuesto sobre beneficios | −10 |
 | **Beneficio neto** | **30** |
 
+![Cuenta de resultados de Alpenrad AG 2025 en millones de euros: ingresos 500, menos coste de las ventas 300, beneficio bruto 200; menos ventas, administración e investigación 120 y amortizaciones 30, beneficio operativo (EBIT) 50; menos gasto financiero neto 10, beneficio antes de impuestos 40; menos impuesto sobre beneficios 10, beneficio neto 30](../../../../lessons/I/img/income-staircase.svg)
+
 ## Márgenes: beneficio por cada euro de ventas
 
 Un **margen** expresa una línea de beneficio como porcentaje de los ingresos. Te permite comparar empresas de distinto tamaño, y la misma empresa a lo largo de los años.

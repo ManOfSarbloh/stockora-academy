@@ -32,6 +32,8 @@ Un **aumento di capitale** porta nuovo capitale proprio in una società aumentan
 > **Valore teorico di un diritto** (un diritto per ogni vecchia azione):
 > 20 € − 19,20 € = **0,80 €**. Verifica: 4 diritti (3,20 €) + 16 € = 19,20 €, il prezzo di una nuova azione.
 
+![Aumento di capitale immaginario di Alpenrad AG, 1 ogni 4 a 16 € con l'azione a 20 €: 4 azioni vecchie a 20 € più 1 nuova a 16 € fanno 96 € per 5 azioni, 19,20 € ciascuna, il prezzo teorico dopo l'aumento; un diritto di opzione vale in teoria 0,80 €](../../../../lessons/V/img/rights-issue.svg)
+
 ## Le tue tre possibilità
 
 Con 400 azioni Alpenrad (8.000 € prima dell'emissione), ricevi 400 diritti:

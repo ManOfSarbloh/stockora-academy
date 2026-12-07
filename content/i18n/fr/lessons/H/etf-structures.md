@@ -37,6 +37,8 @@ Beaucoup d'ETF physiques **prêtent** aussi une partie de leurs titres à d'autr
 > [!MISTAKE] « Les ETF synthétiques sont des arnaques » ou « les ETF physiques n'ont aucun risque »
 > Les deux structures sont réglementées et largement utilisées. Les ETF synthétiques comportent un risque de contrepartie lié au swap ; les ETF physiques qui prêtent des titres comportent un risque lié au prêt. Sachez laquelle vous avez et pourquoi.
 
+![Deux ETF valant 10 000 € sur le même indice, dont les actions versent 2 % de dividendes : l’ETF de distribution verse environ 200 € en espèces (moins les frais) ; l’ETF de capitalisation ne verse rien, mais sa valeur est supérieure d’environ 200 €](../../../../lessons/H/img/etf-dividends.svg)
+
 ## À retenir
 
 > [!TAKEAWAYS]

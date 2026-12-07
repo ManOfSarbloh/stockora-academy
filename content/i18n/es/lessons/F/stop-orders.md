@@ -36,6 +36,8 @@ Un **stop dinámico** (trailing stop) fija el precio de activación como una can
 > [!EXAMPLE]
 > Compras a **20 €** y fijas un stop dinámico de **1 €**. La acción sube a **24 €**, así que el stop sube a **23 €**. Después el precio retrocede: a 23 € el stop se activa y se envía una orden de venta.
 
+![Tres stops: una orden stop de venta a 36 € queda superada por un hueco nocturno y se ejecuta a unos 30 €; una orden stop limitada con stop 36 € y límite 35 € no se ejecuta cuando el precio salta a 30 €; un stop dinámico de 1 € tras comprar a 20 € sigue al precio hasta 23 € cuando este llega a 24 € y se activa cuando el precio vuelve a 23 €](../../../../lessons/F/img/stop-orders-three.svg)
+
 ## Qué comprobar
 
 Según la SEC, no todos los brókeres ofrecen todos estos tipos de orden, y pueden diferir en qué activa un stop (la última operación o las cotizaciones actuales). Las oscilaciones de precio a corto plazo también pueden activar un stop y vender tus acciones justo antes de que el precio se recupere.

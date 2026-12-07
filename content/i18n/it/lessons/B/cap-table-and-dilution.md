@@ -46,6 +46,8 @@ Non necessariamente. Diluizione significa possedere una **percentuale** più pic
 
 La diluizione fa male quando le nuove azioni vengono vendute **troppo a buon mercato**, cioè a un prezzo inferiore a quanto valgono davvero le azioni esistenti. In quel caso il valore passa dai vecchi proprietari ai nuovi.
 
+![Prima: Anna detiene 600.000 di 1.000.000 azioni (60%) e Ben 400.000 (40%) di un'azienda che vale 4 mln €. Dopo che un investitore compra 250.000 nuove azioni per 1 mln €: Anna 48%, Ben 32%, investitore 20% di un'azienda che vale 5 mln €. La quota di Anna vale sempre 2,4 mln €](../../../../lessons/B/img/cap-table-dilution.svg)
+
 ## Il pool di stock option
 
 Le start-up riservano spesso azioni ai dipendenti, per poter offrire loro delle **stock option**: il diritto di comprare azioni in futuro a un prezzo fisso (il prezzo di esercizio), di solito dopo un periodo di maturazione. Le azioni riservate formano il **pool di stock option** e compaiono anch'esse nella cap table. Quando le opzioni vengono esercitate, vengono emesse nuove azioni, il che diluisce tutti gli altri.

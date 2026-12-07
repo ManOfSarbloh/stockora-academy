@@ -32,6 +32,8 @@ La fórmula general:
 
 **Rentabilidad en euros = (1 + rentabilidad en divisa extranjera) × (1 + variación de la divisa extranjera frente al euro) − 1**
 
+![10.000 € en una acción de EE. UU. comprada a EUR/USD 1,10 son 11.000 $. Si la acción sube un 10 % hasta 12.100 $ y el euro se fortalece hasta 1,21, valen 10.000 €: un 0 % en euros. Si la acción no se mueve y el euro se debilita hasta 1,00, valen 11.000 €: un +10 % solo por la divisa](../../../../lessons/L/img/currency-effect-two-cases.svg)
+
 ## Exposición a divisas oculta
 
 - **La divisa del fondo no es la divisa de la exposición.** Un ETF de acciones de EE. UU. puede cotizar en euros en una bolsa europea, pero tiene activos en dólares. Su precio en euros se mueve con el dólar (categoría H).

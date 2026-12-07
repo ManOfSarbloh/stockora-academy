@@ -47,6 +47,8 @@ El tiempo entre la fecha de la operación (**T**) y la fecha de liquidación es 
 > [!MISTAKE] «La operación está terminada en el momento en que se ejecuta mi orden»
 > La ejecución es el acuerdo. La operación solo se completa en la liquidación, uno o dos días hábiles después. Tu bróker suele mostrar la nueva posición enseguida, pero algunas cosas, como si tienes derecho a un dividendo próximo (categoría V), dependen de estas fechas.
 
+![Una operación hecha el lunes se liquida el martes con T+1, el ciclo de EE. UU. desde el 28 de mayo de 2024, y el miércoles con T+2, el ciclo de la UE, incluida Viena, hasta que empiece T+1 el 11 de octubre de 2027](../../../../lessons/D/img/settlement-t1-t2.svg)
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

@@ -44,6 +44,8 @@ Because the US switches earlier in spring and later in autumn, there are a few w
 
 These dates were calculated from the official time zone database (the IANA tz database used by computers worldwide), not typed in by hand.
 
+![In 2026 the NYSE opens at 15:30 Vienna time, except from 8 to 28 March and from 25 to 31 October, when it opens at 14:30 and closes at 21:00, because the US changes its clocks on different dates than Europe](./img/nyse-in-vienna-2026.svg)
+
 ## Countries without DST
 
 Many countries, including Japan, China and India, do not use daylight saving time at all. Their offset to Vienna therefore changes by one hour when *Europe* switches its clocks.

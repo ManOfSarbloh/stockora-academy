@@ -36,6 +36,8 @@ Die **TER** zeigt die dem Fonds im letzten Geschäftsjahr belasteten Kosten in P
 > [!TIP] Probier es mit deinen eigenen Zahlen
 > Der [Fondskosten-Vergleich](/tools/fund-costs) startet mit diesem Beispiel. Ändere die Kosten, füge einen Ausgabeaufschlag oder einen Monatsbetrag hinzu und sieh, wie der Abstand über die Jahre wächst.
 
+![€ 10.000, für 30 Jahre zu 6 % pro Jahr vor Kosten angelegt, wachsen mit einer TER von 0,2 % auf rund € 54.300 und mit einer TER von 1,5 % auf rund € 37.500: ein Unterschied von rund € 16.800, fast ein Drittel](../../../../lessons/G/img/ter-30-years.svg)
+
 ## Dein Recht, die Kosten zu kennen
 
 > [!NOTE]

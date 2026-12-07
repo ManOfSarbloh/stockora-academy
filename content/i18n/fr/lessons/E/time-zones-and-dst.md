@@ -32,6 +32,8 @@ Comme les États-Unis changent d'heure plus tôt au printemps et plus tard à l'
 
 Ces dates ont été calculées à partir de la base de données officielle des fuseaux horaires (la base tz de l'IANA, utilisée par les ordinateurs du monde entier), et non saisies à la main.
 
+![En 2026, le NYSE ouvre à 15:30, heure de Vienne, sauf du 8 au 28 mars et du 25 au 31 octobre, où il ouvre à 14:30 et ferme à 21:00, car les États-Unis changent d’heure à d’autres dates que l’Europe](../../../../lessons/E/img/nyse-in-vienna-2026.svg)
+
 ## Les pays sans heure d'été
 
 Beaucoup de pays, dont le Japon, la Chine et l'Inde, n'ont pas du tout d'heure d'été. Leur décalage avec Vienne change donc d'une heure quand *l'Europe* change d'heure.

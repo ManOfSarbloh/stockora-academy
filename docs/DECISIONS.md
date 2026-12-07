@@ -683,6 +683,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Rejected | The SEC's 16-second diversification spot (no explanation), a German banking association's deposit-insurance video (German, not Austrian law), US BrokerCheck videos (the lesson teaches the FMA check), Capital Group (fund seller), and two GICS videos that are private or unavailable |
 | Total | 114 videos; 121 of 196 lessons suggest one |
 
+## Pictures for 12 intermediate lessons (2026-12-07)
+
+| Topic | Decision |
+|---|---|
+| Lessons | cap-table-and-dilution, clearing-and-settlement, stop-orders, investment-costs, income-statement, currencies-and-your-investments, lifecycle-investing, dividends-and-withholding-tax, time-zones-and-dst, capital-increases-and-rights-issues, share-buybacks and etf-structures, each after the section it draws, in all five languages |
+| Numbers | From each lesson's own example or table (Alpenrad AG figures, the €10,000 TER example, the 2026 clock-change dates, the €100 dividend), or arithmetic on them (4 × €20 + €16 = €96 for 5 shares). The €200 ETF dividend is drawn to scale as a thin sliver rather than enlarged |
+| Money in words | Amounts written as words in a picture ("€4m") are plain text, so each translation writes them the local way: € 4 Mio. (German, Austrian money style as elsewhere in the pictures), 4 M€ (Spanish, French), 4 mln € (Italian) |
+| Translations | 135 new strings, using the lessons' own terms (Settlement and Bezugsrecht in German, de capitalisation in French, diritto di opzione in Italian, the income-statement lines of each lesson's table). Checked in all four languages for text that does not fit |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

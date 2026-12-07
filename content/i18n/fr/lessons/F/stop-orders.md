@@ -36,6 +36,8 @@ Un **stop suiveur** (trailing stop) fixe le seuil de déclenchement à un montan
 > [!EXAMPLE]
 > Vous achetez à **20 €** et fixez un stop suiveur de **1 €**. L'action monte à **24 €** ; le stop remonte donc à **23 €**. Puis le cours redescend : à 23 €, le stop se déclenche et un ordre de vente est envoyé.
 
+![Trois stops : un ordre stop de vente à 36 € est franchi par un gap pendant la nuit et s’exécute vers 30 € ; un ordre stop limite avec stop 36 € et limite 35 € n’est pas exécuté quand le cours saute à 30 € ; un stop suiveur de 1 € après un achat à 20 € suit le cours jusqu’à 23 € quand il atteint 24 € et se déclenche quand le cours retombe à 23 €](../../../../lessons/F/img/stop-orders-three.svg)
+
 ## Ce qu'il faut vérifier
 
 Selon la SEC, tous les courtiers ne proposent pas tous ces types d'ordres, et ils peuvent différer sur ce qui déclenche un stop (la dernière transaction ou les cotations actuelles). Des variations de cours de courte durée peuvent aussi déclencher un stop et vendre vos actions juste avant que le cours se redresse.

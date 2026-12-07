@@ -32,6 +32,8 @@ La formule générale :
 
 **Rendement en euros = (1 + rendement en devise étrangère) × (1 + variation de la devise étrangère face à l'euro) − 1**
 
+![10 000 € dans une action américaine achetée à EUR/USD 1,10 font 11 000 $. Si l’action monte de 10 % à 12 100 $ et que l’euro se renforce à 1,21, ils valent 10 000 € : 0 % en euros. Si l’action ne bouge pas et que l’euro faiblit à 1,00, ils valent 11 000 € : +10 % uniquement grâce à la devise](../../../../lessons/L/img/currency-effect-two-cases.svg)
+
 ## Une exposition au change cachée
 
 - **La devise du fonds n'est pas la devise d'exposition.** Un ETF sur actions américaines peut être coté en euros sur une Bourse européenne, mais il détient des actifs en dollars. Son prix en euros évolue avec le dollar (catégorie H).

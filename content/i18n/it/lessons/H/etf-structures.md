@@ -37,6 +37,8 @@ Molti ETF fisici **prestano** anche parte dei loro titoli ad altri operatori di 
 > [!MISTAKE] «Gli ETF sintetici sono truffe» oppure «gli ETF fisici non hanno rischi»
 > Entrambe le strutture sono regolamentate e ampiamente diffuse. Gli ETF sintetici comportano il rischio di controparte dello swap; gli ETF fisici che prestano titoli comportano il rischio legato al prestito. Sappi quale hai e perché.
 
+![Due ETF da 10.000 € sullo stesso indice, le cui azioni pagano il 2% di dividendi: l'ETF a distribuzione paga circa 200 € in contanti (meno i costi); quello ad accumulazione non paga nulla, ma il suo valore è più alto di circa 200 €](../../../../lessons/H/img/etf-dividends.svg)
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

@@ -46,6 +46,8 @@ No necesariamente. Dilución significa tener un **porcentaje** menor. Que estés
 
 La dilución perjudica cuando las acciones nuevas se venden **demasiado baratas**, es decir, a un precio inferior a lo que valen de verdad las acciones existentes. Entonces el valor pasa de los dueños antiguos a los nuevos.
 
+![Antes: Anna tiene 600.000 de 1.000.000 acciones (60 %) y Ben 400.000 (40 %) de una empresa que vale 4 M€. Después de que un inversor compre 250.000 acciones nuevas por 1 M€: Anna 48 %, Ben 32 %, inversor 20 % de una empresa que vale 5 M€. La participación de Anna sigue valiendo 2,4 M€](../../../../lessons/B/img/cap-table-dilution.svg)
+
 ## La bolsa de opciones
 
 Las startups suelen reservar acciones para los empleados, para poder ofrecerles **opciones sobre acciones**: el derecho a comprar acciones más adelante a un precio fijo (el precio de ejercicio), normalmente tras un periodo de consolidación. Las acciones reservadas se llaman **bolsa de opciones** (option pool) y también aparecen en la tabla de capitalización. Cuando se ejercen las opciones, se emiten acciones nuevas, lo que diluye a todos los demás.

@@ -29,6 +29,8 @@ Un camino planificado para este cambio se suele llamar **senda de reducción del
 >
 > En 2022, sin embargo, las acciones y los bonos cayeron juntos, y el ahorrador B también habría perdido alrededor de un 18 %. Reducir la exposición a acciones baja el riesgo; no lo elimina.
 
+![Dos ahorradores con 200.000 € un año antes de jubilarse en un año como 2008 (acciones −36,6 %, bonos de EE. UU. a 10 años +20,1 %): al ahorrador A, con un 100 % en acciones, le quedan unos 126.900 €; al ahorrador B, con un 30 % en acciones y un 70 % en bonos, unos 206.200 €. En 2022 cayeron ambos, y B también habría perdido alrededor de un 18 %](../../../../lessons/M/img/savers-2008.svg)
+
 ## Los fondos de fecha objetivo (de ciclo de vida)
 
 Investor.gov describe un **fondo de fecha objetivo**, también llamado **fondo de ciclo de vida**, como un fondo diversificado que **se desplaza automáticamente hacia una combinación más conservadora** a medida que se acerca un año concreto del futuro, su «fecha objetivo». Eliges el fondo cuya fecha objetivo coincide con tu meta; los gestores toman las decisiones de asignación de activos, diversificación y reequilibrio. Sus nombres suelen incluir el año, como «Target 2045».

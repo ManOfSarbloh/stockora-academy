@@ -46,6 +46,8 @@ Pas forcément. La dilution signifie posséder un plus petit **pourcentage**. Qu
 
 La dilution fait mal quand les nouvelles actions sont vendues **trop bon marché**, c'est-à-dire à un prix inférieur à ce que valent réellement les actions existantes. La valeur passe alors des anciens propriétaires aux nouveaux.
 
+![Avant : Anna détient 600 000 des 1 000 000 actions (60 %) et Ben 400 000 (40 %) d’une entreprise valant 4 M€. Après l’achat par un investisseur de 250 000 actions nouvelles pour 1 M€ : Anna 48 %, Ben 32 %, investisseur 20 % d’une entreprise valant 5 M€. La part d’Anna vaut toujours 2,4 M€](../../../../lessons/B/img/cap-table-dilution.svg)
+
 ## Le pool d'options
 
 Les start-up réservent souvent des actions à leurs salariés pour pouvoir leur offrir des **stock-options** : le droit d'acheter plus tard des actions à un prix fixé (le prix d'exercice), généralement après une période d'acquisition des droits. Les actions réservées forment le **pool d'options**, qui figure aussi dans la table de capitalisation. Quand les options sont exercées, de nouvelles actions sont émises, ce qui dilue tous les autres.

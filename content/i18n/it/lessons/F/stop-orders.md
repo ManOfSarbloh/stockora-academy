@@ -36,6 +36,8 @@ Un **trailing stop** fissa il prezzo di attivazione a un importo o a una percent
 > [!EXAMPLE]
 > Compri a **20 €** e imposti un trailing stop di **1 €**. L'azione sale a **24 €**, quindi lo stop sale a **23 €**. Poi il prezzo ridiscende: a 23 € lo stop scatta e parte un ordine di vendita.
 
+![Tre stop: un ordine stop di vendita a 36 € viene scavalcato da un gap notturno e si esegue a circa 30 €; uno stop-limit con stop 36 € e limite 35 € non viene eseguito quando il prezzo salta a 30 €; un trailing stop di 1 € dopo un acquisto a 20 € segue il prezzo fino a 23 € quando arriva a 24 € e scatta quando il prezzo torna a 23 €](../../../../lessons/F/img/stop-orders-three.svg)
+
 ## Cose da verificare
 
 Secondo la SEC, non tutti i broker offrono tutti questi tipi di ordine, e i broker possono differire su che cosa fa scattare uno stop (l'ultimo scambio o le quotazioni correnti). Anche oscillazioni di prezzo di breve durata possono far scattare uno stop e vendere le tue azioni appena prima che il prezzo si riprenda.

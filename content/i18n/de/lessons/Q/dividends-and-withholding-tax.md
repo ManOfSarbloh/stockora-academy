@@ -29,6 +29,8 @@ Das BMF erklärt, dass die österreichische Bank tatsächlich bezahlte ausländi
 >
 > Die zusätzlichen 10 € können je nach Land und Doppelbesteuerungsabkommen manchmal von der ausländischen Steuerbehörde zurückgefordert werden. Verfahren, Formulare und Fristen sind je nach Land verschieden und können aufwendig sein.
 
+![Eine ausländische Dividende von € 100 über eine österreichische Bank: Bei 15 % Quellensteuer bleiben nach € 15 ausländischer Steuer und € 12,50 KESt € 72,50, wie bei einer österreichischen Dividende; bei 25 % Quellensteuer werden nur € 15 angerechnet, also € 25 plus € 12,50 = € 37,50 Steuer, und € 62,50 werden ausgezahlt](../../../../lessons/Q/img/dividend-withholding.svg)
+
 ## Ausländische Dividenden über einen ausländischen Broker
 
 Zahlt ein **ausländisches** Institut die Dividende aus, wird keine KESt abgezogen. Das BMF stellt fest, dass solche Dividenden in die **Steuererklärung** aufgenommen werden müssen, getrennt besteuert zum besonderen Steuersatz von **27,5 %**. Ausländische Quellensteuer kann in der Höhe angerechnet werden, die das jeweilige **Doppelbesteuerungsabkommen** vorsieht. Lektion 6 behandelt ausländische Broker.

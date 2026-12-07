@@ -32,6 +32,8 @@ Weil die USA im Frühling früher und im Herbst später umstellen, gibt es jedes
 
 Diese Daten wurden aus der offiziellen Zeitzonendatenbank berechnet (der IANA-tz-Datenbank, die Computer weltweit verwenden), nicht von Hand eingetippt.
 
+![2026 öffnet die NYSE um 15:30 Wiener Zeit, außer vom 8. bis 28. März und vom 25. bis 31. Oktober: Dann öffnet sie um 14:30 und schließt um 21:00, weil die USA die Uhren an anderen Tagen umstellen als Europa](../../../../lessons/E/img/nyse-in-vienna-2026.svg)
+
 ## Länder ohne Sommerzeit
 
 Viele Länder, darunter Japan, China und Indien, haben gar keine Sommerzeit. Ihr Abstand zu Wien ändert sich deshalb um eine Stunde, wenn *Europa* die Uhren umstellt.

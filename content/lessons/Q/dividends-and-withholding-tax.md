@@ -41,6 +41,8 @@ The BMF explains that the Austrian bank can **credit** foreign withholding tax a
 >
 > The extra €10 can, depending on the country and the double taxation agreement, sometimes be reclaimed from the foreign tax authority. Procedures, forms and deadlines differ by country and can be time-consuming.
 
+![A €100 foreign dividend through an Austrian bank: with 15% foreign withholding, €15 foreign tax plus €12.50 KESt leaves €72.50, as for an Austrian dividend; with 25% withholding, only €15 is credited, so €25 plus €12.50 is €37.50 tax and €62.50 is paid out](./img/dividend-withholding.svg)
+
 ## Foreign dividends through a foreign broker
 
 If a **foreign** institution pays the dividend, no KESt is deducted. The BMF states that such dividends must be included in your **tax return**, taxed separately at the special rate of **27.5%**. Foreign withholding tax can be credited in the amount provided for in the relevant **double taxation agreement**. Lesson 6 covers foreign brokers.

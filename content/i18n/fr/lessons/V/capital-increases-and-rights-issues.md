@@ -32,6 +32,8 @@ Une **augmentation de capital** apporte de nouveaux fonds propres à une entrepr
 > **Valeur théorique d'un droit** (un droit par action ancienne) :
 > 20 € − 19,20 € = **0,80 €**. Vérification : 4 droits (3,20 €) + 16 € = 19,20 €, le prix d'une action nouvelle.
 
+![Augmentation de capital fictive d’Alpenrad AG, 1 pour 4 à 16 € avec l’action à 20 € : 4 anciennes actions à 20 € plus 1 nouvelle à 16 € font 96 € pour 5 actions, soit 19,20 € chacune, le prix théorique après l’opération ; un droit de souscription vaut en théorie 0,80 €](../../../../lessons/V/img/rights-issue.svg)
+
 ## Vos trois possibilités
 
 Avec 400 actions Alpenrad (8 000 € avant l'émission), vous recevez 400 droits :

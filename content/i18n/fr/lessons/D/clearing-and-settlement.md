@@ -47,6 +47,8 @@ Pourquoi ne pas régler instantanément ? Dans de nombreux pays, les banques, le
 > [!MISTAKE] « La transaction est terminée dès que mon ordre est exécuté »
 > L'exécution, c'est l'accord. La transaction n'est achevée qu'au règlement, un ou deux jours ouvrés plus tard. Votre courtier affiche généralement la nouvelle position tout de suite, mais certaines choses, comme le droit à un prochain dividende (catégorie V), dépendent de ces dates.
 
+![Une opération passée le lundi est réglée le mardi en T+1, le cycle des États-Unis depuis le 28 mai 2024, et le mercredi en T+2, le cycle de l’UE, Vienne comprise, jusqu’au passage à T+1 le 11 octobre 2027](../../../../lessons/D/img/settlement-t1-t2.svg)
+
 ## À retenir
 
 > [!TAKEAWAYS]

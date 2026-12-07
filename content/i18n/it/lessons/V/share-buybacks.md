@@ -25,6 +25,8 @@ Con un **riacquisto di azioni proprie** (buyback), una società usa il proprio d
 >
 > Ma ora la società ha 50 milioni di euro di liquidità in meno. Se quella liquidità avesse reso interessi, l'utile scenderebbe leggermente. Un EPS più alto non significa automaticamente una società di maggior valore.
 
+![Alpenrad AG immaginaria con un utile di 50 mln €: 10 milioni di azioni danno un utile per azione di 5,00 €; dopo il riacquisto e l'annullamento di 500.000 azioni a 100 €, 9,5 milioni di azioni danno 5,26 €, circa il 5,3% in più, ma l'azienda ha 50 mln € di liquidità in meno](../../../../lessons/V/img/buyback-eps.svg)
+
 ## Riacquisto o dividendo?
 
 Entrambi restituiscono denaro agli azionisti:

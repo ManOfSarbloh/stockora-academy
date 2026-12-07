@@ -46,6 +46,8 @@ A **trailing stop** sets the stop price as a fixed amount or percentage **below 
 > [!EXAMPLE]
 > You buy at **€20** and set a trailing stop of **€1**. The share rises to **€24**, so the stop moves up to **€23**. Then the price falls back: at €23 the stop triggers and a sell order is sent.
 
+![Three stops: a sell stop at €36 is jumped by an overnight gap and fills at about €30; a stop-limit with stop €36 and limit €35 is not executed when the price gaps to €30; a €1 trailing stop bought at €20 follows the price up to €23 when it reaches €24 and triggers when the price falls back to €23](./img/stop-orders-three.svg)
+
 ## Things to check
 
 According to the SEC, not every broker offers all of these order types, and brokers may differ in what triggers a stop (the last trade or the current quotes). Short-term price swings can also trigger a stop and sell your shares just before the price recovers.

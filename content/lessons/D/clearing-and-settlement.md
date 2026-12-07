@@ -63,6 +63,8 @@ Why not settle instantly? Banks, brokers and custodians in many countries need t
 > [!MISTAKE] "The trade is finished the moment my order is executed"
 > Execution is the agreement. The trade is only completed at settlement, one or two business days later. Your broker usually shows the new position right away, but some things, such as whether you are entitled to an upcoming dividend (Category V), depend on these dates.
 
+![A trade made on Monday settles on Tuesday under T+1, the cycle in the United States since 28 May 2024, and on Wednesday under T+2, the cycle in the EU including Vienna until T+1 starts on 11 October 2027](./img/settlement-t1-t2.svg)
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

@@ -48,6 +48,8 @@ A **capital increase** brings new equity into a company by increasing its share 
 > **Theoretical value of one right** (one right per old share):
 > €20 − €19.20 = **€0.80**. Check: 4 rights (€3.20) + €16 = €19.20, the price of one new share.
 
+![Fictional Alpenrad AG rights issue, 1 for 4 at €16 with the share at €20: 4 old shares at €20 plus 1 new at €16 is €96 for 5 shares, €19.20 each, the theoretical price after the issue; one subscription right is worth €0.80 in theory](./img/rights-issue.svg)
+
 ## Your three options
 
 With 400 Alpenrad shares (€8,000 before the issue), you receive 400 rights:

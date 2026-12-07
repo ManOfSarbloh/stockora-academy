@@ -29,6 +29,8 @@ Un chemin planifié pour cette évolution s'appelle souvent une **trajectoire d'
 >
 > En 2022, en revanche, les actions et les obligations ont baissé ensemble, et l'épargnant B aurait lui aussi perdu environ 18 %. Réduire la part d'actions diminue le risque ; elle ne le supprime pas.
 
+![Deux épargnants avec 200 000 € un an avant la retraite, lors d’une année comme 2008 (actions −36,6 %, obligations américaines à 10 ans +20,1 %) : il reste environ 126 900 € à l’épargnant A, à 100 % en actions, et environ 206 200 € à l’épargnant B, à 30 % en actions et 70 % en obligations. En 2022, les deux ont baissé, et B aurait aussi perdu environ 18 %](../../../../lessons/M/img/savers-2008.svg)
+
 ## Les fonds à date cible (fonds de cycle de vie)
 
 Investor.gov décrit un **fonds à date cible**, aussi appelé **fonds de cycle de vie**, comme un fonds diversifié qui **évolue automatiquement vers un mélange plus prudent** à l'approche d'une année future donnée, sa « date cible ». Vous choisissez le fonds dont la date cible correspond à votre objectif ; les gérants prennent les décisions d'allocation d'actifs, de diversification et de rééquilibrage. Leur nom comprend généralement l'année, comme « Target 2045 ».

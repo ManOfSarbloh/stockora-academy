@@ -29,6 +29,8 @@ El BMF explica que el banco austriaco puede **imputar** la retención extranjera
 >
 > Los 10 € de más pueden recuperarse a veces de la autoridad fiscal extranjera, según el país y el convenio para evitar la doble imposición. Los procedimientos, los formularios y los plazos varían de un país a otro y pueden llevar mucho tiempo.
 
+![Un dividendo extranjero de 100 € a través de un banco austriaco: con una retención del 15 % en origen, 15 € de impuesto extranjero más 12,50 € de KESt dejan 72,50 €, como un dividendo austriaco; con una retención del 25 %, solo se acreditan 15 €, así que 25 € más 12,50 € son 37,50 € de impuestos y se pagan 62,50 €](../../../../lessons/Q/img/dividend-withholding.svg)
+
 ## Los dividendos extranjeros a través de un bróker extranjero
 
 Si paga el dividendo una entidad **extranjera**, no se retiene KESt. El BMF indica que esos dividendos deben incluirse en tu **declaración de la renta**, y tributan aparte al tipo especial del **27,5 %**. La retención extranjera puede imputarse en la cuantía que prevea el **convenio para evitar la doble imposición** aplicable. La lección 6 trata los brókeres extranjeros.

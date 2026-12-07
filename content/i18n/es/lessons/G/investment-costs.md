@@ -36,6 +36,8 @@ El **TER** muestra los costes cargados a un fondo durante su último ejercicio, 
 > [!TIP] Pruébalo con tus propias cifras
 > El [comparador de costes de fondos](/tools/fund-costs) empieza con este ejemplo. Cambia los costes, añade una comisión de suscripción o un importe mensual y mira cómo crece la diferencia con los años.
 
+![10.000 € invertidos durante 30 años al 6 % anual antes de costes crecen hasta unos 54.300 € con un TER del 0,2 % y hasta unos 37.500 € con un TER del 1,5 %: una diferencia de unos 16.800 €, casi un tercio](../../../../lessons/G/img/ter-30-years.svg)
+
 ## Tu derecho a conocer los costes
 
 > [!NOTE]

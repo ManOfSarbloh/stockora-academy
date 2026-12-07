@@ -29,6 +29,8 @@ Il BMF spiega che la banca austriaca può **accreditare** la ritenuta alla fonte
 >
 > I 10 € in più possono, a seconda del Paese e della convenzione contro le doppie imposizioni, essere talvolta richiesti a rimborso all'autorità fiscale estera. Procedure, moduli e scadenze differiscono da Paese a Paese e possono richiedere molto tempo.
 
+![Un dividendo estero di 100 € tramite una banca austriaca: con una ritenuta estera del 15%, 15 € di imposta estera più 12,50 € di KESt lasciano 72,50 €, come per un dividendo austriaco; con una ritenuta del 25%, si accreditano solo 15 €, quindi 25 € più 12,50 € fanno 37,50 € di imposte e vengono pagati 62,50 €](../../../../lessons/Q/img/dividend-withholding.svg)
+
 ## Dividendi esteri tramite un broker estero
 
 Se il dividendo viene pagato da un'istituzione **estera**, non viene trattenuta alcuna KESt. Il BMF afferma che questi dividendi vanno inseriti nella **dichiarazione dei redditi**, tassati separatamente all'aliquota speciale del **27,5%**. La ritenuta alla fonte estera può essere accreditata nella misura prevista dalla **convenzione contro le doppie imposizioni** applicabile. La lezione 6 tratta i broker esteri.

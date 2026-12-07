@@ -29,6 +29,8 @@ Ein geplanter Verlauf für diese Verschiebung heißt oft **Gleitpfad** (Glide Pa
 >
 > 2022 fielen Aktien und Anleihen allerdings gemeinsam, und auch Sparer B hätte etwa 18 % verloren. Einen kleineren Aktienanteil zu halten senkt das Risiko; es beseitigt es nicht.
 
+![Zwei Sparer mit € 200.000 ein Jahr vor der Pension in einem Jahr wie 2008 (Aktien −36,6 %, 10-jährige US-Anleihen +20,1 %): Sparer A mit 100 % Aktien bleiben rund € 126.900, Sparer B mit 30 % Aktien und 70 % Anleihen rund € 206.200. 2022 fiel beides, und auch B hätte rund 18 % verloren](../../../../lessons/M/img/savers-2008.svg)
+
 ## Zielfonds (Lebenszyklusfonds)
 
 Investor.gov beschreibt einen **Zielfonds** (Target-Date Fund), auch **Lebenszyklusfonds** genannt, als gestreuten Fonds, der sich **automatisch hin zu einer vorsichtigeren Mischung** verschiebt, je näher ein bestimmtes Jahr in der Zukunft rückt, sein „Zieldatum“. Du wählst den Fonds, dessen Zieldatum zu deinem Ziel passt; die Manager entscheiden über Aufteilung, Streuung und Rebalancing. Ihre Namen enthalten meist das Jahr, etwa „Target 2045“.

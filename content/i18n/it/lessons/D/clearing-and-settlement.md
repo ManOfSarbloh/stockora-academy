@@ -47,6 +47,8 @@ Perché non regolare all'istante? Banche, broker e depositari di molti Paesi han
 > [!MISTAKE] «Lo scambio è concluso nel momento in cui il mio ordine viene eseguito»
 > L'esecuzione è l'accordo. Lo scambio si conclude solo con il regolamento, uno o due giorni lavorativi dopo. Il tuo broker di solito mostra subito la nuova posizione, ma alcune cose, come il diritto a un dividendo imminente (categoria V), dipendono da queste date.
 
+![Un'operazione fatta il lunedì viene regolata il martedì con T+1, il ciclo degli Stati Uniti dal 28 maggio 2024, e il mercoledì con T+2, il ciclo dell'UE, Vienna compresa, finché il 11 ottobre 2027 non partirà T+1](../../../../lessons/D/img/settlement-t1-t2.svg)
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

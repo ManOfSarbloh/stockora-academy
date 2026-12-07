@@ -32,6 +32,8 @@ La formula generale:
 
 **Rendimento in euro = (1 + rendimento in valuta estera) × (1 + variazione della valuta estera rispetto all'euro) − 1**
 
+![10.000 € in un'azione USA comprati a EUR/USD 1,10 sono 11.000 $. Se l'azione sale del 10% a 12.100 $ e l'euro si rafforza a 1,21, valgono 10.000 €: 0% in euro. Se l'azione resta ferma e l'euro si indebolisce a 1,00, valgono 11.000 €: +10% solo per la valuta](../../../../lessons/L/img/currency-effect-two-cases.svg)
+
 ## Esposizione valutaria nascosta
 
 - **La valuta del fondo non è la valuta dell'esposizione.** Un ETF su azioni statunitensi può essere quotato in euro su una Borsa europea, ma detiene attività in dollari. Il suo prezzo in euro si muove con il dollaro (categoria H).

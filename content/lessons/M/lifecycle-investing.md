@@ -41,6 +41,8 @@ A planned path for this shift is often called a **glide path**:
 >
 > In 2022, however, shares and bonds fell together, and Saver B would also have lost about 18%. Reducing share exposure lowers risk; it does not remove it.
 
+![Two savers with €200,000 one year before retirement in a year like 2008 (shares −36.6%, 10-year US bonds +20.1%): saver A with 100% shares has about €126,900 left, saver B with 30% shares and 70% bonds about €206,200. In 2022 both fell, and B would also have lost about 18%](./img/savers-2008.svg)
+
 ## Target-date (lifecycle) funds
 
 Investor.gov describes a **target-date fund**, also called a **lifecycle fund**, as a diversified fund that **automatically shifts towards a more conservative mix** as it approaches a particular year in the future, its "target date". You pick the fund whose target date matches your goal; the managers make the decisions on asset allocation, diversification and rebalancing. Their names usually include the year, such as "Target 2045".

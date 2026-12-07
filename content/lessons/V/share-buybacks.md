@@ -37,6 +37,8 @@ In a **share buyback**, a company uses its own money to buy its shares, usually 
 >
 > But the company now has €50 million less cash. If that cash had earned interest, profit would fall slightly. A higher EPS does not automatically mean a more valuable company.
 
+![Fictional Alpenrad AG with a profit of €50m: 10 million shares give earnings per share of €5.00; after buying back and cancelling 500,000 shares at €100, 9.5 million shares give €5.26, about 5.3% higher, but the company has €50m less cash](./img/buyback-eps.svg)
+
 ## Buyback or dividend?
 
 Both return money to shareholders:

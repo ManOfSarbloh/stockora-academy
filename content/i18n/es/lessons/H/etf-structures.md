@@ -37,6 +37,8 @@ Muchos ETF físicos también **prestan** parte de sus valores a otros participan
 > [!MISTAKE] «Los ETF sintéticos son una estafa» o «los ETF físicos no tienen riesgo»
 > Las dos estructuras están reguladas y se usan mucho. Los ETF sintéticos tienen riesgo de contraparte por el swap; los ETF físicos que prestan valores tienen riesgo de préstamo. Sabe cuál tienes y por qué.
 
+![Dos ETF de 10.000 € sobre el mismo índice, cuyas acciones pagan un 2 % de dividendos: el ETF de distribución paga unos 200 € en efectivo (menos costes); el de acumulación no reparte nada y su valor es unos 200 € mayor](../../../../lessons/H/img/etf-dividends.svg)
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

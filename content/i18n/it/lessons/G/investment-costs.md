@@ -36,6 +36,8 @@ Il **TER** indica i costi addebitati a un fondo nel suo ultimo esercizio, in per
 > [!TIP] Provalo con i tuoi numeri
 > Il [confronto dei costi dei fondi](/tools/fund-costs) parte da questo esempio. Cambia i costi, aggiungi una commissione di ingresso o un importo mensile e guarda come cresce la differenza negli anni.
 
+![10.000 € investiti per 30 anni al 6% annuo prima dei costi diventano circa 54.300 € con un TER dello 0,2% e circa 37.500 € con un TER dell'1,5%: una differenza di circa 16.800 €, quasi un terzo](../../../../lessons/G/img/ter-30-years.svg)
+
 ## Il tuo diritto di conoscere i costi
 
 > [!NOTE]

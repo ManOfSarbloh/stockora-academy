@@ -25,6 +25,8 @@ Lors d'un **rachat d'actions**, une entreprise utilise son propre argent pour ac
 >
 > Mais l'entreprise dispose désormais de 50 millions d'euros de liquidités en moins. Si ces liquidités rapportaient des intérêts, le bénéfice baisserait légèrement. Un BPA plus élevé ne signifie pas automatiquement une entreprise qui vaut plus.
 
+![Alpenrad AG fictive avec un bénéfice de 50 M€ : 10 millions d’actions donnent un bénéfice par action de 5,00 € ; après le rachat et l’annulation de 500 000 actions à 100 €, 9,5 millions d’actions donnent 5,26 €, environ 5,3 % de plus, mais l’entreprise a 50 M€ de trésorerie en moins](../../../../lessons/V/img/buyback-eps.svg)
+
 ## Rachat ou dividende ?
 
 Les deux restituent de l'argent aux actionnaires :

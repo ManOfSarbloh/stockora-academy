@@ -38,6 +38,8 @@ L'ordre des lignes peut varier selon les entreprises et les normes comptables, m
 | Impôt sur le résultat | −10 |
 | **Résultat net** | **30** |
 
+![Compte de résultat d’Alpenrad AG 2025 en millions d’euros : chiffre d’affaires 500, moins coût des ventes 300, marge brute 200 ; moins frais commerciaux, administratifs et de recherche 120 et amortissements 30, résultat opérationnel (EBIT) 50 ; moins charges d’intérêts nettes 10, résultat avant impôt 40 ; moins impôt sur le résultat 10, résultat net 30](../../../../lessons/I/img/income-staircase.svg)
+
 ## Les marges : le bénéfice par euro de ventes
 
 Une **marge** exprime une ligne de bénéfice en pourcentage du chiffre d'affaires. Elle permet de comparer des entreprises de tailles différentes, et la même entreprise d'une année à l'autre.
