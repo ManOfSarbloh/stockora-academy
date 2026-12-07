@@ -15,7 +15,8 @@
     "lessons": [
       "foundations/what-is-a-stock",
       "foundations/what-is-the-stock-market",
-      "foundations/why-prices-move"
+      "foundations/why-prices-move",
+      "foundations/who-takes-part"
     ]
   },
   {
@@ -207,7 +208,8 @@
     "whyGood": "A two-minute overview of clearing and settlement from the US post-trade infrastructure provider itself.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "market-structure/clearing-and-settlement"
+      "market-structure/clearing-and-settlement",
+      "how-stocks-are-made/how-a-share-exists"
     ]
   },
   {
@@ -405,7 +407,8 @@
     "whyGood": "A short explanation from Morningstar Europe of physical versus synthetic (swap-based) ETFs, and where to find which one a fund uses.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "indexes-etfs-funds/etf-structures"
+      "indexes-etfs-funds/etf-structures",
+      "indexes-etfs-funds/comparing-etfs"
     ]
   },
   {
@@ -438,7 +441,8 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "technical-analysis/what-a-chart-shows",
-      "technical-analysis/candlestick-anatomy"
+      "technical-analysis/candlestick-anatomy",
+      "technical-analysis/single-candle-patterns"
     ]
   },
   {
@@ -759,7 +763,8 @@
     "whyGood": "The ECB's own short introduction to its role, inflation and why price stability matters.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "macroeconomics/central-banks"
+      "macroeconomics/central-banks",
+      "macroeconomics/inflation-and-stocks"
     ]
   },
   {
@@ -929,7 +934,8 @@
     "whyGood": "The EU securities regulator explains why the costs of retail investment products matter for investors.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "investing-strategies/active-vs-passive"
+      "investing-strategies/active-vs-passive",
+      "returns-and-costs/investment-costs"
     ]
   },
   {
@@ -945,7 +951,8 @@
     "whyGood": "A 30-second explainer from the US regulator's Investor.gov team on borrowing to invest.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "trading-leverage-derivatives/leverage-and-margin"
+      "trading-leverage-derivatives/leverage-and-margin",
+      "brokers-accounts-orders/account-types"
     ]
   },
   {
@@ -977,7 +984,9 @@
     "whyGood": "Sal Khan shows how a call option's value depends on the share price at expiry.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "trading-leverage-derivatives/options"
+      "trading-leverage-derivatives/options",
+      "trading-leverage-derivatives/warrants-and-leverage-certificates",
+      "types-of-stocks/convertibles-warrants-rights-certificates"
     ]
   },
   {
@@ -1126,7 +1135,8 @@
     "whyGood": "Explains what standard deviation measures, the basis of volatility, step by step.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "risk-management/volatility"
+      "risk-management/volatility",
+      "risk-management/risk-adjusted-returns"
     ]
   },
   {
@@ -1262,7 +1272,8 @@
       "scams-safety/why-fraud-works",
       "scams-safety/red-flags",
       "scams-safety/scam-shield-check-a-firm",
-      "tools-resources-news/research-routine"
+      "tools-resources-news/research-routine",
+      "scams-safety/recovery-scams-and-what-to-do"
     ]
   },
   {
@@ -1475,7 +1486,8 @@
     "whyGood": "A university library's neutral walkthrough of the SEC's EDGAR database: finding a company and locating its annual report on Form 10-K.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "tools-resources-news/official-sources"
+      "tools-resources-news/official-sources",
+      "fundamental-analysis/annual-reports"
     ]
   },
   {
@@ -1712,7 +1724,9 @@
     "language": "en",
     "whyGood": "A Reuters report (August 2026) on how leveraged products and a sharp fall hurt Korean retail investors: a real-world example of leverage risk.",
     "lastChecked": "2026-10-18",
-    "lessons": []
+    "lessons": [
+      "trading-leverage-derivatives/day-trading-evidence"
+    ]
   },
   {
     "id": "2ihVVQSiWic",
