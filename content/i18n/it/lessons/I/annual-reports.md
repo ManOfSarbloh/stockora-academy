@@ -44,6 +44,12 @@ Negli Stati Uniti, l'equivalente della relazione annuale depositata presso l'aut
 >
 > Una **relazione finanziaria semestrale** deve seguire **entro tre mesi** dalla fine del primo semestre (§ 125 BörseG 2018). Dal 26 novembre 2015 non esiste più un obbligo legale generale di pubblicare **relazioni trimestrali** (FMA). Secondo le attuali regole del segmento prime market della Borsa di Vienna, le società possono scegliere se pubblicare, e in quale forma, rendiconti per il primo e il terzo trimestre.
 
+> [!EXAMPLE] Il calendario delle relazioni di Alpenrad AG (immaginario)
+> Alpenrad AG è quotata su un mercato regolamentato a Vienna e il suo esercizio coincide con l'anno solare.
+> - **Relazione finanziaria annuale 2026:** entro il **30 aprile 2027** al più tardi (entro quattro mesi), poi disponibile al pubblico per almeno dieci anni.
+> - **Relazione finanziaria semestrale gennaio–giugno 2027:** entro il **30 settembre 2027** (entro tre mesi).
+> - **Relazioni del primo e del terzo trimestre:** nessun obbligo di legge generale; secondo le regole del prime market l'azienda può scegliere se pubblicarle e in quale forma.
+
 ## Quali principi contabili si applicano
 
 I numeri di un rendiconto dipendono dai principi contabili usati:

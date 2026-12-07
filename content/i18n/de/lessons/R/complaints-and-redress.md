@@ -35,6 +35,13 @@ Bei größeren Verlusten oder Rechtsstreitigkeiten kannst du dich von einer Anw�
 > [!WARNING] Vorsicht vor falschen „Rückhol“-Angeboten und falschen Aufsichtsbehörden
 > Die FMA warnt, dass Betrüger sich als FMA-Mitarbeiter ausgeben und gefälschte E-Mail-Adressen, Telefonnummern und Dokumente verwenden, um an persönliche Daten oder Zahlungen zu kommen. Echte E-Mail-Adressen der FMA enden nur auf **@fma.gv.at**. Zahl nie „Gebühren“, um verlorenes Geld zurückzubekommen (Kategorie T).
 
+> [!EXAMPLE] Eine Beschwerde, Schritt für Schritt (erfunden)
+> Deine Verkaufsorder wurde einen Tag später ausgeführt als beauftragt, und du glaubst, das hat dich 400 € gekostet.
+> 1. **Die Bank:** Du schreibst ihr mit Abrechnung, Orderbestätigung und dem Zeitpunkt deiner Order und forderst 400 €. Du behältst Kopien und notierst die Daten.
+> 2. **Die Bankenschlichtung:** Die Bank lehnt ab. Du stellst bei der Bankenschlichtung einen kostenlosen Antrag und hältst fest, dass du zuerst eine Lösung mit der Bank gesucht hast.
+> 3. **Die FMA:** Vermutest du, dass die Bank die Regeln zur Beschwerdebearbeitung nicht eingehalten hat, kannst du das der FMA melden. Sie prüft die Regeln; die 400 € spricht sie dir nicht zu.
+> 4. **Gerichte:** Bei größeren Beträgen hol dir früh rechtlichen Rat, denn es können Fristen laufen.
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

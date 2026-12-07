@@ -19,6 +19,14 @@ La maggior parte di ciò che leggi su una società o sull'economia è di seconda
 > [!TIP] Leggi la comunicazione, non solo il titolo
 > Quando una notizia dice «La società X alza le previsioni», apri la comunicazione della società stessa. Lì trovi la formulazione esatta, i numeri e le condizioni, spesso più prudenti del titolo.
 
+> [!EXAMPLE] Verificare un titolo (immaginario)
+> Un sito di notizie scrive: «Alpenrad AG aumenta il dividendo del 50%».
+> 1. Apri il sito investor relations di Alpenrad e cerca il comunicato dell'azienda stessa.
+> 2. Per le informazioni regolamentate di un emittente quotato austriaco, consulta il meccanismo ufficialmente stabilito (OAM) della OeKB.
+> 3. Leggi la convocazione dell'assemblea: un dividendo è solo una proposta finché l'assemblea non lo approva (categoria V).
+>
+> Il comunicato potrebbe dire «propone» dove il titolo dice «aumenta».
+
 ## Verificare un fornitore
 
 - La **banca dati delle imprese della FMA** mostra quali società hanno una licenza austriaca e che cosa possono fare.

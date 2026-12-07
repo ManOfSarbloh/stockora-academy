@@ -35,6 +35,13 @@ Per perdite più grandi o controversie giuridiche, valuta la consulenza di un av
 > [!WARNING] Attenzione alle false offerte di «recupero» e ai falsi regolatori
 > La FMA avverte che truffatori si spacciano per personale della FMA, usando indirizzi email, numeri di telefono e documenti falsi, per ottenere dati personali o pagamenti. Gli indirizzi email autentici della FMA terminano solo con **@fma.gv.at**. Non pagare mai «commissioni» per recuperare denaro perso (categoria T).
 
+> [!EXAMPLE] Un reclamo, passo per passo (inventato)
+> Il tuo ordine di vendita è stato eseguito un giorno dopo rispetto alle istruzioni, e pensi che ti sia costato 400 €.
+> 1. **La banca:** le scrivi con il fissato bollato, la conferma dell'ordine e l'ora in cui l'hai dato, e chiedi 400 €. Conservi le copie e annoti le date.
+> 2. **La Bankenschlichtung:** la banca rifiuta. Presenti una domanda gratuita alla Bankenschlichtung, indicando di aver prima cercato una soluzione con la banca.
+> 3. **La FMA:** se sospetti che la banca non abbia seguito le regole sulla gestione dei reclami, puoi segnalarlo alla FMA. Controlla le regole; non ti riconosce i 400 €.
+> 4. **I tribunali:** per somme maggiori, chiedi presto un parere legale, perché possono esserci termini.
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

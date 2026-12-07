@@ -19,6 +19,14 @@ Das meiste, was du über ein Unternehmen oder die Wirtschaft liest, ist aus zwei
 > [!TIP] Lies die Mitteilung, nicht nur die Schlagzeile
 > Wenn eine Nachricht lautet „Unternehmen X hebt Prognose an“, öffne die eigene Mitteilung des Unternehmens. Dort stehen der genaue Wortlaut, die Zahlen und die Bedingungen, und oft ist sie vorsichtiger als die Schlagzeile.
 
+> [!EXAMPLE] Eine Schlagzeile prüfen (erfunden)
+> Eine Nachrichtenseite schreibt: „Alpenrad AG erhöht die Dividende um 50 %“.
+> 1. Öffne die Investor-Relations-Seite der Alpenrad AG und suche die Meldung des Unternehmens selbst.
+> 2. Für vorgeschriebene Informationen österreichischer börsennotierter Emittenten prüfe das amtlich bestellte System (OAM) der OeKB.
+> 3. Lies die Einberufung der Hauptversammlung: Eine Dividende ist nur ein Vorschlag, bis die Hauptversammlung darüber beschließt (Kategorie V).
+>
+> In der Meldung steht vielleicht „schlägt vor“, wo die Schlagzeile „erhöht“ sagt.
+
 ## Einen Anbieter prüfen
 
 - Die **Unternehmensdatenbank der FMA** zeigt, welche Unternehmen eine österreichische Konzession haben und was sie dürfen.

@@ -39,6 +39,13 @@ Le communiqué de presse cite quatre domaines :
 - la négociation dans les dark pools et par les grossistes ;
 - la dynamique de marché de la vente à découvert.
 
+> [!EXAMPLE] Acheter au sommet
+> - 1 000 $ d'actions GameStop achetées à la clôture du 27 janvier 2021, **347,51 $**, ne valaient plus qu'environ **117 $** au plus bas de **40,59 $** le 19 février : une chute d'environ **88 %** en trois semaines.
+> - Pour revenir à 1 000 $ à partir de là, le cours aurait dû être multiplié par plus de huit.
+> - Ceux qui avaient acheté avant le 11 janvier et vendu près du sommet ont vécu l'inverse. La différence tenait au moment, pas à un changement de l'activité.
+>
+> (Simple calcul, avec les cours indiqués dans le rapport des services de la SEC.)
+
 ## Ce que l'épisode enseigne
 
 1. **Les cours peuvent se détacher des entreprises pendant un temps.** Rien dans l'activité de GameStop n'a changé de 1 600 % en deux semaines.

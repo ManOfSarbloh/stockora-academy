@@ -35,6 +35,13 @@ Pour des pertes plus importantes ou des litiges juridiques, envisagez de consult
 > [!WARNING] Méfiez-vous des fausses offres de « récupération » et des faux régulateurs
 > La FMA prévient que des fraudeurs se font passer pour des agents de la FMA, avec de fausses adresses électroniques, de faux numéros de téléphone et de faux documents, pour obtenir des données personnelles ou des paiements. Les véritables adresses électroniques de la FMA se terminent uniquement par **@fma.gv.at**. Ne payez jamais de « frais » pour récupérer de l'argent perdu (catégorie T).
 
+> [!EXAMPLE] Une réclamation, étape par étape (fictive)
+> Votre ordre de vente a été exécuté un jour plus tard que demandé, et vous estimez que cela vous a coûté 400 €.
+> 1. **La banque :** vous lui écrivez avec l'avis d'opéré, la confirmation de l'ordre et l'heure à laquelle vous l'avez passé, et demandez 400 €. Vous gardez des copies et notez les dates.
+> 2. **La Bankenschlichtung :** la banque refuse. Vous déposez une demande gratuite auprès de la Bankenschlichtung en précisant que vous avez d'abord cherché une solution avec la banque.
+> 3. **La FMA :** si vous pensez que la banque n'a pas respecté les règles de traitement des réclamations, vous pouvez le signaler à la FMA. Elle contrôle les règles ; elle ne vous accorde pas les 400 €.
+> 4. **Les tribunaux :** pour des montants plus importants, prenez conseil auprès d'un juriste sans tarder, car des délais peuvent s'appliquer.
+
 ## À retenir
 
 > [!TAKEAWAYS]

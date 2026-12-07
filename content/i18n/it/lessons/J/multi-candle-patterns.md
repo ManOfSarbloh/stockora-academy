@@ -16,6 +16,13 @@ Le figure a più candele combinano due o tre candele in una piccola storia: una 
 
 ![Engulfing ribassista: disegno d'esempio](../../../../lessons/J/img/pattern-bearish-engulfing.svg)
 
+> [!EXAMPLE] Un engulfing rialzista in cifre (prezzi inventati)
+> Dopo diversi giorni di ribasso:
+> - **Giorno 1:** apre a 52,00 €, minimo 49,80 €, chiude a 50,00 €: una candela ribassista con il corpo da 50,00 € a 52,00 €.
+> - **Giorno 2:** apre a 49,60 €, scende per un attimo a 49,40 €, chiude a 52,40 €: un corpo rialzista da 49,60 € a 52,40 € che copre del tutto il corpo del giorno 1.
+>
+> I trader aspetterebbero altri rialzi come conferma. Un calo sotto il minimo della figura, 49,40 €, conterebbe come fallimento.
+
 ## Harami e harami cross
 
 ![Harami rialzista: disegno d'esempio](../../../../lessons/J/img/pattern-bullish-harami.svg)

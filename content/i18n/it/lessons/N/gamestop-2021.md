@@ -39,6 +39,13 @@ Il comunicato stampa indica quattro ambiti:
 - le negoziazioni nei dark pool e da parte dei wholesaler;
 - le dinamiche di mercato della vendita allo scoperto.
 
+> [!EXAMPLE] Comprare al massimo
+> - 1.000 $ di azioni GameStop comprati alla chiusura del 27 gennaio 2021, **347,51 $**, valevano circa **117 $** al minimo di **40,59 $** del 19 febbraio: un calo di circa l'**88%** in tre settimane.
+> - Per tornare a 1.000 $ da lì, il prezzo avrebbe dovuto più che ottuplicarsi.
+> - Chi aveva comprato prima dell'11 gennaio e venduto vicino al massimo ha vissuto l'opposto. La differenza stava nel momento, non in un cambiamento dell'attività.
+>
+> (Solo calcolo, con i prezzi indicati nel rapporto dello staff della SEC.)
+
 ## Che cosa insegna
 
 1. **I prezzi possono staccarsi dalle aziende per un certo tempo.** Niente nell'attività di GameStop era cambiato del 1.600% in due settimane.

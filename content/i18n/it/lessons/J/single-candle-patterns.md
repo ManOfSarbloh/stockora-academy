@@ -68,6 +68,14 @@ Nei disegni, le candele grigie mostrano il contesto (il movimento prima della fi
 
 Ogni forma ha la sua scheda nell'[Enciclopedia delle candele](/charts/candles), e nel [Laboratorio grafici](/charts/lab) puoi fare clic su qualsiasi candela per vedere di quale forma si tratta e perché.
 
+> [!EXAMPLE] Misurare un martello (prezzi inventati)
+> Una candela giornaliera: apertura **50,00 €**, massimo **50,40 €**, minimo **47,00 €**, chiusura **50,20 €**.
+> - **Corpo:** 50,20 € − 50,00 € = **0,20 €**, nella parte alta dell'escursione del giorno.
+> - **Ombra inferiore:** 50,00 € − 47,00 € = **3,00 €**, quindici volte il corpo (il minimo tradizionale è il doppio).
+> - **Ombra superiore:** 50,40 € − 50,20 € = **0,20 €**, piccola.
+>
+> La forma corrisponde. Dopo un calo è un martello; dopo un rialzo la stessa candela è un impiccato. La forma da sola non prevede nulla: contano il contesto e le candele successive.
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

@@ -68,6 +68,12 @@ In the US, the equivalent of an annual report filed with the regulator is the **
 >
 > A **half-yearly financial report** must follow within **three months** after the end of the first six months (§ 125 BörseG 2018). Since 26 November 2015 there has been no general legal obligation to publish **quarterly reports** (FMA). Under the Vienna Stock Exchange's current prime market rules, companies may choose whether, and in what form, to publish reports for the first and third quarters.
 
+> [!EXAMPLE] Alpenrad AG's reporting calendar (fictional)
+> Alpenrad AG is listed on a regulated market in Vienna, and its financial year is the calendar year.
+> - **Annual financial report for 2026:** by **30 April 2027** at the latest (within four months), then publicly available for at least ten years.
+> - **Half-yearly financial report for January–June 2027:** by **30 September 2027** (within three months).
+> - **First- and third-quarter reports:** no general legal obligation; under the prime market rules the company may choose whether, and in what form, to publish them.
+
 ## Which accounting rules apply
 
 The numbers in a report depend on the accounting rules used:

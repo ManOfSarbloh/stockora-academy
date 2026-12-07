@@ -21,6 +21,13 @@ Ein **Indikator** ist eine Berechnung aus dem Kurs (und manchmal dem Volumen), d
 - **Übliche Längen:** 20, 50, 100 und 200 Perioden. Ein steigender Durchschnitt deutet auf einen Aufwärtstrend; das Kreuzen des Kurses mit seinem Durchschnitt beobachten viele Trader.
 - **Golden Cross / Death Cross:** Kreuzt der 50-Tage-Durchschnitt den 200-Tage-Durchschnitt **nach oben**, spricht man gern von einem Golden Cross, **nach unten** von einem Death Cross. Beides passiert konstruktionsbedingt lange nach der Wende im Kurs.
 
+> [!EXAMPLE] SMA und EMA nach einem neuen Schlusskurs
+> Nimm die drei Schlusskurse von oben (45,50, 45,25 und 46,10, SMA 45,62) und einen neuen Schlusskurs von **46,50**.
+> - **Neuer 3-Perioden-SMA:** Der älteste Kurs fällt weg: (45,25 + 46,10 + 46,50) ÷ 3 = **45,95**.
+> - **3-Perioden-EMA**, wie üblich mit dem SMA als Startwert: Der Faktor ist 2 ÷ (3 + 1) = 0,5, also 46,50 × 0,5 + 45,62 × 0,5 = **46,06**.
+>
+> Der EMA hat sich stärker zum neuen Kurs bewegt als der SMA: Er reagiert schneller und damit auch schneller auf Zufallsschwankungen.
+
 ## RSI (Relative-Stärke-Index)
 
 - Vergleicht die durchschnittliche Größe der **Aufwärtsbewegungen** mit der durchschnittlichen Größe der **Abwärtsbewegungen** über einen Zeitraum (meist 14), auf einer Skala von **0 bis 100**.

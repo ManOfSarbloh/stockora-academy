@@ -78,6 +78,14 @@ In the drawings, grey candles show the context (the move before the pattern) and
 
 Every shape has its own card in the [Candlestick Encyclopedia](/charts/candles), and in the [Chart Lab](/charts/lab) you can click any candle to see which shape it is and why.
 
+> [!EXAMPLE] Measuring a hammer (made-up prices)
+> A day's candle: open **€50.00**, high **€50.40**, low **€47.00**, close **€50.20**.
+> - **Body:** €50.20 − €50.00 = **€0.20**, at the top of the day's range.
+> - **Lower wick:** €50.00 − €47.00 = **€3.00**, fifteen times the body (the traditional minimum is twice).
+> - **Upper wick:** €50.40 − €50.20 = **€0.20**, small.
+>
+> The shape fits. After a decline it is a hammer; after a rise the same candle is a hanging man. The shape alone predicts nothing: the context and the following candles matter.
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

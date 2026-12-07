@@ -21,6 +21,13 @@ Un **indicatore** è un calcolo basato sul prezzo (e a volte sul volume), disegn
 - **Lunghezze comuni:** 20, 50, 100 e 200 periodi. Una media in salita suggerisce un trend rialzista; il prezzo che attraversa la propria media viene osservato da molti trader.
 - **Golden cross / death cross:** la media a 50 giorni che attraversa **verso l'alto** quella a 200 giorni viene chiamata comunemente golden cross (incrocio d'oro), verso il basso death cross (incrocio della morte). Entrambi avvengono per costruzione ben dopo la svolta del prezzo.
 
+> [!EXAMPLE] SMA ed EMA dopo una nuova chiusura
+> Prendi le tre chiusure qui sopra (45,50, 45,25 e 46,10, SMA 45,62) e una nuova chiusura a **46,50**.
+> - **Nuova SMA a 3 periodi:** esce la chiusura più vecchia: (45,25 + 46,10 + 46,50) ÷ 3 = **45,95**.
+> - **EMA a 3 periodi**, partendo dalla SMA come si fa di solito: il moltiplicatore è 2 ÷ (3 + 1) = 0,5, quindi 46,50 × 0,5 + 45,62 × 0,5 = **46,06**.
+>
+> L'EMA si è avvicinata di più al nuovo prezzo rispetto alla SMA: reagisce più in fretta, e quindi anche al rumore.
+
 ## RSI (Relative Strength Index)
 
 - Confronta l'ampiezza media dei **movimenti al rialzo** con quella dei **movimenti al ribasso** in un periodo (di solito 14), su una scala **da 0 a 100**.

@@ -39,6 +39,13 @@ Die Pressemitteilung nennt vier Bereiche:
 - Handel in Dark Pools und durch Großhändler;
 - die Marktdynamik von Leerverkäufen.
 
+> [!EXAMPLE] Kaufen am Gipfel
+> - GameStop-Aktien um 1.000 $, gekauft zum Schlusskurs vom 27. Jänner 2021 (**347,51 $**), waren beim Tief von **40,59 $** am 19. Februar nur noch rund **117 $** wert: ein Minus von rund **88 %** in drei Wochen.
+> - Um von dort wieder auf 1.000 $ zu kommen, hätte sich der Kurs mehr als verachtfachen müssen.
+> - Wer vor dem 11. Jänner gekauft und nahe am Gipfel verkauft hatte, erlebte das Gegenteil. Der Unterschied lag im Zeitpunkt, nicht in einer Veränderung des Geschäfts.
+>
+> (Nur Rechnung, mit den Kursen aus dem Bericht der SEC-Mitarbeiter.)
+
 ## Was es lehrt
 
 1. **Kurse können sich eine Zeit lang vom Geschäft lösen.** Nichts am Geschäft von GameStop hat sich in zwei Wochen um 1.600 % verändert.

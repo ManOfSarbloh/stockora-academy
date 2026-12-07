@@ -37,6 +37,13 @@ An **indicator** is a calculation based on price (and sometimes volume), drawn o
 - **Common lengths:** 20, 50, 100 and 200 periods. A rising average suggests an uptrend; the price crossing its average is watched by many traders.
 - **Golden cross / death cross:** the 50-day average crossing **above** the 200-day average is popularly called a golden cross, crossing **below** a death cross. Both happen well after the turn in price, by design.
 
+> [!EXAMPLE] SMA and EMA after a new close
+> Take the three closes above (45.50, 45.25 and 46.10, SMA 45.62) and a new close of **46.50**.
+> - **New 3-period SMA:** the oldest close drops out: (45.25 + 46.10 + 46.50) ÷ 3 = **45.95**.
+> - **3-period EMA**, starting from the SMA as is common: the multiplier is 2 ÷ (3 + 1) = 0.5, so 46.50 × 0.5 + 45.62 × 0.5 = **46.06**.
+>
+> The EMA moved further towards the new price than the SMA: it reacts faster, and therefore also reacts faster to noise.
+
 ## RSI (Relative Strength Index)
 
 - Compares the average size of **up moves** with the average size of **down moves** over a period (commonly 14), on a scale of **0 to 100**.

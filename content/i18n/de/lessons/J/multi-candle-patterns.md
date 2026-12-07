@@ -16,6 +16,13 @@ Muster aus mehreren Kerzen verbinden zwei oder drei Kerzen zu einer kleinen Gesc
 
 ![Bearish Engulfing: Beispielzeichnung](../../../../lessons/J/img/pattern-bearish-engulfing.svg)
 
+> [!EXAMPLE] Ein Bullish Engulfing in Zahlen (erfundene Kurse)
+> Nach mehreren fallenden Tagen:
+> - **Tag 1:** Eröffnung 52,00 €, Tief 49,80 €, Schluss 50,00 €: eine fallende Kerze mit einem Körper von 50,00 € bis 52,00 €.
+> - **Tag 2:** Eröffnung 49,60 €, kurz bis 49,40 €, Schluss 52,40 €: ein steigender Körper von 49,60 € bis 52,40 €, der den Körper von Tag 1 vollständig umschließt.
+>
+> Trader würden auf weitere Anstiege als Bestätigung warten. Ein Fall unter das Tief des Musters bei 49,40 € gälte als Scheitern.
+
 ## Harami und Harami Cross
 
 ![Bullish Harami: Beispielzeichnung](../../../../lessons/J/img/pattern-bullish-harami.svg)

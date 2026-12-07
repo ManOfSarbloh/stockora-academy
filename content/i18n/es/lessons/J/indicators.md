@@ -21,6 +21,13 @@ Un **indicador** es un cálculo basado en el precio (y a veces en el volumen) qu
 - **Longitudes habituales:** 20, 50, 100 y 200 periodos. Una media que sube sugiere una tendencia alcista; muchos operadores vigilan cuándo el precio cruza su media.
 - **Cruce dorado / cruce de la muerte:** que la media de 50 días cruce **por encima** de la de 200 días se llama popularmente cruce dorado (golden cross), y que cruce **por debajo**, cruce de la muerte (death cross). Los dos se producen bastante después del giro del precio, por su propia construcción.
 
+> [!EXAMPLE] SMA y EMA tras un nuevo cierre
+> Toma los tres cierres de arriba (45,50, 45,25 y 46,10, SMA 45,62) y un nuevo cierre de **46,50**.
+> - **Nueva SMA de 3 periodos:** sale el cierre más antiguo: (45,25 + 46,10 + 46,50) ÷ 3 = **45,95**.
+> - **EMA de 3 periodos**, partiendo de la SMA como es habitual: el multiplicador es 2 ÷ (3 + 1) = 0,5, así que 46,50 × 0,5 + 45,62 × 0,5 = **46,06**.
+>
+> La EMA se ha acercado más al nuevo precio que la SMA: reacciona más rápido y, por tanto, también más rápido al ruido.
+
 ## RSI (índice de fuerza relativa)
 
 - Compara el tamaño medio de los **movimientos al alza** con el de los **movimientos a la baja** durante un periodo (normalmente 14), en una escala de **0 a 100**.

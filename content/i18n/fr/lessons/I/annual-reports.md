@@ -44,6 +44,12 @@ Aux États-Unis, l'équivalent d'un rapport annuel déposé auprès de l'autorit
 >
 > Un **rapport financier semestriel** doit suivre **dans les trois mois** suivant la fin des six premiers mois (§ 125 BörseG 2018). Depuis le 26 novembre 2015, la loi n'impose plus de façon générale la publication de **rapports trimestriels** (FMA). Selon les règles actuelles du prime market de la Bourse de Vienne, les sociétés peuvent choisir si, et sous quelle forme, elles publient des rapports pour le premier et le troisième trimestre.
 
+> [!EXAMPLE] Le calendrier de publication d'Alpenrad AG (fictif)
+> Alpenrad AG est cotée sur un marché réglementé à Vienne et son exercice correspond à l'année civile.
+> - **Rapport financier annuel 2026 :** au plus tard le **30 avril 2027** (dans les quatre mois), puis accessible au public pendant au moins dix ans.
+> - **Rapport financier semestriel de janvier à juin 2027 :** d'ici au **30 septembre 2027** (dans les trois mois).
+> - **Rapports des premier et troisième trimestres :** pas d'obligation légale générale ; selon les règles du prime market, l'entreprise peut choisir de les publier ou non, et sous quelle forme.
+
 ## Quelles règles comptables s'appliquent
 
 Les chiffres d'un rapport dépendent des règles comptables utilisées :

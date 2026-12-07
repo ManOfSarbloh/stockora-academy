@@ -68,6 +68,14 @@ En los dibujos, las velas grises muestran el contexto (el movimiento previo al p
 
 Cada forma tiene su propia ficha en la [Enciclopedia de velas](/charts/candles), y en el [Laboratorio de gráficos](/charts/lab) puedes hacer clic en cualquier vela para ver qué forma es y por qué.
 
+> [!EXAMPLE] Medir un martillo (precios inventados)
+> Una vela diaria: apertura **50,00 €**, máximo **50,40 €**, mínimo **47,00 €**, cierre **50,20 €**.
+> - **Cuerpo:** 50,20 € − 50,00 € = **0,20 €**, en la parte alta del rango del día.
+> - **Mecha inferior:** 50,00 € − 47,00 € = **3,00 €**, quince veces el cuerpo (el mínimo tradicional es el doble).
+> - **Mecha superior:** 50,40 € − 50,20 € = **0,20 €**, pequeña.
+>
+> La forma encaja. Tras una caída es un martillo; tras una subida, la misma vela es un hombre colgado. La forma sola no predice nada: importan el contexto y las velas siguientes.
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

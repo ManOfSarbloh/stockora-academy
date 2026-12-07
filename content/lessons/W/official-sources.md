@@ -37,6 +37,14 @@ Most of what you read about a company or the economy is second-hand. A journalis
 > [!TIP] Read the announcement, not just the headline
 > When news says "Company X raises outlook", open the company's own announcement. The exact wording, numbers and conditions are there, and often more cautious than the headline.
 
+> [!EXAMPLE] Checking a headline (fictional)
+> A news site writes: "Alpenrad AG raises its dividend by 50%".
+> 1. Open Alpenrad's investor relations website and find the company's own announcement.
+> 2. For regulated information of an Austrian listed issuer, check the OeKB's Officially Appointed Mechanism (OAM).
+> 3. Read the notice of the general meeting: a dividend is only a proposal until the general meeting decides on it (Category V).
+>
+> The announcement may well say "proposes" where the headline says "raises".
+
 ## Checking a provider
 
 - The **FMA company database** shows which companies hold an Austrian licence and what they may do.

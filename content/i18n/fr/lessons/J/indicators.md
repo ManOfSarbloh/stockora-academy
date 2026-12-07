@@ -21,6 +21,13 @@ Un **indicateur** est un calcul fondé sur le cours (et parfois sur le volume), 
 - **Les durées courantes :** 20, 50, 100 et 200 périodes. Une moyenne en hausse suggère une tendance haussière ; le franchissement de sa moyenne par le cours est surveillé par beaucoup de traders.
 - **La croix dorée et la croix de la mort :** quand la moyenne à 50 jours passe **au-dessus** de celle à 200 jours, on parle couramment de croix dorée (golden cross) ; quand elle passe **en dessous**, de croix de la mort (death cross). Les deux surviennent bien après le retournement du cours, par construction.
 
+> [!EXAMPLE] MMS et MME après une nouvelle clôture
+> Reprenez les trois clôtures ci-dessus (45,50, 45,25 et 46,10, MMS 45,62) et une nouvelle clôture à **46,50**.
+> - **Nouvelle MMS sur 3 périodes :** la clôture la plus ancienne sort du calcul : (45,25 + 46,10 + 46,50) ÷ 3 = **45,95**.
+> - **MME sur 3 périodes**, en partant de la MMS comme d'habitude : le multiplicateur vaut 2 ÷ (3 + 1) = 0,5, donc 46,50 × 0,5 + 45,62 × 0,5 = **46,06**.
+>
+> La MME s'est davantage rapprochée du nouveau cours que la MMS : elle réagit plus vite, et donc aussi plus vite au bruit.
+
 ## Le RSI (Relative Strength Index)
 
 - Compare la taille moyenne des **hausses** à la taille moyenne des **baisses** sur une période (souvent 14), sur une échelle de **0 à 100**.

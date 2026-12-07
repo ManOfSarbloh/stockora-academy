@@ -28,6 +28,13 @@ Multi-candle patterns combine two or three candles into a small story: one side 
 
 ![Bearish engulfing: example drawing](./img/pattern-bearish-engulfing.svg)
 
+> [!EXAMPLE] A bullish engulfing in numbers (made-up prices)
+> After several falling days:
+> - **Day 1:** opens at €52.00, low €49.80, closes at €50.00: a falling candle whose body runs from €50.00 to €52.00.
+> - **Day 2:** opens at €49.60, dips to €49.40, closes at €52.40: a rising body from €49.60 to €52.40 that completely covers day 1's body.
+>
+> Traders would wait for further rises as confirmation. A fall below the pattern's low of €49.40 would count as a failure.
+
 ## Harami and harami cross
 
 ![Bullish harami: example drawing](./img/pattern-bullish-harami.svg)

@@ -47,6 +47,13 @@ For larger losses or legal disputes, consider advice from a lawyer, a consumer p
 > [!WARNING] Beware of fake "recovery" offers and fake regulators
 > The FMA warns that fraudsters pretend to be FMA staff, using fake email addresses, phone numbers and documents, to obtain personal data or payments. Genuine FMA email addresses end only in **@fma.gv.at**. Never pay "fees" to recover lost money (Category T).
 
+> [!EXAMPLE] One complaint, step by step (made-up)
+> Your sell order was executed a day later than you instructed, and you believe it cost you €400.
+> 1. **The bank:** you write to it with the contract note, your order confirmation and the time you placed the order, and ask for €400. You keep copies and note the dates.
+> 2. **The banking ombudsman:** the bank refuses. You file a free request with the Bankenschlichtung, stating that you first tried to solve it with the bank.
+> 3. **The FMA:** if you suspect the bank did not follow the complaint-handling rules, you can tell the FMA. It checks the rules; it does not award you the €400.
+> 4. **Courts:** for larger sums, get legal advice early, because deadlines can apply.
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

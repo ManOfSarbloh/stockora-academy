@@ -35,6 +35,13 @@ Ante pérdidas mayores o conflictos jurídicos, plantéate el asesoramiento de u
 > [!WARNING] Cuidado con las falsas ofertas de «recuperación» y los falsos supervisores
 > La FMA advierte de que hay estafadores que se hacen pasar por personal de la FMA, con direcciones de correo, teléfonos y documentos falsos, para conseguir datos personales o pagos. Las direcciones de correo auténticas de la FMA terminan solo en **@fma.gv.at**. No pagues nunca «comisiones» por recuperar dinero perdido (categoría T).
 
+> [!EXAMPLE] Una reclamación, paso a paso (inventada)
+> Tu orden de venta se ejecutó un día más tarde de lo que indicaste, y crees que te costó 400 €.
+> 1. **El banco:** le escribes con la nota de liquidación, la confirmación de la orden y la hora en que la diste, y pides 400 €. Guardas copias y anotas las fechas.
+> 2. **La Bankenschlichtung:** el banco se niega. Presentas una solicitud gratuita ante la Bankenschlichtung e indicas que primero intentaste resolverlo con el banco.
+> 3. **La FMA:** si sospechas que el banco no siguió las normas de tramitación de reclamaciones, puedes comunicárselo a la FMA. Comprueba las normas; no te concede los 400 €.
+> 4. **Los tribunales:** para importes mayores, busca asesoramiento jurídico pronto, porque puede haber plazos.
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

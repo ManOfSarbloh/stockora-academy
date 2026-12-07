@@ -16,6 +16,13 @@ Les figures à plusieurs chandeliers combinent deux ou trois chandeliers en une 
 
 ![Avalement baissier : dessin d'exemple](../../../../lessons/J/img/pattern-bearish-engulfing.svg)
 
+> [!EXAMPLE] Un avalement haussier en chiffres (cours inventés)
+> Après plusieurs jours de baisse :
+> - **Jour 1 :** ouverture à 52,00 €, plus bas 49,80 €, clôture à 50,00 € : un chandelier baissier dont le corps va de 50,00 € à 52,00 €.
+> - **Jour 2 :** ouverture à 49,60 €, brève baisse à 49,40 €, clôture à 52,40 € : un corps haussier de 49,60 € à 52,40 € qui recouvre entièrement le corps du jour 1.
+>
+> Les traders attendraient de nouvelles hausses comme confirmation. Une baisse sous le plus bas de la figure, 49,40 €, compterait comme un échec.
+
 ## Le harami et le harami cross
 
 ![Harami haussier : dessin d'exemple](../../../../lessons/J/img/pattern-bullish-harami.svg)

@@ -19,6 +19,14 @@ La plupart de ce que vous lisez sur une entreprise ou sur l'économie est de sec
 > [!TIP] Lisez le communiqué, pas seulement le titre
 > Quand une information annonce « L'entreprise X relève ses prévisions », ouvrez le communiqué de l'entreprise elle-même. La formulation exacte, les chiffres et les conditions s'y trouvent, souvent plus prudents que le titre.
 
+> [!EXAMPLE] Vérifier un titre (fictif)
+> Un site d'information écrit : « Alpenrad AG augmente son dividende de 50 % ».
+> 1. Ouvrez le site relations investisseurs d'Alpenrad et cherchez le communiqué de l'entreprise elle-même.
+> 2. Pour l'information réglementée d'un émetteur coté autrichien, consultez le mécanisme officiellement désigné (OAM) de l'OeKB.
+> 3. Lisez la convocation de l'assemblée générale : un dividende n'est qu'une proposition tant que l'assemblée ne l'a pas votée (catégorie V).
+>
+> Le communiqué dit peut-être « propose » là où le titre dit « augmente ».
+
 ## Vérifier un prestataire
 
 - La **base de données des entreprises de la FMA** indique quelles entreprises détiennent un agrément autrichien et ce qu'elles ont le droit de faire.

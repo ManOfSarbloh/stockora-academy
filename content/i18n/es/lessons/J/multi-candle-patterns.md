@@ -16,6 +16,13 @@ Los patrones de varias velas combinan dos o tres velas en una pequeña historia:
 
 ![Envolvente bajista: dibujo de ejemplo](../../../../lessons/J/img/pattern-bearish-engulfing.svg)
 
+> [!EXAMPLE] Una envolvente alcista en cifras (precios inventados)
+> Tras varios días de caídas:
+> - **Día 1:** abre a 52,00 €, mínimo 49,80 €, cierra a 50,00 €: una vela bajista con cuerpo de 50,00 € a 52,00 €.
+> - **Día 2:** abre a 49,60 €, baja un momento a 49,40 €, cierra a 52,40 €: un cuerpo alcista de 49,60 € a 52,40 € que cubre por completo el cuerpo del día 1.
+>
+> Los traders esperarían nuevas subidas como confirmación. Una caída por debajo del mínimo de la figura, 49,40 €, contaría como fallo.
+
 ## Harami y cruz harami
 
 ![Harami alcista: dibujo de ejemplo](../../../../lessons/J/img/pattern-bullish-harami.svg)

@@ -68,6 +68,14 @@ In den Zeichnungen zeigen graue Kerzen den Zusammenhang (die Bewegung vor dem Mu
 
 Jede Form hat ihre eigene Karte in der [Kerzen-Lexikon](/charts/candles), und im [Chart-Labor](/charts/lab) kannst du auf jede Kerze klicken, um zu sehen, welche Form sie ist und warum.
 
+> [!EXAMPLE] Einen Hammer vermessen (erfundene Kurse)
+> Eine Tageskerze: Eröffnung **50,00 €**, Hoch **50,40 €**, Tief **47,00 €**, Schluss **50,20 €**.
+> - **Körper:** 50,20 € − 50,00 € = **0,20 €**, oben in der Tagesspanne.
+> - **Unterer Docht:** 50,00 € − 47,00 € = **3,00 €**, das Fünfzehnfache des Körpers (traditionell mindestens das Doppelte).
+> - **Oberer Docht:** 50,40 € − 50,20 € = **0,20 €**, klein.
+>
+> Die Form passt. Nach einem Rückgang ist es ein Hammer, nach einem Anstieg ist dieselbe Kerze ein Hanging Man. Die Form allein sagt nichts voraus: Es kommt auf das Umfeld und die folgenden Kerzen an.
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

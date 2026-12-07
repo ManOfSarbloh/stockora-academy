@@ -49,6 +49,13 @@ The press release names four areas:
 - trading in dark pools and by wholesalers;
 - the market dynamics of short selling.
 
+> [!EXAMPLE] Buying at the top
+> - $1,000 of GameStop bought at the 27 January 2021 close of **$347.51** was worth about **$117** at the low of **$40.59** on 19 February: a fall of about **88%** in three weeks.
+> - To get back to $1,000 from there, the price would have had to rise more than eightfold.
+> - Someone who had bought before 11 January and sold near the peak saw the opposite. The difference came from timing, not from anything that changed in the business.
+>
+> (Calculation only, with the prices stated in the SEC staff report.)
+
 ## What it teaches
 
 1. **Prices can detach from businesses for a while.** Nothing in GameStop's business changed by 1,600% in two weeks.

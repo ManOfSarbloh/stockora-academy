@@ -44,6 +44,12 @@ In den USA entspricht dem bei der Aufsicht eingereichten Geschäftsbericht das *
 >
 > Ein **Halbjahresfinanzbericht** muss **innerhalb von drei Monaten** nach Ende der ersten sechs Monate folgen (§ 125 BörseG 2018). Seit 26. November 2015 gibt es keine allgemeine gesetzliche Pflicht mehr, **Quartalsberichte** zu veröffentlichen (FMA). Nach den aktuellen Regeln des prime market der Wiener Börse können Unternehmen wählen, ob und in welcher Form sie über das erste und dritte Quartal berichten.
 
+> [!EXAMPLE] Der Berichtskalender der Alpenrad AG (erfunden)
+> Die Alpenrad AG notiert an einem geregelten Markt in Wien, ihr Geschäftsjahr ist das Kalenderjahr.
+> - **Jahresfinanzbericht 2026:** spätestens bis **30. April 2027** (innerhalb von vier Monaten), danach mindestens zehn Jahre öffentlich verfügbar.
+> - **Halbjahresfinanzbericht Jänner–Juni 2027:** bis **30. September 2027** (innerhalb von drei Monaten).
+> - **Berichte zum ersten und dritten Quartal:** keine allgemeine gesetzliche Pflicht; nach den Regeln des prime market kann das Unternehmen wählen, ob und in welcher Form es sie veröffentlicht.
+
 ## Welche Rechnungslegungsregeln gelten
 
 Die Zahlen in einem Bericht hängen von den angewendeten Rechnungslegungsregeln ab:

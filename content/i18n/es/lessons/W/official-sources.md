@@ -19,6 +19,14 @@ Casi todo lo que lees sobre una empresa o sobre la economía es de segunda mano.
 > [!TIP] Lee la comunicación, no solo el titular
 > Cuando una noticia dice «La empresa X eleva sus previsiones», abre la comunicación de la propia empresa. Ahí están la redacción exacta, las cifras y las condiciones, a menudo más prudentes que el titular.
 
+> [!EXAMPLE] Comprobar un titular (ficticio)
+> Una web de noticias escribe: «Alpenrad AG sube su dividendo un 50 %».
+> 1. Abre la web de relación con inversores de Alpenrad y busca el anuncio de la propia empresa.
+> 2. Para la información regulada de un emisor cotizado austriaco, consulta el mecanismo oficialmente designado (OAM) del OeKB.
+> 3. Lee la convocatoria de la junta general: un dividendo es solo una propuesta hasta que la junta lo aprueba (categoría V).
+>
+> Es posible que el anuncio diga «propone» donde el titular dice «sube».
+
 ## Comprobar a un proveedor
 
 - La **base de datos de empresas de la FMA** muestra qué empresas tienen licencia austriaca y qué pueden hacer.

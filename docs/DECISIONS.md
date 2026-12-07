@@ -692,6 +692,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Money in words | Amounts written as words in a picture ("€4m") are plain text, so each translation writes them the local way: € 4 Mio. (German, Austrian money style as elsewhere in the pictures), 4 M€ (Spanish, French), 4 mln € (Italian) |
 | Translations | 135 new strings, using the lessons' own terms (Settlement and Bezugsrecht in German, de capitalisation in French, diritto di opzione in Italian, the income-statement lines of each lesson's table). Checked in all four languages for text that does not fit |
 
+## Worked examples for 7 more lessons (2026-12-07)
+
+| Topic | Decision |
+|---|---|
+| Lessons | gamestop-2021 ($1,000 at the 27 January close, about $117 at the 19 February low), indicators (SMA and EMA after a new close, from the lesson's own SMA example), single-candle-patterns (measuring a hammer), multi-candle-patterns (a bullish engulfing in numbers), annual-reports (an Austrian issuer's reporting calendar under §§ 124–125 BörseG), official-sources (checking a dividend headline: IR page, the OeKB's OAM, the AGM notice) and complaints-and-redress (one complaint through bank, Bankenschlichtung, FMA and courts), in all five languages |
+| Rules | Figures come from the lesson or arithmetic on it; made-up prices and cases are labelled. The translations use each lesson's own terms (MMS/MME in French, Bullish Engulfing in German, the OAM's name as each lesson gives it) |
+| Remaining | 11 lessons have no worked example, mostly ones where an invented case would add little (who regulates, major exchanges, charting platforms, chart patterns, reading routine, euro crisis, corporate governance, sustainable finance, why go public, high-frequency trading, who takes part) |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

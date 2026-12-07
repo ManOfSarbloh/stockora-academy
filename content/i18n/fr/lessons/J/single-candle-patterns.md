@@ -68,6 +68,14 @@ Sur les dessins, les chandeliers gris montrent le contexte (le mouvement avant l
 
 Chaque forme a sa propre fiche dans l'[Encyclopédie des chandeliers](/charts/candles), et dans le [Labo graphique](/charts/lab) vous pouvez cliquer sur n'importe quel chandelier pour voir de quelle forme il s'agit et pourquoi.
 
+> [!EXAMPLE] Mesurer un marteau (cours inventés)
+> Un chandelier journalier : ouverture **50,00 €**, plus haut **50,40 €**, plus bas **47,00 €**, clôture **50,20 €**.
+> - **Corps :** 50,20 € − 50,00 € = **0,20 €**, en haut de l'amplitude du jour.
+> - **Mèche basse :** 50,00 € − 47,00 € = **3,00 €**, quinze fois le corps (le minimum traditionnel est le double).
+> - **Mèche haute :** 50,40 € − 50,20 € = **0,20 €**, petite.
+>
+> La forme correspond. Après une baisse, c'est un marteau ; après une hausse, le même chandelier est un pendu. La forme seule ne prédit rien : le contexte et les chandeliers suivants comptent.
+
 ## À retenir
 
 > [!TAKEAWAYS]

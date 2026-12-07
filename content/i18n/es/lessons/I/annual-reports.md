@@ -44,6 +44,12 @@ En EE. UU., el equivalente del informe anual que se presenta al supervisor es el
 >
 > Un **informe financiero semestral** debe seguir **en los tres meses** posteriores al final del primer semestre (§ 125 BörseG 2018). Desde el 26 de noviembre de 2015 ya no existe una obligación legal general de publicar **informes trimestrales** (FMA). Según las normas actuales del prime market de la Bolsa de Viena, las empresas pueden elegir si publican informes del primer y el tercer trimestre, y en qué forma.
 
+> [!EXAMPLE] El calendario de informes de Alpenrad AG (ficticio)
+> Alpenrad AG cotiza en un mercado regulado de Viena y su ejercicio coincide con el año natural.
+> - **Informe financiero anual de 2026:** como muy tarde el **30 de abril de 2027** (en cuatro meses) y, después, disponible al público al menos diez años.
+> - **Informe financiero semestral de enero a junio de 2027:** antes del **30 de septiembre de 2027** (en tres meses).
+> - **Informes del primer y tercer trimestre:** no hay obligación legal general; según las normas del prime market, la empresa puede elegir si los publica y en qué forma.
+
 ## Qué normas contables se aplican
 
 Las cifras de un informe dependen de las normas contables utilizadas:
