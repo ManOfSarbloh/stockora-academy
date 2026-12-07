@@ -1826,5 +1826,71 @@
       "regulation-law-ethics/who-regulates",
       "regulation-law-ethics/complaints-and-redress"
     ]
+  },
+  {
+    "id": "pT4aZ1jpW0U",
+    "title": "OeKBexplains Nr.5: Was ist eine ISIN und wofür ist sie gut?",
+    "channel": "OeKB Gruppe",
+    "categories": [
+      "A",
+      "AT"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.3,
+    "language": "de",
+    "whyGood": "Austria's ISIN agency, the OeKB, explains in 80 seconds what an ISIN is and why it identifies securities worldwide (in German).",
+    "lastChecked": "2026-12-07",
+    "lessons": [
+      "foundations/ticker-isin-wkn"
+    ]
+  },
+  {
+    "id": "XSgHIFgzG7s",
+    "title": "What are bull and bear markets?",
+    "channel": "ABC7 News Bay Area",
+    "categories": [
+      "K"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1,
+    "language": "en",
+    "whyGood": "A one-minute news explainer from ABC7 on what bull and bear markets are and how long they typically last.",
+    "lastChecked": "2026-12-07",
+    "lessons": [
+      "market-cycles-history/bull-and-bear-markets"
+    ]
+  },
+  {
+    "id": "wHdp71SadrM",
+    "title": "The Fed’s Response to the COVID Crisis",
+    "channel": "Duke University - The Fuqua School of Business",
+    "categories": [
+      "K",
+      "L"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 29.8,
+    "language": "en",
+    "whyGood": "Duke University finance professor Anna Cieslak analyses the Federal Reserve's response to the COVID-19 crisis and what it meant for markets (recorded live on 24 June 2020, with viewer questions).",
+    "lastChecked": "2026-12-07",
+    "lessons": [
+      "market-cycles-history/covid-crash-2020"
+    ]
+  },
+  {
+    "id": "VCoUiuihbGU",
+    "title": "Explaining the FTSE Quality of Markets matrix | FTSE Russell Index Ideas",
+    "channel": "LSEG",
+    "categories": [
+      "S"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 0.7,
+    "language": "en",
+    "whyGood": "A 40-second FTSE Russell clip: its head of equity indices for the Americas on how the index provider builds global benchmarks, from choosing countries to regional and size classifications.",
+    "lastChecked": "2026-12-07",
+    "lessons": [
+      "world-markets/market-classifications"
+    ]
   }
 ]
