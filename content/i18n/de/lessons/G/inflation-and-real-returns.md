@@ -35,6 +35,8 @@ Die Europäische Zentralbank (EZB) misst die Inflation im Euroraum mit dem **Har
 > [!EXAMPLE]
 > 10.000 €, 20 Jahre lang ohne Zinsen als Bargeld gehalten, während die Preise jedes Jahr um 2 % steigen: Auf dem Konto stehen weiterhin 10.000 €, aber sie kaufen nur noch, was am Anfang etwa **6.730 €** kauften (10.000 € ÷ 1,49).
 
+![€ 10.000, 20 Jahre ohne Zinsen als Bargeld gehalten, während die Preise jährlich um 2 % steigen, stehen weiterhin mit € 10.000 am Konto, kaufen aber nur noch so viel wie rund € 6.730 am Anfang](../../../../lessons/G/img/inflation-20-years.svg)
+
 > [!MISTAKE] „Mein Kontostand ist nie gesunken, also habe ich nichts verloren“
 > Hat dein Geld weniger als die Inflation verdient, hast du Kaufkraft verloren, auch wenn die Zahl auf deinem Auszug gleich geblieben oder gestiegen ist.
 

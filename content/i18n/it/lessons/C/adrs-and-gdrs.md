@@ -21,6 +21,8 @@ Un ADR non deve per forza corrispondere a un'azione: viene fissato un rapporto, 
 >
 > Un ADR dovrebbe quindi essere scambiato intorno a 10 × 4 $ = **40 $**, a parte piccole differenze dovute a commissioni, tassi di cambio e tempistiche.
 
+![Con un rapporto di 1 ADR = 10 azioni e le azioni a circa 4 $ nel mercato d'origine, un ADR dovrebbe quotare circa 40 $, salvo piccole differenze dovute a commissioni, cambi e tempi](../../../../lessons/C/img/adr-ratio.svg)
+
 ## ADR sponsorizzati e non sponsorizzati
 
 - **Sponsorizzati:** la società estera collabora essa stessa con la banca depositaria, che si occupa per esempio di girare i dividendi e le comunicazioni agli azionisti.

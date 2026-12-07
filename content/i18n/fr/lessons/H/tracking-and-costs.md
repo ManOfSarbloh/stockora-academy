@@ -29,6 +29,8 @@ Dans l'usage courant, et dans certains documents destinés aux investisseurs, «
 >
 > Si un autre ETF sur le même indice avait rapporté +7,4 %, sa différence de suivi de −0,6 point vous coûterait davantage, même si ses frais courants semblaient similaires.
 
+![Sur un an, un indice rapporte +8,0 % ; l’ETF A rapporte +7,8 %, une tracking difference de −0,2 points avec un TER de 0,2 % ; l’ETF B sur le même indice rapporte +7,4 %, une tracking difference de −0,6 points](../../../../lessons/H/img/tracking-difference.svg)
+
 ## Pourquoi c'est important
 
 Pour les fonds indiciels, la mission est simple : suivre l'indice aussi fidèlement et à aussi bas coût que possible. Sur de nombreuses années, quelques dixièmes de pour cent par an finissent par compter, à cause des intérêts composés. Quand vous comparez des fonds sur le même indice, la **différence de suivi sur plusieurs années** en dit souvent plus sur les coûts réels que les seuls frais courants.

@@ -45,6 +45,8 @@ Dès qu'un actionnaire principal détient au moins **90 %** du capital social, l
 > [!NOTE] Un parcours prévisible
 > Les prises de contrôle suivent souvent une séquence : constitution d'une participation avec déclarations de franchissement de seuil, offre obligatoire ou volontaire, éventuellement retrait obligatoire et retrait de la cote. Les règles de publicité vous permettent de la suivre étape par étape.
 
+![Seuils d’une OPA en Autriche : plus de 30 % des droits de vote signifient le contrôle, l’acheteur doit informer l’Übernahmekommission et proposer de racheter toutes les actions dans les 20 jours de Bourse ; à partir de 90 %, un retrait obligatoire (squeeze-out) des autres actionnaires est possible. Un investisseur qui passe de 28 % à 31 % franchit le premier seuil](../../../../lessons/R/img/takeover-thresholds.svg)
+
 ## À retenir
 
 > [!TAKEAWAYS]

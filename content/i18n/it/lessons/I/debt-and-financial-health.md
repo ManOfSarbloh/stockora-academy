@@ -34,6 +34,8 @@ Indebitamento netto ed EBITDA sono entrambi indicatori alternativi di performanc
 
 Alcune fonti usano al numeratore l'utile operativo al netto delle imposte (lo fanno i dati di Damodaran), quindi la stessa società può mostrare valori di copertura diversi in banche dati diverse.
 
+![Alpenrad AG ha un debito finanziario di 160 mln € e 40 mln € di cassa: un indebitamento netto di 120 mln €, cioè 1,5 volte l'EBITDA di 80 mln €. Il risultato operativo di 50 mln € copre cinque volte gli interessi di 10 mln €, quindi potrebbe scendere dell'80% prima di non coprirli più](../../../../lessons/I/img/debt-health-alpenrad.svg)
+
 ## Liquidità: i prossimi dodici mesi
 
 Gli indici di liquidità guardano al breve termine:

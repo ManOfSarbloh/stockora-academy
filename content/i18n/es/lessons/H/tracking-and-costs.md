@@ -29,6 +29,8 @@ En el uso cotidiano, y en algunos materiales para inversores, «error de seguimi
 >
 > Si otro ETF sobre el mismo índice rindió un +7,4 %, su diferencia de seguimiento de −0,6 puntos te costaría más, aunque su TER pareciera similar.
 
+![En un año un índice rinde +8,0 %; el ETF A rinde +7,8 %, una diferencia de seguimiento de −0,2 puntos con un TER del 0,2 %; el ETF B sobre el mismo índice rinde +7,4 %, una diferencia de seguimiento de −0,6 puntos](../../../../lessons/H/img/tracking-difference.svg)
+
 ## Por qué importa
 
 Para los fondos indexados, la tarea es sencilla: seguir el índice de la forma más barata y fiel posible. A lo largo de muchos años, unas décimas al año se acumulan por el efecto compuesto. Al comparar fondos sobre el mismo índice, la **diferencia de seguimiento durante varios años** suele decirte más sobre los costes reales que el TER por sí solo.

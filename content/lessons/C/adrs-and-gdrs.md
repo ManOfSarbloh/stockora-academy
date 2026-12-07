@@ -29,6 +29,8 @@ One ADR does not have to equal one share: a fixed ratio is set, for example one 
 >
 > One ADR should therefore trade at around 10 × $4 = **$40**, apart from small differences due to fees, exchange rates and timing.
 
+![With a ratio of 1 ADR = 10 shares and the shares at about $4 in their home market, one ADR should trade at about $40, apart from small differences due to fees, exchange rates and timing](./img/adr-ratio.svg)
+
 ## Sponsored and unsponsored ADRs
 
 - **Sponsored:** the foreign company itself works with the depositary bank, which handles things like passing on dividends and shareholder communications.

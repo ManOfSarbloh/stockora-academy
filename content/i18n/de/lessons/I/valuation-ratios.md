@@ -88,6 +88,8 @@ Mit EV-basierten Kennzahlen lassen sich Unternehmen mit unterschiedlich hohen Sc
 | Dividendenrendite | Dividende ÷ Kurs | 2,5 % |
 | FCF-Rendite | FCF ÷ Marktkapitalisierung | 3,1 % |
 
+![Alpenrad AG zu € 24 je Aktie mit 20 Millionen Aktien hat einen Börsenwert von € 480 Mio.: ein KGV von 24 ÷ 1,50 = 16, ein KBV von 24 ÷ 10 = 2,4 und einen Unternehmenswert von € 480 Mio. + € 160 Mio. Schulden − € 40 Mio. Bargeld = € 600 Mio., das 7,5-Fache des EBITDA von € 80 Mio.](../../../../lessons/I/img/valuation-alpenrad.svg)
+
 ## Wie man Kennzahlen sinnvoll nutzt
 
 1. **Vergleiche Gleiches mit Gleichem.** Branchen unterscheiden sich enorm. Die Branchentabellen von Aswath Damodaran (NYU Stern) zeigen durchschnittliche KGVs, die sich zwischen Branchen um ein Mehrfaches unterscheiden.

@@ -24,6 +24,8 @@ Häufige Gründe, die Unternehmen nennen: jedes Geschäft auf seine eigene Strat
 >
 > Der Wert wurde aufgeteilt, nicht geschaffen. Ab jetzt bewegen sich die beiden Aktien unabhängig voneinander.
 
+![Erfundene Abspaltung: 100 Alpenrad-Aktien zu € 30 sind € 3.000 wert; mit 1 Voltrad-Aktie je 4 Alpenrad-Aktien sind nach der Abspaltung 100 Alpenrad-Aktien zu € 24 und 25 Voltrad-Aktien zu € 24 weiterhin € 3.000 wert](../../../../lessons/V/img/spin-off-value.svg)
+
 ## Praktische Punkte
 
 - **Bruchteile:** Mit 102 Aktien hättest du bei einem Verhältnis von 4:1 Anspruch auf 25,5 neue Aktien. Wie Bruchteile behandelt werden (Barausgleich, Rundung, Verkauf), hängt von den Bedingungen ab; prüfe die Mitteilung deiner Bank.

@@ -58,6 +58,8 @@ Investors in private rounds often receive **preferred shares** with extra rights
 >
 > (Depending on the exact terms, the investor may or may not also share in what is left. The details are negotiated in each round.)
 
+![An investor puts €1m into a company valued at €4m before the round: €5m after, so the investor owns 20% and the founder 80%. If the company is later sold for only €3m, a 1x liquidation preference gives the investor its €1m back first and the remaining €2m goes to the other shareholders](./img/funding-round-preference.svg)
+
 ## Employee shares: options and vesting
 
 Start-ups often pay part of their employees' rewards in **stock options**: the right to buy shares later at a fixed price. Options usually **vest** over time: the employee earns the right to them step by step, for example by staying with the company for a set period or reaching milestones. Many plans also have a **cliff**: if the employee leaves before a minimum period, they get nothing.

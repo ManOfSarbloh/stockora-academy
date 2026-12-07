@@ -44,6 +44,8 @@ Fixed fees weigh much more heavily on small amounts:
 > [!EXAMPLE]
 > With €200 and €5 fees each way, the share must rise **5%** just to cover the fees, before any spread or tax. Trading such amounts often can cost more than the shares can realistically earn.
 
+![With 100 shares bought at €50.05 and €5 fees each way, the bid must rise from €50.00 to €50.15, about 0.3%, to break even; with a €200 trade and €5 fees each way, the share must rise 5% just to cover the fees](./img/break-even-small-trades.svg)
+
 ## Ways to keep costs down
 
 - Trade less often, in larger amounts rather than many small ones.

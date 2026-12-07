@@ -32,6 +32,8 @@ Aktive Anleger bemessen Positionen manchmal danach, wie viel sie zu verlieren be
 
 Der Prozentsatz ist eine persönliche Entscheidung, keine Regel einer Aufsichtsbehörde. Der Punkt ist, dass der maximale Verlust **vor dem Kauf** festgelegt wird, unter ruhigen Bedingungen.
 
+![1 % Risiko bei einem Konto von € 20.000 sind € 200 pro Idee; Kauf zu € 50 mit geplantem Ausstieg bei € 45 riskiert € 5 je Aktie, die Position ist also € 200 ÷ € 5 = 40 Aktien, im Wert von € 2.000](../../../../lessons/P/img/position-size-by-risk.svg)
+
 ## Ausstiegsregeln und ihre Grenzen
 
 Eine **Stop-Loss-Order** kann eine Ausstiegsmarke automatisch umsetzen: Die FMA beschreibt, wie sie eine Order schickt, sobald der Kurs auf den Stoppkurs fällt, und die Position zum nächsten ausführbaren Kurs verkauft wird. Aber:

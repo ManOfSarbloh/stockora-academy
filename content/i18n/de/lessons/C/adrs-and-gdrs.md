@@ -21,6 +21,8 @@ Ein ADR muss nicht einer Aktie entsprechen: Es wird ein festes Verhältnis festg
 >
 > Ein ADR sollte also bei etwa 10 × 4 $ = **40 $** notieren, abgesehen von kleinen Unterschieden durch Gebühren, Wechselkurse und Zeitpunkte.
 
+![Bei einem Verhältnis von 1 ADR = 10 Aktien und einem Aktienkurs von rund $ 4 im Heimatmarkt sollte ein ADR bei rund $ 40 notieren, abgesehen von kleinen Abweichungen durch Gebühren, Wechselkurse und Zeitpunkt](../../../../lessons/C/img/adr-ratio.svg)
+
 ## Gesponserte und nicht gesponserte ADRs
 
 - **Gesponsert:** Das ausländische Unternehmen arbeitet selbst mit der Depotbank zusammen, die zum Beispiel Dividenden und Mitteilungen an die Aktionäre weitergibt.

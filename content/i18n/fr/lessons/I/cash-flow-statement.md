@@ -51,6 +51,8 @@ Le **flux de trésorerie disponible (free cash flow, FCF)** estime l'argent qui 
 > [!WARNING] Il n'existe pas de définition unique
 > Le flux de trésorerie disponible n'est pas défini par les IFRS. C'est un **indicateur alternatif de performance**, et les entreprises le calculent différemment : certaines déduisent les paiements de location, les intérêts ou les acquisitions, d'autres non. Les analystes utilisent aussi des versions plus précises, comme le *free cash flow to the firm* (avant les paiements aux prêteurs) et le *free cash flow to equity* (après les flux liés à la dette). Vérifiez toujours comment une entreprise définit le chiffre qu'elle publie.
 
+![Alpenrad AG 2025 en millions d’euros : flux de trésorerie opérationnel 50 moins capex 35 donnent un flux de trésorerie disponible de 15 ; moins 12 de dividendes, il reste 3 : le dividende était couvert par le flux de trésorerie disponible](../../../../lessons/I/img/free-cash-flow-alpenrad.svg)
+
 ## Des contrôles de santé rapides
 
 **La conversion en trésorerie** : comparez le flux de trésorerie opérationnel avec le résultat net sur plusieurs années.

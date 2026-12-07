@@ -34,6 +34,8 @@ Die **Zinsdeckung** = EBIT ÷ Zinsaufwand. Sie zeigt, wie oft der Betriebsgewinn
 
 Manche Quellen verwenden im Zähler den operativen Gewinn nach Steuern (die Daten von Damodaran tun das), also kann dasselbe Unternehmen in verschiedenen Datenbanken unterschiedliche Deckungswerte zeigen.
 
+![Alpenrad AG hat Finanzschulden von € 160 Mio. und € 40 Mio. Bargeld: eine Nettoverschuldung von € 120 Mio., das 1,5-Fache des EBITDA von € 80 Mio. Das Betriebsergebnis von € 50 Mio. deckt die Zinsen von € 10 Mio. fünffach, es könnte also um 80 % fallen, bevor es die Zinsen nicht mehr deckt](../../../../lessons/I/img/debt-health-alpenrad.svg)
+
 ## Liquidität: die nächsten zwölf Monate
 
 Liquiditätskennzahlen schauen auf die kurze Frist:

@@ -29,6 +29,8 @@ Im Alltag und in manchen Anlegerunterlagen wird „Tracking Error“ locker für
 >
 > Brächte ein anderer ETF auf denselben Index +7,4 %, würde dich seine Tracking Difference von −0,6 Punkten mehr kosten, auch wenn seine TER ähnlich aussähe.
 
+![In einem Jahr bringt ein Index +8,0 %; ETF A bringt +7,8 %, eine Tracking Difference von −0,2 Punkten bei einer TER von 0,2 %; ETF B auf denselben Index bringt +7,4 %, eine Tracking Difference von −0,6 Punkten](../../../../lessons/H/img/tracking-difference.svg)
+
 ## Warum das wichtig ist
 
 Für Indexfonds ist die Aufgabe einfach: dem Index so günstig und genau wie möglich folgen. Über viele Jahre summieren sich ein paar Zehntelprozent pro Jahr wegen des Zinseszinseffekts. Beim Vergleich von Fonds auf denselben Index sagt die **Tracking Difference über mehrere Jahre** oft mehr über die echten Kosten als die TER allein.

@@ -51,6 +51,8 @@ Der **Free Cashflow (FCF)** schätzt das Geld, das übrig bleibt, nachdem das Ge
 > [!WARNING] Es gibt keine einheitliche Definition
 > Der Free Cashflow ist in den IFRS nicht definiert. Er ist eine **alternative Leistungskennzahl**, und Unternehmen berechnen ihn unterschiedlich: Manche ziehen Leasingzahlungen, Zinsen oder Übernahmen ab, manche nicht. Analysten verwenden auch genauere Versionen, etwa den *Free Cashflow to the Firm* (vor Zahlungen an Kreditgeber) und den *Free Cashflow to Equity* (nach Schuldenflüssen). Prüfe immer, wie ein Unternehmen die Zahl definiert, die es meldet.
 
+![Alpenrad AG 2025 in Mio. €: Cashflow aus operativer Tätigkeit 50 minus Investitionen (Capex) 35 ergibt einen Free Cashflow von 15; minus Dividenden von 12 bleiben 3, die Dividende war also durch den Free Cashflow gedeckt](../../../../lessons/I/img/free-cash-flow-alpenrad.svg)
+
 ## Schnelle Gesundheitschecks
 
 **Cash Conversion**: Vergleiche den operativen Cashflow über mehrere Jahre mit dem Jahresergebnis.

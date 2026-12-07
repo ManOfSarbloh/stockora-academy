@@ -45,6 +45,8 @@ Quando un azionista principale detiene almeno il **90%** del capitale sociale, l
 > [!NOTE] Un percorso prevedibile
 > Le acquisizioni seguono spesso una sequenza: accumulo della partecipazione con comunicazioni delle partecipazioni rilevanti, un'offerta obbligatoria o volontaria, eventualmente uno squeeze-out e un delisting. Le regole sull'informativa ti permettono di seguirla passo dopo passo.
 
+![Soglie in un'acquisizione in Austria: oltre il 30% dei diritti di voto significa controllo, quindi l'acquirente deve informare la Commissione per le acquisizioni e offrire di comprare tutte le azioni entro 20 giorni di borsa; dal 90% è possibile lo squeeze-out degli altri azionisti. Un investitore che passa dal 28% al 31% supera la prima soglia](../../../../lessons/R/img/takeover-thresholds.svg)
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

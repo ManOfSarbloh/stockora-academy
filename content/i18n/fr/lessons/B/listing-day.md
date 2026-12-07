@@ -39,6 +39,8 @@ Quand les actions bondissent régulièrement le premier jour, cela suggère que 
 > - Capitalisation boursière : 50 M × 20 € = **1 milliard d'euros**
 > - Flottant, si les 35 millions restants restent chez des propriétaires de long terme : 15 M ÷ 50 M = **30 %**
 
+![Une entreprise de 50 millions d’actions en vend 15 millions lors de son introduction à 20 € : elle lève 300 M€, sa capitalisation boursière est de 1 Md€ et son flottant de 30 %, au-dessus du minimum du prime market de 25 %](../../../../lessons/B/img/ipo-free-float.svg)
+
 ## Le flipping
 
 On dit des investisseurs qui reçoivent des actions lors d'une introduction et les revendent immédiatement qu'ils font du **flipping**. Selon la SEC, les établissements chargés du placement peuvent le décourager, par exemple en attribuant moins d'actions lors des prochaines introductions aux clients qui pratiquent le flipping.

@@ -39,6 +39,8 @@ Quando le azioni balzano regolarmente il primo giorno, significa che il prezzo d
 > - Capitalizzazione di mercato: 50 M × 20 € = **1 miliardo di euro**
 > - Flottante, se gli altri 35 milioni restano ai proprietari di lungo periodo: 15 M ÷ 50 M = **30%**
 
+![Un'azienda con 50 milioni di azioni ne vende 15 milioni nell'IPO a 20 €: raccoglie 300 mln €, la sua capitalizzazione è di 1 mld € e il flottante è del 30%, sopra il minimo del prime market del 25%](../../../../lessons/B/img/ipo-free-float.svg)
+
 ## Il flipping
 
 Degli investitori che ricevono azioni in un'IPO e le rivendono subito si dice che fanno **flipping**. Secondo la SEC, le banche collocatrici possono scoraggiarlo, per esempio assegnando meno azioni nelle IPO future ai clienti che lo praticano.

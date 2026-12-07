@@ -34,6 +34,8 @@ Le commissioni fisse pesano molto di più sui piccoli importi:
 > [!EXAMPLE]
 > Con 200 € e 5 € di commissioni in entrata e in uscita, l'azione deve salire del **5%** solo per coprire le commissioni, prima ancora di spread e imposte. Negoziare spesso importi del genere può costare più di quanto le azioni possano realisticamente rendere.
 
+![Con 100 azioni comprate a 50,05 € e 5 € di commissione in ogni direzione, il prezzo denaro deve salire da 50,00 € a 50,15 €, circa lo 0,3%, per andare in pari; con un'operazione da 200 € e 5 € di commissione in ogni direzione, l'azione deve salire del 5% solo per coprire le commissioni](../../../../lessons/G/img/break-even-small-trades.svg)
+
 ## Come contenere i costi
 
 - Negozia meno spesso, con importi più grandi invece di tante piccole operazioni.

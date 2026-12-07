@@ -48,6 +48,8 @@ Los inversores de las rondas privadas suelen recibir **acciones preferentes** co
 >
 > (Según las condiciones exactas, el inversor puede participar también o no en lo que queda. Los detalles se negocian en cada ronda.)
 
+![Un inversor pone 1 M€ en una empresa valorada en 4 M€ antes de la ronda: 5 M€ después, así que el inversor tiene el 20 % y la fundadora el 80 %. Si la empresa se vende más tarde por solo 3 M€, una preferencia de liquidación 1x devuelve primero al inversor su 1 M€ y los 2 M€ restantes van a los demás accionistas](../../../../lessons/B/img/funding-round-preference.svg)
+
 ## Acciones para empleados: opciones y consolidación
 
 Las startups a menudo pagan parte de la retribución de sus empleados con **opciones sobre acciones**: el derecho a comprar acciones más adelante a un precio fijo. Las opciones suelen **consolidarse** (vesting) con el tiempo: el empleado gana el derecho a ellas paso a paso, por ejemplo quedándose en la empresa un periodo determinado o alcanzando hitos. Muchos planes tienen además un **cliff**: si el empleado se va antes de un periodo mínimo, no recibe nada.

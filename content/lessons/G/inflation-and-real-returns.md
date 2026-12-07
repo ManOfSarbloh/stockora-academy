@@ -45,6 +45,8 @@ The European Central Bank (ECB) measures inflation in the euro area with the **H
 > [!EXAMPLE]
 > €10,000 kept in cash for 20 years with no interest, while prices rise 2% a year, still shows €10,000 on the account, but buys only what about **€6,730** bought at the start (€10,000 ÷ 1.49).
 
+![€10,000 kept in cash for 20 years without interest, while prices rise 2% a year, still shows €10,000 on the account but buys only what about €6,730 bought at the start](./img/inflation-20-years.svg)
+
 > [!MISTAKE] "My account balance never went down, so I didn't lose anything"
 > If your money earned less than inflation, you lost purchasing power, even though the number on your statement stayed the same or grew.
 

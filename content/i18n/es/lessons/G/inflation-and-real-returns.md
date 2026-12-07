@@ -35,6 +35,8 @@ El Banco Central Europeo (BCE) mide la inflación de la zona del euro con el **�
 > [!EXAMPLE]
 > 10.000 € guardados en efectivo durante 20 años sin intereses, mientras los precios suben un 2 % al año, siguen mostrando 10.000 € en la cuenta, pero solo compran lo que al principio compraban unos **6.730 €** (10.000 € ÷ 1,49).
 
+![10.000 € en efectivo durante 20 años sin intereses, mientras los precios suben un 2 % al año, siguen siendo 10.000 € en la cuenta, pero solo compran lo que unos 6730 € al principio](../../../../lessons/G/img/inflation-20-years.svg)
+
 > [!MISTAKE] «El saldo de mi cuenta nunca bajó, así que no perdí nada»
 > Si tu dinero ganó menos que la inflación, perdiste poder adquisitivo, aunque la cifra de tu extracto se quedara igual o creciera.
 

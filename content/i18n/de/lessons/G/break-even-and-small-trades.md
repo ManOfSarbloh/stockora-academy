@@ -34,6 +34,8 @@ Feste Gebühren wiegen bei kleinen Beträgen viel schwerer:
 > [!EXAMPLE]
 > Bei 200 € und je 5 € Gebühr für Kauf und Verkauf muss die Aktie um **5 %** steigen, nur um die Gebühren zu decken, noch vor Spread und Steuer. Wer solche Beträge oft handelt, zahlt vielleicht mehr, als die Aktien realistisch verdienen können.
 
+![Bei 100 Aktien, gekauft zu € 50,05, und € 5 Gebühren je Richtung muss der Geldkurs von € 50,00 auf € 50,15 steigen, rund 0,3 %, um die Gewinnschwelle zu erreichen; bei einem Geschäft über € 200 und € 5 Gebühren je Richtung muss die Aktie um 5 % steigen, nur um die Gebühren zu decken](../../../../lessons/G/img/break-even-small-trades.svg)
+
 ## Wie du die Kosten niedrig hältst
 
 - Handle seltener, in größeren Beträgen statt in vielen kleinen.

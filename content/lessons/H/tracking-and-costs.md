@@ -41,6 +41,8 @@ In everyday use, and in some investor materials, "tracking error" is used loosel
 >
 > If another ETF on the same index returned +7.4%, its tracking difference of −0.6 points would cost you more, even if its TER looked similar.
 
+![Over a year an index returns +8.0%; ETF A returns +7.8%, a tracking difference of −0.2 points with a TER of 0.2%; ETF B on the same index returns +7.4%, a tracking difference of −0.6 points](./img/tracking-difference.svg)
+
 ## Why it matters
 
 For index funds, the job is simple: follow the index as cheaply and closely as possible. Over many years, a few tenths of a percent per year add up because of compounding. When comparing funds on the same index, the **tracking difference over several years** often tells you more about real costs than the TER alone.

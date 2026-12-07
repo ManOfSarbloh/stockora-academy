@@ -108,6 +108,8 @@ EV-based ratios let you compare companies with different amounts of debt more fa
 | Dividend yield | dividend ÷ price | 2.5% |
 | FCF yield | FCF ÷ market cap | 3.1% |
 
+![Alpenrad AG at €24 a share with 20 million shares has a market value of €480m: a P/E of 24 ÷ 1.50 = 16, a P/B of 24 ÷ 10 = 2.4, and an enterprise value of €480m + €160m debt − €40m cash = €600m, or 7.5 times EBITDA of €80m](./img/valuation-alpenrad.svg)
+
 ## How to use ratios sensibly
 
 1. **Compare like with like.** Industries differ hugely. Aswath Damodaran's industry tables (NYU Stern) show average P/E ratios differing several-fold between industries.

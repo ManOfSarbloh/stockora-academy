@@ -45,6 +45,8 @@ Hält ein Hauptgesellschafter mindestens **90 %** des Grundkapitals, erlaubt das
 > [!NOTE] Ein vorhersehbarer Ablauf
 > Übernahmen folgen oft einer Reihenfolge: Aufbau einer Beteiligung mit Beteiligungsmeldungen, ein Pflicht- oder freiwilliges Angebot, möglicherweise ein Squeeze-out und ein Delisting. Die Veröffentlichungspflichten lassen dich das Schritt für Schritt verfolgen.
 
+![Schwellen bei einer Übernahme in Österreich: Mehr als 30 % der Stimmrechte bedeuten Kontrolle, der Käufer muss die Übernahmekommission verständigen und innerhalb von 20 Börsentagen ein Angebot für alle Aktien legen; ab 90 % ist ein Squeeze-out der übrigen Aktionäre möglich. Ein Investor, der von 28 % auf 31 % geht, überschreitet die erste Schwelle](../../../../lessons/R/img/takeover-thresholds.svg)
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

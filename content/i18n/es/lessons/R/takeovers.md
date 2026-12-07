@@ -45,6 +45,8 @@ Cuando un accionista principal tiene al menos el **90 %** del capital social, la
 > [!NOTE] Un camino previsible
 > Las adquisiciones suelen seguir una secuencia: acumulación de participación con comunicaciones de participaciones significativas, una oferta obligatoria o voluntaria y, quizá, una exclusión de minoritarios y una exclusión de cotización. Las normas de transparencia te permiten seguirla paso a paso.
 
+![Umbrales en una adquisición en Austria: más del 30 % de los derechos de voto supone el control, así que el comprador debe informar a la Comisión de Adquisiciones y ofrecer comprar todas las acciones en 20 días hábiles bursátiles; desde el 90 % es posible la exclusión forzosa (squeeze-out) del resto de accionistas. Un inversor que pasa del 28 % al 31 % cruza el primer umbral](../../../../lessons/R/img/takeover-thresholds.svg)
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

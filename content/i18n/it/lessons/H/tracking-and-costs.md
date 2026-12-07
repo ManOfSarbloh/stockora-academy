@@ -29,6 +29,8 @@ Nell'uso comune, e in alcuni materiali per investitori, «tracking error» viene
 >
 > Se un altro ETF sullo stesso indice avesse reso +7,4%, la sua tracking difference di −0,6 punti ti costerebbe di più, anche se il suo TER sembrasse simile.
 
+![In un anno un indice rende +8,0%; l'ETF A rende +7,8%, una tracking difference di −0,2 punti con un TER dello 0,2%; l'ETF B sullo stesso indice rende +7,4%, una tracking difference di −0,6 punti](../../../../lessons/H/img/tracking-difference.svg)
+
 ## Perché conta
 
 Per i fondi indicizzati il compito è semplice: seguire l'indice nel modo più economico e fedele possibile. Nell'arco di molti anni, pochi decimi di punto percentuale all'anno si sommano per effetto della capitalizzazione composta. Quando confronti fondi sullo stesso indice, la **tracking difference su più anni** spesso dice sui costi reali più del solo TER.

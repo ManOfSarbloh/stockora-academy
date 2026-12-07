@@ -21,6 +21,8 @@ Un ADR ne correspond pas forcément à une action : un ratio fixe est défini, p
 >
 > Un ADR devrait donc s'échanger aux alentours de 10 × 4 $ = **40 $**, à de petits écarts près dus aux frais, aux taux de change et au décalage horaire.
 
+![Avec un ratio de 1 ADR = 10 actions et des actions à environ 4 $ sur leur marché d’origine, un ADR devrait coter environ 40 $, aux petits écarts près dus aux frais, aux taux de change et au moment](../../../../lessons/C/img/adr-ratio.svg)
+
 ## ADR sponsorisés et non sponsorisés
 
 - **Sponsorisés :** l'entreprise étrangère travaille elle-même avec la banque dépositaire, qui se charge par exemple de reverser les dividendes et de transmettre les communications aux actionnaires.

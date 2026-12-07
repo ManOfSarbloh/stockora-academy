@@ -21,6 +21,8 @@ Un ADR no tiene por qué equivaler a una acción: se fija una proporción, por e
 >
 > Un ADR debería cotizar por tanto en torno a 10 × 4 $ = **40 $**, salvo pequeñas diferencias por comisiones, tipos de cambio y desfases horarios.
 
+![Con una ratio de 1 ADR = 10 acciones y las acciones a unos 4 $ en su mercado de origen, un ADR debería cotizar a unos 40 $, salvo pequeñas diferencias por comisiones, tipos de cambio y momento](../../../../lessons/C/img/adr-ratio.svg)
+
 ## ADR patrocinados y no patrocinados
 
 - **Patrocinados:** la propia empresa extranjera trabaja con el banco depositario, que se ocupa de cosas como trasladar los dividendos y las comunicaciones a los accionistas.

@@ -34,6 +34,8 @@ La deuda neta y el EBITDA son medidas alternativas del rendimiento, no cifras de
 
 Algunas fuentes usan en el numerador el beneficio operativo después de impuestos (los datos de Damodaran lo hacen), así que la misma empresa puede mostrar coberturas distintas en bases de datos distintas.
 
+![Alpenrad AG tiene una deuda financiera de 160 M€ y 40 M€ de caja: una deuda neta de 120 M€, 1,5 veces su EBITDA de 80 M€. Su beneficio operativo de 50 M€ cubre cinco veces los intereses de 10 M€, así que podría caer un 80 % antes de dejar de cubrirlos](../../../../lessons/I/img/debt-health-alpenrad.svg)
+
 ## Liquidez: los próximos doce meses
 
 Los ratios de liquidez miran al corto plazo:

@@ -51,6 +51,8 @@ When shares regularly jump on the first day, it suggests the offer price was set
 > - Market capitalisation: 50m × €20 = **€1 billion**
 > - Free float, if the other 35 million stay with long-term owners: 15m ÷ 50m = **30%**
 
+![A company with 50 million shares sells 15 million in its IPO at €20: it raises €300m, its market capitalisation is €1bn, and the free float is 30%, above the prime market minimum of 25%](./img/ipo-free-float.svg)
+
 ## Flipping
 
 Investors who receive IPO shares and sell them immediately are said to be **flipping**. According to the SEC, underwriters may discourage this, for example by giving fewer shares in future IPOs to customers who flip.

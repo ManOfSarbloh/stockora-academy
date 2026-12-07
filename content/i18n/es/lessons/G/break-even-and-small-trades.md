@@ -34,6 +34,8 @@ Las comisiones fijas pesan mucho más sobre importes pequeños:
 > [!EXAMPLE]
 > Con 200 € y 5 € de comisión en cada sentido, la acción tiene que subir un **5 %** solo para cubrir las comisiones, antes de diferenciales o impuestos. Negociar a menudo con importes así puede costar más de lo que las acciones pueden ganar de forma realista.
 
+![Con 100 acciones compradas a 50,05 € y 5 € de comisión en cada sentido, el precio comprador debe subir de 50,00 € a 50,15 €, alrededor de un 0,3 %, para cubrir costes; con una operación de 200 € y 5 € de comisión en cada sentido, la acción debe subir un 5 % solo para cubrir las comisiones](../../../../lessons/G/img/break-even-small-trades.svg)
+
 ## Cómo mantener bajos los costes
 
 - Negocia con menos frecuencia, con importes mayores en lugar de muchos pequeños.

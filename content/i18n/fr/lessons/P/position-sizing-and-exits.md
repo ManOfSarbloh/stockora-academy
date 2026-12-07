@@ -32,6 +32,8 @@ Les investisseurs actifs dimensionnent parfois leurs positions selon ce qu'ils s
 
 Le pourcentage est un choix personnel, pas une règle fixée par un régulateur. L'essentiel est que la perte maximale soit décidée **avant** l'achat, dans le calme.
 
+![Risquer 1 % d’un compte de 20 000 €, c’est 200 € par idée ; acheter à 50 € avec une sortie prévue à 45 € risque 5 € par action, donc la position est de 200 € ÷ 5 € = 40 actions, d’une valeur de 2 000 €](../../../../lessons/P/img/position-size-by-risk.svg)
+
 ## Les règles de sortie et leurs limites
 
 Un **ordre stop-loss** peut appliquer automatiquement un niveau de sortie : la FMA décrit comment il envoie un ordre dès que le cours tombe au prix de déclenchement, et la position est vendue au prochain prix exécutable. Mais :

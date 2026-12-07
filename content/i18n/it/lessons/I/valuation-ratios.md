@@ -88,6 +88,8 @@ I multipli basati sull'EV permettono di confrontare in modo più equo società c
 | Rendimento da dividendo | dividendo ÷ prezzo | 2,5% |
 | Rendimento del FCF | FCF ÷ capitalizzazione | 3,1% |
 
+![Alpenrad AG a 24 € per azione con 20 milioni di azioni ha un valore di mercato di 480 mln €: un P/E di 24 ÷ 1,50 = 16, un P/BV di 24 ÷ 10 = 2,4 e un enterprise value di 480 mln € + 160 mln € di debito − 40 mln € di cassa = 600 mln €, cioè 7,5 volte l'EBITDA di 80 mln €](../../../../lessons/I/img/valuation-alpenrad.svg)
+
 ## Come usare i multipli con buon senso
 
 1. **Confronta grandezze omogenee.** I settori differiscono enormemente. Le tabelle per settore di Aswath Damodaran (NYU Stern) mostrano P/E medi che differiscono di più volte tra un settore e l'altro.

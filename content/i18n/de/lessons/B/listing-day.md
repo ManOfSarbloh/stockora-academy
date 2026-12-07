@@ -39,6 +39,8 @@ Springen Aktien regelmäßig am ersten Tag nach oben, deutet das darauf hin, das
 > - Marktkapitalisierung: 50 Mio. × 20 € = **1 Milliarde €**
 > - Streubesitz, wenn die anderen 35 Millionen bei langfristigen Eigentümern bleiben: 15 Mio. ÷ 50 Mio. = **30 %**
 
+![Ein Unternehmen mit 50 Millionen Aktien verkauft beim Börsengang 15 Millionen zu € 20: Es nimmt € 300 Mio. ein, die Marktkapitalisierung beträgt € 1 Mrd. und der Streubesitz 30 %, über dem Minimum des prime market von 25 %](../../../../lessons/B/img/ipo-free-float.svg)
+
 ## Flipping
 
 Anleger, die IPO-Aktien bekommen und sofort wieder verkaufen, betreiben **Flipping**. Laut SEC können Konsortialbanken das unterbinden wollen, zum Beispiel indem sie Kunden, die flippen, bei künftigen Börsengängen weniger Aktien zuteilen.

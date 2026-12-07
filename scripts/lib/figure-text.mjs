@@ -42,12 +42,9 @@ export const hasWords = (s) => /\p{L}{2,}/u.test(s);
 export function translate(s, loc, dict, missing) {
   const { key, nums } = templatize(s);
   let out = key;
-  if (hasWords(key)) {
-    if (dict[key] === undefined) {
-      missing?.add(key);
-      out = key;
-    } else out = dict[key];
-  }
+  // Strings with words must be in the dictionary; word-less ones ("P/E = {0}") may be, for local abbreviations.
+  if (dict[key] !== undefined) out = dict[key];
+  else if (hasWords(key)) missing?.add(key);
   return out.replace(/\{(\d+)\}/g, (_, i) => (nums[+i] ? formatNum(nums[+i], loc) : `{${i}}`));
 }
 

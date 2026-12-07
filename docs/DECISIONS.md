@@ -700,6 +700,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Rules | Figures come from the lesson or arithmetic on it; made-up prices and cases are labelled. The translations use each lesson's own terms (MMS/MME in French, Bullish Engulfing in German, the OAM's name as each lesson gives it) |
 | Remaining | 11 lessons have no worked example, mostly ones where an invented case would add little (who regulates, major exchanges, charting platforms, chart patterns, reading routine, euro crisis, corporate governance, sustainable finance, why go public, high-frequency trading, who takes part) |
 
+## Pictures for 12 more intermediate lessons (2026-12-07)
+
+| Topic | Decision |
+|---|---|
+| Lessons | funding-rounds (a round and a 1x liquidation preference), listing-day (free float against the prime market's 25%), adrs-and-gdrs (1 ADR = 10 shares), break-even-and-small-trades, inflation-and-real-returns (€10,000 in cash over 20 years), cash-flow-statement, valuation-ratios, debt-and-financial-health (Alpenrad AG's own figures), position-sizing-and-exits (risking 1%), spin-offs (value split, not created), takeovers (the 30% and 90% thresholds) and tracking-and-costs, each after the section it draws, in all five languages |
+| Numbers | From each lesson's own example or table, or arithmetic on it (€1m ÷ €5m = 20%, €120m ÷ €80m = 1.5, €200 ÷ €5 = 40 shares). The thresholds and deadlines (30%, 20 trading days, 90%, 25% and €20m free float) are the ones the lessons cite from the ÜbG, the Gesellschafter-Ausschlussgesetz and the Wiener Börse's prime market rules |
+| Local abbreviations | A dictionary entry may now also translate a string without words, so "P/E = 24 ÷ 1.50 = 16" becomes KGV in German, PER in Spanish and French, P/E in Italian (P/B: KBV, P/VC, P/B, P/BV), matching each lesson. Strings with words must still be translated, as before |
+| Translations | About 125 new strings, using the lessons' terms (Streubesitz, Depotbank, Übernahmekommission and Tracking Difference in German; capital flotante and Comisión de Adquisiciones in Spanish; flottant and the German Übernahmekommission in French, as that lesson keeps it; flottante and Commissione per le acquisizioni in Italian). Checked in all four languages; one note was split over two lines and two labels shortened so nothing touches a card's edge |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

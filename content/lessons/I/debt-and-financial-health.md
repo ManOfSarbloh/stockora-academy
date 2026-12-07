@@ -50,6 +50,8 @@ Net debt and EBITDA are both alternative performance measures, not IFRS figures 
 
 Some sources use after-tax operating profit in the numerator (Damodaran's data does), so the same company can show different coverage numbers in different databases.
 
+![Alpenrad AG has financial debt of €160m and cash of €40m: net debt of €120m, or 1.5 times its EBITDA of €80m. Its operating profit of €50m covers interest of €10m five times, so it could fall by 80% before no longer covering the interest](./img/debt-health-alpenrad.svg)
+
 ## Liquidity: the next twelve months
 
 Liquidity ratios look at the short term:

@@ -35,6 +35,8 @@ La Banca centrale europea (BCE) misura l'inflazione nell'area dell'euro con l'**
 > [!EXAMPLE]
 > 10.000 € tenuti in contanti per 20 anni senza interessi, mentre i prezzi salgono del 2% all'anno, risultano ancora 10.000 € sul conto, ma comprano solo quanto all'inizio compravano circa **6.730 €** (10.000 € ÷ 1,49).
 
+![10.000 € tenuti in contanti per 20 anni senza interessi, mentre i prezzi salgono del 2% all'anno, restano 10.000 € sul conto ma comprano solo quanto circa 6730 € all'inizio](../../../../lessons/G/img/inflation-20-years.svg)
+
 > [!MISTAKE] «Il saldo del mio conto non è mai sceso, quindi non ho perso nulla»
 > Se il tuo denaro ha reso meno dell'inflazione, hai perso potere d'acquisto, anche se il numero sull'estratto conto è rimasto uguale o è cresciuto.
 

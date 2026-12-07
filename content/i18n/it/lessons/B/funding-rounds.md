@@ -48,6 +48,8 @@ Gli investitori dei round privati ricevono spesso **azioni privilegiate** con di
 >
 > (A seconda delle condizioni esatte, l'investitore può partecipare o no anche a ciò che resta. I dettagli vengono negoziati in ogni round.)
 
+![Un investitore mette 1 mln € in un'azienda valutata 4 mln € prima del round: 5 mln € dopo, quindi l'investitore possiede il 20% e la fondatrice l'80%. Se l'azienda viene poi venduta per soli 3 mln €, una preferenza di liquidazione 1x restituisce prima all'investitore il suo 1 mln € e i restanti 2 mln € vanno agli altri soci](../../../../lessons/B/img/funding-round-preference.svg)
+
 ## Azioni per i dipendenti: stock option e maturazione
 
 Le start-up pagano spesso parte della retribuzione dei dipendenti in **stock option**: il diritto di comprare azioni in futuro a un prezzo fisso. Le stock option di solito **maturano** nel tempo: il dipendente acquisisce il diritto passo dopo passo, per esempio restando in azienda per un certo periodo o raggiungendo determinati obiettivi. Molti piani prevedono anche un **cliff**: se il dipendente se ne va prima di un periodo minimo, non riceve nulla.

@@ -88,6 +88,8 @@ Les ratios fondés sur la VE permettent de comparer plus équitablement des entr
 | Rendement du dividende | dividende ÷ cours | 2,5 % |
 | Rendement du FCF | FCF ÷ capitalisation | 3,1 % |
 
+![Alpenrad AG à 24 € par action avec 20 millions d’actions vaut 480 M€ en Bourse : un PER de 24 ÷ 1,50 = 16, un P/B de 24 ÷ 10 = 2,4 et une valeur d’entreprise de 480 M€ + 160 M€ de dette − 40 M€ de trésorerie = 600 M€, soit 7,5 fois l’EBITDA de 80 M€](../../../../lessons/I/img/valuation-alpenrad.svg)
+
 ## Utiliser les ratios avec bon sens
 
 1. **Comparez ce qui est comparable.** Les secteurs diffèrent énormément. Les tableaux sectoriels d'Aswath Damodaran (NYU Stern) montrent des PER moyens qui varient de plusieurs fois d'un secteur à l'autre.

@@ -34,6 +34,8 @@ La dette nette et l'EBITDA sont tous deux des indicateurs alternatifs de perform
 
 Certaines sources utilisent le résultat opérationnel après impôt au numérateur (c'est le cas des données de Damodaran) ; la même entreprise peut donc afficher des couvertures différentes selon les bases de données.
 
+![Alpenrad AG a 160 M€ de dette financière et 40 M€ de trésorerie : une dette nette de 120 M€, soit 1,5 fois son EBITDA de 80 M€. Son résultat opérationnel de 50 M€ couvre cinq fois les intérêts de 10 M€ : il pourrait baisser de 80 % avant de ne plus les couvrir](../../../../lessons/I/img/debt-health-alpenrad.svg)
+
 ## La liquidité : les douze prochains mois
 
 Les ratios de liquidité regardent le court terme :

@@ -51,6 +51,8 @@ El **flujo de caja libre (FCF)** estima el efectivo que queda después de que el
 > [!WARNING] No hay una definición única
 > Las NIIF no definen el flujo de caja libre. Es una **medida alternativa del rendimiento**, y las empresas lo calculan de forma distinta: unas restan los pagos por arrendamientos, los intereses o las adquisiciones y otras no. Los analistas también usan versiones más precisas, como el *flujo de caja libre para la empresa* (antes de los pagos a los prestamistas) y el *flujo de caja libre para el accionista* (después de los flujos de deuda). Comprueba siempre cómo define una empresa la cifra que publica.
 
+![Alpenrad AG 2025 en millones de euros: flujo de caja de explotación 50 menos capex 35 da un flujo de caja libre de 15; menos dividendos de 12 quedan 3, así que el dividendo estuvo cubierto por el flujo de caja libre](../../../../lessons/I/img/free-cash-flow-alpenrad.svg)
+
 ## Comprobaciones rápidas de salud
 
 **Conversión en efectivo**: compara el flujo de caja operativo con el beneficio neto durante varios años.

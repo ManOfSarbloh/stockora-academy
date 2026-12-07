@@ -48,6 +48,8 @@ Investoren in privaten Runden bekommen oft **Vorzugsaktien** mit zusätzlichen R
 >
 > (Je nach genauen Bedingungen ist der Investor zusätzlich am Rest beteiligt oder nicht. Die Einzelheiten werden in jeder Runde verhandelt.)
 
+![Ein Investor steckt € 1 Mio. in ein Unternehmen, das vor der Runde € 4 Mio. wert ist: danach € 5 Mio., also gehören dem Investor 20 % und der Gründerin 80 %. Wird das Unternehmen später um nur € 3 Mio. verkauft, bekommt der Investor dank einer 1x-Liquidationspräferenz zuerst seine € 1 Mio. zurück, und die restlichen € 2 Mio. gehen an die übrigen Gesellschafter](../../../../lessons/B/img/funding-round-preference.svg)
+
 ## Mitarbeiterbeteiligung: Optionen und Vesting
 
 Start-ups zahlen ihre Mitarbeiter oft teilweise in **Aktienoptionen**: dem Recht, später Aktien zu einem festen Preis zu kaufen. Optionen werden meist über die Zeit **unverfallbar** (Vesting): Der Mitarbeiter erwirbt das Recht darauf Schritt für Schritt, zum Beispiel indem er eine bestimmte Zeit im Unternehmen bleibt oder Meilensteine erreicht. Viele Pläne haben außerdem eine **Cliff**: Wer vor einer Mindestdauer geht, bekommt nichts.

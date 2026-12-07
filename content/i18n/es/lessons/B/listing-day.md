@@ -39,6 +39,8 @@ Cuando las acciones suben con regularidad el primer día, eso sugiere que el pre
 > - Capitalización bursátil: 50 M × 20 € = **1.000 millones de euros**
 > - Capital flotante, si los otros 35 millones se quedan con dueños a largo plazo: 15 M ÷ 50 M = **30 %**
 
+![Una empresa con 50 millones de acciones vende 15 millones en su OPV a 20 €: obtiene 300 M€, su capitalización bursátil es de 1.000 M€ y el capital flotante es del 30 %, por encima del mínimo del prime market del 25 %](../../../../lessons/B/img/ipo-free-float.svg)
+
 ## Flipping
 
 De los inversores que reciben acciones en una OPV y las venden de inmediato se dice que hacen **flipping**. Según la SEC, las entidades colocadoras pueden desincentivarlo, por ejemplo dando menos acciones en futuras OPV a los clientes que lo hacen.

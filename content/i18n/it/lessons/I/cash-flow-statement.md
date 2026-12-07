@@ -51,6 +51,8 @@ Il **free cash flow (FCF)** stima la liquidità che resta dopo che l'azienda ha 
 > [!WARNING] Non esiste una definizione unica
 > Il free cash flow non è definito dagli IFRS. È un **indicatore alternativo di performance**, e le società lo calcolano in modi diversi: alcune deducono i pagamenti per leasing, gli interessi o le acquisizioni, altre no. Gli analisti usano anche versioni più precise, come il *free cash flow to the firm* (prima dei pagamenti ai finanziatori) e il *free cash flow to equity* (dopo i flussi legati al debito). Verifica sempre come una società definisce il dato che comunica.
 
+![Alpenrad AG 2025 in milioni di euro: flusso di cassa operativo 50 meno capex 35 dà un free cash flow di 15; meno dividendi per 12 restano 3, quindi il dividendo era coperto dal free cash flow](../../../../lessons/I/img/free-cash-flow-alpenrad.svg)
+
 ## Verifiche rapide sullo stato di salute
 
 **Conversione in cassa**: confronta il flusso di cassa operativo con l'utile netto su più anni.

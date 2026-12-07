@@ -34,6 +34,8 @@ Common reasons given by companies include focusing each business on its own stra
 >
 > The value was split, not created. From now on, the two shares move independently.
 
+![Fictional spin-off: 100 Alpenrad shares at €30 are worth €3,000; with 1 Voltrad share for every 4 Alpenrad shares, after the spin-off 100 Alpenrad shares at €24 and 25 Voltrad shares at €24 are still worth €3,000](./img/spin-off-value.svg)
+
 ## Practical points
 
 - **Fractional entitlements:** with 102 shares at a 1-for-4 ratio, you would be entitled to 25.5 new shares. How fractions are handled (cash payment, rounding, sale) depends on the terms; check your bank's notice.

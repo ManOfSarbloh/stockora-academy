@@ -48,6 +48,8 @@ Les investisseurs des tours privés reçoivent souvent des **actions de préfér
 >
 > (Selon les conditions exactes, l'investisseur peut aussi participer ou non au partage de ce qui reste. Les détails se négocient à chaque tour.)
 
+![Un investisseur apporte 1 M€ à une entreprise valorisée 4 M€ avant le tour : 5 M€ après, donc l’investisseur détient 20 % et la fondatrice 80 %. Si l’entreprise est ensuite vendue seulement 3 M€, une préférence de liquidation de 1x rend d’abord son 1 M€ à l’investisseur, et les 2 M€ restants vont aux autres actionnaires](../../../../lessons/B/img/funding-round-preference.svg)
+
 ## Les actions des salariés : options et acquisition des droits
 
 Les start-up paient souvent une partie de la rémunération de leurs salariés en **stock-options** : le droit d'acheter plus tard des actions à un prix fixé. Les droits sur ces options s'**acquièrent** généralement avec le temps (vesting) : le salarié les gagne étape par étape, par exemple en restant dans l'entreprise pendant une durée fixée ou en atteignant des objectifs. Beaucoup de plans prévoient aussi une **période minimale (cliff)** : si le salarié part avant cette durée, il ne reçoit rien.

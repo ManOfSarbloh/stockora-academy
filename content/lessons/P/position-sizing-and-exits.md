@@ -46,6 +46,8 @@ Active investors sometimes size positions by how much they are prepared to lose 
 
 The percentage is a personal choice, not a rule from any regulator. The point is that the maximum loss is decided **before** buying, in calm conditions.
 
+![Risking 1% of a €20,000 account means €200 per idea; buying at €50 with a planned exit at €45 risks €5 per share, so the position is €200 ÷ €5 = 40 shares, worth €2,000](./img/position-size-by-risk.svg)
+
 ## Exit rules and their limits
 
 A **stop-loss order** can implement an exit level automatically: the FMA describes how it sends an order once the price falls to the stop price, and the position is sold at the next executable price. But:

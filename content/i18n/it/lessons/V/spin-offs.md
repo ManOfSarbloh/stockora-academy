@@ -24,6 +24,8 @@ Tra le ragioni comuni indicate dalle società ci sono concentrare ogni attività
 >
 > Il valore è stato diviso, non creato. Da quel momento le due azioni si muovono in modo indipendente.
 
+![Scorporo immaginario: 100 azioni Alpenrad a 30 € valgono 3000 €; con 1 azione Voltrad ogni 4 azioni Alpenrad, dopo lo scorporo 100 azioni Alpenrad a 24 € e 25 azioni Voltrad a 24 € valgono sempre 3000 €](../../../../lessons/V/img/spin-off-value.svg)
+
 ## Aspetti pratici
 
 - **Frazioni di diritto:** con 102 azioni e un rapporto di 1 ogni 4, avresti diritto a 25,5 nuove azioni. Come vengono gestite le frazioni (pagamento in contanti, arrotondamento, vendita) dipende dalle condizioni; leggi la comunicazione della tua banca.

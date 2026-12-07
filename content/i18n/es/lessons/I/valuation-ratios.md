@@ -88,6 +88,8 @@ Los ratios basados en el EV permiten comparar de forma más justa empresas con d
 | Rentabilidad por dividendo | dividendo ÷ precio | 2,5 % |
 | Rentabilidad por FCF | FCF ÷ capitalización bursátil | 3,1 % |
 
+![Alpenrad AG a 24 € por acción con 20 millones de acciones tiene un valor de mercado de 480 M€: un PER de 24 ÷ 1,50 = 16, un P/VC de 24 ÷ 10 = 2,4 y un valor de empresa de 480 M€ + 160 M€ de deuda − 40 M€ de caja = 600 M€, 7,5 veces su EBITDA de 80 M€](../../../../lessons/I/img/valuation-alpenrad.svg)
+
 ## Cómo usar los ratios con sensatez
 
 1. **Compara lo comparable.** Los sectores difieren enormemente. Las tablas sectoriales de Aswath Damodaran (NYU Stern) muestran PER medios que se multiplican varias veces de un sector a otro.

@@ -34,6 +34,8 @@ Les frais fixes pèsent beaucoup plus lourd sur les petits montants :
 > [!EXAMPLE]
 > Avec 200 € et 5 € de frais à l'aller comme au retour, l'action doit monter de **5 %** rien que pour couvrir les frais, avant toute fourchette ou tout impôt. Négocier souvent de tels montants peut coûter plus que ce que les actions peuvent raisonnablement rapporter.
 
+![Avec 100 actions achetées à 50,05 € et 5 € de frais à l’achat comme à la vente, le cours acheteur doit passer de 50,00 € à 50,15 €, environ 0,3 %, pour atteindre le point mort ; avec une opération de 200 € et 5 € de frais dans chaque sens, l’action doit monter de 5 % rien que pour couvrir les frais](../../../../lessons/G/img/break-even-small-trades.svg)
+
 ## Comment limiter les coûts
 
 - Négocier moins souvent, par montants plus importants plutôt que par de nombreux petits montants.

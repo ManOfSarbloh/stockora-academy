@@ -35,6 +35,8 @@ La Banque centrale européenne (BCE) mesure l'inflation de la zone euro avec l'*
 > [!EXAMPLE]
 > 10 000 € gardés en liquidités pendant 20 ans sans intérêts, alors que les prix augmentent de 2 % par an, affichent toujours 10 000 € sur le compte, mais n'achètent plus que ce qu'achetaient environ **6 730 €** au départ (10 000 € ÷ 1,49).
 
+![10 000 € gardés en liquide pendant 20 ans sans intérêts, alors que les prix montent de 2 % par an, affichent toujours 10 000 € sur le compte mais n’achètent plus que ce qu’achetaient environ 6 730 € au départ](../../../../lessons/G/img/inflation-20-years.svg)
+
 > [!MISTAKE] « Le solde de mon compte n'a jamais baissé, donc je n'ai rien perdu »
 > Si votre argent a rapporté moins que l'inflation, vous avez perdu du pouvoir d'achat, même si le chiffre de votre relevé est resté le même ou a augmenté.
 

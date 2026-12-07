@@ -67,6 +67,8 @@ Notice why operating cash flow (€50 m) differs from net income (€30 m): depr
 > [!WARNING] There is no single definition
 > Free cash flow is not defined by IFRS. It is an **alternative performance measure**, and companies calculate it differently: some deduct lease payments, interest or acquisitions, some do not. Analysts also use more precise versions, such as *free cash flow to the firm* (before payments to lenders) and *free cash flow to equity* (after debt flows). Always check how a company defines the figure it reports.
 
+![Alpenrad AG 2025 in € millions: cash flow from operations 50 minus capital expenditure 35 gives free cash flow of 15; minus dividends of 12 leaves 3, so the dividend was covered by free cash flow](./img/free-cash-flow-alpenrad.svg)
+
 ## Quick health checks
 
 **Cash conversion**: compare operating cash flow with net income over several years.

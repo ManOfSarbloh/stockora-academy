@@ -67,6 +67,8 @@ Once a main shareholder holds at least **90%** of the share capital, the Austria
 > [!NOTE] A predictable path
 > Takeovers often follow a sequence: stake building with major holdings reports, a mandatory or voluntary offer, possibly a squeeze-out and a delisting. The disclosure rules let you follow it step by step.
 
+![Austrian takeover thresholds: more than 30% of the voting rights means control, so the buyer must notify the Takeover Commission and offer to buy all shares within 20 trading days; from 90% a squeeze-out of the remaining shareholders is possible. An investor going from 28% to 31% crosses the first threshold](./img/takeover-thresholds.svg)
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

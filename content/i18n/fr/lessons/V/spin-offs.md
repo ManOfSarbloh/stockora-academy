@@ -24,6 +24,8 @@ Les raisons couramment avancées par les entreprises comprennent le fait de conc
 >
 > La valeur a été répartie, pas créée. Désormais, les deux actions évoluent indépendamment l'une de l'autre.
 
+![Scission fictive : 100 actions Alpenrad à 30 € valent 3 000 € ; avec 1 action Voltrad pour 4 actions Alpenrad, après la scission 100 actions Alpenrad à 24 € et 25 actions Voltrad à 24 € valent toujours 3 000 €](../../../../lessons/V/img/spin-off-value.svg)
+
 ## Points pratiques
 
 - **Les rompus :** avec 102 actions et une parité de 1 pour 4, vous auriez droit à 25,5 actions nouvelles. Le traitement des fractions (paiement en espèces, arrondi, vente) dépend des conditions ; consultez l'avis de votre banque.
