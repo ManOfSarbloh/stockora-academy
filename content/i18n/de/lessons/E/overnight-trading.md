@@ -8,7 +8,7 @@ Aktienmärkte haben seit Langem feste Handelszeiten, aber in einer immer verfüg
 
 ## Was sich in den USA geändert hat
 
-Laut Nasdaq läuft der Handel am Nasdaq Stock Market jetzt von **Sonntag 21:00 Uhr bis Freitag 20:00 Uhr Eastern Time**, mit einer Pause von einer Stunde täglich von 20:00 bis 21:00 Uhr. Neu ist die **Nachtsitzung von 21:00 bis 4:00 Uhr**: Zusammen mit der frühen Sitzung (4:00–9:30 Uhr), der regulären Sitzung (9:30–16:00 Uhr) und der späten Sitzung (16:00–20:00 Uhr) ergibt sie einen fast durchgehenden Handelstag. Andere Handelsplätze bereiten ähnliche Sitzungen vor.
+Laut Nasdaq läuft der Handel am Nasdaq Stock Market jetzt von **Sonntag 21:00 Uhr bis Freitag 20:00 Uhr Eastern Time**, mit einer Pause von einer Stunde täglich von 20:00 bis 21:00 Uhr. Neu ist die **Nachtsitzung von 21:00 bis 4:00 Uhr**: Zusammen mit der frühen Sitzung (4:00–9:30 Uhr), der regulären Sitzung (9:30–16:00 Uhr) und der späten Sitzung (16:00–20:00 Uhr) ergibt sie einen fast durchgehenden Handelstag. Die Pause von einer Stunde gilt für den ganzen US-Markt.
 
 > [!VERIFY]
 > Dieser Abschnitt wurde im Dezember 2026 zum Start des 23/5-Handels der Nasdaq aktualisiert. Welche Aktien nachts gehandelt werden und mit welchen Orderarten, hängt von der Börse und deinem Broker ab: Prüfe ihre offiziellen Seiten.

@@ -8,7 +8,7 @@ I mercati azionari hanno avuto a lungo orari fissi, ma in un'economia globale se
 
 ## Che cosa è cambiato negli Stati Uniti
 
-Secondo il Nasdaq, la negoziazione sul Nasdaq Stock Market va ora dalle **21:00 di domenica alle 20:00 di venerdì, ora della costa orientale**, con una pausa di un'ora dalle 20:00 alle 21:00 ogni giorno. La novità è la **seduta notturna dalle 21:00 alle 4:00**: insieme alla seduta mattutina (4:00–9:30), alla seduta ordinaria (9:30–16:00) e a quella serale (16:00–20:00), forma una giornata di negoziazione quasi continua. Altre sedi preparano sedute simili.
+Secondo il Nasdaq, la negoziazione sul Nasdaq Stock Market va ora dalle **21:00 di domenica alle 20:00 di venerdì, ora della costa orientale**, con una pausa di un'ora dalle 20:00 alle 21:00 ogni giorno. La novità è la **seduta notturna dalle 21:00 alle 4:00**: insieme alla seduta mattutina (4:00–9:30), alla seduta ordinaria (9:30–16:00) e a quella serale (16:00–20:00), forma una giornata di negoziazione quasi continua. La pausa di un'ora vale per tutto il mercato statunitense.
 
 > [!VERIFY]
 > Questa sezione è stata aggiornata nel dicembre 2026, all'avvio della negoziazione 23/5 del Nasdaq. Quali azioni si negoziano di notte, e con quali tipi di ordine, dipende dalla Borsa e dal tuo broker: consulta le loro pagine ufficiali.

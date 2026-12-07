@@ -11,7 +11,7 @@ sources:
   - title: "Equity Trader Alert #2026-77: The Nasdaq Stock Market Moves to 23/5 Trading on December 6 (Nasdaq Trader)"
     url: https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77
   - title: "23/5 Trading Information Hub (Nasdaq)"
-    url: https://www.nasdaq.com/products/north-american-markets/market-structure-policy/24-hour-trading-hub
+    url: https://www.nasdaq.com/23-5-trading
   - title: "Extended-Hours Trading: Investor Bulletin (Investor.gov)"
     url: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-42
 ---
@@ -20,7 +20,7 @@ Stock markets have long had fixed hours, but in an always-on, global economy the
 
 ## What changed in the US
 
-According to Nasdaq, trading on the Nasdaq Stock Market now runs from **9:00 p.m. on Sunday to 8:00 p.m. on Friday, Eastern Time**, with a one-hour pause from 8:00 to 9:00 p.m. every day. The new part is the **night session from 9:00 p.m. to 4:00 a.m.**: together with the early session (4:00–9:30 a.m.), the regular session (9:30 a.m.–4:00 p.m.) and the late session (4:00–8:00 p.m.), it makes a near-continuous trading day. Other venues are preparing similar sessions.
+According to Nasdaq, trading on the Nasdaq Stock Market now runs from **9:00 p.m. on Sunday to 8:00 p.m. on Friday, Eastern Time**, with a one-hour pause from 8:00 to 9:00 p.m. every day. The new part is the **night session from 9:00 p.m. to 4:00 a.m.**: together with the early session (4:00–9:30 a.m.), the regular session (9:30 a.m.–4:00 p.m.) and the late session (4:00–8:00 p.m.), it makes a near-continuous trading day. The one-hour pause applies across the whole US market.
 
 > [!VERIFY]
 > This section was updated in December 2026 for the start of Nasdaq's 23/5 trading. Which shares trade at night, and with which order types, depends on the exchange and your broker: check their official pages.

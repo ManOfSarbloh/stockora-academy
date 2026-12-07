@@ -8,7 +8,7 @@ Les marchés d'actions ont longtemps eu des horaires fixes, mais dans une écono
 
 ## Ce qui a changé aux États-Unis
 
-Selon Nasdaq, la négociation sur le Nasdaq Stock Market va désormais du **dimanche 21 h au vendredi 20 h, heure de l'Est**, avec une pause d'une heure de 20 h à 21 h chaque jour. La nouveauté est la **séance de nuit de 21 h à 4 h** : avec la séance matinale (4 h – 9 h 30), la séance ordinaire (9 h 30 – 16 h) et la séance du soir (16 h – 20 h), elle forme une journée de négociation presque continue. D'autres plateformes préparent des séances similaires.
+Selon Nasdaq, la négociation sur le Nasdaq Stock Market va désormais du **dimanche 21 h au vendredi 20 h, heure de l'Est**, avec une pause d'une heure de 20 h à 21 h chaque jour. La nouveauté est la **séance de nuit de 21 h à 4 h** : avec la séance matinale (4 h – 9 h 30), la séance ordinaire (9 h 30 – 16 h) et la séance du soir (16 h – 20 h), elle forme une journée de négociation presque continue. La pause d'une heure s'applique à l'ensemble du marché américain.
 
 > [!VERIFY]
 > Cette section a été mise à jour en décembre 2026, au lancement de la négociation 23/5 de Nasdaq. Les actions négociées la nuit, et les types d'ordres possibles, dépendent de la Bourse et de votre courtier : consultez leurs pages officielles.

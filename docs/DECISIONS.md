@@ -690,6 +690,7 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Source | Nasdaq Trader Equity Trader Alert #2026-77 (4 December 2026): the Nasdaq Stock Market moves to 23/5 trading on Sunday 6 December 2026, trading from 9 p.m. Sunday to 8 p.m. Friday with a one-hour pause from 8 to 9 p.m. daily |
 | Updated | overnight-trading lesson (summary, intro, section "What changed in the US", note, takeaway, source, lastReviewed), history event nasdaq-23-5 (no longer planned, now in the timeline), glossary entry overnight-trading and quiz questions E-036, E-037 and E-042, all in five languages. Trading Times models only NYSE sessions, so nothing changed there |
 | Not claimed | Which shares trade overnight and which order types brokers offer at night: the lesson tells readers to check the exchange and their broker |
+| Confirmed | On 7 December 2026, Nasdaq's 23/5 hub (nasdaq.com/23-5-trading, now the source link instead of the old hub address) states that the transition "occurred on Sunday, December 6, 2026" and calls the 8–9 p.m. pause industry-wide. A paid third-party "news commentary" release hosted on nasdaq.com was not used as a source |
 
 
 ## Open items

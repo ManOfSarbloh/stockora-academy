@@ -8,7 +8,7 @@ Los mercados bursátiles han tenido siempre horarios fijos, pero en una economí
 
 ## Qué ha cambiado en EE. UU.
 
-Según Nasdaq, la negociación en el Nasdaq Stock Market va ahora desde las **21:00 del domingo hasta las 20:00 del viernes, hora del Este de EE. UU.**, con una pausa de una hora de 20:00 a 21:00 cada día. Lo nuevo es la **sesión nocturna de 21:00 a 4:00**: junto con la sesión temprana (4:00–9:30), la sesión ordinaria (9:30–16:00) y la sesión tardía (16:00–20:00), forma una jornada de negociación casi continua. Otros centros preparan sesiones parecidas.
+Según Nasdaq, la negociación en el Nasdaq Stock Market va ahora desde las **21:00 del domingo hasta las 20:00 del viernes, hora del Este de EE. UU.**, con una pausa de una hora de 20:00 a 21:00 cada día. Lo nuevo es la **sesión nocturna de 21:00 a 4:00**: junto con la sesión temprana (4:00–9:30), la sesión ordinaria (9:30–16:00) y la sesión tardía (16:00–20:00), forma una jornada de negociación casi continua. La pausa de una hora se aplica a todo el mercado estadounidense.
 
 > [!VERIFY]
 > Esta sección se actualizó en diciembre de 2026 con el inicio de la negociación 23/5 de Nasdaq. Qué acciones se negocian de noche, y con qué tipos de orden, depende de la bolsa y de tu bróker: consulta sus páginas oficiales.
