@@ -50,6 +50,8 @@ ESMA also **banned** the sale of **binary options** to retail investors, citing 
 > [!EXAMPLE] How fast the close-out rule kicks in
 > You put €1,000 of margin into a CFD on a single share. At the maximum leverage of 5:1 (20% margin), that controls a position worth €5,000. If the share falls 10%, the position loses €500: half of your money is gone, your funds are at 50% of the required margin, and the provider must close the position. A move of just 10% in the share cost you 50%. (Illustration, before spreads, financing costs and fees.)
 
+![€1,000 of margin on a share CFD at the maximum leverage of 5:1 controls a €5,000 position; a 10% fall in the share loses €500, half the money, and at 50% of the required margin the provider must close the position](./img/cfd-close-out.svg)
+
 > [!AUSTRIA] Permanent rules in Austria
 > ESMA's measures could only be imposed for three months at a time. To keep the protection in place, the FMA issued the **FMA Product Intervention Regulation (FMA-PIV)**, in force since **15 May 2019**. It **prohibits** marketing, distributing or selling binary options to private clients and **severely restricts** CFDs with leverage limits, a close-out rule, negative balance protection, a ban on incentives and clear risk warnings. The consolidated text in the RIS lists the same minimum margins as the table above.
 

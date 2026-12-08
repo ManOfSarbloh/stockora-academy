@@ -44,6 +44,8 @@ Pour tout ce qui dépasse ce que fait la banque, en particulier **entre banques*
 > Banque 1 : plus-value de 2 000 €, 550 € de KESt retenus. Banque 2 : moins-value de 2 000 €.
 > Aucune des deux banques ne voit l'autre. Dans votre déclaration, en demandant la compensation des pertes, le solde est de 0 €, et les **550 €** de KESt peuvent être remboursés.
 
+![Dans une même banque autrichienne, un gain de 1 000 € et une perte de 600 € se compensent automatiquement : la KESt sur 400 € est de 110 € au lieu de 275 €. Avec un gain de 2 000 € dans une banque et une perte de 2 000 € dans une autre, l’option de compensation des pertes dans la déclaration ramène le résultat à 0 € et les 550 € de KESt retenus peuvent être remboursés](../../../../lessons/Q/img/loss-offset-banks.svg)
+
 ## Le relevé fiscal
 
 Pour les revenus perçus à partir de **2025**, les banques autrichiennes doivent fournir sur demande un **relevé fiscal**, au plus tard le **31 mars** de l'année suivante. Il énumère les pertes réalisées et la KESt restituée grâce à la compensation des pertes effectuée par la banque, et vous aide à remplir votre déclaration (leçon 8).

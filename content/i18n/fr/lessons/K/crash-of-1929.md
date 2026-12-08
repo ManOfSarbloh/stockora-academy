@@ -26,6 +26,8 @@ Une grande partie des achats se faisait avec de l'argent emprunté. Les acheteur
 > Si les actions baissent de 10 % à 900 $, vos 100 $ ont disparu : les actions couvrent tout juste le prêt.
 > En pratique, le prêteur exige plus d'argent (un **appel de marge**) ou vend vos actions, ce qui ajoute à la pression vendeuse. Multipliez cela par des milliers d'investisseurs, et vous obtenez une cascade.
 
+![Le Dow Jones Industrial Average est passé de 63 en août 1921 à 381,17 le 3 septembre 1929, a chuté de 89 % jusqu’à 41,22 le 8 juillet 1932 et n’a retrouvé son sommet de 1929 que le 23 novembre 1954, 25 ans plus tard (niveau des cours, hors dividendes)](../../../../lessons/K/img/dow-1921-1954.svg)
+
 ## La Grande Dépression
 
 Le krach a été suivi d'une dépression profonde et longue. Federal Reserve History la décrit comme ayant duré une décennie, de 1929 jusqu'à la Seconde Guerre mondiale, avec une série de crises : le krach boursier de 1929, des paniques bancaires régionales en 1930 et 1931, et des crises financières nationales et internationales de 1931 à 1933. Elle a touché le fond en **mars 1933**, quand le système bancaire commercial s'est effondré.

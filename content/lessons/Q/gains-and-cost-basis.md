@@ -48,6 +48,8 @@ If you buy the same security (same securities identification number) several tim
 
 This matters for savings plans (Category M), where you buy the same fund every month.
 
+![Buying 10 units at €100, 10 at €80 and 20 at €110 costs €4,000 for 40 units, a moving average price of €100; selling 15 units at €120 gives a taxable gain of 15 × (€120 − €100) = €300](./img/moving-average-price.svg)
+
 ## Old holdings and new holdings
 
 Austria began taxing gains on shares and funds generally only for purchases from 2011. The BMF explains:

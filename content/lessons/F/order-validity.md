@@ -30,6 +30,8 @@ Every order has a **validity**: how long it stays active if it is not executed s
 > [!EXAMPLE]
 > You want exactly 1,000 shares and nothing less. With **fill-or-kill**, either all 1,000 are bought immediately or none are. With **immediate-or-cancel**, you might get 400 now and the rest is cancelled.
 
+![You want 1,000 shares but only 400 are on offer at your price: a fill-or-kill order buys nothing and is cancelled, while an immediate-or-cancel order buys the 400 and cancels the other 600](./img/fok-vs-ioc.svg)
+
 ## Tips
 
 - Check your **open orders** regularly, especially GTC orders.

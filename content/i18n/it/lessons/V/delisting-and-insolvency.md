@@ -38,6 +38,8 @@ L'Austria ha una propria legge sull'insolvenza, ma il principio è lo stesso: **
 > [!EXAMPLE] Chi riceve cosa in una liquidazione
 > Una società inventata viene liquidata e i suoi beni vengono venduti per 60 milioni di €. I creditori garantiti vantano 40 milioni di € e vengono pagati per intero. I restanti 20 milioni di € vanno ai creditori non garantiti, a cui spettano 30 milioni di €: ricevono circa 67 centesimi per euro. Gli azionisti vengono per ultimi e per loro non resta nulla: le loro azioni valgono **0 €**. (Semplificato: nelle procedure reali ci sono anche costi e altri gradi di crediti.)
 
+![Una società inventata viene liquidata e i suoi beni venduti per 60 mln €: i creditori garantiti, a cui spettano 40 mln €, vengono pagati per intero, i creditori non garantiti, a cui spettano 30 mln €, ricevono i restanti 20 mln €, circa 67 centesimi per euro, e gli azionisti, che vengono per ultimi, non ricevono nulla](../../../../lessons/V/img/liquidation-waterfall.svg)
+
 > [!WARNING] Sospensioni delle negoziazioni e azioni «a buon mercato»
 > In occasione di annunci importanti o di operazioni sul capitale, le negoziazioni possono essere sospese, e tutti gli ordini nel book di negoziazione vengono cancellati (Wiener Börse). Quando le negoziazioni riprendono dopo cattive notizie, il prezzo può essere crollato. Le azioni di società insolventi possono essere scambiate a pochi centesimi e oscillare violentemente; comprarle è pura speculazione.
 

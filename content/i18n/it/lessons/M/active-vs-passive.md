@@ -23,6 +23,8 @@ L'Autorità europea degli strumenti finanziari e dei mercati (ESMA) pubblica ogn
 
 L'ESMA riassume che i fondi passivi costano in media circa il **60–80% in meno** dei fondi a gestione attiva.
 
+![Dati ESMA per il 2023: i fondi azionari detenuti dai piccoli investitori dell'UE costano in media l'1,30% all'anno se attivi, lo 0,37% se passivi non ETF e lo 0,22% per gli ETF; su 10.000 € sono circa 130 € contro 22 € all'anno](../../../../lessons/M/img/fund-costs-esma.svg)
+
 ## La performance al netto dei costi
 
 Il rapporto dell'ESMA afferma che, nonostante il calo dei costi, **i fondi azionari a gestione attiva hanno continuato a fare peggio**, al netto delle commissioni, sia dei fondi azionari passivi non negoziati in Borsa sia degli ETF azionari.

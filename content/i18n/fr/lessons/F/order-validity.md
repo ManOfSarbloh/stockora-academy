@@ -22,6 +22,8 @@ Chaque ordre a une **validité** : la durée pendant laquelle il reste actif s'i
 > [!EXAMPLE]
 > Vous voulez exactement 1 000 actions, pas moins. Avec **tout ou rien**, soit les 1 000 sont achetées immédiatement, soit aucune. Avec **exécuter ou annuler**, vous pourriez en obtenir 400 tout de suite, et le reste est annulé.
 
+![Vous voulez 1 000 actions, mais seules 400 sont proposées à votre prix : un ordre tout ou rien (FOK) n’achète rien et est annulé, tandis qu’un ordre exécuter ou annuler (IOC) achète les 400 et annule les 600 autres](../../../../lessons/F/img/fok-vs-ioc.svg)
+
 ## Conseils
 
 - Vérifiez régulièrement vos **ordres ouverts**, surtout les ordres valables jusqu'à révocation.

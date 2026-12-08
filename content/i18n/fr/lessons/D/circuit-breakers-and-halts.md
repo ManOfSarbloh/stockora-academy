@@ -20,6 +20,8 @@ Si le cours suivant tombait **en dehors** d'un corridor, il n'est pas exécuté.
 >
 > Au lieu d'une transaction à 28,90 €, le système lance une courte enchère. Les acheteurs qui voient la baisse peuvent saisir des ordres ; l'enchère trouve ensuite un prix. Ce prix peut être de 29,20 €, ou plus bas s'il n'y a vraiment pas d'acheteurs, mais il est trouvé de façon contrôlée, et non par un seul ordre qui balaie un carnet vide.
 
+![Une action a coté pour la dernière fois 30,00 € avec un corridor dynamique de ±2 % (29,40 € à 30,60 €) ; un ordre de vente qui s’exécuterait à 28,90 € sort du corridor : au lieu d’une transaction, la Bourse de Vienne lance une brève enchère, une interruption de volatilité](../../../../lessons/D/img/volatility-interruption.svg)
+
 ## Les coupe-circuits aux États-Unis
 
 Les États-Unis ont deux niveaux de protection :

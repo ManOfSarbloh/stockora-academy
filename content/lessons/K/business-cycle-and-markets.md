@@ -46,6 +46,8 @@ Share prices reflect expectations of **future** profits. So the stock market oft
 > [!EXAMPLE] 2007–2009
 > According to Federal Reserve History, the Great Recession lasted from **December 2007 to June 2009**, while the S&P 500 fell 57% from its **October 2007** peak to its trough in **March 2009**: the stock market peaked before the recession began and bottomed before it ended.
 
+![The S&P 500 peaked in October 2007, before the Great Recession began in December 2007, and fell 57% to its low in March 2009, three months before the recession ended in June 2009](./img/cycle-2007-2009.svg)
+
 ## The link is loose
 
 - **Crashes without recessions:** after the 1987 crash, Federal Reserve History notes, there was no recession or banking crisis (lesson 6).

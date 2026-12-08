@@ -36,6 +36,8 @@ L'ESMA a aussi **interdit** la vente d'**options binaires** aux particuliers, en
 > [!EXAMPLE] La règle de clôture intervient très vite
 > Vous déposez 1 000 € de marge sur un CFD portant sur une action. Avec l’effet de levier maximal de 5:1 (marge de 20 %), vous contrôlez une position de 5 000 €. Si l’action baisse de 10 %, la position perd 500 € : la moitié de votre argent a disparu, vos fonds sont à 50 % de la marge exigée et le prestataire doit clôturer la position. Une baisse de seulement 10 % de l’action vous a coûté 50 %. (Illustration, avant écarts de prix, frais de financement et commissions.)
 
+![1 000 € de marge sur un CFD sur action, avec l’effet de levier maximal de 5:1, contrôlent une position de 5 000 € ; une baisse de 10 % de l’action fait perdre 500 €, la moitié de l’argent, et à 50 % de la marge requise le fournisseur doit clôturer la position](../../../../lessons/N/img/cfd-close-out.svg)
+
 > [!AUSTRIA] Des règles permanentes en Autriche
 > Les mesures de l'ESMA ne pouvaient être imposées que pour trois mois à la fois. Pour maintenir la protection, la FMA a adopté le **règlement d'intervention sur les produits de la FMA (FMA-PIV)**, en vigueur depuis le **15 mai 2019**. Il **interdit** la commercialisation, la distribution et la vente d'options binaires aux clients privés et **restreint fortement** les CFD avec des limites de levier, une règle de clôture, une protection contre le solde négatif, une interdiction des incitations et des avertissements clairs sur les risques. Le texte consolidé dans le RIS indique les mêmes marges minimales que le tableau ci-dessus.
 

@@ -38,6 +38,8 @@ L'Autriche a son propre droit de l'insolvabilité, mais le principe est le même
 > [!EXAMPLE] Qui reçoit quoi dans une liquidation
 > Une entreprise inventée est liquidée et ses actifs sont vendus 60 millions d’euros. Les prêteurs garantis ont une créance de 40 millions d’euros et sont payés intégralement. Les 20 millions restants vont aux créanciers non garantis, à qui l’on doit 30 millions d’euros : ils reçoivent environ 67 centimes par euro. Les actionnaires passent en dernier et il ne reste rien pour eux : leurs actions valent **0 €**. (Simplifié : les procédures réelles comportent aussi des frais et d’autres rangs de créances.)
 
+![Une entreprise inventée est liquidée et ses actifs vendus 60 M€ : les prêteurs garantis, à qui l’on doit 40 M€, sont payés intégralement, les créanciers non garantis, à qui l’on doit 30 M€, reçoivent les 20 M€ restants, environ 67 centimes par euro, et les actionnaires, qui passent en dernier, ne reçoivent rien](../../../../lessons/V/img/liquidation-waterfall.svg)
+
 > [!WARNING] Suspensions de cotation et actions « bon marché »
 > Autour d'annonces importantes ou de mesures sur le capital, la négociation peut être suspendue, et tous les ordres du carnet d'ordres sont supprimés (Wiener Börse). À la reprise des échanges après une mauvaise nouvelle, le cours peut avoir fortement baissé. Les actions d'entreprises insolvables peuvent se négocier à quelques centimes et osciller violemment ; en acheter relève de la pure spéculation.
 

@@ -36,6 +36,8 @@ Kaufst du dasselbe Wertpapier (gleiche Wertpapierkennnummer) mehrmals und hälts
 
 Das ist für Sparpläne wichtig (Kategorie M), bei denen du jeden Monat denselben Fonds kaufst.
 
+![Der Kauf von 10 Stück zu € 100, 10 zu € 80 und 20 zu € 110 kostet € 4.000 für 40 Stück, ein gleitender Durchschnittspreis von € 100; der Verkauf von 15 Stück zu € 120 ergibt einen steuerpflichtigen Gewinn von 15 × (€ 120 − € 100) = € 300](../../../../lessons/Q/img/moving-average-price.svg)
+
 ## Altbestand und Neubestand
 
 Österreich begann, Gewinne aus Aktien und Fonds erst für Käufe ab 2011 allgemein zu besteuern. Das BMF erklärt:

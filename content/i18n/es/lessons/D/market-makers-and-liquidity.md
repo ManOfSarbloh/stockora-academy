@@ -21,6 +21,8 @@ La **liquidez** describe lo rápido y fácil que puedes comprar o vender un valo
 > - En una acción líquida, hay compradores para 2.000 acciones esperando en el mejor precio de compra o muy cerca, así que obtienes un precio cercano al cotizado.
 > - En una acción ilíquida, solo hay demanda de 300 acciones a 8,10 €, las siguientes 500 a 7,90 € y el resto a 7,50 €. Vender las 2.000 de golpe hunde el precio y obtienes un precio medio mucho más bajo, o tienes que esperar.
 
+![En una acción poco líquida solo hay demanda de 300 acciones a 8,10 €, de las 500 siguientes a 7,90 € y de las 1200 restantes a 7,50 €; vender 2000 acciones de golpe da 15.380 €, una media de unos 7,69 € por acción en lugar de los 8,10 € mostrados](../../../../lessons/D/img/thin-order-book.svg)
+
 ## Creadores de mercado
 
 Un **creador de mercado** es una empresa dispuesta a comprar o vender un valor concreto a precios publicados. Publica sin parar un precio de compra y uno de venta, así que (casi) siempre hay alguien con quien negociar. Gana dinero con la diferencia entre los precios a los que compra y vende, y debe gestionar el riesgo de tener acciones cuyo precio puede moverse.

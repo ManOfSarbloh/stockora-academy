@@ -21,6 +21,8 @@ La **liquidité de marché** décrit la rapidité et la facilité avec lesquelle
 > - Pour une action liquide, des acheteurs pour 2 000 actions attendent au meilleur prix acheteur ou tout près ; vous obtenez donc un prix proche du cours affiché.
 > - Pour une action peu liquide, seules 300 actions sont demandées à 8,10 €, les 500 suivantes à 7,90 €, le reste à 7,50 €. Vendre les 2 000 d'un coup fait baisser le cours et vous obtenez un prix moyen bien plus bas, ou vous devez attendre.
 
+![Sur une action peu liquide, seules 300 actions sont demandées à 8,10 €, les 500 suivantes à 7,90 € et les 1 200 restantes à 7,50 € ; vendre 2 000 actions d’un coup rapporte 15 380 €, soit environ 7,69 € par action en moyenne au lieu des 8,10 € affichés](../../../../lessons/D/img/thin-order-book.svg)
+
 ## Les teneurs de marché
 
 Un **teneur de marché** (market maker) est une société qui se tient prête à acheter ou vendre un titre donné à des prix affichés publiquement. Il affiche en permanence un prix acheteur et un prix vendeur, si bien qu'il y a (presque) toujours quelqu'un avec qui négocier. Il gagne de l'argent sur la différence entre les prix auxquels il achète et vend, et doit gérer le risque de détenir des actions dont le cours peut bouger.

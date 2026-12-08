@@ -26,6 +26,8 @@ Ein großer Teil der Käufe erfolgte mit geliehenem Geld. Käufer zahlten typisc
 > Fallen die Aktien um 10 % auf 900 $, sind deine 100 $ weg: Die Aktien decken nur noch den Kredit.
 > In der Praxis verlangt der Kreditgeber mehr Geld (eine **Nachschussforderung**) oder verkauft deine Aktien, was den Verkaufsdruck erhöht. Multipliziere das mit tausenden Anlegern, und du bekommst eine Kettenreaktion.
 
+![Der Dow Jones Industrial Average stieg von 63 im August 1921 auf 381,17 am 3. September 1929, fiel um 89 % auf 41,22 am 8. Juli 1932 und erreichte sein Hoch von 1929 erst am 23. November 1954 wieder, 25 Jahre später (Kursniveau, ohne Dividenden)](../../../../lessons/K/img/dow-1921-1954.svg)
+
 ## Die Große Depression
 
 Auf den Crash folgte eine tiefe und lange Depression. Federal Reserve History beschreibt, dass sie ein Jahrzehnt dauerte, von 1929 bis zum Zweiten Weltkrieg, mit einer Reihe von Krisen: dem Börsencrash 1929, regionalen Bankenpaniken 1930 und 1931 und nationalen und internationalen Finanzkrisen von 1931 bis 1933. Ihren Tiefpunkt erreichte sie im **März 1933**, als das Geschäftsbankensystem zusammenbrach.

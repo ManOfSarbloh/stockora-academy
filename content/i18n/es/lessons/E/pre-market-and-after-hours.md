@@ -27,6 +27,8 @@ La web de educación financiera de la SEC enumera varios riesgos de negociar en 
 >
 > A la mañana siguiente, cuando abre el mercado completo, el precio se estabiliza en **53 $**. Quien compró a 56 $ la tarde anterior ya pierde alrededor de un 5 %.
 
+![Una empresa publica resultados a las 16:05 hora de Nueva York, tras el cierre a 50 $; en la escasa negociación posterior al cierre, con un spread de 1 $, el precio salta a 56 $, pero a la mañana siguiente el mercado abre a 53 $, así que quien compró a 56 $ pierde alrededor de un 5 %](../../../../lessons/E/img/after-hours-jump.svg)
+
 ## Reglas para las órdenes
 
 Muchos brókeres solo aceptan **órdenes limitadas** en horario ampliado, para proteger a los clientes de precios muy malos. Una orden limitada solo se ejecuta a tu precio o a uno mejor; si el mercado se aleja, no se ejecuta. Pregunta a tu bróker si las órdenes no ejecutadas en horario ampliado se cancelan al final de la sesión o pasan a la sesión normal.

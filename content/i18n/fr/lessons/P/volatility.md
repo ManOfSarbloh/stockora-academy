@@ -40,6 +40,8 @@ Une règle approximative : environ deux années sur trois, les rendements se sit
 > [!WARNING] Les vrais marchés ont des queues plus épaisses
 > La règle empirique sous-estime les événements extrêmes. Des années comme 1931 (−43,8 %) et des krachs comme celui du 19 octobre 1987 (−22,6 % en un jour, catégorie K) surviennent plus souvent que ne le laisse penser une simple courbe en cloche.
 
+![Les rendements annuels du S&P 500 de 1928 à 2025 ont été en moyenne de 11,9 % avec un écart type de 19,4 % : 65 années sur 98 se situent à moins d’un écart type (−7,5 % à +31,3 %) et 94 sur 98 à moins de deux (−26,9 % à +50,7 %) ; 1931, à −43,8 %, est hors des deux](../../../../lessons/P/img/sp500-standard-deviation.svg)
+
 ## La volatilité dans le DIC : l'indicateur de risque de 1 à 7
 
 Le **document d'informations clés** des produits d'investissement destinés aux particuliers présente un indicateur synthétique de risque de **1 (risque plus faible) à 7 (risque plus élevé)**. La FMA explique qu'il combine le **risque de marché** du produit et le **risque de crédit de l'émetteur**.

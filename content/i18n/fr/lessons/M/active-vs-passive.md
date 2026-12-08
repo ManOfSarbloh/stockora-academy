@@ -23,6 +23,8 @@ L'Autorité européenne des marchés financiers (AEMF) publie chaque année des 
 
 L'AEMF résume que les fonds passifs sont en moyenne environ **60 à 80 % moins chers** que les fonds actifs.
 
+![Données de l’ESMA pour 2023 : les fonds actions détenus par les particuliers de l’UE coûtent en moyenne 1,30 % par an pour les fonds actifs, 0,37 % pour les fonds passifs hors ETF et 0,22 % pour les ETF ; sur 10 000 €, cela fait environ 130 € contre 22 € par an](../../../../lessons/M/img/fund-costs-esma.svg)
+
 ## La performance après frais
 
 Le rapport de l'AEMF indique que, malgré la baisse des coûts, **les fonds d'actions actifs ont continué à faire moins bien**, après frais, que les fonds d'actions passifs non cotés et que les ETF actions.

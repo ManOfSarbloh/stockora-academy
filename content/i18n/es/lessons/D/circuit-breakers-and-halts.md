@@ -20,6 +20,8 @@ Si el siguiente precio quedara **fuera** de un corredor, no se ejecuta. En su lu
 >
 > En lugar de negociar a 28,90 €, el sistema inicia una subasta corta. Los compradores que ven la caída pueden introducir órdenes; después la subasta encuentra un precio. Puede ser 29,20 €, o menos si de verdad no hay compradores, pero se encuentra de forma controlada y no porque una sola orden barra un libro vacío.
 
+![Una acción cotizó por última vez a 30,00 € con un corredor dinámico de ±2 % (29,40 € a 30,60 €); una orden de venta que se ejecutaría a 28,90 € queda fuera del corredor, así que, en lugar de ejecutarla, la Bolsa de Viena inicia una breve subasta, una interrupción por volatilidad](../../../../lessons/D/img/volatility-interruption.svg)
+
 ## Circuit breakers en Estados Unidos
 
 EE. UU. tiene dos niveles de protección:

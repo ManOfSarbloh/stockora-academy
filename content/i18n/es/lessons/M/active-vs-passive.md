@@ -23,6 +23,8 @@ La Autoridad Europea de Valores y Mercados (ESMA) publica cada año datos sobre 
 
 La ESMA resume que los fondos pasivos son de media entre un **60 % y un 80 % más baratos** que los activos.
 
+![Datos de ESMA para 2023: los fondos de renta variable de los inversores minoristas de la UE cuestan de media un 1,30 % al año los activos, un 0,37 % los pasivos que no son ETF y un 0,22 % los ETF; sobre 10.000 € son unos 130 € frente a 22 € al año](../../../../lessons/M/img/fund-costs-esma.svg)
+
 ## La rentabilidad después de costes
 
 El informe de la ESMA afirma que, a pesar de la bajada de los costes, **los fondos activos de renta variable siguieron rindiendo menos**, después de comisiones, que los fondos pasivos de renta variable no cotizados y que los ETF de renta variable.

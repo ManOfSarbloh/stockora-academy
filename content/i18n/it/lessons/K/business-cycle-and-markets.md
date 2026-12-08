@@ -32,6 +32,8 @@ I prezzi delle azioni riflettono le aspettative sugli utili **futuri**. Per ques
 > [!EXAMPLE] 2007–2009
 > Secondo Federal Reserve History, la Grande recessione durò da **dicembre 2007 a giugno 2009**, mentre l'S&P 500 perse il 57% dal picco di **ottobre 2007** al fondo di **marzo 2009**: il mercato azionario toccò il picco prima dell'inizio della recessione e il fondo prima della sua fine.
 
+![L'S&P 500 ha toccato il massimo nell'ottobre 2007, prima che la Grande Recessione iniziasse nel dicembre 2007, ed è sceso del 57% fino al minimo del marzo 2009, tre mesi prima della fine della recessione nel giugno 2009](../../../../lessons/K/img/cycle-2007-2009.svg)
+
 ## Il legame è debole
 
 - **Crolli senza recessioni:** dopo il crollo del 1987, osserva Federal Reserve History, non ci fu né recessione né crisi bancaria (lezione 6).

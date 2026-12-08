@@ -54,6 +54,8 @@ A rough rule: in about two-thirds of years, returns land within **one standard d
 > [!WARNING] Real markets have fatter tails
 > The rule of thumb understates extreme events. Years like 1931 (−43.8%) and crashes like 19 October 1987 (−22.6% in one day, Category K) happen more often than a simple bell curve suggests.
 
+![S&P 500 yearly returns from 1928 to 2025 averaged 11.9% with a standard deviation of 19.4%: 65 of 98 years fell within one standard deviation (−7.5% to +31.3%) and 94 of 98 within two (−26.9% to +50.7%); 1931, at −43.8%, lay outside both](./img/sp500-standard-deviation.svg)
+
 ## Volatility in the KID: the risk indicator 1–7
 
 The **Key Information Document** for retail investment products shows a summary risk indicator from **1 (lower risk) to 7 (higher risk)**. The FMA explains that it combines the product's **market risk** and the **credit risk of the issuer**.

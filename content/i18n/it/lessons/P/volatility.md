@@ -40,6 +40,8 @@ Una regola approssimativa: in circa due anni su tre, i rendimenti cadono entro *
 > [!WARNING] I mercati reali hanno code più spesse
 > La regola pratica sottovaluta gli eventi estremi. Anni come il 1931 (−43,8%) e crolli come quello del 19 ottobre 1987 (−22,6% in un giorno, categoria K) capitano più spesso di quanto suggerisca una semplice curva a campana.
 
+![I rendimenti annui dell'S&P 500 dal 1928 al 2025 sono stati in media del 11,9% con una deviazione standard del 19,4%: 65 anni su 98 sono rimasti entro una deviazione standard (da −7,5% a +31,3%) e 94 su 98 entro due (da −26,9% a +50,7%); il 1931, con −43,8%, è fuori da entrambe](../../../../lessons/P/img/sp500-standard-deviation.svg)
+
 ## La volatilità nel KID: l'indicatore di rischio da 1 a 7
 
 Il **documento contenente le informazioni chiave** dei prodotti d'investimento al dettaglio mostra un indicatore sintetico di rischio da **1 (rischio più basso) a 7 (rischio più alto)**. La FMA spiega che combina il **rischio di mercato** del prodotto e il **rischio di credito dell'emittente**.

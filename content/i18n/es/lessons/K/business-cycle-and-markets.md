@@ -32,6 +32,8 @@ Los precios de las acciones reflejan las expectativas sobre los beneficios **fut
 > [!EXAMPLE] 2007–2009
 > Según Federal Reserve History, la Gran Recesión duró de **diciembre de 2007 a junio de 2009**, mientras que el S&P 500 cayó un 57 % desde su pico de **octubre de 2007** hasta su mínimo de **marzo de 2009**: la bolsa marcó su pico antes de que empezara la recesión y tocó fondo antes de que terminara.
 
+![El S&P 500 tocó máximos en octubre de 2007, antes de que empezara la Gran Recesión en diciembre de 2007, y cayó un 57 % hasta su mínimo de marzo de 2009, tres meses antes de que la recesión terminara en junio de 2009](../../../../lessons/K/img/cycle-2007-2009.svg)
+
 ## La relación es floja
 
 - **Cracs sin recesión:** tras el crac de 1987, señala Federal Reserve History, no hubo recesión ni crisis bancaria (lección 6).

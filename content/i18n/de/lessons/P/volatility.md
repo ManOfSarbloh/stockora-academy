@@ -40,6 +40,8 @@ Eine grobe Regel: In etwa zwei Dritteln der Jahre landen die Renditen innerhalb 
 > [!WARNING] Echte Märkte haben dickere Ränder
 > Die Faustregel unterschätzt Extremereignisse. Jahre wie 1931 (−43,8 %) und Crashs wie der 19. Oktober 1987 (−22,6 % an einem Tag, Kategorie K) kommen häufiger vor, als eine einfache Glockenkurve nahelegt.
 
+![Die Jahresrenditen des S&P 500 von 1928 bis 2025 lagen im Schnitt bei 11,9 % mit einer Standardabweichung von 19,4 %: 65 von 98 Jahren lagen innerhalb einer Standardabweichung (−7,5 % bis +31,3 %) und 94 von 98 innerhalb von zwei (−26,9 % bis +50,7 %); 1931 lag mit −43,8 % außerhalb von beiden](../../../../lessons/P/img/sp500-standard-deviation.svg)
+
 ## Volatilität im BIB: der Risikoindikator 1–7
 
 Das **Basisinformationsblatt** für Anlageprodukte für Privatanleger zeigt einen Gesamtrisikoindikator von **1 (geringeres Risiko) bis 7 (höheres Risiko)**. Die FMA erklärt, dass er das **Marktrisiko** des Produkts und das **Kreditrisiko des Emittenten** verbindet.

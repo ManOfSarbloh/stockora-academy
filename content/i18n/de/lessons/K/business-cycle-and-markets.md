@@ -32,6 +32,8 @@ Aktienkurse spiegeln Erwartungen an **künftige** Gewinne wider. Deshalb fällt 
 > [!EXAMPLE] 2007–2009
 > Laut Federal Reserve History dauerte die Große Rezession von **Dezember 2007 bis Juni 2009**, während der S&P 500 von seinem Hoch im **Oktober 2007** bis zu seinem Tief im **März 2009** um 57 % fiel: Der Aktienmarkt erreichte sein Hoch, bevor die Rezession begann, und sein Tief, bevor sie endete.
 
+![Der S&P 500 erreichte seinen Höchststand im Oktober 2007, bevor die Große Rezession im Dezember 2007 begann, und fiel um 57 % bis zu seinem Tief im März 2009, drei Monate vor dem Ende der Rezession im Juni 2009](../../../../lessons/K/img/cycle-2007-2009.svg)
+
 ## Der Zusammenhang ist lose
 
 - **Crashs ohne Rezession:** Nach dem Crash von 1987 gab es laut Federal Reserve History weder eine Rezession noch eine Bankenkrise (Lektion 6).

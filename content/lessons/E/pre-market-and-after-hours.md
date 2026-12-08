@@ -37,6 +37,8 @@ The SEC's investor education site lists several risks of extended-hours trading:
 >
 > The next morning, as the full market opens, the price settles at **$53**. Someone who bought at $56 the evening before is already down about 5%.
 
+![A company reports results at 4:05 p.m. New York time, after the close at $50; in thin after-hours trading with a $1 spread the price jumps to $56, but the next morning the market opens at $53, so someone who bought at $56 is down about 5%](./img/after-hours-jump.svg)
+
 ## Order rules
 
 Many brokers accept only **limit orders** in extended hours, to protect clients from very bad prices. A limit order executes only at your price or better; if the market moves away, it is not filled. Ask your broker whether unfilled extended-hours orders are cancelled at the end of the session or carried into the regular session.

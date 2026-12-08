@@ -21,6 +21,8 @@ translatedFrom: 2026-10-11
 > - Bei einer liquiden Aktie warten Käufer für 2.000 Aktien zum oder sehr nahe am besten Geldkurs, also bekommst du ungefähr den angezeigten Kurs.
 > - Bei einer illiquiden Aktie werden nur 300 Aktien zu 8,10 € nachgefragt, die nächsten 500 zu 7,90 €, der Rest zu 7,50 €. Alle 2.000 auf einmal zu verkaufen drückt den Kurs, und du bekommst einen viel niedrigeren Durchschnittspreis, oder du musst warten.
 
+![Bei einer illiquiden Aktie gibt es Kaufgebote für nur 300 Aktien zu € 8,10, für die nächsten 500 zu € 7,90 und für die restlichen 1.200 zu € 7,50; wer 2.000 Aktien auf einmal verkauft, erhält € 15.380, im Schnitt rund € 7,69 je Aktie statt der angezeigten € 8,10](../../../../lessons/D/img/thin-order-book.svg)
+
 ## Market Maker
 
 Ein **Market Maker** ist eine Firma, die bereitsteht, ein bestimmtes Wertpapier zu öffentlich gestellten Kursen zu kaufen oder zu verkaufen. Er stellt laufend sowohl einen Geld- als auch einen Briefkurs, damit es (fast) immer jemanden gibt, mit dem man handeln kann. Er verdient an der Differenz zwischen den Preisen, zu denen er kauft und verkauft, und muss das Risiko steuern, Aktien zu halten, deren Kurs sich bewegen kann.

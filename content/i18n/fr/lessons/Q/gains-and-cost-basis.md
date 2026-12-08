@@ -36,6 +36,8 @@ Si vous achetez plusieurs fois le même titre (même code d'identification) et l
 
 C'est important pour les plans d'épargne (catégorie M), où vous achetez le même fonds chaque mois.
 
+![Acheter 10 parts à 100 €, 10 à 80 € et 20 à 110 € coûte 4 000 € pour 40 parts, soit un prix moyen pondéré de 100 € ; vendre 15 parts à 120 € donne une plus-value imposable de 15 × (120 € − 100 €) = 300 €](../../../../lessons/Q/img/moving-average-price.svg)
+
 ## Titres anciens et titres nouveaux
 
 L'Autriche n'a commencé à imposer de manière générale les plus-values sur actions et fonds que pour les achats effectués à partir de 2011. Le BMF explique :

@@ -44,6 +44,8 @@ Für alles, was über den automatischen Ausgleich hinausgeht, besonders **zwisch
 > Bank 1: Gewinn 2.000 €, 550 € KESt einbehalten. Bank 2: Verlust 2.000 €.
 > Keine Bank sieht die andere. In deiner Steuererklärung ergibt sich mit der Verlustausgleichsoption ein Nettoergebnis von 0 €, und die **550 €** KESt können erstattet werden.
 
+![Bei einer österreichischen Bank werden ein Gewinn von € 1.000 und ein Verlust von € 600 automatisch ausgeglichen: Die KESt auf € 400 beträgt € 110 statt € 275. Bei € 2.000 Gewinn bei einer Bank und € 2.000 Verlust bei einer anderen bringt die Verlustausgleichsoption in der Steuererklärung das Ergebnis auf € 0, und die einbehaltene KESt von € 550 kann erstattet werden](../../../../lessons/Q/img/loss-offset-banks.svg)
+
 ## Das Steuerreporting
 
 Für Einkünfte ab **2025** müssen österreichische Banken auf Anfrage ein **Steuerreporting** bereitstellen, spätestens bis **31. März** des Folgejahres. Es listet realisierte Verluste und die durch den automatischen Ausgleich gutgeschriebene KESt auf und hilft beim Ausfüllen der Steuererklärung (Lektion 8).

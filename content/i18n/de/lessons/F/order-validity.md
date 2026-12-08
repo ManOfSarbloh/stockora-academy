@@ -22,6 +22,8 @@ Jede Order hat eine **Gültigkeit**: wie lange sie aktiv bleibt, wenn sie nicht 
 > [!EXAMPLE]
 > Du willst genau 1.000 Aktien und keine weniger. Mit **Fill-or-Kill** werden entweder sofort alle 1.000 gekauft oder keine. Mit **Immediate-or-Cancel** bekommst du vielleicht jetzt 400, und der Rest wird gelöscht.
 
+![Du willst 1.000 Aktien, aber zu deinem Preis werden nur 400 angeboten: Eine Fill-or-Kill-Order kauft nichts und wird gelöscht, eine Immediate-or-Cancel-Order kauft die 400 und löscht die übrigen 600](../../../../lessons/F/img/fok-vs-ioc.svg)
+
 ## Tipps
 
 - Prüfe regelmäßig deine **offenen Orders**, vor allem GTC-Orders.

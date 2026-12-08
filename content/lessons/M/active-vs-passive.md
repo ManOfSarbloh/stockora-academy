@@ -33,6 +33,8 @@ The European Securities and Markets Authority (ESMA) publishes yearly data on th
 
 ESMA summarises that passive funds are on average about **60–80% cheaper** than active funds.
 
+![ESMA data for 2023: equity funds held by EU retail investors cost on average 1.30% a year for active funds, 0.37% for passive funds that are not ETFs and 0.22% for ETFs; on €10,000 that is about €130 against €22 a year](./img/fund-costs-esma.svg)
+
 ## Performance after costs
 
 ESMA's report states that, despite falling costs, **active equity funds continued to underperform**, after fees, both passive non-exchange-traded equity funds and equity ETFs.

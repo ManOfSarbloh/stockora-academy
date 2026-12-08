@@ -26,6 +26,8 @@ Gran parte degli acquisti avveniva con denaro preso a prestito. Chi comprava pag
 > Se le azioni scendono del 10% a 900 $, i tuoi 100 $ sono spariti: le azioni coprono solo il prestito.
 > In pratica il finanziatore chiede altro denaro (una **margin call**) o vende le tue azioni, aumentando la pressione in vendita. Moltiplica questo per migliaia di investitori e ottieni una reazione a catena.
 
+![Il Dow Jones Industrial Average è salito da 63 nell'agosto 1921 a 381,17 il 3 settembre 1929, è sceso del 89% fino a 41,22 l'8 luglio 1932 e ha ritrovato il massimo del 1929 solo il 23 novembre 1954, 25 anni dopo (livello dei prezzi, senza dividendi)](../../../../lessons/K/img/dow-1921-1954.svg)
+
 ## La Grande depressione
 
 Al crollo seguì una depressione profonda e lunga. Federal Reserve History la descrive come durata un decennio, dal 1929 fino alla seconda guerra mondiale, con una serie di crisi: il crollo di Borsa del 1929, panici bancari regionali nel 1930 e nel 1931, e crisi finanziarie nazionali e internazionali dal 1931 al 1933. Toccò il fondo nel **marzo 1933**, quando il sistema delle banche commerciali crollò.

@@ -22,6 +22,8 @@ Toda orden tiene una **validez**: cuánto tiempo sigue activa si no se ejecuta d
 > [!EXAMPLE]
 > Quieres exactamente 1.000 acciones, ni una menos. Con **todo o nada (FOK)**, o se compran las 1.000 al instante o ninguna. Con **ejecutar o anular (IOC)**, puede que obtengas 400 ahora y el resto se cancele.
 
+![Quieres 1000 acciones, pero a tu precio solo se ofrecen 400: una orden todo o nada (FOK) no compra nada y se cancela, mientras que una orden ejecutar o anular (IOC) compra las 400 y cancela las otras 600](../../../../lessons/F/img/fok-vs-ioc.svg)
+
 ## Consejos
 
 - Revisa con regularidad tus **órdenes abiertas**, sobre todo las GTC.

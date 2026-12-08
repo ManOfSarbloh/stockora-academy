@@ -22,6 +22,8 @@ Ogni ordine ha una **validità**: quanto tempo resta attivo se non viene eseguit
 > [!EXAMPLE]
 > Vuoi esattamente 1.000 azioni e non una di meno. Con il **fill-or-kill**, o vengono comprate subito tutte le 1.000 o nessuna. Con l'**immediate-or-cancel**, potresti ottenerne 400 subito e il resto viene cancellato.
 
+![Vuoi 1.000 azioni, ma al tuo prezzo ne sono offerte solo 400: un ordine fill-or-kill non compra nulla e viene cancellato, mentre un ordine immediate-or-cancel compra le 400 e cancella le altre 600](../../../../lessons/F/img/fok-vs-ioc.svg)
+
 ## Consigli
 
 - Controlla regolarmente i tuoi **ordini aperti**, soprattutto quelli GTC.

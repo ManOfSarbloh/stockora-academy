@@ -709,6 +709,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Local abbreviations | A dictionary entry may now also translate a string without words, so "P/E = 24 ÷ 1.50 = 16" becomes KGV in German, PER in Spanish and French, P/E in Italian (P/B: KBV, P/VC, P/B, P/BV), matching each lesson. Strings with words must still be translated, as before |
 | Translations | About 125 new strings, using the lessons' terms (Streubesitz, Depotbank, Übernahmekommission and Tracking Difference in German; capital flotante and Comisión de Adquisiciones in Spanish; flottant and the German Übernahmekommission in French, as that lesson keeps it; flottante and Commissione per le acquisizioni in Italian). Checked in all four languages; one note was split over two lines and two labels shortened so nothing touches a card's edge |
 
+## Pictures for a third set of 12 intermediate lessons (2026-12-08)
+
+| Topic | Decision |
+|---|---|
+| Lessons | circuit-breakers-and-halts (Vienna's volatility interruption: €28.90 outside a ±2% corridor around €30.00), market-makers-and-liquidity (selling 2,000 shares into a thin book), pre-market-and-after-hours ($50, $56 after hours, $53 at the open), order-validity (fill-or-kill against immediate-or-cancel), crash-of-1929 (the Dow's key closes, 1921 to 1954), business-cycle-and-markets (2007 to 2009), active-vs-passive (ESMA's 2023 cost figures), cfds (the 50% close-out), volatility (one and two standard deviations of the S&P 500), gains-and-cost-basis (the moving average price), losses-and-loss-offsetting (one bank or two) and delisting-and-insolvency (who is paid in a liquidation), in all five languages |
+| Numbers | From each lesson's own example or table, or arithmetic on it (the €7.69 average sale price, about €130 against €22 a year on €10,000, the two-standard-deviation range −26.9% to +50.7%). The Dow picture shows only the four closes the lesson names, as bars rather than a joined-up line, so it does not invent a path between them |
+| Not repeated | The volatility lesson was first given a "same average, two paths" drawing, but the beginner lesson on risk and return already has one; it shows the spread of the S&P 500's yearly returns instead |
+| Times | US clock times are written the 24-hour way in the translations (16:00, 9:30), as in the other pictures; "4:00 p.m." has no letters the translation step counts as a word, so it is listed in the dictionary like "P/E" |
+| Translations | About 125 new strings in the lessons' terms (Volatilitätsunterbrechung, Fill-or-Kill, gleitender Durchschnittspreis, Verlustausgleichsoption in German; todo o nada and precio medio móvil in Spanish; tout ou rien, prix moyen pondéré and après-Bourse in French; prezzo medio ponderato di carico in Italian). Checked in all four languages; five strings were shortened so nothing runs past a box |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

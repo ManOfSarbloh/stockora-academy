@@ -38,6 +38,8 @@ Much of the buying was done with borrowed money. Buyers typically paid about **1
 > If the shares fall by 10% to $900, your $100 is gone: the shares only cover the loan.
 > In practice the lender demands more money (a **margin call**) or sells your shares, adding to the selling pressure. Multiply this by thousands of investors and you get a cascade.
 
+![The Dow Jones Industrial Average rose from 63 in August 1921 to 381.17 on 3 September 1929, fell 89% to 41.22 on 8 July 1932, and did not regain its 1929 high until 23 November 1954, 25 years later (price level, without dividends)](./img/dow-1921-1954.svg)
+
 ## The Great Depression
 
 The crash was followed by a deep and long depression. Federal Reserve History describes it as lasting a decade, from 1929 until the Second World War, with a series of crises: the stock market crash in 1929, regional banking panics in 1930 and 1931, and national and international financial crises from 1931 to 1933. It hit bottom in **March 1933**, when the commercial banking system collapsed.

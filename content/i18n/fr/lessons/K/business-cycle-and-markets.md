@@ -32,6 +32,8 @@ Les cours des actions reflètent les attentes de bénéfices **futurs**. La Bour
 > [!EXAMPLE] 2007–2009
 > Selon Federal Reserve History, la Grande Récession a duré de **décembre 2007 à juin 2009**, alors que le S&P 500 a perdu 57 % entre son sommet d'**octobre 2007** et son creux de **mars 2009** : la Bourse a culminé avant le début de la récession et touché le fond avant sa fin.
 
+![Le S&P 500 a atteint son sommet en octobre 2007, avant le début de la Grande Récession en décembre 2007, et a chuté de 57 % jusqu’à son plus bas de mars 2009, trois mois avant la fin de la récession en juin 2009](../../../../lessons/K/img/cycle-2007-2009.svg)
+
 ## Le lien est lâche
 
 - **Des krachs sans récession :** après le krach de 1987, note Federal Reserve History, il n'y a eu ni récession ni crise bancaire (leçon 6).

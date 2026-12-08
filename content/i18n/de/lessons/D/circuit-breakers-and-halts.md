@@ -20,6 +20,8 @@ Läge der nächste Kurs **außerhalb** eines Korridors, wird er nicht ausgeführ
 >
 > Statt zu 28,90 € zu handeln, startet das System eine kurze Auktion. Käufer, die den Einbruch sehen, können Orders eingeben; die Auktion findet dann einen Preis. Der liegt vielleicht bei 29,20 € oder tiefer, wenn es wirklich keine Käufer gibt, aber er wird kontrolliert gefunden, statt dass eine einzige Order durch ein leeres Buch fegt.
 
+![Eine Aktie wurde zuletzt zu € 30,00 gehandelt, ihr dynamischer Korridor beträgt ±2 % (€ 29,40 bis € 30,60); eine Verkaufsorder, die zu € 28,90 handeln würde, liegt außerhalb des Korridors, daher startet die Wiener Börse statt eines Abschlusses eine kurze Auktion, eine Volatilitätsunterbrechung](../../../../lessons/D/img/volatility-interruption.svg)
+
 ## Circuit Breaker in den USA
 
 Die USA haben zwei Schutzebenen:

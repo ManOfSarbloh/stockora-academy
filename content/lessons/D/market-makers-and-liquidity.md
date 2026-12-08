@@ -33,6 +33,8 @@ sources:
 > - In a liquid share, buyers for 2,000 shares are waiting at or very close to the best bid, so you get close to the quoted price.
 > - In an illiquid share, only 300 shares are bid at €8.10, the next 500 at €7.90, the rest at €7.50. Selling all 2,000 at once pushes the price down and you get a much lower average price, or you have to wait.
 
+![In an illiquid share only 300 shares are bid at €8.10, the next 500 at €7.90 and the remaining 1,200 at €7.50; selling 2,000 shares at once brings €15,380, an average of about €7.69 a share instead of the quoted €8.10](./img/thin-order-book.svg)
+
 ## Market makers
 
 A **market maker** is a firm that stands ready to buy or sell a particular security at publicly quoted prices. It continuously posts both a bid and an ask, so there is (almost) always someone to trade with. It earns money from the difference between the prices at which it buys and sells, and must manage the risk of holding shares that may move in price.

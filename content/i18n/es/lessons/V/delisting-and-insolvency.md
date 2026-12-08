@@ -38,6 +38,8 @@ Austria tiene su propia ley de insolvencia, pero el principio es el mismo: **los
 > [!EXAMPLE] Quién recibe qué en una liquidación
 > Una empresa inventada se liquida y sus activos se venden por 60 millones de €. A los acreedores con garantía se les deben 40 millones de € y cobran todo. Los 20 millones de € restantes van a los acreedores sin garantía, a los que se deben 30 millones de €: reciben unos 67 céntimos por euro. Los accionistas son los últimos y no queda nada para ellos: sus acciones valen **0 €**. (Simplificado: los procedimientos reales también tienen costes y otros rangos de créditos).
 
+![Una empresa inventada se liquida y sus activos se venden por 60 M€: los acreedores con garantía, a los que se deben 40 M€, cobran todo; los acreedores sin garantía, a los que se deben 30 M€, reciben los 20 M€ restantes, unos 67 céntimos por euro, y los accionistas, que van los últimos, no reciben nada](../../../../lessons/V/img/liquidation-waterfall.svg)
+
 > [!WARNING] Suspensiones de la negociación y acciones «baratas»
 > En torno a anuncios importantes u operaciones de capital, la negociación puede suspenderse, y se borran todas las órdenes del libro de órdenes (Wiener Börse). Cuando se reanuda la negociación tras una mala noticia, el precio puede haber caído con fuerza. Las acciones de empresas insolventes pueden cotizar a unos céntimos y oscilar sin control; comprarlas es pura especulación.
 

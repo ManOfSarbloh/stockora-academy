@@ -23,6 +23,8 @@ Die Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA) veröffentlicht j
 
 Die ESMA fasst zusammen, dass passive Fonds im Schnitt etwa **60–80 % billiger** sind als aktive Fonds.
 
+![ESMA-Daten für 2023: Aktienfonds im Besitz von Privatanlegern in der EU kosten im Schnitt 1,30 % pro Jahr bei aktiven Fonds, 0,37 % bei passiven Fonds, die keine ETFs sind, und 0,22 % bei ETFs; bei € 10.000 sind das rund € 130 gegenüber € 22 pro Jahr](../../../../lessons/M/img/fund-costs-esma.svg)
+
 ## Wertentwicklung nach Kosten
 
 Der Bericht der ESMA stellt fest, dass **aktive Aktienfonds** trotz sinkender Kosten nach Gebühren **weiterhin schlechter abschnitten** als passive, nicht börsengehandelte Aktienfonds und Aktien-ETFs.

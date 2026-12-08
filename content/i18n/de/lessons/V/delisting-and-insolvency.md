@@ -38,6 +38,8 @@ Kann ein Unternehmen seine Schulden nicht bezahlen, kann es in ein Insolvenzverf
 > [!EXAMPLE] Wer bei einer Liquidation was bekommt
 > Ein erfundenes Unternehmen wird aufgelöst, sein Vermögen bringt 60 Millionen €. Besicherte Kreditgeber haben 40 Millionen € zugute und werden voll bezahlt. Die übrigen 20 Millionen € gehen an ungesicherte Gläubiger, denen 30 Millionen € zustehen: Sie bekommen etwa 67 Cent pro Euro. Die Aktionäre kommen zuletzt, und für sie bleibt nichts: Ihre Aktien sind **0 €** wert. (Vereinfacht: In echten Verfahren gibt es auch Kosten und weitere Ränge von Forderungen.)
 
+![Ein erfundenes Unternehmen wird aufgelöst und sein Vermögen um € 60 Mio. verkauft: Besicherte Kreditgeber mit € 40 Mio. Forderungen werden voll bezahlt, ungesicherte Gläubiger mit € 30 Mio. bekommen die restlichen € 20 Mio., etwa 67 Cent pro Euro, und die Aktionäre, die zuletzt kommen, bekommen nichts](../../../../lessons/V/img/liquidation-waterfall.svg)
+
 > [!WARNING] Handelsaussetzungen und „billige“ Aktien
 > Rund um wichtige Mitteilungen oder Kapitalmaßnahmen kann der Handel ausgesetzt werden, und alle Aufträge im Orderbuch werden gelöscht (Wiener Börse). Wird nach schlechten Nachrichten wieder gehandelt, kann der Kurs stark gefallen sein. Aktien insolventer Unternehmen können um wenige Cent gehandelt werden und wild schwanken; sie zu kaufen ist reine Spekulation.
 

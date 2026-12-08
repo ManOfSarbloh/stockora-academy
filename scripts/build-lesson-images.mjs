@@ -2101,4 +2101,292 @@ function write(topic, name, svg) {
   write('H', 'tracking-difference.svg', doc(W, H, b, 'Over a year an index returns +8.0%; ETF A returns +7.8%, a tracking difference of −0.2 points with a TER of 0.2%; ETF B on the same index returns +7.4%, a tracking difference of −0.6 points'));
 }
 
+// ---- D: a volatility interruption in Vienna (lesson: circuit-breakers-and-halts) ---------------------
+{
+  const W = 760;
+  const H = 290;
+  const x = (p) => 60 + (p - 28.5) * 256;
+  const dot = (cx, cy, r, fill) => `<circle cx="${r1(cx)}" cy="${r1(cy)}" r="${r}" fill="${fill}"/>`;
+  let b = T(40, 36, 'Vienna: a price outside the corridor starts an auction', { size: 16, weight: 700 });
+  b += R(x(29.4), 96, x(30.6) - x(29.4), 40, C.pale, { rx: 8, stroke: C.light });
+  b += T((x(29.4) + x(30.6)) / 2, 84, 'dynamic corridor ±2%', { anchor: 'middle', size: 12.5, weight: 700, fill: C.slate });
+  b += L(60, 150, 700, 150, { stroke: C.navy, w: 1.2 });
+  const ticks = [
+    [28.9, 'new sell order', true],
+    [29.4, 'lower limit'],
+    [30, 'last trade'],
+    [30.6, 'upper limit'],
+  ];
+  for (const [p, label, red] of ticks) {
+    b += L(x(p), 144, x(p), 156, { stroke: red ? C.red : C.navy, w: 1.5 });
+    b += T(x(p), 174, eur(p, 2), { anchor: 'middle', size: 13, weight: 700, fill: red ? C.redText : C.text });
+    b += T(x(p), 192, label, { anchor: 'middle', size: 12, weight: red ? 700 : 500, fill: red ? C.redText : C.muted });
+  }
+  b += dot(x(30), 116, 6, C.navy);
+  b += L(x(28.9), 116, x(28.9), 146, { stroke: C.red, w: 1.5, dash: '3 3' }) + dot(x(28.9), 116, 7, C.red);
+  b += R(24, 212, 712, 60, C.pale, { rx: 10 });
+  b += T(40, 237, 'No trade at €28.90: a short auction starts instead (for example 2 minutes).', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 258, 'Buyers can enter orders, and the auction finds the price in an orderly way.', { size: 12.5, fill: C.muted });
+  write('D', 'volatility-interruption.svg', doc(W, H, b, 'A share last traded at €30.00 with a dynamic corridor of ±2% (€29.40 to €30.60); a sell order that would trade at €28.90 falls outside the corridor, so instead of trading, the Vienna Stock Exchange starts a short auction, a volatility interruption'));
+}
+
+// ---- D: selling into a thin order book (lesson: market-makers-and-liquidity) ---------------------------
+{
+  const W = 760;
+  const H = 290;
+  const rows = [[8.1, 300], [7.9, 500], [7.5, 1200]];
+  const k = 0.25; // px per share
+  let b = T(40, 36, 'Selling 2,000 shares in an illiquid share', { size: 16, weight: 700 });
+  b += T(40, 64, 'Buyers waiting in the order book (bids)', { size: 12.5, fill: C.muted });
+  rows.forEach(([p, n], i) => {
+    const y = 80 + i * 46;
+    b += T(110, y + 22, eur(p, 2), { anchor: 'end', size: 14, weight: 700 });
+    b += R(126, y, n * k, 34, C.teal, { rx: 4 });
+    b += T(126 + n * k + 10, y + 22, `${n.toLocaleString('en-GB')} shares`, { size: 13, weight: 700 });
+  });
+  b += R(540, 80, 196, 126, C.white, { rx: 12, stroke: C.red, sw: 2 });
+  b += T(638, 106, 'Quoted price: €8.10', { anchor: 'middle', size: 12.5, fill: C.muted });
+  b += T(638, 134, 'Average you get', { anchor: 'middle', size: 13, weight: 700 });
+  b += T(638, 164, 'about €7.69', { anchor: 'middle', size: 20, weight: 700, fill: C.redText });
+  b += T(638, 188, 'for all 2,000 shares', { anchor: 'middle', size: 12, fill: C.muted });
+  b += R(24, 222, 712, 54, C.pale, { rx: 10 });
+  b += T(40, 244, '300 × €8.10 + 500 × €7.90 + 1,200 × €7.50 = €15,380, or about €7.69 a share:', { size: 12.5, fill: C.muted });
+  b += T(40, 263, 'about 5% below the quoted price.', { size: 12.5, fill: C.muted });
+  write('D', 'thin-order-book.svg', doc(W, H, b, 'In an illiquid share only 300 shares are bid at €8.10, the next 500 at €7.90 and the remaining 1,200 at €7.50; selling 2,000 shares at once brings €15,380, an average of about €7.69 a share instead of the quoted €8.10'));
+}
+
+// ---- E: an after-hours jump that did not hold (lesson: pre-market-and-after-hours) ---------------------
+{
+  const W = 760;
+  const H = 300;
+  const y = (p) => 210 - (p - 50) * 16;
+  const dot = (cx, cy, r, fill) => `<circle cx="${r1(cx)}" cy="${r1(cy)}" r="${r}" fill="${fill}"/>`;
+  const pts = [
+    [100, 50, 'Close', '4:00 p.m.'],
+    [320, 56, 'After hours', 'evening'],
+    [520, 53, 'Next open', '9:30 a.m.'],
+  ];
+  let b = T(40, 36, 'Results after the close: the after-hours price did not hold', { size: 16, weight: 700 });
+  b += T(40, 58, 'Results published at 4:05 p.m. New York time, after the close', { size: 12.5, fill: C.muted });
+  b += R(210, 80, 220, 160, C.pale, { rx: 8 });
+  b += T(320, 230, 'few trades, $1 spread', { anchor: 'middle', size: 12, fill: C.muted });
+  b += L(100, y(50), 320, y(56), { stroke: C.slate, w: 2, dash: '5 4' }) + L(320, y(56), 520, y(53), { stroke: C.slate, w: 2 });
+  for (const [px, p, a, c] of pts) {
+    b += dot(px, y(p), 6, C.navy) + T(px, y(p) - 14, `$${p}`, { anchor: 'middle', size: 14, weight: 700 });
+    b += T(px, 262, a, { anchor: 'middle', size: 12.5, weight: 700 }) + T(px, 280, c, { anchor: 'middle', size: 12, fill: C.muted });
+  }
+  b += R(580, 96, 156, 100, C.white, { rx: 12, stroke: C.red, sw: 2 });
+  b += T(658, 124, 'Bought at $56', { anchor: 'middle', size: 13, weight: 700 });
+  b += T(658, 154, 'about −5%', { anchor: 'middle', size: 18, weight: 700, fill: C.redText });
+  b += T(658, 178, 'at the next open', { anchor: 'middle', size: 12, fill: C.muted });
+  write('E', 'after-hours-jump.svg', doc(W, H, b, 'A company reports results at 4:05 p.m. New York time, after the close at $50; in thin after-hours trading with a $1 spread the price jumps to $56, but the next morning the market opens at $53, so someone who bought at $56 is down about 5%'));
+}
+
+// ---- F: fill-or-kill and immediate-or-cancel (lesson: order-validity) ----------------------------------
+{
+  const W = 760;
+  const H = 276;
+  const x0 = 236;
+  const k = 0.48; // px per share
+  let b = T(40, 36, 'You want 1,000 shares: fill-or-kill or immediate-or-cancel', { size: 16, weight: 700 });
+  b += T(40, 58, 'Only 400 shares are on offer at your price at this moment', { size: 12.5, fill: C.muted });
+  b += T(24, 98, 'Fill-or-kill (FOK)', { size: 13.5, weight: 700 }) + T(24, 116, 'all at once or nothing', { size: 12, fill: C.muted });
+  b += R(x0, 82, 1000 * k, 40, C.white, { rx: 6, stroke: C.slate, dash: '5 4' });
+  b += T(x0 + 240, 107, '1,000 cancelled: nothing bought', { anchor: 'middle', size: 13, weight: 700, fill: C.slate });
+  b += T(24, 172, 'Immediate-or-cancel (IOC)', { size: 13.5, weight: 700 }) + T(24, 190, 'takes what is there now', { size: 12, fill: C.muted });
+  b += R(x0, 156, 400 * k, 40, C.red, { rx: 6 }) + T(x0 + 200 * k, 181, '400 bought', { anchor: 'middle', size: 13, weight: 700, fill: C.white });
+  b += R(x0 + 400 * k + 4, 156, 600 * k - 4, 40, C.white, { rx: 6, stroke: C.slate, dash: '5 4' });
+  b += T(x0 + 400 * k + 2 + 300 * k, 181, '600 cancelled', { anchor: 'middle', size: 13, weight: 700, fill: C.slate });
+  b += R(24, 218, 712, 40, C.pale, { rx: 10 });
+  b += T(40, 243, 'Neither waits in the order book: whatever cannot be filled at once is cancelled.', { size: 12.5, fill: C.muted });
+  write('F', 'fok-vs-ioc.svg', doc(W, H, b, 'You want 1,000 shares but only 400 are on offer at your price: a fill-or-kill order buys nothing and is cancelled, while an immediate-or-cancel order buys the 400 and cancels the other 600'));
+}
+
+// ---- K: the Dow, 1921 to 1954 (lesson: crash-of-1929) ----------------------------------------------------
+{
+  const W = 760;
+  const H = 330;
+  const base = 236;
+  const k = 0.4; // px per index point
+  const bars = [
+    [110, 63, 'Aug 1921', 'boom begins'],
+    [290, 381.17, '3 Sep 1929', 'peak'],
+    [470, 41.22, '8 Jul 1932', 'low'],
+    [650, 381, '23 Nov 1954', '1929 high regained', true],
+  ];
+  let b = T(40, 36, 'The Dow Jones, 1921 to 1954: up six-fold, down 89%, 25 years to recover', { size: 16, weight: 700 });
+  b += L(40, base, 720, base, { stroke: C.navy, w: 1.2 });
+  for (const [cx, v, d, s, red] of bars) {
+    b += R(cx - 40, base - v * k, 80, v * k, red ? C.red : C.teal, { rx: 4 });
+    b += T(cx, base - v * k - 8, v.toLocaleString('en-GB', { maximumFractionDigits: 2 }), { anchor: 'middle', size: 14, weight: 700, fill: red ? C.redText : C.text });
+    b += T(cx, 256, d, { anchor: 'middle', size: 12.5, weight: 700 }) + T(cx, 274, s, { anchor: 'middle', size: 12, fill: red ? C.redText : C.muted });
+  }
+  b += T(200, 170, 'about ×6', { anchor: 'middle', size: 13, weight: 700, fill: C.slate });
+  b += T(380, 160, '−89%', { anchor: 'middle', size: 15, weight: 700 });
+  b += T(560, 150, '25 years', { anchor: 'middle', size: 15, weight: 700, fill: C.redText });
+  b += R(24, 290, 712, 30, C.pale, { rx: 8 });
+  b += T(40, 310, 'Price level only. With dividends reinvested, the end-1928 value was back by the end of 1936.', { size: 12.5, fill: C.muted });
+  write('K', 'dow-1921-1954.svg', doc(W, H, b, 'The Dow Jones Industrial Average rose from 63 in August 1921 to 381.17 on 3 September 1929, fell 89% to 41.22 on 8 July 1932, and did not regain its 1929 high until 23 November 1954, 25 years later (price level, without dividends)'));
+}
+
+// ---- K: 2007 to 2009, the market ahead of the economy (lesson: business-cycle-and-markets) -----------------
+{
+  const W = 760;
+  const H = 292;
+  const x = (m) => 60 + m * (640 / 36); // months since 1 January 2007
+  let b = T(40, 36, '2007 to 2009: the stock market turned before the economy', { size: 16, weight: 700 });
+  b += R(x(11), 100, x(30) - x(11), 100, C.pale, { rx: 6, stroke: C.light });
+  b += T((x(11) + x(30)) / 2, 136, 'Recession', { anchor: 'middle', size: 13.5, weight: 700 });
+  b += T((x(11) + x(30)) / 2, 156, 'Dec 2007 to Jun 2009', { anchor: 'middle', size: 12.5, fill: C.muted });
+  b += L(60, 200, 700, 200, { stroke: C.navy, w: 1.2 });
+  for (let i = 0; i <= 3; i++) b += L(x(i * 12), 194, x(i * 12), 206, { stroke: C.navy, w: 1.2 });
+  ['2007', '2008', '2009'].forEach((yr, i) => (b += T(x(i * 12 + 6), 222, yr, { anchor: 'middle', size: 12.5, fill: C.muted })));
+  b += L(x(9.5), 74, x(9.5), 200, { stroke: C.navy, w: 2 });
+  b += T(x(9.5), 64, 'S&P 500 peak: Oct 2007', { anchor: 'middle', size: 12.5, weight: 700 });
+  b += L(x(26.5), 74, x(26.5), 200, { stroke: C.red, w: 2.5 });
+  b += T(x(26.5), 64, 'S&P 500 low: Mar 2009 (−57%)', { anchor: 'middle', size: 12.5, weight: 700, fill: C.redText });
+  b += R(24, 234, 712, 46, C.pale, { rx: 10 });
+  b += T(40, 253, 'The market peaked two months before the recession began', { size: 12.5, fill: C.muted });
+  b += T(40, 271, 'and bottomed three months before it ended.', { size: 12.5, fill: C.muted });
+  write('K', 'cycle-2007-2009.svg', doc(W, H, b, 'The S&P 500 peaked in October 2007, before the Great Recession began in December 2007, and fell 57% to its low in March 2009, three months before the recession ended in June 2009'));
+}
+
+// ---- M: what funds cost (lesson: active-vs-passive) ------------------------------------------------------
+{
+  const W = 760;
+  const H = 284;
+  const x0 = 250;
+  const k = 330; // px per percentage point
+  const rows = [['Active funds', 1.3], ['Passive funds (not ETFs)', 0.37], ['ETFs', 0.22]];
+  let b = T(40, 36, 'What equity funds cost retail investors each year (EU, 2023)', { size: 16, weight: 700 });
+  b += T(40, 58, 'Average ongoing costs of equity UCITS held by retail investors (ESMA)', { size: 12.5, fill: C.muted });
+  rows.forEach(([label, v], i) => {
+    const y = 76 + i * 44;
+    b += T(24, y + 20, label, { size: 13, weight: 700 });
+    b += R(x0, y, v * k, 30, i === 0 ? C.slate : C.teal, { rx: 4 });
+    b += T(x0 + v * k + 10, y + 20, `${v.toFixed(2)}%`, { size: 13, weight: 700 });
+  });
+  b += R(24, 214, 712, 56, C.pale, { rx: 10 });
+  b += T(40, 237, 'Passive funds are on average about 60–80% cheaper than active ones (ESMA).', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 257, 'On €10,000: about €130 a year in an active fund, €22 in an ETF.', { size: 12.5, fill: C.muted });
+  write('M', 'fund-costs-esma.svg', doc(W, H, b, 'ESMA data for 2023: equity funds held by EU retail investors cost on average 1.30% a year for active funds, 0.37% for passive funds that are not ETFs and 0.22% for ETFs; on €10,000 that is about €130 against €22 a year'));
+}
+
+// ---- N: a CFD close-out (lesson: cfds) -------------------------------------------------------------------
+{
+  const W = 760;
+  const H = 296;
+  const defs = arrowDef('cfa', C.slate);
+  const card = (x, head, value, lines) =>
+    R(x, 64, 216, 116, C.white, { rx: 12, stroke: C.light }) +
+    T(x + 16, 90, head, { size: 13, weight: 700 }) +
+    T(x + 16, 122, value, { size: 20, weight: 700 }) +
+    lines.map((l, i) => T(x + 16, 146 + i * 18, l, { size: 12, fill: C.muted })).join('');
+  let b = T(40, 36, 'A CFD on a share: how a 10% move costs half your money', { size: 16, weight: 700 });
+  b += card(24, 'Your margin', '€1,000', ['deposited with', 'the CFD provider']);
+  b += card(272, 'Position at 5:1', '€5,000', ['the maximum leverage', 'for single shares']);
+  b += card(520, 'The share falls 10%', '−€500', ['half of your', '€1,000 is gone']);
+  b += L(244, 122, 266, 122, { stroke: C.slate, w: 2, arrow: 'cfa' }) + L(492, 122, 514, 122, { stroke: C.slate, w: 2, arrow: 'cfa' });
+  b += R(24, 196, 712, 56, C.pale, { rx: 10 });
+  b += T(40, 219, 'A 10% move in the share cost 50% of your money.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(40, 240, 'At 50% of the required margin, the provider must close the position.', { size: 12.5, fill: C.muted });
+  b += T(24, 276, 'Illustration, before spreads, financing costs and fees.', { size: 11.5, fill: C.muted });
+  write('N', 'cfd-close-out.svg', doc(W, H, b, '€1,000 of margin on a share CFD at the maximum leverage of 5:1 controls a €5,000 position; a 10% fall in the share loses €500, half the money, and at 50% of the required margin the provider must close the position', defs));
+}
+
+// ---- P: one and two standard deviations (lesson: volatility) -------------------------------------------
+{
+  const W = 760;
+  const H = 304;
+  const x = (v) => 60 + (v + 50) * (640 / 110); // yearly return in % → px
+  const dot = (cx, cy, r, fill) => `<circle cx="${r1(cx)}" cy="${r1(cy)}" r="${r}" fill="${fill}"/>`;
+  let b = T(40, 36, 'Reading a standard deviation: the S&P 500, 1928 to 2025', { size: 16, weight: 700 });
+  b += T(40, 58, 'Average yearly return 11.9%, standard deviation 19.4% (Damodaran data, own calculation)', { size: 12.5, fill: C.muted });
+  b += T(x(-26.9) + 6, 84, '±2 standard deviations: 94 of 98 years', { size: 12, fill: C.muted });
+  b += R(x(-26.9), 92, x(50.7) - x(-26.9), 100, C.pale, { rx: 8, stroke: C.light });
+  b += R(x(-7.5), 112, x(31.3) - x(-7.5), 60, C.light, { rx: 6 });
+  b += T(x(11.9), 136, '±1 standard deviation', { anchor: 'middle', size: 12.5, weight: 700 });
+  b += T(x(11.9), 157, '65 of 98 years', { anchor: 'middle', size: 14, weight: 700, fill: C.redText });
+  b += dot(x(-43.8), 142, 6, C.navy) + T(x(-43.8), 166, '1931: −43.8%', { anchor: 'middle', size: 12, fill: C.muted });
+  b += L(40, 200, 720, 200, { stroke: C.navy, w: 1.2 });
+  for (const v of [-40, -20, 0, 20, 40, 60]) b += L(x(v), 196, x(v), 204, { stroke: C.navy, w: 1.2 }) + T(x(v), 220, pct(v), { anchor: 'middle', size: 12, fill: C.muted });
+  b += P(`M${r1(x(11.9) - 6)} 210 L${r1(x(11.9))} 201 L${r1(x(11.9) + 6)} 210 Z`, { fill: C.navy, stroke: C.navy, w: 1 });
+  b += T(x(11.9), 238, 'average 11.9%', { anchor: 'middle', size: 12.5, weight: 700 });
+  b += R(24, 248, 712, 46, C.pale, { rx: 10 });
+  b += T(40, 267, 'One standard deviation: −7.5% to +31.3%. Two: −26.9% to +50.7%.', { size: 12.5, fill: C.muted });
+  b += T(40, 285, 'Real markets have fatter tails: years like 1931 come more often than a bell curve suggests.', { size: 12.5, fill: C.muted });
+  write('P', 'sp500-standard-deviation.svg', doc(W, H, b, 'S&P 500 yearly returns from 1928 to 2025 averaged 11.9% with a standard deviation of 19.4%: 65 of 98 years fell within one standard deviation (−7.5% to +31.3%) and 94 of 98 within two (−26.9% to +50.7%); 1931, at −43.8%, lay outside both'));
+}
+
+// ---- Q: the moving average price (lesson: gains-and-cost-basis) -----------------------------------------
+{
+  const W = 760;
+  const H = 278;
+  const rows = [[10, 100], [10, 80], [20, 110]];
+  let b = T(40, 36, 'The moving average price: three purchases, one sale', { size: 16, weight: 700 });
+  rows.forEach(([n, p], i) => {
+    const y = 64 + i * 38;
+    b += T(24, y + 19, `Purchase ${i + 1}`, { size: 13, weight: 700 });
+    b += R(130, y, n * 8, 28, C.teal, { rx: 3 });
+    b += T(130 + n * 8 + 10, y + 19, `${n} × ${eur(p)} = ${eur(n * p)}`, { size: 13, weight: 700 });
+  });
+  b += L(24, 182, 450, 182, { stroke: C.grid, w: 1.5 });
+  b += T(24, 202, '40 units for €4,000', { size: 13.5, weight: 700 });
+  b += R(480, 64, 256, 112, C.white, { rx: 12, stroke: C.red, sw: 2 });
+  b += T(608, 92, 'Moving average price', { anchor: 'middle', size: 13.5, weight: 700 });
+  b += T(608, 126, '€4,000 ÷ 40 = €100', { anchor: 'middle', size: 20, weight: 700, fill: C.redText });
+  b += T(608, 152, 'per unit: the acquisition cost', { anchor: 'middle', size: 12, fill: C.muted });
+  b += R(24, 214, 712, 52, C.pale, { rx: 10 });
+  b += T(40, 236, 'Sell 15 units at €120: gain = 15 × (€120 − €100) = €300.', { size: 13, weight: 700 });
+  b += T(40, 255, 'The other 25 units keep the €100 average until the next purchase.', { size: 12.5, fill: C.muted });
+  write('Q', 'moving-average-price.svg', doc(W, H, b, 'Buying 10 units at €100, 10 at €80 and 20 at €110 costs €4,000 for 40 units, a moving average price of €100; selling 15 units at €120 gives a taxable gain of 15 × (€120 − €100) = €300'));
+}
+
+// ---- Q: offsetting losses at one bank or two (lesson: losses-and-loss-offsetting) -----------------------
+{
+  const W = 760;
+  const H = 292;
+  const k = 0.11; // px per euro
+  const bar = (x, y, v, label) =>
+    R(x, y, Math.abs(v) * k, 28, v > 0 ? C.teal : C.light, { rx: 3 }) + T(x + 8, y + 19, label, { size: 12, weight: 700, fill: v > 0 ? C.white : C.navy });
+  let b = T(40, 36, 'Offsetting losses in Austria: at one bank, or across two', { size: 16, weight: 700 });
+  b += L(380, 56, 380, 222, { stroke: C.grid, w: 1.5 });
+  b += T(24, 72, 'One bank: automatic', { size: 13.5, weight: 700 });
+  b += T(24, 103, 'Share A', { size: 12.5, fill: C.muted }) + bar(104, 84, 1000, '+€1,000');
+  b += T(24, 137, 'Share B', { size: 12.5, fill: C.muted }) + bar(104, 118, -600, '−€600');
+  b += T(24, 178, 'Taxed: €400, so KESt is €110', { size: 13, weight: 700 });
+  b += T(24, 198, 'instead of €275 on the gain alone', { size: 12.5, fill: C.muted });
+  b += T(400, 72, 'Two banks: via your tax return', { size: 13.5, weight: 700 });
+  b += T(400, 103, 'Bank 1', { size: 12.5, fill: C.muted }) + bar(474, 84, 2000, '+€2,000');
+  b += T(400, 137, 'Bank 2', { size: 12.5, fill: C.muted }) + bar(474, 118, -2000, '−€2,000');
+  b += T(400, 178, 'Net result: €0', { size: 13, weight: 700 });
+  b += T(400, 200, '€550 KESt can be refunded', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(400, 218, '(withheld by bank 1)', { size: 12, fill: C.muted });
+  b += R(24, 236, 712, 40, C.pale, { rx: 10 });
+  b += T(40, 261, 'Losses cannot reduce the tax on savings interest or on your salary.', { size: 12.5, fill: C.muted });
+  write('Q', 'loss-offset-banks.svg', doc(W, H, b, 'At one Austrian bank, a €1,000 gain and a €600 loss are offset automatically: KESt on €400 is €110 instead of €275. With a €2,000 gain at one bank and a €2,000 loss at another, the loss offset option in the tax return brings the result to €0 and the €550 KESt withheld can be refunded'));
+}
+
+// ---- V: who gets what in a liquidation (lesson: delisting-and-insolvency) -------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const defs = arrowDef('lq', C.red);
+  const x0 = 250;
+  const k = 6; // px per € million
+  let b = T(40, 36, 'Who gets what when a company is liquidated (made-up example)', { size: 16, weight: 700 });
+  b += T(56, 70, 'Assets sold for €60m, paid out by rank:', { size: 13.5, weight: 700 });
+  b += L(36, 86, 36, 244, { stroke: C.red, w: 2.5, arrow: 'lq' });
+  b += T(56, 108, 'Secured lenders', { size: 13.5, weight: 700 }) + T(56, 126, 'paid first', { size: 12, fill: C.muted });
+  b += R(x0, 92, 40 * k, 34, C.teal, { rx: 4 });
+  b += T(x0 + 40 * k + 12, 108, '€40m of €40m', { size: 13, weight: 700 }) + T(x0 + 40 * k + 12, 126, 'paid in full', { size: 12, fill: C.muted });
+  b += T(56, 168, 'Unsecured creditors', { size: 13.5, weight: 700 }) + T(56, 186, 'paid next', { size: 12, fill: C.muted });
+  b += R(x0, 152, 30 * k, 34, C.white, { rx: 4, stroke: C.light, dash: '5 4' }) + R(x0, 152, 20 * k, 34, C.teal, { rx: 4 });
+  b += T(x0 + 30 * k + 12, 168, '€20m of €30m', { size: 13, weight: 700 }) + T(x0 + 30 * k + 12, 186, 'about 67 cents per euro', { size: 12, fill: C.muted });
+  b += T(56, 228, 'Shareholders', { size: 13.5, weight: 700 }) + T(56, 246, 'paid last', { size: 12, fill: C.muted });
+  b += T(x0, 236, '€0', { size: 18, weight: 700 }) + T(x0 + 40, 236, 'nothing is left for them', { size: 12.5, fill: C.muted });
+  b += T(24, 284, 'Simplified: real proceedings also have costs and other ranks of claims.', { size: 11.5, fill: C.muted });
+  write('V', 'liquidation-waterfall.svg', doc(W, H, b, 'A made-up company is liquidated and its assets sold for €60m: secured lenders owed €40m are paid in full, unsecured creditors owed €30m get the remaining €20m, about 67 cents per euro, and shareholders, who come last, get nothing', defs));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

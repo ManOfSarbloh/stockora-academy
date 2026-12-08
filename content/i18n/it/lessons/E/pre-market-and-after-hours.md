@@ -27,6 +27,8 @@ Il sito di educazione finanziaria della SEC elenca diversi rischi della negoziaz
 >
 > La mattina dopo, all'apertura del mercato completo, il prezzo si assesta a **53 $**. Chi ha comprato a 56 $ la sera prima perde già circa il 5%.
 
+![Un'azienda pubblica i risultati alle 16:05 ora di New York, dopo la chiusura a 50 $; nei pochi scambi after-hours, con uno spread di 1 $, il prezzo salta a 56 $, ma la mattina dopo il mercato apre a 53 $, quindi chi ha comprato a 56 $ perde circa il 5%](../../../../lessons/E/img/after-hours-jump.svg)
+
 ## Le regole sugli ordini
 
 Molti broker accettano solo **ordini con limite di prezzo** in orario esteso, per proteggere i clienti da prezzi molto sfavorevoli. Un ordine con limite viene eseguito solo al tuo prezzo o a uno migliore; se il mercato si allontana, non viene eseguito. Chiedi al tuo broker se gli ordini non eseguiti in orario esteso vengono cancellati alla fine della seduta o trasferiti alla seduta normale.

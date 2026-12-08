@@ -30,6 +30,8 @@ If the next price would fall **outside** a corridor, it is not executed. Instead
 >
 > Instead of trading at €28.90, the system starts a short auction. Buyers who see the drop can enter orders; the auction then finds a price. That price might be €29.20, or lower if there really are no buyers, but it is found in a controlled way rather than by one order sweeping through an empty book.
 
+![A share last traded at €30.00 with a dynamic corridor of ±2% (€29.40 to €30.60); a sell order that would trade at €28.90 falls outside the corridor, so instead of trading, the Vienna Stock Exchange starts a short auction, a volatility interruption](./img/volatility-interruption.svg)
+
 ## Circuit breakers in the United States
 
 The US has two levels of protection:

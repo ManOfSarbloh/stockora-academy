@@ -40,6 +40,8 @@ Una regla aproximada: en unos dos tercios de los años, la rentabilidad cae dent
 > [!WARNING] Los mercados reales tienen colas más gruesas
 > La regla práctica subestima los sucesos extremos. Años como 1931 (−43,8 %) y cracs como el del 19 de octubre de 1987 (−22,6 % en un día, categoría K) ocurren más a menudo de lo que sugiere una simple campana de Gauss.
 
+![Las rentabilidades anuales del S&P 500 de 1928 a 2025 promediaron un 11,9 % con una desviación típica del 19,4 %: 65 de 98 años quedaron dentro de una desviación típica (−7,5 % a +31,3 %) y 94 de 98 dentro de dos (−26,9 % a +50,7 %); 1931, con un −43,8 %, quedó fuera de ambas](../../../../lessons/P/img/sp500-standard-deviation.svg)
+
 ## La volatilidad en el KID: el indicador de riesgo del 1 al 7
 
 El **documento de datos fundamentales** de los productos de inversión minoristas muestra un indicador resumido de riesgo del **1 (riesgo más bajo) al 7 (riesgo más alto)**. La FMA explica que combina el **riesgo de mercado** del producto y el **riesgo de crédito del emisor**.

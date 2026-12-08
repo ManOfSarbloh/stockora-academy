@@ -56,6 +56,8 @@ For anything beyond the automatic offset, especially **across banks**, with **fo
 > Bank 1: gain €2,000, KESt €550 withheld. Bank 2: loss €2,000.
 > Neither bank sees the other. In your tax return, using the loss offset option, the net result is €0, and the **€550** KESt can be refunded.
 
+![At one Austrian bank, a €1,000 gain and a €600 loss are offset automatically: KESt on €400 is €110 instead of €275. With a €2,000 gain at one bank and a €2,000 loss at another, the loss offset option in the tax return brings the result to €0 and the €550 KESt withheld can be refunded](./img/loss-offset-banks.svg)
+
 ## The tax report
 
 From income received in **2025**, Austrian banks must provide a **tax report** on request, at the latest by **31 March** of the following year. It lists realised losses and the KESt credited through the automatic offset, and helps you fill in the tax return (lesson 8).

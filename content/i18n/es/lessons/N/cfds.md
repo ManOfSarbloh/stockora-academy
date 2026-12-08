@@ -36,6 +36,8 @@ La ESMA también **prohibió** vender **opciones binarias** a los inversores min
 > [!EXAMPLE] Qué rápido actúa la regla de cierre
 > Depositas 1.000 € de margen en un CFD sobre una acción. Con el apalancamiento máximo de 5:1 (margen del 20 %), controlas una posición de 5.000 €. Si la acción cae un 10 %, la posición pierde 500 €: la mitad de tu dinero ha desaparecido, tus fondos están al 50 % del margen exigido y el proveedor debe cerrar la posición. Un movimiento de solo el 10 % en la acción te ha costado el 50 %. (Ilustración, antes de diferenciales, costes de financiación y comisiones).
 
+![1000 € de margen en un CFD sobre una acción con el apalancamiento máximo de 5:1 controlan una posición de 5000 €; una caída del 10 % de la acción hace perder 500 €, la mitad del dinero, y al 50 % del margen exigido el proveedor debe cerrar la posición](../../../../lessons/N/img/cfd-close-out.svg)
+
 > [!AUSTRIA] Normas permanentes en Austria
 > Las medidas de la ESMA solo podían imponerse durante tres meses cada vez. Para mantener la protección, la FMA dictó el **Reglamento de Intervención de Productos de la FMA (FMA-PIV)**, vigente desde el **15 de mayo de 2019**. **Prohíbe** comercializar, distribuir o vender opciones binarias a clientes particulares y **restringe severamente** los CFD con límites de apalancamiento, una regla de cierre, protección frente a saldo negativo, la prohibición de incentivos y advertencias de riesgo claras. El texto consolidado del RIS recoge los mismos márgenes mínimos que la tabla de arriba.
 

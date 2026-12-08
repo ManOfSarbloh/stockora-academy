@@ -54,6 +54,8 @@ Austria has its own insolvency law, but the principle is the same: **creditors a
 > [!EXAMPLE] Who gets what in a liquidation
 > A made-up company is liquidated and its assets are sold for €60 million. Secured lenders are owed €40 million and are paid in full. The remaining €20 million goes to unsecured creditors, who are owed €30 million: they get about 67 cents per euro. Shareholders come last, and nothing is left for them: their shares are worth **€0**. (Simplified: real proceedings also have costs and other ranks of claims.)
 
+![A made-up company is liquidated and its assets sold for €60m: secured lenders owed €40m are paid in full, unsecured creditors owed €30m get the remaining €20m, about 67 cents per euro, and shareholders, who come last, get nothing](./img/liquidation-waterfall.svg)
+
 > [!WARNING] Trading suspensions and "cheap" shares
 > Around important announcements or capital measures, trading can be suspended, and all orders in the order book are deleted (Wiener Börse). When trading resumes after bad news, the price may have fallen sharply. Shares of insolvent companies can trade at a few cents and swing wildly; buying them is pure speculation.
 

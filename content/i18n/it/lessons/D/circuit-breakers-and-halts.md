@@ -20,6 +20,8 @@ Se il prossimo prezzo cadesse **fuori** da un corridoio, non viene eseguito. La 
 >
 > Invece di scambiare a 28,90 €, il sistema avvia una breve asta. I compratori che vedono il calo possono inserire ordini; l'asta trova poi un prezzo. Potrebbe essere 29,20 €, o più basso se davvero non ci sono compratori, ma viene trovato in modo controllato anziché con un solo ordine che spazza un book vuoto.
 
+![Un'azione ha scambiato l'ultima volta a 30,00 € con un corridoio dinamico di ±2% (da 29,40 € a 30,60 €); un ordine di vendita che verrebbe eseguito a 28,90 € esce dal corridoio, quindi invece di uno scambio la Borsa di Vienna avvia una breve asta, un'interruzione per volatilità](../../../../lessons/D/img/volatility-interruption.svg)
+
 ## I circuit breaker negli Stati Uniti
 
 Gli Stati Uniti hanno due livelli di protezione:

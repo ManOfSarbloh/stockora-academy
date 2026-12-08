@@ -36,6 +36,8 @@ Se compri più volte lo stesso titolo (stesso codice identificativo) e lo detien
 
 Questo conta per i piani di accumulo (categoria M), in cui compri ogni mese lo stesso fondo.
 
+![Comprare 10 quote a 100 €, 10 a 80 € e 20 a 110 € costa 4000 € per 40 quote, un prezzo medio ponderato di carico di 100 €; vendere 15 quote a 120 € dà un guadagno tassabile di 15 × (120 € − 100 €) = 300 €](../../../../lessons/Q/img/moving-average-price.svg)
+
 ## Posizioni vecchie e posizioni nuove
 
 L'Austria ha iniziato a tassare in generale le plusvalenze su azioni e fondi solo per gli acquisti dal 2011. Il BMF spiega:

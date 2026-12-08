@@ -36,6 +36,8 @@ L'ESMA ha anche **vietato** la vendita di **opzioni binarie** agli investitori a
 > [!EXAMPLE] Quanto in fretta scatta la regola di chiusura
 > Versi 1.000 € di margine su un CFD su una singola azione. Con la leva massima di 5:1 (margine del 20%), controlli una posizione da 5.000 €. Se l’azione scende del 10%, la posizione perde 500 €: metà del tuo denaro è sparita, i tuoi fondi sono al 50% del margine richiesto e il fornitore deve chiudere la posizione. Un movimento di appena il 10% dell’azione ti è costato il 50%. (Illustrazione, prima di spread, costi di finanziamento e commissioni.)
 
+![1000 € di margine su un CFD su azioni con la leva massima di 5:1 controllano una posizione da 5000 €; un calo del 10% dell'azione fa perdere 500 €, metà del denaro, e al 50% del margine richiesto il fornitore deve chiudere la posizione](../../../../lessons/N/img/cfd-close-out.svg)
+
 > [!AUSTRIA] Regole permanenti in Austria
 > Le misure dell'ESMA potevano essere imposte solo per tre mesi alla volta. Per mantenere la tutela, la FMA ha emanato il **regolamento sugli interventi sui prodotti della FMA (FMA-PIV)**, in vigore dal **15 maggio 2019**. **Vieta** di commercializzare, distribuire o vendere opzioni binarie ai clienti privati e **limita fortemente** i CFD con limiti di leva, una regola di chiusura, la protezione dal saldo negativo, il divieto di incentivi e chiare avvertenze sui rischi. Il testo consolidato nel RIS riporta gli stessi margini minimi della tabella qui sopra.
 

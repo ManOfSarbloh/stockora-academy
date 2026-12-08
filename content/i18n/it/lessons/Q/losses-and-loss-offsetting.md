@@ -44,6 +44,8 @@ Per tutto ciò che va oltre la compensazione automatica, soprattutto **tra banch
 > Banca 1: plusvalenza 2.000 €, 550 € di KESt trattenuti. Banca 2: perdita 2.000 €.
 > Nessuna delle due banche vede l'altra. Nella dichiarazione dei redditi, usando l'opzione di compensazione delle perdite, il risultato netto è 0 €, e i **550 €** di KESt possono essere rimborsati.
 
+![In una stessa banca austriaca, un guadagno di 1000 € e una perdita di 600 € si compensano automaticamente: la KESt su 400 € è di 110 € invece di 275 €. Con un guadagno di 2000 € in una banca e una perdita di 2000 € in un'altra, l'opzione di compensazione delle perdite nella dichiarazione porta il risultato a 0 € e i 550 € di KESt trattenuti possono essere rimborsati](../../../../lessons/Q/img/loss-offset-banks.svg)
+
 ## Il rendiconto fiscale
 
 Per i redditi percepiti dal **2025**, le banche austriache devono fornire su richiesta un **rendiconto fiscale**, al più tardi entro il **31 marzo** dell'anno successivo. Elenca le perdite realizzate e la KESt restituita tramite la compensazione automatica, e ti aiuta a compilare la dichiarazione dei redditi (lezione 8).

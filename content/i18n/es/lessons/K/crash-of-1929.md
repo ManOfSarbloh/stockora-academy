@@ -26,6 +26,8 @@ Buena parte de las compras se hicieron con dinero prestado. Los compradores sol�
 > Si las acciones caen un 10 %, hasta 900 $, tus 100 $ han desaparecido: las acciones solo cubren el préstamo.
 > En la práctica, el prestamista exige más dinero (una **llamada de margen**) o vende tus acciones, lo que aumenta la presión vendedora. Multiplícalo por miles de inversores y tienes una cascada.
 
+![El Dow Jones Industrial Average subió de 63 en agosto de 1921 a 381,17 el 3 de septiembre de 1929, cayó un 89 % hasta 41,22 el 8 de julio de 1932 y no recuperó su máximo de 1929 hasta el 23 de noviembre de 1954, 25 años después (nivel de precios, sin dividendos)](../../../../lessons/K/img/dow-1921-1954.svg)
+
 ## La Gran Depresión
 
 Al crac le siguió una depresión profunda y larga. Federal Reserve History la describe como una década, de 1929 a la Segunda Guerra Mundial, con una serie de crisis: el crac bursátil de 1929, pánicos bancarios regionales en 1930 y 1931 y crisis financieras nacionales e internacionales de 1931 a 1933. Tocó fondo en **marzo de 1933**, cuando se hundió el sistema de banca comercial.

@@ -27,6 +27,8 @@ Die Anlegerinformationsseite der SEC nennt mehrere Risiken des Handels außerhal
 >
 > Am nächsten Morgen, wenn der ganze Markt öffnet, pendelt sich der Kurs bei **53 $** ein. Wer am Vorabend zu 56 $ gekauft hat, liegt schon etwa 5 % im Minus.
 
+![Ein Unternehmen meldet um 16:05 Uhr New Yorker Zeit Ergebnisse, nach dem Schluss bei $ 50; im dünnen nachbörslichen Handel mit einem Spread von $ 1 springt der Kurs auf $ 56, doch am nächsten Morgen eröffnet der Markt bei $ 53: Wer zu $ 56 gekauft hat, liegt rund 5 % im Minus](../../../../lessons/E/img/after-hours-jump.svg)
+
 ## Orderregeln
 
 Viele Broker nehmen außerhalb der regulären Zeiten nur **Limit-Orders** an, um Kunden vor sehr schlechten Kursen zu schützen. Eine Limit-Order wird nur zu deinem Preis oder besser ausgeführt; bewegt sich der Markt weg, wird sie nicht ausgeführt. Frag deinen Broker, ob nicht ausgeführte Orders am Ende der Sitzung gelöscht oder in die reguläre Sitzung übernommen werden.

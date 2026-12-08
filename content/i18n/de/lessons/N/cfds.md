@@ -36,6 +36,8 @@ Die ESMA **verbot** außerdem den Verkauf **binärer Optionen** an Privatanleger
 > [!EXAMPLE] Wie schnell die Glattstellungsregel greift
 > Du hinterlegst 1.000 € Sicherheitsleistung (Margin) für einen CFD auf eine einzelne Aktie. Beim höchsten erlaubten Hebel von 5:1 (20 % Margin) steuerst du damit eine Position im Wert von 5.000 €. Fällt die Aktie um 10 %, verliert die Position 500 €: Die Hälfte deines Geldes ist weg, deine Mittel liegen bei 50 % der erforderlichen Margin, und der Anbieter muss die Position schließen. Eine Bewegung der Aktie um nur 10 % hat dich 50 % gekostet. (Veranschaulichung, vor Spreads, Finanzierungskosten und Gebühren.)
 
+![€ 1.000 Margin für einen Aktien-CFD mit dem maximalen Hebel von 5:1 steuern eine Position von € 5.000; fällt die Aktie um 10 %, gehen € 500 verloren, die Hälfte des Geldes, und bei 50 % der erforderlichen Margin muss der Anbieter die Position schließen](../../../../lessons/N/img/cfd-close-out.svg)
+
 > [!AUSTRIA] Dauerhafte Regeln in Österreich
 > Die Maßnahmen der ESMA konnten jeweils nur für drei Monate verhängt werden. Um den Schutz zu erhalten, erließ die FMA die **FMA-Produktinterventionsverordnung (FMA-PIV)**, in Kraft seit **15. Mai 2019**. Sie **verbietet** Vermarktung, Vertrieb und Verkauf binärer Optionen an Privatkunden und **beschränkt** CFDs **stark**, mit Hebelgrenzen, Glattstellungsregel, Negativsaldoschutz, einem Verbot von Anreizen und klaren Risikohinweisen. Die konsolidierte Fassung im RIS nennt dieselben Mindest-Margins wie die Tabelle oben.
 

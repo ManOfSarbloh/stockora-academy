@@ -21,6 +21,8 @@ La **liquidità di mercato** descrive quanto rapidamente e facilmente puoi compr
 > - In un'azione liquida, compratori per 2.000 azioni attendono al miglior prezzo denaro o molto vicino, quindi ottieni un prezzo vicino a quello quotato.
 > - In un'azione poco liquida, ci sono solo 300 azioni richieste a 8,10 €, le successive 500 a 7,90 € e il resto a 7,50 €. Vendere tutte le 2.000 azioni in una volta spinge giù il prezzo e ottieni un prezzo medio molto più basso, oppure devi aspettare.
 
+![In un'azione poco liquida ci sono acquirenti solo per 300 azioni a 8,10 €, per le 500 successive a 7,90 € e per le restanti 1.200 a 7,50 €; vendere 2.000 azioni in una volta frutta 15.380 €, in media circa 7,69 € per azione invece dei 8,10 € quotati](../../../../lessons/D/img/thin-order-book.svg)
+
 ## I market maker
 
 Un **market maker** è un'impresa pronta a comprare o vendere un determinato titolo a prezzi quotati pubblicamente. Espone continuamente sia un prezzo denaro sia un prezzo lettera, così c'è (quasi) sempre qualcuno con cui negoziare. Guadagna dalla differenza tra i prezzi a cui compra e vende, e deve gestire il rischio di detenere azioni il cui prezzo può muoversi.

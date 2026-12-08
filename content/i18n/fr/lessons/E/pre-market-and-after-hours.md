@@ -27,6 +27,8 @@ Le site d'éducation des investisseurs de la SEC énumère plusieurs risques de 
 >
 > Le lendemain matin, à l'ouverture du marché complet, le cours se stabilise à **53 $**. Quelqu'un qui a acheté à 56 $ la veille au soir est déjà en baisse d'environ 5 %.
 
+![Une entreprise publie ses résultats à 16 h 05, heure de New York, après la clôture à 50 $ ; dans une séance après-Bourse peu active, avec un spread de 1 $, le cours bondit à 56 $, mais le lendemain matin le marché ouvre à 53 $ : qui a acheté à 56 $ perd environ 5 %](../../../../lessons/E/img/after-hours-jump.svg)
+
 ## Les règles sur les ordres
 
 Beaucoup de courtiers n'acceptent que des **ordres à cours limité** en horaires étendus, pour protéger leurs clients de prix très défavorables. Un ordre à cours limité ne s'exécute qu'à votre prix ou mieux ; si le marché s'éloigne, il n'est pas exécuté. Demandez à votre courtier si les ordres non exécutés en horaires étendus sont annulés à la fin de la séance ou reportés sur la séance normale.
