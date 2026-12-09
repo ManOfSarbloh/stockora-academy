@@ -764,6 +764,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Translations | About 150 new strings in the lessons' terms (Depotbank and Zentralverwahrer, Optionsschein, Altvermögen and Neuvermögen, Bankenschlichtung kept as the name in every language). Checked in all four languages; long labels were shortened |
 | Still without pictures | 14 intermediate lessons (mostly behaviour and Chart School routines), 1 advanced (high-frequency trading) and 15 beginner lessons, where a drawing would add little to the text |
 
+## Seven more lessons suggest a video (2026-12-09)
+
+| Topic | Decision |
+|---|---|
+| Links | Already-vetted library videos now also appear in lessons they fit: the FTSE Russell clip on its Quality of Markets matrix in emerging-market-risks (which opens with that matrix), The Plain Bagel on leveraged ETFs in drawdowns-and-volatility-drag (which says leveraged ETFs suffer from volatility drag daily), the BMF's FinanzOnline video in foreign-brokers (declared via FinanzOnline), the ECB's three-minute explainer in inflation-and-real-returns, and ESMA on the costs of retail products in tracking-and-costs |
+| Not linked | Looser matches were left out: a news clip on the 23-hour plan for the pre-market lesson, general fraud talks for market manipulation, order-type and chart-type clips for lessons on other questions |
+| New video | The FMA's own "Smart & Simple" explainer on sustainable finance and greenwashing (4:48, in German, from its consumer series Reden wir über Geld) in the sustainable-finance lesson, which has sections on the SFDR and greenwashing |
+| New video | The FMA's one-minute "Mittelherkunft" clip on why banks ask where your money comes from (in German) in opening-an-account, which explains the anti-money-laundering checks and the question about the source of your money |
+| Total | 116 videos; 128 of 196 lessons suggest one |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

@@ -424,7 +424,8 @@
     "whyGood": "Shows with examples why daily-reset leveraged ETFs can return much less than the expected multiple over time.",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "indexes-etfs-funds/leveraged-inverse-etfs"
+      "indexes-etfs-funds/leveraged-inverse-etfs",
+      "risk-management/drawdowns-and-volatility-drag"
     ]
   },
   {
@@ -764,7 +765,8 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "macroeconomics/central-banks",
-      "macroeconomics/inflation-and-stocks"
+      "macroeconomics/inflation-and-stocks",
+      "returns-and-costs/inflation-and-real-returns"
     ]
   },
   {
@@ -935,7 +937,8 @@
     "lastChecked": "2026-10-18",
     "lessons": [
       "investing-strategies/active-vs-passive",
-      "returns-and-costs/investment-costs"
+      "returns-and-costs/investment-costs",
+      "indexes-etfs-funds/tracking-and-costs"
     ]
   },
   {
@@ -1169,7 +1172,8 @@
     "whyGood": "The Austrian Finance Ministry's own short introduction to FinanzOnline, the portal used to file tax returns (in German).",
     "lastChecked": "2026-10-18",
     "lessons": [
-      "taxes/filing-and-records"
+      "taxes/filing-and-records",
+      "taxes/foreign-brokers"
     ]
   },
   {
@@ -1890,7 +1894,42 @@
     "whyGood": "A 40-second FTSE Russell clip: its head of equity indices for the Americas on how the index provider builds global benchmarks, from choosing countries to regional and size classifications.",
     "lastChecked": "2026-12-07",
     "lessons": [
-      "world-markets/market-classifications"
+      "world-markets/market-classifications",
+      "world-markets/emerging-market-risks"
+    ]
+  },
+  {
+    "id": "EC_Sst9uBbE",
+    "title": "Smart & Simple - Die FMA erklärt das Thema Sustainable Finance & Greenwashing",
+    "channel": "Reden wir über Geld",
+    "categories": [
+      "R",
+      "AT"
+    ],
+    "level": "beginner",
+    "durationMinutes": 4.8,
+    "language": "de",
+    "whyGood": "The Austrian FMA's own short video on what sustainable investing means, which sustainable financial products exist, and how to recognise and guard against greenwashing (in German).",
+    "lastChecked": "2026-12-09",
+    "lessons": [
+      "regulation-law-ethics/sustainable-finance"
+    ]
+  },
+  {
+    "id": "-h0QYq2mzfw",
+    "title": "1Minute, 1Begriff - Mittelherkunft",
+    "channel": "Reden wir über Geld",
+    "categories": [
+      "F",
+      "AT"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.2,
+    "language": "de",
+    "whyGood": "A one-minute FMA explainer on why banks want to know where your money comes from, part of the anti-money-laundering checks behind opening an account (in German).",
+    "lastChecked": "2026-12-09",
+    "lessons": [
+      "brokers-accounts-orders/opening-an-account"
     ]
   }
 ]
