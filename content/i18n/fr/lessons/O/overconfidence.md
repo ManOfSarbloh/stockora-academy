@@ -26,6 +26,8 @@ Dans une seconde étude (« Boys Will Be Boys », 2001), portant sur plus de **3
 > [!NOTE] Une question de comportement, pas de sexe
 > L'étude ne dit pas qu'un sexe investit mieux que l'autre. Elle montre que **négocier davantage, sous l'effet de l'excès de confiance, coûte de l'argent**, quelle que soit la personne.
 
+![Dans plus de 35 000 ménages américains, les hommes négociaient 45 % de plus que les femmes, et le trading réduisait leur rendement net de 2,65 points de pourcentage par an, contre 1,72 points pour les femmes (Barber et Odean, 2001)](../../../../lessons/O/img/trading-cost-men-women.svg)
+
 ## Pourquoi l'excès de confiance coûte de l'argent
 
 1. **Chaque opération a un coût**, et beaucoup d'opérations n'améliorent pas le portefeuille (catégorie G).

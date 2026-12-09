@@ -53,6 +53,8 @@ How well a company copes with inflation depends on whether it can raise prices w
 > - **Company A** has a strong brand and raises prices by 10%: revenue €110 m, profit €11 m. Profit kept pace with inflation.
 > - **Company B** is in a fiercely competitive market and can only raise prices by 3%: revenue €103 m, profit **€4 m**. Profit fell by 60%.
 
+![Two companies with revenue of €100m and costs of €90m face a 10% rise in costs to €99m: company A raises prices by 10% and its profit rises from €10m to €11m; company B can raise prices only 3%, so its profit falls from €10m to €4m](./img/pricing-power.svg)
+
 ## Deflation is not good news either
 
 The ECB's target is symmetric because **falling** prices are also harmful: debts become heavier in real terms and people postpone spending. Federal Reserve History describes how deflation in the Great Depression increased debt burdens, reduced consumption and pushed banks, firms and individuals into bankruptcy (Category K).

@@ -59,6 +59,8 @@ Europa erlebte später seine eigene Staatsschuldenkrise, die Kategorie L behande
 2. **„Sicher“ kann falsch sein.** Als risikoarm eingestufte Wertpapiere erwiesen sich als sehr riskant. Ratings und Modelle sind keine Garantien.
 3. **Streuung hilft, aber riskante Anlagen fallen in einer Panik meist gemeinsam.** Hochwertige Staatsanleihen verhielten sich anders: In Damodarans Daten brachten 10-jährige US-Staatsanleihen 2008 **+20,1 %**, während US-Aktien 36,6 % verloren (Kategorie M).
 
+![2008 fielen € 10.000 in US-Aktien (mit Dividenden) auf rund € 6.340 (−36,6 %), derselbe Betrag in 10-jährigen US-Staatsanleihen stieg auf rund € 12.010 (+20,1 %), und je zur Hälfte ergab das am Ende rund € 9.175](../../../../lessons/K/img/shares-bonds-2008.svg)
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

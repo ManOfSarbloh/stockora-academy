@@ -26,6 +26,8 @@ A finales de los años noventa, internet estaba transformando los negocios y la 
 >
 > (Solo cálculo; sin tener en cuenta los efectos de divisa.)
 
+![10.000 € que siguieron al Nasdaq Composite, cargado de tecnología, desde su máximo de marzo de 2000 valían unos 5530 € a finales de 2000 (−44,7 %); 10.000 € que siguieron al S&P 500, más amplio, perdieron alrededor de un 15 %, hasta unos 8500 €](../../../../lessons/K/img/dot-com-concentration.svg)
+
 ## La economía
 
 EE. UU. entró en recesión de **marzo a noviembre de 2001**, que el informe del Comité Económico Conjunto describe como una de las más cortas registradas. La Reserva Federal de San Francisco señaló que el daño económico fue menor que en una recesión media, sobre todo porque los consumidores siguieron gastando, pero que **la inversión empresarial cayó mucho más de lo habitual**: el auge inversor de finales de los noventa se había pasado de frenada.

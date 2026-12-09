@@ -49,6 +49,8 @@ If no Austrian tax is withheld:
 > Net capital income: 1,500 − 400 + 200 = **€1,300**.
 > Austrian tax at 27.5%: €357.50, minus €30 credit = **€327.50** to pay through the tax return.
 
+![Gains of €1,500, losses of €400 and dividends of €200 at a foreign broker make €1,300 of net capital income; Austrian tax at 27.5% is €357.50, minus €30 of foreign withholding tax credited, leaving €327.50 to pay through the tax return](./img/foreign-broker-tax.svg)
+
 ## Accumulating funds abroad
 
 Accumulating funds and ETFs generate **deemed distributed income** every year, even without a payout (Category H). With an Austrian bank, this is handled through KESt; with a foreign broker that does not withhold Austrian tax, you must declare it yourself, usually based on the data reported for the fund to the OeKB.

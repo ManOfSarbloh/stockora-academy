@@ -40,6 +40,8 @@ In a second study ("Boys Will Be Boys", 2001), using data for more than **35,000
 > [!NOTE] It is about behaviour, not gender
 > The point of the study is not that one gender invests better. It is that **more trading, driven by overconfidence, costs money**, whoever does it.
 
+![In more than 35,000 US households, men traded 45% more than women, and trading reduced their net returns by 2.65 percentage points a year, against 1.72 points for women (Barber and Odean, 2001)](./img/trading-cost-men-women.svg)
+
 ## Why overconfidence costs money
 
 1. **Every trade has costs**, and many trades do not improve the portfolio (Category G).

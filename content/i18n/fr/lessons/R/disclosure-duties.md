@@ -43,6 +43,8 @@ Selon l'article 19 MAR, les personnes exerçant des **responsabilités dirigeant
 
 La FMA propose une base de données pour consulter ces déclarations.
 
+![En Autriche, quiconque atteint, dépasse ou passe sous 4 %, 5 %, 10 %, 15 %, 20 %, 25 %, 30 %, 35 %, 40 %, 45 %, 50 %, 75 % ou 90 % des droits de vote d’un émetteur coté doit le déclarer sous deux jours de Bourse ; les dirigeants déclarent leurs propres opérations dès qu’elles atteignent 20 000 € sur une année, sous trois jours ouvrables](../../../../lessons/R/img/major-holdings-thresholds.svg)
+
 > [!TIP] Comment les investisseurs utilisent ces publications
 > - Lisez les communiqués ad hoc sur le site de l'entreprise ou via la bourse.
 > - Vérifiez qui sont les grands actionnaires, et s'ils achètent ou vendent.

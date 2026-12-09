@@ -34,6 +34,8 @@ Le **6 septembre 2012**, la BCE a annoncé les modalités techniques des **opér
 
 Dans les années qui ont suivi, la BCE a encore abaissé ses taux. Son taux de la facilité de dépôt est tombé à **0,00 %** en juillet 2012, puis sous zéro à partir de **juin 2014** (taux directeurs de la BCE), et elle a lancé des achats d'actifs à grande échelle à la mi-2014 (leçon 3).
 
+![La crise de l’euro : le FESF, temporaire, a été créé en juin 2010 ; le 26 juillet 2012, le président de la BCE Mario Draghi a déclaré que la BCE ferait tout ce qu’il faudrait (« whatever it takes ») ; les OMT ont été annoncées le 6 septembre 2012, le MES permanent créé le 8 octobre 2012, et le taux de dépôt de la BCE est passé sous zéro en juin 2014](../../../../lessons/L/img/euro-crisis-timeline.svg)
+
 ## Ce que les investisseurs peuvent en retenir
 
 1. **Les obligations d'État peuvent être risquées.** Les obligations d'un État de la zone euro ne sont pas automatiquement sûres.

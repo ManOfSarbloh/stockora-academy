@@ -42,6 +42,8 @@ Aufsichtsbehörden und Ökonomen nannten mehrere wahrscheinliche Ursachen (Feder
 >
 > (Nur Rechnung, entlang der Bewegungen des Dow.)
 
+![€ 10.000 in Aktien, die am 19. Oktober 1987 wie der Dow fielen (−22,6 %), waren an diesem Abend rund € 7.740 wert und zwei Handelstage später rund € 9.030, nachdem 57 % des Verlusts aufgeholt waren; zurück auf € 10.000 brauchte es einen Anstieg von rund 29 %](../../../../lessons/K/img/black-monday-10000.svg)
+
 ## Reformen: Circuit Breaker
 
 Nach dem Schwarzen Montag vereinheitlichten die Aufsichtsbehörden die Abwicklung über die Produkte und führten **Circuit Breaker** ein: Regeln, die den Handel nach außergewöhnlich großen Rückgängen vorübergehend anhalten. Federal Reserve History nennt das heutige US-Beispiel: Die New York Stock Exchange unterbricht den Handel, wenn der S&P 500 um **7 %, 13 % und 20 %** fällt. Europäische Börsen nutzen andere Mechanismen, etwa die Volatilitätsunterbrechungen an der Wiener Börse (Kategorie D).

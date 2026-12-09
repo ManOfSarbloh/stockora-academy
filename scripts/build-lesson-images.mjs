@@ -2172,12 +2172,13 @@ function write(topic, name, svg) {
   b += T(320, 230, 'few trades, $1 spread', { anchor: 'middle', size: 12, fill: C.muted });
   b += L(100, y(50), 320, y(56), { stroke: C.slate, w: 2, dash: '5 4' }) + L(320, y(56), 520, y(53), { stroke: C.slate, w: 2 });
   for (const [px, p, a, c] of pts) {
-    b += dot(px, y(p), 6, C.navy) + T(px, y(p) - 14, `$${p}`, { anchor: 'middle', size: 14, weight: 700 });
-    b += T(px, 262, a, { anchor: 'middle', size: 12.5, weight: 700 }) + T(px, 280, c, { anchor: 'middle', size: 12, fill: C.muted });
+    const open = p === 53; // the full market sets the price at the open: the moment it clicks
+    b += dot(px, y(p), open ? 7 : 6, open ? C.red : C.navy) + T(px, y(p) - 14, `$${p}`, { anchor: 'middle', size: 14, weight: 700, fill: open ? C.redText : C.text });
+    b += T(px, 262, a, { anchor: 'middle', size: 12.5, weight: 700, fill: open ? C.redText : C.text }) + T(px, 280, c, { anchor: 'middle', size: 12, fill: C.muted });
   }
-  b += R(580, 96, 156, 100, C.white, { rx: 12, stroke: C.red, sw: 2 });
+  b += R(580, 96, 156, 100, C.white, { rx: 12, stroke: C.light, sw: 1.5 });
   b += T(658, 124, 'Bought at $56', { anchor: 'middle', size: 13, weight: 700 });
-  b += T(658, 154, 'about −5%', { anchor: 'middle', size: 18, weight: 700, fill: C.redText });
+  b += T(658, 154, 'about −5%', { anchor: 'middle', size: 18, weight: 700 });
   b += T(658, 178, 'at the next open', { anchor: 'middle', size: 12, fill: C.muted });
   write('E', 'after-hours-jump.svg', doc(W, H, b, 'A company reports results at 4:05 p.m. New York time, after the close at $50; in thin after-hours trading with a $1 spread the price jumps to $56, but the next morning the market opens at $53, so someone who bought at $56 is down about 5%'));
 }
@@ -2244,7 +2245,8 @@ function write(topic, name, svg) {
   b += L(x(9.5), 74, x(9.5), 200, { stroke: C.navy, w: 2 });
   b += T(x(9.5), 64, 'S&P 500 peak: Oct 2007', { anchor: 'middle', size: 12.5, weight: 700 });
   b += L(x(26.5), 74, x(26.5), 200, { stroke: C.red, w: 2.5 });
-  b += T(x(26.5), 64, 'S&P 500 low: Mar 2009 (−57%)', { anchor: 'middle', size: 12.5, weight: 700, fill: C.redText });
+  b += T(x(26.5), 64, 'S&P 500 low: Mar 2009', { anchor: 'middle', size: 12.5, weight: 700, fill: C.redText });
+  b += T(x(26.5) + 8, 90, '57% below the peak', { size: 12, fill: C.muted });
   b += R(24, 234, 712, 46, C.pale, { rx: 10 });
   b += T(40, 253, 'The market peaked two months before the recession began', { size: 12.5, fill: C.muted });
   b += T(40, 271, 'and bottomed three months before it ended.', { size: 12.5, fill: C.muted });
@@ -2288,7 +2290,7 @@ function write(topic, name, svg) {
   b += card(520, 'The share falls 10%', '−€500', ['half of your', '€1,000 is gone']);
   b += L(244, 122, 266, 122, { stroke: C.slate, w: 2, arrow: 'cfa' }) + L(492, 122, 514, 122, { stroke: C.slate, w: 2, arrow: 'cfa' });
   b += R(24, 196, 712, 56, C.pale, { rx: 10 });
-  b += T(40, 219, 'A 10% move in the share cost 50% of your money.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(40, 219, 'Leverage of 5:1 turns a 10% move in the share into 50% of your money.', { size: 13.5, weight: 700, fill: C.redText });
   b += T(40, 240, 'At 50% of the required margin, the provider must close the position.', { size: 12.5, fill: C.muted });
   b += T(24, 276, 'Illustration, before spreads, financing costs and fees.', { size: 11.5, fill: C.muted });
   write('N', 'cfd-close-out.svg', doc(W, H, b, '€1,000 of margin on a share CFD at the maximum leverage of 5:1 controls a €5,000 position; a 10% fall in the share loses €500, half the money, and at 50% of the required margin the provider must close the position', defs));
@@ -2387,6 +2389,291 @@ function write(topic, name, svg) {
   b += T(x0, 236, '€0', { size: 18, weight: 700 }) + T(x0 + 40, 236, 'nothing is left for them', { size: 12.5, fill: C.muted });
   b += T(24, 284, 'Simplified: real proceedings also have costs and other ranks of claims.', { size: 11.5, fill: C.muted });
   write('V', 'liquidation-waterfall.svg', doc(W, H, b, 'A made-up company is liquidated and its assets sold for €60m: secured lenders owed €40m are paid in full, unsecured creditors owed €30m get the remaining €20m, about 67 cents per euro, and shareholders, who come last, get nothing', defs));
+}
+
+// ---- K: €10,000 on Black Monday (lesson: black-monday-1987) ----------------------------------------------
+{
+  const W = 760;
+  const H = 296;
+  const base = 230;
+  const k = 0.015; // px per euro
+  const bars = [
+    [120, 10000, 'Before the crash', 'start'],
+    [300, 7740, '19 October 1987', '−22.6% in one day'],
+    [480, 9030, 'Two sessions later', '57% of the loss regained'],
+  ];
+  let b = T(40, 36, '€10,000 on Black Monday, 19 October 1987', { size: 16, weight: 700 });
+  b += L(60, base - 10000 * k, 560, base - 10000 * k, { stroke: C.slate, w: 1.2, dash: '4 4' });
+  b += L(40, base, 560, base, { stroke: C.navy, w: 1.2 });
+  for (const [cx, v, a, s] of bars) {
+    b += R(cx - 45, base - v * k, 90, v * k, C.teal, { rx: 4 });
+    b += T(cx, base - v * k + 24, eur(v), { anchor: 'middle', size: 14, weight: 700, fill: C.white });
+    b += T(cx, 250, a, { anchor: 'middle', size: 12.5, weight: 700 }) + T(cx, 268, s, { anchor: 'middle', size: 12, fill: C.muted });
+  }
+  b += R(570, 70, 166, 124, C.white, { rx: 12, stroke: C.red, sw: 2 });
+  b += T(653, 96, 'Back to €10,000', { anchor: 'middle', size: 13, weight: 700 });
+  b += T(653, 125, '+29% needed', { anchor: 'middle', size: 16, weight: 700, fill: C.redText });
+  b += T(653, 150, '€10,000 ÷ €7,740', { anchor: 'middle', size: 12, fill: C.muted }) + T(653, 168, '= 1.29', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(653, 186, 'reached within 2 years', { anchor: 'middle', size: 11.5, fill: C.muted });
+  b += T(24, 288, 'Calculation only, following the Dow’s moves.', { size: 11.5, fill: C.muted });
+  write('K', 'black-monday-10000.svg', doc(W, H, b, '€10,000 in shares that fell like the Dow on 19 October 1987 (−22.6%) was worth about €7,740 that evening and about €9,030 two trading sessions later, after 57% of the loss was regained; getting back to €10,000 needed a rise of about 29%'));
+}
+
+// ---- K: concentrated or broad, 2000 (lesson: dot-com-bubble) ---------------------------------------------
+{
+  const W = 760;
+  const H = 280;
+  const x0 = 220;
+  const k = 0.034; // px per euro
+  const rows = [
+    ['Nasdaq Composite', 'technology-heavy', 5530, '€5,530 (−44.7%)', C.slate],
+    ['S&P 500', 'broad, 500 companies', 8500, '€8,500 (about −15%)', C.teal],
+  ];
+  let b = T(40, 36, 'March 2000 peak to the end of 2000: concentrated or broad', { size: 16, weight: 700 });
+  b += T(40, 60, '€10,000 invested at the peak (dashed outline)', { size: 12.5, fill: C.muted });
+  rows.forEach(([name, sub, v, label, fill], i) => {
+    const y = 80 + i * 60;
+    b += T(24, y + 17, name, { size: 13.5, weight: 700 }) + T(24, y + 35, sub, { size: 12, fill: C.muted });
+    b += R(x0, y, 10000 * k, 36, C.white, { rx: 4, stroke: C.light, dash: '5 4' }) + R(x0, y, v * k, 36, fill, { rx: 4 });
+    b += T(x0 + 10000 * k + 10, y + 23, label, { size: 13, weight: 700 });
+  });
+  b += R(24, 204, 712, 60, C.pale, { rx: 10 });
+  b += T(40, 228, 'The broad index lost about a third as much as the technology-heavy one.', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 249, 'In March 2000 the largest US technology companies traded at about 126 times their profits.', { size: 12.5, fill: C.muted });
+  write('K', 'dot-com-concentration.svg', doc(W, H, b, '€10,000 that followed the technology-heavy Nasdaq Composite from its March 2000 peak was worth about €5,530 at the end of 2000 (−44.7%); €10,000 that followed the broader S&P 500 lost about 15%, to about €8,500'));
+}
+
+// ---- K: shares and bonds in 2008 (lesson: financial-crisis-2008) -----------------------------------------
+{
+  const W = 760;
+  const H = 314;
+  const base = 240;
+  const k = 0.0125; // px per euro
+  const bars = [
+    [140, 6340, 'US shares', '−36.6%'],
+    [340, 12010, '10-year US Treasuries', '+20.1%'],
+    [540, 9175, 'Half and half', 'about −8%', true],
+  ];
+  let b = T(40, 36, '2008: €10,000 in shares, in government bonds, or half in each', { size: 16, weight: 700 });
+  b += L(60, base - 10000 * k, 600, base - 10000 * k, { stroke: C.slate, w: 1.2, dash: '4 4' });
+  b += T(606, base - 10000 * k + 4, 'start: €10,000', { size: 12, fill: C.muted });
+  b += L(40, base, 640, base, { stroke: C.navy, w: 1.2 });
+  for (const [cx, v, a, s, red] of bars) {
+    b += R(cx - 50, base - v * k, 100, v * k, red ? C.red : C.teal, { rx: 4 });
+    b += T(cx, base - v * k + 22, eur(v), { anchor: 'middle', size: 14, weight: 700, fill: C.white });
+    b += T(cx, 260, a, { anchor: 'middle', size: 12.5, weight: 700, fill: red ? C.redText : C.text }) + T(cx, 278, s, { anchor: 'middle', size: 12, fill: C.muted });
+  }
+  b += T(24, 304, 'Damodaran’s US data for 2008, with dividends, in dollars; the half-and-half mix is arithmetic only.', { size: 11.5, fill: C.muted });
+  write('K', 'shares-bonds-2008.svg', doc(W, H, b, 'In 2008, €10,000 in US shares (with dividends) fell to about €6,340 (−36.6%), the same in 10-year US Treasury bonds rose to about €12,010 (+20.1%), and half in each ended at about €9,175'));
+}
+
+// ---- R: major holdings and directors' dealings (lesson: disclosure-duties) -------------------------------
+{
+  const W = 760;
+  const H = 244;
+  const levels = [4, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 75, 90];
+  let b = T(40, 36, 'Major holdings in Austria: when a stake must be reported', { size: 16, weight: 700 });
+  b += T(40, 58, 'Voting-rights thresholds (a company may add 3%)', { size: 12.5, fill: C.muted });
+  levels.forEach((v, i) => {
+    const x = 24 + i * 54;
+    b += R(x, 72, 48, 32, C.teal, { rx: 16 }) + T(x + 24, 93, `${v}%`, { anchor: 'middle', size: 12.5, weight: 700, fill: C.white });
+  });
+  b += R(24, 124, 348, 104, C.white, { rx: 12, stroke: C.light });
+  b += T(40, 150, 'Major holdings (§§ 130 ff BörseG)', { size: 13.5, weight: 700 });
+  b += T(40, 172, 'reaching, exceeding or falling below', { size: 12.5, fill: C.muted }) + T(40, 190, 'a threshold: report to the FMA,', { size: 12.5, fill: C.muted });
+  b += T(40, 212, 'within 2 trading days', { size: 13.5, weight: 700, fill: C.redText });
+  b += R(388, 124, 348, 104, C.white, { rx: 12, stroke: C.light });
+  b += T(404, 150, 'Directors’ dealings (Art. 19 MAR)', { size: 13.5, weight: 700 });
+  b += T(404, 172, 'managers and people close to them', { size: 12.5, fill: C.muted }) + T(404, 190, 'report their own trades from €20,000 a year,', { size: 12.5, fill: C.muted });
+  b += T(404, 212, 'within 3 business days', { size: 13.5, weight: 700 });
+  write('R', 'major-holdings-thresholds.svg', doc(W, H, b, 'In Austria anyone whose voting rights in a listed issuer reach, exceed or fall below 4%, 5%, 10%, 15%, 20%, 25%, 30%, 35%, 40%, 45%, 50%, 75% or 90% must report it within two trading days; managers report their own trades once they reach €20,000 in a year, within three business days'));
+}
+
+// ---- V: share offer and cash offer (lesson: takeover-offers-and-mergers) ---------------------------------
+{
+  const W = 760;
+  const H = 272;
+  const k = 6; // px per euro
+  let b = T(40, 36, 'A share offer moves with the bidder; a cash offer trades just below', { size: 16, weight: 700 });
+  b += L(380, 56, 380, 214, { stroke: C.grid, w: 1.5 });
+  b += T(24, 72, 'Share offer', { size: 13.5, weight: 700 }) + T(24, 92, '0.5 bidder shares for each Alpenrad share', { size: 12, fill: C.muted });
+  b += T(24, 125, 'Bidder at €60', { size: 12.5, fill: C.muted }) + R(130, 106, 30 * k, 28, C.teal, { rx: 3 }) + T(140, 125, '0.5 × €60 = €30', { size: 12.5, weight: 700, fill: C.white });
+  b += T(24, 167, 'Bidder at €50', { size: 12.5, fill: C.muted }) + R(130, 148, 25 * k, 28, C.light, { rx: 3 }) + T(140, 167, '0.5 × €50 = €25', { size: 12.5, weight: 700, fill: C.navy });
+  b += T(24, 204, 'Its value moves with the bidder’s share price.', { size: 12.5, fill: C.muted });
+  b += T(400, 72, 'Cash offer: €30 a share', { size: 13.5, weight: 700 }) + T(400, 92, 'after the announcement, the share trades at', { size: 12, fill: C.muted });
+  b += T(400, 126, '€29.40', { size: 22, weight: 700 }) + T(400, 150, '2% below the offer', { size: 12.5, fill: C.muted });
+  b += T(400, 184, 'The gap pays for the wait', { size: 13, weight: 700, fill: C.redText }) + T(400, 202, 'and for the risk that the deal fails.', { size: 13, weight: 700, fill: C.redText });
+  b += R(24, 226, 712, 34, C.pale, { rx: 8 });
+  b += T(40, 248, 'Made-up example (Alpenrad is fictional). Read the offer document and the target’s statements.', { size: 12, fill: C.muted });
+  write('V', 'exchange-offer.svg', doc(W, H, b, 'A share offer of 0.5 bidder shares for each Alpenrad share (fictional) is worth 0.5 × €60 = €30 with the bidder at €60, but only €25 if the bidder falls to €50; after a €30 cash offer, the target can trade about 2% lower, at €29.40, for the time until payment and the risk that the deal fails'));
+}
+
+// ---- F: if your bank fails (lesson: pfof-and-investor-protection) ---------------------------------------
+{
+  const W = 760;
+  const H = 296;
+  let b = T(40, 36, 'If your Austrian bank fails: cash and shares are protected differently', { size: 16, weight: 700 });
+  b += R(24, 56, 344, 162, C.white, { rx: 12, stroke: C.light });
+  b += T(44, 88, '€8,000 in cash', { size: 18, weight: 700 }) + T(44, 110, 'in the clearing account', { size: 12.5, fill: C.muted });
+  b += T(44, 144, 'Deposit guarantee', { size: 13.5, weight: 700 });
+  b += T(44, 164, 'up to €100,000 per person per bank:', { size: 12.5, fill: C.muted }) + T(44, 182, 'the €8,000 is covered.', { size: 12.5, fill: C.muted });
+  b += R(392, 56, 344, 162, C.white, { rx: 12, stroke: C.red, sw: 2 });
+  b += T(412, 88, '€50,000 in shares', { size: 18, weight: 700 }) + T(412, 110, 'in your Depot (securities account)', { size: 12.5, fill: C.muted });
+  b += T(412, 144, 'They belong to you', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(412, 164, 'and should normally be returned.', { size: 12.5, fill: C.muted });
+  b += T(412, 182, 'Investor compensation (up to €20,000)', { size: 12.5, fill: C.muted }) + T(412, 200, 'only if they cannot be returned.', { size: 12.5, fill: C.muted });
+  b += R(24, 234, 712, 44, C.pale, { rx: 10 });
+  b += T(40, 261, 'Neither covers market losses: if your shares fall from €20,000 to €5,000, nobody compensates you.', { size: 12.5, fill: C.muted });
+  write('F', 'bank-failure-protection.svg', doc(W, H, b, 'If an Austrian bank fails, €8,000 of cash in the clearing account is covered by the deposit guarantee (up to €100,000 per person per bank); €50,000 of shares in the Depot belong to you and should normally be returned, with investor compensation of up to €20,000 only if they cannot be; market losses are not covered'));
+}
+
+// ---- L: pricing power (lesson: inflation-and-stocks) -------------------------------------------------------
+{
+  const W = 760;
+  const H = 286;
+  const x0 = 190;
+  const k = 3.8; // px per € million
+  const rows = [
+    ['Before', 'revenue €100m', 90, 10, 'profit €10m'],
+    ['A: strong brand', 'prices +10%', 99, 11, 'profit €11m', true],
+    ['B: tough competition', 'prices +3%', 99, 4, 'profit €4m'],
+  ];
+  let b = T(40, 36, 'Costs rise by 10%: what pricing power does to profit', { size: 16, weight: 700 });
+  rows.forEach(([name, sub, cost, profit, label, red], i) => {
+    const y = 62 + i * 50;
+    b += T(24, y + 15, name, { size: 13, weight: 700 }) + T(24, y + 32, sub, { size: 12, fill: C.muted });
+    b += R(x0, y, cost * k, 34, C.light, { rx: 3 }) + T(x0 + 10, y + 22, `costs €${cost}m`, { size: 12, weight: 700, fill: C.navy });
+    b += R(x0 + cost * k + 2, y, profit * k - 2, 34, red ? C.red : C.teal, { rx: 3 });
+    b += T(x0 + (cost + profit) * k + 8, y + 22, label, { size: 13, weight: 700, fill: red ? C.redText : C.text });
+  });
+  b += R(24, 220, 712, 52, C.pale, { rx: 10 });
+  b += T(40, 242, 'Pricing power: A could pass the higher costs on to its customers.', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 261, 'B could raise prices only 3%, so its profit fell from €10m to €4m (−60%).', { size: 12.5, fill: C.muted });
+  write('L', 'pricing-power.svg', doc(W, H, b, 'Two companies with revenue of €100m and costs of €90m face a 10% rise in costs to €99m: company A raises prices by 10% and its profit rises from €10m to €11m; company B can raise prices only 3%, so its profit falls from €10m to €4m'));
+}
+
+// ---- O: what trading cost men and women (lesson: overconfidence) ------------------------------------------
+{
+  const W = 760;
+  const H = 262;
+  const x0 = 280;
+  const k = 130; // px per percentage point
+  const rows = [
+    ['Men', 'traded 45% more than women', 2.65, C.slate],
+    ['Women', '', 1.72, C.teal],
+  ];
+  let b = T(40, 36, 'Over 35,000 households: return lost to trading each year', { size: 16, weight: 700 });
+  b += T(40, 58, 'Barber and Odean, “Boys Will Be Boys” (2001), US discount broker accounts', { size: 12.5, fill: C.muted });
+  rows.forEach(([label, sub, v, fill], i) => {
+    const y = 78 + i * 52;
+    b += T(24, y + (sub ? 15 : 22), label, { size: 13.5, weight: 700 }) + (sub ? T(24, y + 33, sub, { size: 12, fill: C.muted }) : '');
+    b += R(x0, y, v * k, 34, fill, { rx: 4 });
+    b += T(x0 + v * k + 8, y + 22, `${v.toFixed(2)} points`, { size: 13, weight: 700 });
+  });
+  b += R(24, 190, 712, 58, C.pale, { rx: 10 });
+  b += T(40, 213, 'Overconfidence shows up as more trading, and more trading costs more.', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 233, 'It is about behaviour, not gender: anyone who trades more pays more.', { size: 12.5, fill: C.muted });
+  write('O', 'trading-cost-men-women.svg', doc(W, H, b, 'In more than 35,000 US households, men traded 45% more than women, and trading reduced their net returns by 2.65 percentage points a year, against 1.72 points for women (Barber and Odean, 2001)'));
+}
+
+// ---- Q: tax with a foreign broker (lesson: foreign-brokers) ------------------------------------------------
+{
+  const W = 760;
+  const H = 280;
+  const x0 = 230;
+  const k = 0.28; // px per euro
+  const rows = [
+    ['Realised gains', 0, 1500, 'plus', '+€1,500'],
+    ['Realised losses', 1100, 1500, 'minus', '−€400'],
+    ['Dividends', 1100, 1300, 'plus', '+€200'],
+    ['Net capital income', 0, 1300, 'total', '€1,300'],
+  ];
+  let b = T(40, 36, 'A foreign broker: you work out the Austrian tax yourself', { size: 16, weight: 700 });
+  rows.forEach(([label, a, z, kind, txt], i) => {
+    const y = 58 + i * 30;
+    b += T(x0 - 12, y + 16, label, { anchor: 'end', size: 13, weight: kind === 'total' ? 700 : 500, fill: kind === 'minus' ? C.muted : C.text });
+    b += R(x0 + a * k, y, (z - a) * k, 22, kind === 'minus' ? C.light : kind === 'total' ? C.navy : C.teal, { rx: 3 });
+    b += T(x0 + (kind === 'minus' ? z : z) * k + 8, y + 16, txt, { size: 13, weight: 700, fill: kind === 'minus' ? C.muted : C.text });
+  });
+  b += L(x0, 52, x0, 180, { stroke: C.navy, w: 1.2 });
+  b += R(24, 192, 712, 74, C.pale, { rx: 10 });
+  b += T(40, 213, '27.5% × €1,300 = €357.50', { size: 13, weight: 700 });
+  b += T(40, 233, 'minus €30 foreign withholding tax, as the double taxation agreement allows', { size: 12.5, fill: C.muted });
+  b += T(40, 255, '= €327.50 to pay through your tax return (form E 1kv)', { size: 13.5, weight: 700, fill: C.redText });
+  write('Q', 'foreign-broker-tax.svg', doc(W, H, b, 'Gains of €1,500, losses of €400 and dividends of €200 at a foreign broker make €1,300 of net capital income; Austrian tax at 27.5% is €357.50, minus €30 of foreign withholding tax credited, leaving €327.50 to pay through the tax return'));
+}
+
+// ---- N: median and average loss (lesson: day-trading-evidence) -------------------------------------------
+{
+  const W = 760;
+  const H = 310;
+  const x0 = 130;
+  const k = 0.0105; // px per euro
+  const losses = [300, 900, 1800, 4000, 48000];
+  let b = T(40, 36, 'Five made-up clients: why the average loss is far above the median', { size: 16, weight: 700 });
+  b += L(x0 + 1800 * k, 70, x0 + 1800 * k, 228, { stroke: C.slate, w: 1.5, dash: '4 3' });
+  b += T(x0 + 1800 * k - 4, 64, 'median: €1,800', { anchor: 'end', size: 12, weight: 700, fill: C.slate });
+  b += L(x0 + 11000 * k, 70, x0 + 11000 * k, 228, { stroke: C.navy, w: 1.5, dash: '4 3' });
+  b += T(x0 + 11000 * k + 4, 64, 'average: €11,000', { size: 12, weight: 700 });
+  losses.forEach((v, i) => {
+    const y = 78 + i * 30;
+    b += T(x0 - 12, y + 15, `Client ${i + 1}`, { anchor: 'end', size: 12.5, fill: C.muted });
+    b += R(x0, y, Math.max(3, v * k), 20, C.slate, { rx: 3 });
+    b += T(x0 + Math.max(3, v * k) + 8, y + 15, `−${eur(v)}`, { size: 12.5, weight: 700 });
+  });
+  b += R(24, 240, 712, 56, C.pale, { rx: 10 });
+  b += T(40, 263, 'One very large loss pulls the average far above the median.', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 283, 'The AMF’s real figures look the same: median loss €1,843, average loss €10,887.', { size: 12.5, fill: C.muted });
+  write('N', 'median-vs-average-loss.svg', doc(W, H, b, 'Five made-up clients lose €300, €900, €1,800, €4,000 and €48,000: the median loss is €1,800 but the average is €11,000, pulled up by one very large loss; the AMF’s real figures have the same shape (median €1,843, average €10,887)'));
+}
+
+// ---- L: the euro crisis, 2010 to 2014 (lesson: euro-crisis) ------------------------------------------------
+{
+  const W = 760;
+  const H = 306;
+  const axis = 170;
+  const x = (m) => 60 + m * (640 / 60); // months since 1 January 2010
+  let b = T(40, 36, 'The euro crisis, 2010 to 2014: the promise that calmed markets', { size: 16, weight: 700 });
+  b += L(60, axis, 700, axis, { stroke: C.navy, w: 1.2 });
+  for (let i = 0; i <= 5; i++) b += L(x(i * 12), axis - 5, x(i * 12), axis + 5, { stroke: C.navy, w: 1.2 });
+  ['2010', '2011', '2012', '2013', '2014'].forEach((yr, i) => (b += T(x(i * 12 + 6), axis + 20, yr, { anchor: 'middle', size: 12.5, fill: C.muted })));
+  // above the line
+  b += L(x(5), 124, x(5), axis, { stroke: C.slate, w: 1.5 }) + T(x(5), 100, 'June 2010', { anchor: 'middle', size: 12.5, weight: 700 }) + T(x(5), 117, 'EFSF set up (temporary)', { anchor: 'middle', size: 12, fill: C.muted });
+  b += L(x(30.8), 96, x(30.8), axis, { stroke: C.red, w: 2.5 }) + T(x(30.8), 70, '26 July 2012: Draghi', { anchor: 'middle', size: 12.5, weight: 700, fill: C.redText }) + T(x(30.8), 88, '“whatever it takes”', { anchor: 'middle', size: 12.5, weight: 700, fill: C.redText });
+  b += L(x(53), 124, x(53), axis, { stroke: C.slate, w: 1.5 }) + T(x(53), 100, 'June 2014', { anchor: 'middle', size: 12.5, weight: 700 }) + T(x(53), 117, 'ECB deposit rate below zero', { anchor: 'middle', size: 12, fill: C.muted });
+  // below the line
+  b += L(x(32.2), axis, x(32.2), 200, { stroke: C.slate, w: 1.5 }) + T(x(32.2) - 4, 214, '6 Sep 2012', { anchor: 'end', size: 12.5, weight: 700 }) + T(x(32.2) - 4, 231, 'OMT announced', { anchor: 'end', size: 12, fill: C.muted });
+  b += L(x(33.3), axis, x(33.3), 200, { stroke: C.slate, w: 1.5 }) + T(x(33.3) + 4, 214, '8 Oct 2012', { size: 12.5, weight: 700 }) + T(x(33.3) + 4, 231, 'ESM, permanent', { size: 12, fill: C.muted });
+  b += R(24, 248, 712, 48, C.pale, { rx: 10 });
+  b += T(40, 267, 'The promise itself changed expectations:', { size: 12.5, fill: C.muted });
+  b += T(40, 285, 'a credible central bank can calm a market before spending any money.', { size: 12.5, fill: C.muted });
+  write('L', 'euro-crisis-timeline.svg', doc(W, H, b, 'The euro crisis: the temporary EFSF was set up in June 2010; on 26 July 2012 ECB President Mario Draghi said the ECB would do whatever it takes; OMT was announced on 6 September 2012, the permanent ESM was established on 8 October 2012, and the ECB’s deposit rate went below zero in June 2014'));
+}
+
+// ---- F: buying on margin, both ways (lesson: account-types) ----------------------------------------------
+{
+  const W = 760;
+  const H = 320;
+  const base = 226;
+  const k = 0.012; // px per euro
+  const bars = [
+    [130, 5000, 'Start', 'shares €10,000'],
+    [330, 7000, 'Shares +20%', 'yours: €7,000 (+40%)'],
+    [530, 3000, 'Shares −20%', 'yours: €3,000 (−40%)'],
+  ];
+  let b = T(40, 36, 'Buying on margin: €5,000 of your own and €5,000 borrowed', { size: 16, weight: 700 });
+  b += legend(560, 70, [[C.teal, 'your money'], [C.light, 'borrowed']]);
+  b += L(40, base, 640, base, { stroke: C.navy, w: 1.2 });
+  for (const [cx, own, a, s] of bars) {
+    b += R(cx - 58, base - own * k, 116, own * k, C.teal, { rx: 3 });
+    b += T(cx, base - own * k / 2 + 5, eur(own), { anchor: 'middle', size: 13, weight: 700, fill: C.white });
+    b += R(cx - 58, base - (own + 5000) * k, 116, 5000 * k - 2, C.light, { rx: 3 });
+    b += T(cx, base - (own + 2500) * k + 4, 'loan €5,000', { anchor: 'middle', size: 12, weight: 700, fill: C.navy });
+    b += T(cx, 246, a, { anchor: 'middle', size: 12.5, weight: 700 }) + T(cx, 264, s, { anchor: 'middle', size: 12, fill: C.muted });
+  }
+  b += R(24, 278, 712, 30, C.pale, { rx: 8 });
+  b += T(40, 298, 'A 20% move in the shares becomes a 40% move in your own money (before interest).', { size: 13, weight: 700, fill: C.redText });
+  write('F', 'margin-both-ways.svg', doc(W, H, b, '€5,000 of your own money plus €5,000 borrowed buys €10,000 of shares; if they rise 20% to €12,000 you keep about €7,000 (+40%), and if they fall 20% to €8,000 you are left with about €3,000 (−40%), before interest'));
 }
 
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

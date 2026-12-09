@@ -26,6 +26,8 @@ Alla fine degli anni Novanta internet stava trasformando le imprese e la vita qu
 >
 > (Solo calcolo; effetti valutari non considerati.)
 
+![10.000 € che hanno seguito il Nasdaq Composite, ricco di tecnologia, dal massimo di marzo 2000 valevano circa 5530 € a fine 2000 (−44,7%); 10.000 € che hanno seguito l'S&P 500, più ampio, hanno perso circa il 15%, scendendo a circa 8500 €](../../../../lessons/K/img/dot-com-concentration.svg)
+
 ## L'economia
 
 Gli Stati Uniti entrarono in recessione da **marzo a novembre 2001**, che il rapporto del JEC descrive come una delle più brevi mai registrate. La Fed di San Francisco osservò che i danni economici furono più lievi di una recessione media, soprattutto perché i consumatori continuarono a spendere, ma **gli investimenti delle imprese scesero molto più del solito**: il boom degli investimenti della fine degli anni Novanta era andato oltre il segno.

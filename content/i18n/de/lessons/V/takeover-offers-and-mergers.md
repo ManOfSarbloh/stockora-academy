@@ -35,6 +35,8 @@ Nach der Ankündigung eines Barangebots von 30 € kann die Aktie der Zielgesell
 
 Du kannst entweder **jetzt an der Börse verkaufen** (sicherer, etwas niedrigerer Preis) oder **andienen** und warten (voller Preis, wenn die Transaktion zustande kommt).
 
+![Ein Tauschangebot von 0,5 Bieter-Aktien je Alpenrad-Aktie (erfunden) ist 0,5 × € 60 = € 30 wert, wenn der Bieter bei € 60 steht, aber nur € 25, wenn er auf € 50 fällt; nach einem Barangebot von € 30 kann die Zielgesellschaft rund 2 % tiefer notieren, bei € 29,40, wegen der Zeit bis zur Zahlung und des Risikos, dass der Deal scheitert](../../../../lessons/V/img/exchange-offer.svg)
+
 ## Was dir die Zielgesellschaft sagen muss
 
 > [!AUSTRIA] Begründete Äußerungen

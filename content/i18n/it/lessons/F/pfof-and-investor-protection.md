@@ -39,6 +39,8 @@ Ricorda: **i titoli nel tuo conto titoli appartengono a te.** In caso di insolve
 > - Le **azioni** sono tue e dovrebbero esserti restituite o trasferite a un'altra banca.
 > - Solo se le azioni non possono essere restituite interviene l'indennizzo degli investitori, fino a 20.000 €.
 
+![Se una banca austriaca fallisce, 8000 € di liquidità sul conto di appoggio sono coperti dalla garanzia dei depositi (fino a 100.000 € per persona e per banca); 50.000 € di azioni nel conto titoli sono tuoi e di norma ti vengono restituiti, e l'indennizzo degli investitori, fino a 20.000 €, interviene solo se non possono esserlo; le perdite di mercato non sono coperte](../../../../lessons/F/img/bank-failure-protection.svg)
+
 > [!MISTAKE] «Le mie azioni sono assicurate contro le perdite fino a 20.000 €»
 > No. L'indennizzo degli investitori non copre le perdite di mercato. Se le tue azioni scendono da 20.000 € a 5.000 €, nessuno ti risarcisce.
 

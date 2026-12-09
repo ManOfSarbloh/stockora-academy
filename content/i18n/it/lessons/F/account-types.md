@@ -22,6 +22,8 @@ In un **conto a margine**, il broker ti **presta** denaro per comprare titoli, u
 
 Se i prezzi scendono abbastanza, il broker emette una **margin call** (richiesta di reintegro): devi aggiungere denaro o titoli. La SEC avverte che un broker può anche **vendere i tuoi titoli senza avvisarti**, magari con una perdita consistente. La leva finanziaria è spiegata in dettaglio nella categoria N.
 
+![5000 € tuoi più 5000 € presi in prestito comprano 10.000 € di azioni; se salgono del 20% a 12.000 € ti restano circa 7000 € (+40%), se scendono del 20% a 8000 € ti restano circa 3000 € (−40%), prima degli interessi](../../../../lessons/F/img/margin-both-ways.svg)
+
 > [!WARNING]
 > Negoziare a margine può farti perdere più di quanto ti aspetti, molto in fretta. I principianti non dovrebbero usare conti a margine.
 

@@ -31,6 +31,8 @@ Si no se retiene impuesto austriaco:
 > Rendimientos netos del capital: 1.500 − 400 + 200 = **1.300 €**.
 > Impuesto austriaco al 27,5 %: 357,50 €, menos la imputación de 30 € = **327,50 €** a pagar a través de la declaración.
 
+![Ganancias de 1500 €, pérdidas de 400 € y dividendos de 200 € en un bróker extranjero dan 1300 € de rendimientos netos del capital; el impuesto austriaco del 27,5 % es de 357,50 €, menos 30 € de retención extranjera acreditada, quedan 327,50 € a pagar en la declaración](../../../../lessons/Q/img/foreign-broker-tax.svg)
+
 ## Fondos de acumulación en el extranjero
 
 Los fondos y los ETF de acumulación generan cada año **ingresos asimilados a distribuidos**, aunque no repartan nada (categoría H). Con un banco austriaco, esto se resuelve mediante el KESt; con un bróker extranjero que no retiene el impuesto austriaco, tienes que declararlos tú, normalmente a partir de los datos que se comunican del fondo al OeKB.

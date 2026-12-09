@@ -39,6 +39,8 @@ Recuerda: **los valores de tu cuenta de valores son tuyos.** En la insolvencia d
 > - Las **acciones** son tuyas y deberían devolvértelas o traspasarse a otro banco.
 > - Solo si las acciones no pueden devolverse entra en juego la indemnización de los inversores, hasta 20.000 €.
 
+![Si un banco austriaco quiebra, 8000 € en efectivo en la cuenta de liquidación están cubiertos por la garantía de depósitos (hasta 100.000 € por persona y banco); 50.000 € en acciones en la cuenta de valores son tuyos y normalmente deben devolverse, y la indemnización de los inversores, de hasta 20.000 €, solo actúa si no pueden devolverse; las pérdidas de mercado no están cubiertas](../../../../lessons/F/img/bank-failure-protection.svg)
+
 > [!MISTAKE] «Mis acciones están aseguradas contra pérdidas hasta 20.000 €»
 > No. La indemnización de los inversores no cubre las pérdidas de mercado. Si tus acciones bajan de 20.000 € a 5.000 €, nadie te compensa.
 

@@ -43,6 +43,8 @@ Nach Artikel 19 MAR müssen Personen mit **Führungsaufgaben** bei einem Emitten
 
 Die FMA bietet eine Datenbank, in der man diese Meldungen durchsuchen kann.
 
+![In Österreich muss melden, wessen Stimmrechte an einem börsennotierten Emittenten 4 %, 5 %, 10 %, 15 %, 20 %, 25 %, 30 %, 35 %, 40 %, 45 %, 50 %, 75 % oder 90 % erreichen, überschreiten oder unterschreiten, und zwar binnen zwei Handelstagen; Führungskräfte melden eigene Geschäfte, sobald sie € 20.000 im Jahr erreichen, binnen drei Geschäftstagen](../../../../lessons/R/img/major-holdings-thresholds.svg)
+
 > [!TIP] Wie Anleger Veröffentlichungen nutzen
 > - Lies Ad-hoc-Meldungen auf der Website des Unternehmens oder über die Börse.
 > - Prüfe, wer die großen Aktionäre sind und ob sie kaufen oder verkaufen.

@@ -42,6 +42,8 @@ Los supervisores y los economistas identificaron varias causas probables (Federa
 >
 > (Solo cálculo, siguiendo los movimientos del Dow.)
 
+![10.000 € en acciones que cayeron como el Dow el 19 de octubre de 1987 (−22,6 %) valían unos 7740 € esa tarde y unos 9030 € dos sesiones después, tras recuperar el 57 % de la pérdida; volver a 10.000 € exigía una subida de alrededor del 29 %](../../../../lessons/K/img/black-monday-10000.svg)
+
 ## Reformas: los mecanismos de interrupción
 
 Tras el lunes negro, los supervisores armonizaron la compensación entre productos e introdujeron los **mecanismos de interrupción** (circuit breakers): reglas que detienen temporalmente la negociación tras caídas excepcionalmente grandes. Federal Reserve History da el ejemplo actual de EE. UU.: la Bolsa de Nueva York detiene la negociación cuando el S&P 500 cae un **7 %, un 13 % y un 20 %**. Las bolsas europeas usan otros mecanismos, como las interrupciones por volatilidad de la Bolsa de Viena (categoría D).

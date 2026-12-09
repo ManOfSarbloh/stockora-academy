@@ -42,6 +42,8 @@ Autorità di vigilanza ed economisti individuarono diverse cause probabili (Fede
 >
 > (Solo calcolo, seguendo i movimenti del Dow.)
 
+![10.000 € in azioni scese come il Dow il 19 ottobre 1987 (−22,6%) valevano circa 7740 € quella sera e circa 9030 € due sedute dopo, recuperato il 57% della perdita; tornare a 10.000 € richiedeva un rialzo di circa il 29%](../../../../lessons/K/img/black-monday-10000.svg)
+
 ## Le riforme: i circuit breaker
 
 Dopo il lunedì nero, le autorità armonizzarono la compensazione tra i diversi prodotti e introdussero i **circuit breaker**: regole che sospendono temporaneamente le negoziazioni dopo cali eccezionalmente forti. Federal Reserve History cita l'esempio statunitense attuale: la Borsa di New York sospende le negoziazioni quando l'S&P 500 scende del **7%, 13% e 20%**. Le Borse europee usano meccanismi diversi, come le interruzioni per volatilità della Borsa di Vienna (categoria D).

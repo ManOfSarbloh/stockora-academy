@@ -43,6 +43,8 @@ Según el artículo 19 del MAR, las personas con **responsabilidades de direcci�
 
 La FMA ofrece una base de datos para buscar estas comunicaciones.
 
+![En Austria, quien alcance, supere o baje del 4 %, 5 %, 10 %, 15 %, 20 %, 25 %, 30 %, 35 %, 40 %, 45 %, 50 %, 75 % o 90 % de los derechos de voto de un emisor cotizado debe comunicarlo en dos días hábiles bursátiles; los directivos comunican sus propias operaciones cuando suman 20.000 € en un año, en tres días hábiles](../../../../lessons/R/img/major-holdings-thresholds.svg)
+
 > [!TIP] Cómo aprovechan los inversores la información publicada
 > - Lee las comunicaciones ad hoc en la web de la empresa o a través de la bolsa.
 > - Comprueba quiénes son los grandes accionistas y si están comprando o vendiendo.

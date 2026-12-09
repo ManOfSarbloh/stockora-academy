@@ -26,6 +26,8 @@ In un secondo studio («Boys Will Be Boys», 2001), con i dati di oltre **35.000
 > [!NOTE] Riguarda il comportamento, non il genere
 > Il punto dello studio non è che un genere investa meglio. È che **operare di più, spinti dall'eccesso di fiducia, costa denaro**, chiunque lo faccia.
 
+![In oltre 35.000 famiglie USA, gli uomini operavano il 45% in più delle donne, e il trading riduceva il loro rendimento netto di 2,65 punti percentuali all'anno, contro 1,72 punti per le donne (Barber e Odean, 2001)](../../../../lessons/O/img/trading-cost-men-women.svg)
+
 ## Perché l'eccesso di fiducia costa denaro
 
 1. **Ogni operazione ha dei costi**, e molte operazioni non migliorano il portafoglio (categoria G).

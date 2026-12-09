@@ -26,6 +26,8 @@ In einer zweiten Studie („Boys Will Be Boys“, 2001) mit Daten von mehr als *
 > [!NOTE] Es geht um Verhalten, nicht um das Geschlecht
 > Der Punkt der Studie ist nicht, dass ein Geschlecht besser investiert. Er ist, dass **mehr Handeln, angetrieben von Selbstüberschätzung, Geld kostet**, egal wer es tut.
 
+![In mehr als 35.000 US-Haushalten handelten Männer 45 % mehr als Frauen, und das Handeln senkte ihre Nettorendite um 2,65 Prozentpunkte pro Jahr, gegenüber 1,72 Punkten bei Frauen (Barber und Odean, 2001)](../../../../lessons/O/img/trading-cost-men-women.svg)
+
 ## Warum Selbstüberschätzung Geld kostet
 
 1. **Jedes Geschäft hat Kosten**, und viele Geschäfte verbessern das Portfolio nicht (Kategorie G).

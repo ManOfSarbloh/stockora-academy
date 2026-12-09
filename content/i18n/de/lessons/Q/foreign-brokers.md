@@ -31,6 +31,8 @@ Wird keine österreichische Steuer einbehalten:
 > Netto-Kapitalerträge: 1.500 − 400 + 200 = **1.300 €**.
 > Österreichische Steuer mit 27,5 %: 357,50 €, minus 30 € Anrechnung = **327,50 €**, über die Steuererklärung zu bezahlen.
 
+![Gewinne von € 1.500, Verluste von € 400 und Dividenden von € 200 bei einem ausländischen Broker ergeben € 1.300 an Netto-Kapitalerträgen; die österreichische Steuer von 27,5 % beträgt € 357,50, abzüglich € 30 angerechneter ausländischer Quellensteuer bleiben € 327,50, die über die Steuererklärung zu zahlen sind](../../../../lessons/Q/img/foreign-broker-tax.svg)
+
 ## Thesaurierende Fonds im Ausland
 
 Thesaurierende Fonds und ETFs erzeugen jedes Jahr **ausschüttungsgleiche Erträge**, auch ohne Auszahlung (Kategorie H). Bei einer österreichischen Bank wird das über die KESt erledigt; bei einem ausländischen Broker, der keine österreichische Steuer einbehält, musst du sie selbst angeben, meist auf Basis der Daten, die für den Fonds an die OeKB gemeldet werden.

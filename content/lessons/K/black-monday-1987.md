@@ -52,6 +52,8 @@ Regulators and economists identified several likely causes (Federal Reserve Hist
 >
 > (Calculation only, following the Dow's moves.)
 
+![€10,000 in shares that fell like the Dow on 19 October 1987 (−22.6%) was worth about €7,740 that evening and about €9,030 two trading sessions later, after 57% of the loss was regained; getting back to €10,000 needed a rise of about 29%](./img/black-monday-10000.svg)
+
 ## Reforms: circuit breakers
 
 After Black Monday, regulators harmonised clearing across products and introduced **circuit breakers**: rules that halt trading temporarily after exceptionally large declines. Federal Reserve History gives the current US example: the New York Stock Exchange halts trading when the S&P 500 falls **7%, 13% and 20%**. European exchanges use different mechanisms, such as the volatility interruptions on the Vienna Stock Exchange (Category D).

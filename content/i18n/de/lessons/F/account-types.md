@@ -22,6 +22,8 @@ Bei einem **Margin-Konto** **leiht** dir der Broker Geld, um Wertpapiere zu kauf
 
 Fallen die Kurse weit genug, stellt der Broker eine **Nachschussforderung** (Margin Call): Du musst Geld oder Wertpapiere nachschießen. Die SEC warnt, dass ein Broker deine Wertpapiere auch **ohne dich zu benachrichtigen verkaufen** kann, möglicherweise mit erheblichem Verlust. Hebelwirkung wird in Kategorie N ausführlich erklärt.
 
+![€ 5.000 Eigenkapital plus € 5.000 Kredit kaufen Aktien um € 10.000; steigen sie um 20 % auf € 12.000, bleiben dir rund € 7.000 (+40 %), fallen sie um 20 % auf € 8.000, bleiben dir rund € 3.000 (−40 %), vor Zinsen](../../../../lessons/F/img/margin-both-ways.svg)
+
 > [!WARNING]
 > Mit Margin-Handel kannst du sehr schnell mehr verlieren, als du erwartest. Einsteiger sollten keine Margin-Konten nutzen.
 

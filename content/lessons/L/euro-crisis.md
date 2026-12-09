@@ -48,6 +48,8 @@ On **6 September 2012**, the ECB announced the technical features of **Outright 
 
 In the years that followed, the ECB cut its rates further. Its deposit facility rate fell to **0.00%** in July 2012 and below zero from **June 2014** (ECB key interest rates), and it started large-scale asset purchases in mid-2014 (lesson 3).
 
+![The euro crisis: the temporary EFSF was set up in June 2010; on 26 July 2012 ECB President Mario Draghi said the ECB would do whatever it takes; OMT was announced on 6 September 2012, the permanent ESM was established on 8 October 2012, and the ECB’s deposit rate went below zero in June 2014](./img/euro-crisis-timeline.svg)
+
 ## What investors can learn
 
 1. **Government bonds can be risky.** Bonds of a euro area government are not automatically safe.

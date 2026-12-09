@@ -35,6 +35,8 @@ Quanto bene una società affronta l'inflazione dipende dalla sua capacità di al
 > - La **società A** ha un marchio forte e alza i prezzi del 10%: ricavi 110 M€, utile 11 M€. L'utile ha tenuto il passo dell'inflazione.
 > - La **società B** opera in un mercato molto competitivo e può alzare i prezzi solo del 3%: ricavi 103 M€, utile **4 M€**. L'utile è sceso del 60%.
 
+![Due società con ricavi di 100 mln € e costi di 90 mln € vedono i costi salire del 10% a 99 mln €: la società A alza i prezzi del 10% e l'utile passa da 10 a 11 mln €; la società B può alzarli solo del 3%, quindi l'utile scende da 10 a 4 mln €](../../../../lessons/L/img/pricing-power.svg)
+
 ## Nemmeno la deflazione è una buona notizia
 
 L'obiettivo della BCE è simmetrico perché anche i prezzi **in calo** sono dannosi: i debiti diventano più pesanti in termini reali e le persone rimandano la spesa. Federal Reserve History descrive come la deflazione durante la Grande depressione abbia aumentato il peso dei debiti, ridotto i consumi e spinto al fallimento banche, imprese e privati (categoria K).

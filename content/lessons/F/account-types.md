@@ -40,6 +40,8 @@ In a **margin account**, the broker **lends** you money to buy securities, using
 
 If prices fall far enough, the broker issues a **margin call**: you must add money or securities. The SEC warns that a broker can also **sell your securities without notifying you**, possibly at a substantial loss. Leverage is explained in depth in Category N.
 
+![€5,000 of your own money plus €5,000 borrowed buys €10,000 of shares; if they rise 20% to €12,000 you keep about €7,000 (+40%), and if they fall 20% to €8,000 you are left with about €3,000 (−40%), before interest](./img/margin-both-ways.svg)
+
 > [!WARNING]
 > Margin trading can lose you more than you expect, very fast. Beginners should not use margin accounts.
 

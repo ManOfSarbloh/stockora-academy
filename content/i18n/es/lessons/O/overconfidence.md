@@ -26,6 +26,8 @@ En un segundo estudio («Boys Will Be Boys», 2001), con datos de más de **35.0
 > [!NOTE] Va de comportamiento, no de género
 > La idea del estudio no es que un género invierta mejor. Es que **operar más, impulsado por el exceso de confianza, cuesta dinero**, lo haga quien lo haga.
 
+![En más de 35.000 hogares de EE. UU., los hombres operaban un 45 % más que las mujeres, y operar reducía su rentabilidad neta en 2,65 puntos porcentuales al año, frente a 1,72 puntos en las mujeres (Barber y Odean, 2001)](../../../../lessons/O/img/trading-cost-men-women.svg)
+
 ## Por qué el exceso de confianza cuesta dinero
 
 1. **Cada operación tiene costes**, y muchas operaciones no mejoran la cartera (categoría G).

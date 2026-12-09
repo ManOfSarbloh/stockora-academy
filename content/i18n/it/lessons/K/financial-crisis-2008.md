@@ -59,6 +59,8 @@ L'Europa affrontò poi la propria crisi del debito sovrano, trattata nella categ
 2. **«Sicuro» può essere sbagliato.** Titoli valutati a basso rischio si rivelarono molto rischiosi. Rating e modelli non sono garanzie.
 3. **La diversificazione aiuta, ma nel panico le attività rischiose tendono a scendere insieme.** I titoli di Stato di alta qualità si comportarono diversamente: nei dati di Damodaran, i titoli di Stato statunitensi a 10 anni resero il **+20,1%** nel 2008 mentre le azioni statunitensi persero il 36,6% (categoria M).
 
+![Nel 2008, 10.000 € in azioni USA (con dividendi) sono scesi a circa 6340 € (−36,6%), la stessa cifra in titoli del Tesoro USA a 10 anni è salita a circa 12.010 € (+20,1%) e metà e metà ha chiuso a circa 9175 €](../../../../lessons/K/img/shares-bonds-2008.svg)
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

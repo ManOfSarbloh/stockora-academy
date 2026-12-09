@@ -49,6 +49,8 @@ After a cash offer of €30 is announced, the target's shares can trade a little
 
 You can either **sell on the market now** (certain, slightly lower price) or **tender** and wait (full price, if the deal completes).
 
+![A share offer of 0.5 bidder shares for each Alpenrad share (fictional) is worth 0.5 × €60 = €30 with the bidder at €60, but only €25 if the bidder falls to €50; after a €30 cash offer, the target can trade about 2% lower, at €29.40, for the time until payment and the risk that the deal fails](./img/exchange-offer.svg)
+
 ## What the target company must tell you
 
 > [!AUSTRIA] Reasoned statements

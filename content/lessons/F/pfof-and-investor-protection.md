@@ -55,6 +55,8 @@ Remember: **securities in your Depot belong to you.** In a bank insolvency, they
 > - The **shares** are yours and should be returned or transferred to another bank.
 > - Only if shares cannot be returned does investor compensation step in, up to €20,000.
 
+![If an Austrian bank fails, €8,000 of cash in the clearing account is covered by the deposit guarantee (up to €100,000 per person per bank); €50,000 of shares in the Depot belong to you and should normally be returned, with investor compensation of up to €20,000 only if they cannot be; market losses are not covered](./img/bank-failure-protection.svg)
+
 > [!MISTAKE] "My shares are insured against losses up to €20,000"
 > No. Investor compensation does not cover market losses. If your shares fall from €20,000 to €5,000, nobody compensates you.
 

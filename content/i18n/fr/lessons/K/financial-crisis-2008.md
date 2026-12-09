@@ -59,6 +59,8 @@ L'Europe a ensuite connu sa propre crise des dettes souveraines, traitée dans l
 2. **« Sûr » peut être faux.** Des titres notés comme peu risqués se sont révélés très risqués. Les notations et les modèles ne sont pas des garanties.
 3. **La diversification aide, mais les actifs risqués ont tendance à baisser ensemble en cas de panique.** Les obligations d'État de qualité se sont comportées différemment : dans les données de Damodaran, les obligations du Trésor américain à 10 ans ont rapporté **+20,1 %** en 2008, alors que les actions américaines perdaient 36,6 % (catégorie M).
 
+![En 2008, 10 000 € en actions américaines (dividendes compris) sont tombés à environ 6 340 € (−36,6 %), la même somme en obligations du Trésor américain à 10 ans est montée à environ 12 010 € (+20,1 %), et moitié-moitié a fini à environ 9 175 €](../../../../lessons/K/img/shares-bonds-2008.svg)
+
 ## À retenir
 
 > [!TAKEAWAYS]

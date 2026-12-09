@@ -34,6 +34,8 @@ Am **6. September 2012** gab die EZB die technischen Merkmale der **Outright Mon
 
 In den folgenden Jahren senkte die EZB ihre Zinsen weiter. Ihr Einlagesatz fiel im Juli 2012 auf **0,00 %** und ab **Juni 2014** unter null (EZB-Leitzinsen), und Mitte 2014 begann sie mit umfangreichen Ankäufen von Vermögenswerten (Lektion 3).
 
+![Die Eurokrise: Im Juni 2010 wurde die vorübergehende EFSF eingerichtet; am 26. Juli 2012 sagte EZB-Präsident Mario Draghi, die EZB werde alles Nötige tun („whatever it takes“); OMT wurde am 6. September 2012 angekündigt, der dauerhafte ESM am 8. Oktober 2012 gegründet, und im Juni 2014 fiel der Einlagesatz der EZB unter null](../../../../lessons/L/img/euro-crisis-timeline.svg)
+
 ## Was Anleger lernen können
 
 1. **Staatsanleihen können riskant sein.** Anleihen einer Regierung des Euroraums sind nicht automatisch sicher.

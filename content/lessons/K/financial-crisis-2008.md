@@ -71,6 +71,8 @@ Europe later faced its own sovereign debt crisis, which Category L covers.
 2. **"Safe" can be wrong.** Securities rated as low risk turned out to be very risky. Ratings and models are not guarantees.
 3. **Diversification helps, but risky assets tend to fall together in a panic.** High-quality government bonds behaved differently: in Damodaran's data, 10-year US Treasury bonds returned **+20.1%** in 2008 while US shares lost 36.6% (Category M).
 
+![In 2008, €10,000 in US shares (with dividends) fell to about €6,340 (−36.6%), the same in 10-year US Treasury bonds rose to about €12,010 (+20.1%), and half in each ended at about €9,175](./img/shares-bonds-2008.svg)
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

@@ -35,6 +35,8 @@ La façon dont une entreprise fait face à l'inflation dépend de sa capacité �
 > - **L'entreprise A** a une marque forte et augmente ses prix de 10 % : chiffre d'affaires 110 M€, bénéfice 11 M€. Le bénéfice a suivi l'inflation.
 > - **L'entreprise B** est sur un marché très concurrentiel et ne peut augmenter ses prix que de 3 % : chiffre d'affaires 103 M€, bénéfice **4 M€**. Le bénéfice a chuté de 60 %.
 
+![Deux entreprises avec 100 M€ de chiffre d’affaires et 90 M€ de coûts subissent une hausse des coûts de 10 %, à 99 M€ : l’entreprise A augmente ses prix de 10 % et son bénéfice passe de 10 M€ à 11 M€ ; l’entreprise B ne peut les augmenter que de 3 %, et son bénéfice tombe de 10 M€ à 4 M€](../../../../lessons/L/img/pricing-power.svg)
+
 ## La déflation n'est pas une bonne nouvelle non plus
 
 L'objectif de la BCE est symétrique parce que la **baisse** des prix est aussi néfaste : les dettes s'alourdissent en termes réels et les gens repoussent leurs dépenses. Federal Reserve History décrit comment la déflation de la Grande Dépression a alourdi les dettes, réduit la consommation et poussé à la faillite des banques, des entreprises et des particuliers (catégorie K).

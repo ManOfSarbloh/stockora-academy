@@ -35,6 +35,8 @@ Après l'annonce d'une offre en numéraire à 30 €, les actions de la cible pe
 
 Vous pouvez soit **vendre tout de suite sur le marché** (prix certain, un peu plus bas), soit **apporter vos actions** et attendre (prix complet, si l'opération aboutit).
 
+![Une offre d’échange de 0,5 action de l’initiateur pour chaque action Alpenrad (fictive) vaut 0,5 × 60 € = 30 € avec l’initiateur à 60 €, mais seulement 25 € s’il tombe à 50 € ; après une offre en espèces de 30 €, la cible peut coter environ 2 % plus bas, à 29,40 €, en raison du délai de paiement et du risque d’échec de l’opération](../../../../lessons/V/img/exchange-offer.svg)
+
 ## Ce que la société cible doit vous dire
 
 > [!AUSTRIA] Les avis motivés

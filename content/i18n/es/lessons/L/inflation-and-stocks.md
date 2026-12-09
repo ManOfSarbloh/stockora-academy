@@ -35,6 +35,8 @@ Lo bien que una empresa lleve la inflación depende de si puede subir los precio
 > - La **empresa A** tiene una marca fuerte y sube los precios un 10 %: ingresos de 110 M€, beneficio de 11 M€. El beneficio siguió el ritmo de la inflación.
 > - La **empresa B** está en un mercado muy competitivo y solo puede subir los precios un 3 %: ingresos de 103 M€, beneficio de **4 M€**. El beneficio cayó un 60 %.
 
+![Dos empresas con ingresos de 100 M€ y costes de 90 M€ sufren una subida de costes del 10 % hasta 99 M€: la empresa A sube los precios un 10 % y su beneficio pasa de 10 M€ a 11 M€; la empresa B solo puede subirlos un 3 %, así que su beneficio cae de 10 M€ a 4 M€](../../../../lessons/L/img/pricing-power.svg)
+
 ## La deflación tampoco es una buena noticia
 
 El objetivo del BCE es simétrico porque los precios que **bajan** también hacen daño: las deudas pesan más en términos reales y la gente aplaza sus compras. Federal Reserve History describe cómo la deflación de la Gran Depresión aumentó la carga de las deudas, redujo el consumo y llevó a la quiebra a bancos, empresas y particulares (categoría K).

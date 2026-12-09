@@ -34,6 +34,8 @@ El **6 de septiembre de 2012**, el BCE anunció las características técnicas d
 
 En los años siguientes, el BCE siguió bajando sus tipos. Su tipo de la facilidad de depósito bajó al **0,00 %** en julio de 2012 y por debajo de cero desde **junio de 2014** (tipos de interés oficiales del BCE), y a mediados de 2014 empezó a comprar activos a gran escala (lección 3).
 
+![La crisis del euro: en junio de 2010 se creó la EFSF, temporal; el 26 de julio de 2012 el presidente del BCE, Mario Draghi, dijo que el BCE haría lo que fuera necesario («whatever it takes»); las OMT se anunciaron el 6 de septiembre de 2012, el MEDE permanente se creó el 8 de octubre de 2012 y el tipo de la facilidad de depósito del BCE bajó de cero en junio de 2014](../../../../lessons/L/img/euro-crisis-timeline.svg)
+
 ## Lo que pueden aprender los inversores
 
 1. **Los bonos del Estado pueden ser arriesgados.** Los bonos de un gobierno de la zona del euro no son seguros automáticamente.

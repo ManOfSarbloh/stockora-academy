@@ -35,6 +35,8 @@ Wie gut ein Unternehmen mit Inflation zurechtkommt, hängt davon ab, ob es seine
 > - **Unternehmen A** hat eine starke Marke und erhöht die Preise um 10 %: Umsatz 110 Mio. €, Gewinn 11 Mio. €. Der Gewinn hat mit der Inflation Schritt gehalten.
 > - **Unternehmen B** ist in einem hart umkämpften Markt und kann die Preise nur um 3 % erhöhen: Umsatz 103 Mio. €, Gewinn **4 Mio. €**. Der Gewinn ist um 60 % gefallen.
 
+![Zwei Unternehmen mit € 100 Mio. Umsatz und € 90 Mio. Kosten erleben einen Kostenanstieg um 10 % auf € 99 Mio.: Unternehmen A erhöht die Preise um 10 %, sein Gewinn steigt von € 10 Mio. auf € 11 Mio.; Unternehmen B kann die Preise nur um 3 % erhöhen, sein Gewinn fällt von € 10 Mio. auf € 4 Mio.](../../../../lessons/L/img/pricing-power.svg)
+
 ## Deflation ist auch keine gute Nachricht
 
 Das Ziel der EZB ist symmetrisch, weil auch **fallende** Preise schaden: Schulden werden real schwerer, und Menschen schieben Ausgaben auf. Federal Reserve History beschreibt, wie die Deflation in der Großen Depression die Schuldenlast erhöhte, den Konsum verringerte und Banken, Unternehmen und Privatpersonen in den Konkurs trieb (Kategorie K).

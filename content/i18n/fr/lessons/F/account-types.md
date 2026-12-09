@@ -22,6 +22,8 @@ Avec un **compte sur marge**, le courtier vous **prête** de l'argent pour achet
 
 Si les cours baissent suffisamment, le courtier lance un **appel de marge** : vous devez apporter de l'argent ou des titres. La SEC avertit qu'un courtier peut aussi **vendre vos titres sans vous prévenir**, éventuellement avec une perte importante. L'effet de levier est expliqué en détail dans la catégorie N.
 
+![5 000 € à vous plus 5 000 € empruntés achètent 10 000 € d’actions ; si elles montent de 20 % à 12 000 €, il vous reste environ 7 000 € (+40 %), et si elles baissent de 20 % à 8 000 €, il vous reste environ 3 000 € (−40 %), avant intérêts](../../../../lessons/F/img/margin-both-ways.svg)
+
 > [!WARNING]
 > Négocier sur marge peut vous faire perdre plus que prévu, très vite. Les débutants ne devraient pas utiliser de compte sur marge.
 

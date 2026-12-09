@@ -35,6 +35,8 @@ Dopo l'annuncio di un'offerta in contanti di 30 €, le azioni della società be
 
 Puoi **vendere subito sul mercato** (prezzo certo, leggermente più basso) oppure **aderire** e aspettare (prezzo pieno, se l'operazione si conclude).
 
+![Un'offerta di scambio di 0,5 azioni dell'offerente per ogni azione Alpenrad (immaginaria) vale 0,5 × 60 € = 30 € con l'offerente a 60 €, ma solo 25 € se l'offerente scende a 50 €; dopo un'offerta in contanti di 30 €, la società bersaglio può quotare circa il 2% in meno, a 29,40 €, per il tempo fino al pagamento e il rischio che l'operazione fallisca](../../../../lessons/V/img/exchange-offer.svg)
+
 ## Che cosa deve dirti la società bersaglio
 
 > [!AUSTRIA] Le dichiarazioni motivate

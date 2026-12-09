@@ -42,6 +42,8 @@ Les autorités et les économistes ont identifié plusieurs causes probables (Fe
 >
 > (Simple calcul, d'après les mouvements du Dow.)
 
+![10 000 € en actions qui ont chuté comme le Dow le 19 octobre 1987 (−22,6 %) valaient environ 7 740 € le soir même et environ 9 030 € deux séances plus tard, après la récupération de 57 % de la perte ; revenir à 10 000 € demandait une hausse d’environ 29 %](../../../../lessons/K/img/black-monday-10000.svg)
+
 ## Les réformes : les coupe-circuits
 
 Après le lundi noir, les autorités ont harmonisé la compensation entre les produits et introduit des **coupe-circuits** : des règles qui suspendent temporairement la négociation après des baisses exceptionnellement fortes. Federal Reserve History donne l'exemple américain actuel : la New York Stock Exchange suspend la négociation quand le S&P 500 baisse de **7 %, 13 % et 20 %**. Les Bourses européennes utilisent d'autres mécanismes, comme les interruptions de volatilité de la Bourse de Vienne (catégorie D).

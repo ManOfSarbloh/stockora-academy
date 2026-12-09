@@ -59,6 +59,8 @@ Más tarde, Europa sufrió su propia crisis de deuda soberana, que trata la cate
 2. **Lo «seguro» puede no serlo.** Valores calificados como de bajo riesgo resultaron ser muy arriesgados. Las calificaciones y los modelos no son garantías.
 3. **La diversificación ayuda, pero los activos de riesgo tienden a caer juntos en un pánico.** Los bonos de Estado de alta calidad se comportaron de otra forma: en los datos de Damodaran, los bonos del Tesoro de EE. UU. a 10 años rindieron un **+20,1 %** en 2008 mientras las acciones de EE. UU. perdían un 36,6 % (categoría M).
 
+![En 2008, 10.000 € en acciones de EE. UU. (con dividendos) cayeron a unos 6340 € (−36,6 %), lo mismo en bonos del Tesoro de EE. UU. a 10 años subió a unos 12.010 € (+20,1 %) y mitad y mitad terminó en unos 9175 €](../../../../lessons/K/img/shares-bonds-2008.svg)
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

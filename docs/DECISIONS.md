@@ -719,6 +719,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Times | US clock times are written the 24-hour way in the translations (16:00, 9:30), as in the other pictures; "4:00 p.m." has no letters the translation step counts as a word, so it is listed in the dictionary like "P/E" |
 | Translations | About 125 new strings in the lessons' terms (Volatilitätsunterbrechung, Fill-or-Kill, gleitender Durchschnittspreis, Verlustausgleichsoption in German; todo o nada and precio medio móvil in Spanish; tout ou rien, prix moyen pondéré and après-Bourse in French; prezzo medio ponderato di carico in Italian). Checked in all four languages; five strings were shortened so nothing runs past a box |
 
+## Pictures for a fourth set of 12 intermediate lessons (2026-12-09)
+
+| Topic | Decision |
+|---|---|
+| Lessons | black-monday-1987 (€10,000 to €7,740 and back to €9,030; +29% needed), dot-com-bubble (Nasdaq against S&P 500 in 2000), financial-crisis-2008 (shares −36.6%, Treasuries +20.1%, half and half), disclosure-duties (the 13 voting-rights thresholds and directors' dealings), takeover-offers-and-mergers (exchange ratio and the gap below a cash offer), pfof-and-investor-protection (cash and shares when a bank fails), inflation-and-stocks (pricing power), overconfidence (what trading cost men and women, Barber and Odean 2001; their 17.9% against 11.4% is already drawn in behavioural-finance-basics, so it is not repeated), foreign-brokers (working out the tax), day-trading-evidence (median and average loss), euro-crisis (2010 to 2014) and account-types (margin both ways), in all five languages |
+| Numbers | From each lesson's own example or sources, or arithmetic on them. The 2008 half-and-half mix (€9,175) is labelled as arithmetic only, and the euro crisis timeline shows only the dates the lesson names |
+| Red | Red marks the moment that clicks (the rise needed to recover, the half-and-half mix, "they belong to you", Draghi's words), never a loss. Three pictures from the previous set were corrected: the after-hours card no longer shows −5% in red (the open is red instead), the CFD line now reads as a statement about leverage, and the 2007–2009 label no longer puts −57% in red |
+| Translations | About 125 new strings in the lessons' terms (Einlagensicherung, Anlegerentschädigung, Preissetzungsmacht, Directors' Dealings in German; garantía de depósitos, poder de fijación de precios in Spanish; garantie des dépôts, pouvoir de fixation des prix, FESF and MES in French; indennizzo degli investitori, potere di prezzo in Italian). Checked in all four languages; labels that ran past a box were shortened, and two bar charts were rescaled |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

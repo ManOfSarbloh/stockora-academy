@@ -43,6 +43,8 @@ Secondo l'articolo 19 del MAR, le persone che esercitano **funzioni di amministr
 
 La FMA offre una banca dati per consultare queste comunicazioni.
 
+![In Austria chi raggiunge, supera o scende sotto il 4%, 5%, 10%, 15%, 20%, 25%, 30%, 35%, 40%, 45%, 50%, 75% o 90% dei diritti di voto di un emittente quotato deve comunicarlo entro due giorni di borsa; i dirigenti comunicano le proprie operazioni quando raggiungono 20.000 € in un anno, entro tre giorni lavorativi](../../../../lessons/R/img/major-holdings-thresholds.svg)
+
 > [!TIP] Come gli investitori usano l'informativa
 > - Leggi le comunicazioni ad hoc sul sito della società o tramite la Borsa.
 > - Verifica chi sono i grandi azionisti, e se stanno comprando o vendendo.

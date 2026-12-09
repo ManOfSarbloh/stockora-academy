@@ -31,6 +31,8 @@ Si aucun impôt autrichien n'est retenu :
 > Revenu net de capitaux : 1 500 − 400 + 200 = **1 300 €**.
 > Impôt autrichien à 27,5 % : 357,50 €, moins le crédit de 30 € = **327,50 €** à payer via la déclaration.
 
+![Des gains de 1 500 €, des pertes de 400 € et des dividendes de 200 € chez un courtier étranger donnent 1 300 € de revenus de capitaux nets ; l’impôt autrichien de 27,5 % s’élève à 357,50 €, moins 30 € de retenue à la source étrangère imputée, il reste 327,50 € à payer via la déclaration](../../../../lessons/Q/img/foreign-broker-tax.svg)
+
 ## Les fonds de capitalisation à l'étranger
 
 Les fonds et ETF de capitalisation génèrent chaque année des **revenus réputés distribués**, même sans versement (catégorie H). Avec une banque autrichienne, ils sont traités via la KESt ; avec un courtier étranger qui ne retient pas l'impôt autrichien, vous devez les déclarer vous-même, généralement à partir des données déclarées pour le fonds à l'OeKB.

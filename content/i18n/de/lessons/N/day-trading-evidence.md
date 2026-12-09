@@ -24,6 +24,8 @@ Die AMF schloss, dass die Studie das extrem hohe Risiko dieser Handelsformen bes
 >
 > Die Zahlen der AMF haben dieselbe Form: ein Medianverlust von 1.843 €, aber ein Durchschnittsverlust von 10.887 €. Ein solcher Abstand bedeutet, dass einige Kunden sehr große Summen verloren haben.
 
+![Fünf erfundene Kunden verlieren € 300, € 900, € 1.800, € 4.000 und € 48.000: Der Median-Verlust beträgt € 1.800, der Durchschnitt aber € 11.000, hochgezogen von einem sehr großen Verlust; die echten Zahlen der AMF haben dieselbe Form (Median € 1.843, Durchschnitt € 10.887)](../../../../lessons/N/img/median-vs-average-loss.svg)
+
 ## Die EU: 74–89 % der Konten verlieren (ESMA, 2018)
 
 Als die Europäische Wertpapier- und Marktaufsichtsbehörde CFDs 2018 beschränkte, verwies sie auf Analysen nationaler Aufsichtsbehörden in der ganzen EU: **74–89 % der Privatkundenkonten verlieren typischerweise Geld** mit CFDs, mit durchschnittlichen Verlusten je Kunde zwischen **1.600 € und 29.000 €**. Deshalb müssen CFD-Anbieter in der EU in einem standardisierten Risikohinweis angeben, wie viel Prozent ihrer Privatkundenkonten Geld verlieren (Lektion 7).

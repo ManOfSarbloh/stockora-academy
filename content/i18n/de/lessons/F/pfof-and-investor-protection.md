@@ -39,6 +39,8 @@ Denk daran: **Wertpapiere in deinem Depot gehören dir.** Bei einer Bankinsolven
 > - Die **Aktien** gehören dir und sollten zurückgegeben oder auf eine andere Bank übertragen werden.
 > - Nur wenn Aktien nicht zurückgegeben werden können, springt die Anlegerentschädigung ein, bis zu 20.000 €.
 
+![Geht eine österreichische Bank in Konkurs, ist ein Guthaben von € 8.000 auf dem Verrechnungskonto durch die Einlagensicherung gedeckt (bis € 100.000 pro Person und Bank); Aktien im Wert von € 50.000 im Depot gehören dir und sollten normalerweise zurückgegeben werden, die Anlegerentschädigung von bis zu € 20.000 greift nur, wenn das nicht geht; Kursverluste sind nicht gedeckt](../../../../lessons/F/img/bank-failure-protection.svg)
+
 > [!MISTAKE] „Meine Aktien sind bis 20.000 € gegen Verluste versichert“
 > Nein. Die Anlegerentschädigung deckt keine Marktverluste. Fallen deine Aktien von 20.000 € auf 5.000 €, entschädigt dich niemand.
 

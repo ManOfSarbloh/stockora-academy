@@ -22,6 +22,8 @@ En una **cuenta con margen** (margin account), el bróker te **presta** dinero p
 
 Si los precios bajan lo suficiente, el bróker te hace una **llamada de margen** (margin call): tienes que aportar dinero o valores. La SEC advierte que un bróker también puede **vender tus valores sin avisarte**, posiblemente con una pérdida considerable. El apalancamiento se explica a fondo en la categoría N.
 
+![5000 € propios más 5000 € prestados compran 10.000 € en acciones; si suben un 20 % hasta 12.000 €, te quedan unos 7000 € (+40 %), y si caen un 20 % hasta 8000 €, te quedan unos 3000 € (−40 %), antes de intereses](../../../../lessons/F/img/margin-both-ways.svg)
+
 > [!WARNING]
 > Negociar con margen puede hacerte perder más de lo que esperas, y muy rápido. Los principiantes no deberían usar cuentas con margen.
 

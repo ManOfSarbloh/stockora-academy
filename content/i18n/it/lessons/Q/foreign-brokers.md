@@ -31,6 +31,8 @@ Se non viene trattenuta alcuna imposta austriaca:
 > Redditi da capitale netti: 1.500 − 400 + 200 = **1.300 €**.
 > Imposta austriaca al 27,5%: 357,50 €, meno 30 € di credito = **327,50 €** da pagare tramite la dichiarazione dei redditi.
 
+![Guadagni di 1500 €, perdite di 400 € e dividendi di 200 € presso un broker estero danno 1300 € di redditi da capitale netti; l'imposta austriaca del 27,5% è di 357,50 €, meno 30 € di ritenuta estera accreditata, restano 327,50 € da pagare con la dichiarazione](../../../../lessons/Q/img/foreign-broker-tax.svg)
+
 ## Fondi ad accumulazione all'estero
 
 I fondi e gli ETF ad accumulazione generano ogni anno **redditi considerati distribuiti**, anche senza distribuzione (categoria H). Con una banca austriaca se ne occupa la KESt; con un broker estero che non trattiene l'imposta austriaca devi dichiararli tu, di solito in base ai dati comunicati per il fondo alla OeKB.

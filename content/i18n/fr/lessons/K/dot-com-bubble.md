@@ -26,6 +26,8 @@ translatedFrom: 2026-10-11
 >
 > (Simple calcul ; effets de change non pris en compte.)
 
+![10 000 € qui ont suivi le Nasdaq Composite, très technologique, depuis son sommet de mars 2000 valaient environ 5 530 € fin 2000 (−44,7 %) ; 10 000 € qui ont suivi le S&P 500, plus large, ont perdu environ 15 %, à environ 8 500 €](../../../../lessons/K/img/dot-com-concentration.svg)
+
 ## L'économie
 
 Les États-Unis sont entrés en récession de **mars à novembre 2001**, l'une des plus courtes jamais enregistrées selon le rapport du JEC. La Fed de San Francisco a noté que les dégâts économiques ont été plus légers que lors d'une récession moyenne, en grande partie parce que les consommateurs ont continué de dépenser, mais que **l'investissement des entreprises a bien plus chuté que d'habitude** : le boom de l'investissement de la fin des années 1990 était allé trop loin.

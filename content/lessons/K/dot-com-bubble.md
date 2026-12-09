@@ -40,6 +40,8 @@ In the late 1990s the internet was transforming business and daily life. Investo
 >
 > (Calculation only; currency effects ignored.)
 
+![€10,000 that followed the technology-heavy Nasdaq Composite from its March 2000 peak was worth about €5,530 at the end of 2000 (−44.7%); €10,000 that followed the broader S&P 500 lost about 15%, to about €8,500](./img/dot-com-concentration.svg)
+
 ## The economy
 
 The US entered a recession from **March to November 2001**, which the JEC report describes as one of the shortest on record. The San Francisco Fed noted that the economic damage was milder than the average recession, largely because consumers kept spending, but **business investment fell much more than usual**: the investment boom of the late 1990s had overshot.

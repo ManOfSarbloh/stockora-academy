@@ -26,6 +26,8 @@ Ende der 1990er-Jahre veränderte das Internet die Wirtschaft und den Alltag. An
 >
 > (Nur Rechnung; Währungseffekte nicht berücksichtigt.)
 
+![€ 10.000, die dem technologielastigen Nasdaq Composite ab seinem Hoch im März 2000 folgten, waren Ende 2000 rund € 5.530 wert (−44,7 %); € 10.000, die dem breiteren S&P 500 folgten, verloren rund 15 %, auf rund € 8.500](../../../../lessons/K/img/dot-com-concentration.svg)
+
 ## Die Wirtschaft
 
 Die USA erlebten von **März bis November 2001** eine Rezession, die der JEC-Bericht als eine der kürzesten der Geschichte beschreibt. Die San Francisco Fed stellte fest, dass der wirtschaftliche Schaden milder war als in einer durchschnittlichen Rezession, vor allem weil die Verbraucher weiter Geld ausgaben, aber **die Unternehmensinvestitionen fielen viel stärker als üblich**: Der Investitionsboom der späten 1990er-Jahre war übers Ziel hinausgeschossen.

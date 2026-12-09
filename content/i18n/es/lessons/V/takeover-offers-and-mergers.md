@@ -35,6 +35,8 @@ Tras anunciarse una oferta en efectivo de 30 €, las acciones de la empresa obj
 
 Puedes **vender ya en el mercado** (un precio seguro, algo más bajo) o **acudir a la oferta** y esperar (el precio completo, si la operación sale adelante).
 
+![Una oferta de canje de 0,5 acciones del oferente por cada acción de Alpenrad (ficticia) vale 0,5 × 60 € = 30 € con el oferente a 60 €, pero solo 25 € si el oferente cae a 50 €; tras una oferta en efectivo de 30 €, la empresa objetivo puede cotizar alrededor de un 2 % por debajo, a 29,40 €, por el tiempo hasta el pago y el riesgo de que la operación fracase](../../../../lessons/V/img/exchange-offer.svg)
+
 ## Lo que te tiene que decir la empresa objetivo
 
 > [!AUSTRIA] Informes motivados

@@ -61,6 +61,8 @@ Under Article 19 MAR, people with **managerial responsibilities** at an issuer, 
 
 The FMA offers a database to search these reports.
 
+![In Austria anyone whose voting rights in a listed issuer reach, exceed or fall below 4%, 5%, 10%, 15%, 20%, 25%, 30%, 35%, 40%, 45%, 50%, 75% or 90% must report it within two trading days; managers report their own trades once they reach €20,000 in a year, within three business days](./img/major-holdings-thresholds.svg)
+
 > [!TIP] How investors use disclosures
 > - Read ad hoc announcements on the company's website or via the exchange.
 > - Check who the large shareholders are, and whether they are buying or selling.

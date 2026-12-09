@@ -39,6 +39,8 @@ N'oubliez pas : **les titres de votre compte-titres vous appartiennent.** En cas
 > - Les **actions** sont à vous et devraient vous être restituées ou transférées dans une autre banque.
 > - Ce n'est que si les actions ne peuvent pas être restituées que l'indemnisation des investisseurs intervient, jusqu'à 20 000 €.
 
+![Si une banque autrichienne fait faillite, 8 000 € d’espèces sur le compte espèces sont couverts par la garantie des dépôts (jusqu’à 100 000 € par personne et par banque) ; 50 000 € d’actions sur le compte-titres vous appartiennent et doivent normalement vous être restitués, l’indemnisation des investisseurs, jusqu’à 20 000 €, n’intervenant que s’ils ne peuvent pas l’être ; les pertes de marché ne sont pas couvertes](../../../../lessons/F/img/bank-failure-protection.svg)
+
 > [!MISTAKE] « Mes actions sont assurées contre les pertes jusqu'à 20 000 € »
 > Non. L'indemnisation des investisseurs ne couvre pas les pertes de marché. Si vos actions passent de 20 000 € à 5 000 €, personne ne vous indemnise.
 

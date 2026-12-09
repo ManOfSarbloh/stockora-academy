@@ -34,6 +34,8 @@ Il **6 settembre 2012** la BCE annunciò le caratteristiche tecniche delle **Out
 
 Negli anni successivi la BCE tagliò ulteriormente i tassi. Il tasso sui depositi presso la banca centrale scese allo **0,00%** nel luglio 2012 e sotto zero dal **giugno 2014** (tassi di riferimento della BCE), e a metà 2014 la BCE avviò acquisti di attività su larga scala (lezione 3).
 
+![La crisi dell'euro: nel giugno 2010 nasce l'EFSF, temporaneo; il 26 luglio 2012 il presidente della BCE Mario Draghi dice che la BCE farà tutto il necessario («whatever it takes»); le OMT vengono annunciate il 6 settembre 2012, il MES permanente nasce l'8 ottobre 2012 e il tasso sui depositi della BCE scende sotto zero nel giugno 2014](../../../../lessons/L/img/euro-crisis-timeline.svg)
+
 ## Che cosa possono imparare gli investitori
 
 1. **I titoli di Stato possono essere rischiosi.** Le obbligazioni di un governo dell'area dell'euro non sono automaticamente sicure.
