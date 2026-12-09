@@ -15,6 +15,8 @@ Les bonnes habitudes comptent plus que n'importe quel outil (catégorie O). Cett
 5. **Est-ce cohérent avec votre plan ?** Comparez avec vos objectifs, votre horizon de placement et votre tolérance au risque (catégorie M).
 6. **Attendez un jour.** L'urgence est un signal d'alerte de fraude et une source de biais (catégories O et T).
 
+![Six étapes avant d’agir sur un tuyau : qui le propose (base de données et liste d’alerte de la FMA), de quoi il s’agit exactement, s’il s’agit d’information, d’opinion ou de publicité, ce que dit l’original, si cela correspond à votre plan, et attendre un jour](../../../../lessons/W/img/research-six-steps.svg)
+
 ## Quand vous examinez une entreprise
 
 | Étape | Ce qu'il faut regarder | Catégorie |

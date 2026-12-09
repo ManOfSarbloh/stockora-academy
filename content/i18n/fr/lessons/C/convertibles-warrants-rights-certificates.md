@@ -27,6 +27,8 @@ Un **warrant** (en allemand : Optionsschein) donne le droit, sans y être tenu, 
 > - Si l'action monte à **60 €** avant l'expiration, le droit d'acheter à 50 € vaut environ **10 €**.
 > - Si l'action reste sous 50 € jusqu'à l'expiration, personne n'utiliserait ce droit, et le warrant expire **sans valeur**.
 
+![Un bon de souscription donne le droit d’acheter une action à 50 € jusqu’à la fin de l’année prochaine ; avec l’action à 45 €, l’exercer ne rapporte rien, si l’action monte à 60 € le droit vaut environ 10 €, et si elle reste sous 50 € jusqu’à l’échéance, le bon expire sans valeur](../../../../lessons/C/img/warrant-value.svg)
+
 ## Les droits de souscription
 
 Quand une entreprise émet de nouvelles actions lors d'une augmentation de capital, les actionnaires existants reçoivent souvent des **droits préférentiels de souscription** (en allemand : Bezugsrechte) : le droit d'acheter les nouvelles actions avant tout le monde, en proportion de ce qu'ils possèdent déjà. Cela les protège de la dilution. Les droits de souscription peuvent souvent être négociés, si bien que les actionnaires qui ne veulent pas acheter peuvent plutôt vendre leurs droits (catégorie V).

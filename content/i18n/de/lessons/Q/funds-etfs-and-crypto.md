@@ -35,6 +35,8 @@ Das BMF erklärt, dass Einkünfte aus Kryptowährungen seit **1. März 2022** zu
 
 Kategorie U erklärt, was Kryptowährungen sind und welche Risiken sie haben.
 
+![Krypto-Steuer in Österreich: Bis 28. Februar 2021 angeschaffte Kryptowährungen sind Altvermögen nach den bisherigen Regeln; seit 1. März 2022 sind Einkünfte aus neueren Kapitaleinkünfte mit 27,5 %, und ab 2024 behalten österreichische Krypto-Dienstleister die KESt ein](../../../../lessons/Q/img/crypto-tax-timeline.svg)
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

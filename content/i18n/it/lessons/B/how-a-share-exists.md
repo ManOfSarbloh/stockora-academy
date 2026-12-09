@@ -33,6 +33,8 @@ Ogni anello tiene le registrazioni di ciò che detiene per l'anello successivo. 
 > - presso il CSD, il conto della banca depositaria del tuo broker aumenta di 50 azioni (insieme alle azioni di tutti gli altri suoi clienti);
 > - non viene stampato né spedito nulla.
 
+![La catena dietro un'azione: tu, il tuo broker (il tuo conto titoli mostra 50 azioni), la banca depositaria del broker se ne usa una, il depositario centrale (OeKB CSD in Austria) e la società emittente; dopo il regolamento il conto della depositaria presso il depositario centrale aumenta di 50 azioni, e nulla viene stampato](../../../../lessons/B/img/share-account-chain.svg)
+
 ## Dove si colloca il libro dei soci?
 
 Per le **azioni nominative**, la società tiene anche un **libro dei soci** con i nomi dei suoi azionisti. In Austria, nei confronti della società conta come azionista solo chi è iscritto nel libro. Per le società quotate con azioni al portatore non c'è un registro nominativo, ed è la catena dei conti a dimostrare la proprietà.

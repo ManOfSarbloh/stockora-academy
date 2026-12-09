@@ -20,6 +20,8 @@ La propia descripción del BCE de los canales principales:
 > [!NOTE] Retrasos largos, variables e inciertos
 > El BCE subraya que la transmisión se caracteriza por **retrasos largos, variables e inciertos**, lo que hace difícil predecir el efecto exacto de una decisión. Por eso el BCE apunta a la inflación a **medio plazo** y no mes a mes.
 
+![Cómo funciona la política monetaria, paso a paso: cambian los tipos oficiales, los tipos del mercado y de los bancos les siguen, cambian las expectativas, se ajustan los precios de los activos y el tipo de cambio, cambian las decisiones de ahorro e inversión y, al final, la demanda y los precios; los mercados reaccionan en segundos, la economía con retrasos largos y variables](../../../../lessons/L/img/transmission-chain.svg)
+
 ## Por qué los mercados reaccionan al instante
 
 La economía responde despacio, pero los mercados responden en segundos, porque los precios reflejan expectativas. Un cambio de tipos por sorpresa, o un cambio en lo que el banco central indica sobre el futuro, cambia al instante las tasas de descuento que aplican los inversores (lección 1) y las expectativas de crecimiento.

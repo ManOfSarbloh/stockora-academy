@@ -20,6 +20,8 @@ La descrizione della BCE stessa dei principali canali:
 > [!NOTE] Ritardi lunghi, variabili e incerti
 > La BCE sottolinea che la trasmissione è caratterizzata da **ritardi lunghi, variabili e incerti**, il che rende difficile prevedere l'effetto preciso di una decisione. Ecco perché la BCE punta all'obiettivo di inflazione nel **medio termine** anziché mese per mese.
 
+![Come funziona la politica monetaria, passo dopo passo: cambiano i tassi ufficiali, seguono i tassi di mercato e delle banche, cambiano le aspettative, si adeguano i prezzi delle attività e il cambio, cambiano le decisioni di risparmio e investimento e infine domanda e prezzi; i mercati reagiscono in secondi, l'economia con ritardi lunghi e variabili](../../../../lessons/L/img/transmission-chain.svg)
+
 ## Perché i mercati reagiscono subito
 
 L'economia risponde lentamente, ma i mercati rispondono in pochi secondi, perché i prezzi riflettono le aspettative. Una variazione dei tassi a sorpresa, o un cambiamento di ciò che la banca centrale segnala sul futuro, modifica all'istante i tassi di attualizzazione che applicano gli investitori (lezione 1) e le aspettative di crescita.

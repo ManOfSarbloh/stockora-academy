@@ -22,6 +22,8 @@ Les indices sont révisés régulièrement : des entreprises sont ajoutées ou r
 > [!EXAMPLE]
 > Une entreprise entre dans un indice avec effet après la clôture d'un troisième vendredi. Les fonds indiciels qui répliquent cet indice doivent détenir l'action d'ici là. Beaucoup d'entre eux achètent lors de l'**enchère de clôture** ce jour-là ; l'action peut donc connaître un volume très élevé à la clôture, plusieurs fois son volume quotidien habituel.
 
+![Chaque année, les troisièmes vendredis de mars, juin, septembre et décembre sont des jours de règlement final des futures sur l’EURO STOXX 50 chez Eurex ; le comité de l’ATX décide des changements de composition en mars et en septembre](../../../../lessons/E/img/expiry-calendar.svg)
+
 ## Ce que cela signifie pour vous
 
 Pour les investisseurs de long terme, ces jours n'ont généralement pas beaucoup d'importance. Mais sachez que les cours autour de l'enchère de clôture de ces vendredis peuvent être influencés par de gros ordres mécaniques, et non par des nouvelles sur l'entreprise.

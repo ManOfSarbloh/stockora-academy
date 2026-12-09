@@ -15,6 +15,8 @@ Gute Gewohnheiten zählen mehr als jedes einzelne Tool (Kategorie O). Diese Lekt
 5. **Passt es zu deinem Plan?** Vergleiche mit deinen Zielen, deinem Anlagehorizont und deiner Risikobereitschaft (Kategorie M).
 6. **Warte einen Tag.** Dringlichkeit ist ein Warnsignal für Betrug und eine Quelle von Denkfehlern (Kategorien O und T).
 
+![Sechs Schritte, bevor du auf einen Anlagetipp reagierst: wer ihn anbietet (FMA-Datenbank und Warnliste), was es genau ist, ob es Nachricht, Meinung oder Werbung ist, was das Original sagt, ob es zu deinem Plan passt, und einen Tag warten](../../../../lessons/W/img/research-six-steps.svg)
+
 ## Wenn du dir ein Unternehmen anschaust
 
 | Schritt | Worauf du schaust | Kategorie |

@@ -35,6 +35,8 @@ El BMF explica que desde el **1 de marzo de 2022** los rendimientos de las cript
 
 La categoría U explica qué son las criptomonedas y cuáles son sus riesgos.
 
+![Impuestos sobre criptoactivos en Austria: las criptomonedas adquiridas hasta el 28 de febrero de 2021 son posiciones antiguas con las reglas anteriores; desde el 1 de marzo de 2022, los rendimientos de las más recientes son rendimientos del capital al 27,5 %, y desde 2024 los proveedores austriacos retienen la KESt](../../../../lessons/Q/img/crypto-tax-timeline.svg)
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

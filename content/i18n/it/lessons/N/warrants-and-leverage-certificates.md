@@ -30,6 +30,8 @@ Le banche offrono molti tipi di certificati a leva, con nomi e meccanismi che va
 > [!EXAMPLE] Un certificato knock-out, passo dopo passo
 > Un esempio inventato: un’azione costa 100 € e un certificato knock-out long su di essa ha la barriera a 90 €, quindi costa circa 10 € (la distanza dalla barriera più la commissione dell’emittente). Se l’azione sale del 5% a 105 €, il certificato vale circa 15 €: **+50%**. Se l’azione scende a 90 €, la barriera viene toccata e il certificato termina: a seconda delle condizioni non ricevi nulla o un piccolo valore residuo, anche se l’azione risale il giorno dopo. Le regole esatte sono nel KID e nelle condizioni del prodotto.
 
+![Un certificato knock-out long inventato su un'azione da 100 € con barriera a 90 € costa circa 10 €; se l'azione sale del 5% a 105 € vale circa 15 € (+50%); se scende a 90 € la barriera viene toccata e il certificato termina, con nulla o un piccolo valore residuo](../../../../lessons/N/img/knock-out-certificate.svg)
+
 ## Usare il KID
 
 La Zertifikate-Lupe della FMA spiega tre parti del KID che aiutano a confrontare i prodotti:

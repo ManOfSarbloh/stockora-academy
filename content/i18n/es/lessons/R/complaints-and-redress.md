@@ -6,6 +6,8 @@ translatedFrom: 2026-10-12
 
 La mayoría de los problemas con bancos y brókeres, como comisiones equivocadas, una orden mal ejecutada o un asesoramiento inadecuado, tienen solución. Conocer el orden correcto de los pasos ahorra tiempo.
 
+![Una reclamación en cuatro pasos: primero escribir al banco o la empresa con tus documentos y tu propuesta; luego la Bankenschlichtung, gratuita, para bancos austriacos; la FMA, que comprueba las normas pero no concede indemnizaciones; y un abogado o los tribunales para pérdidas mayores, con plazos](../../../../lessons/R/img/complaint-steps.svg)
+
 ## Paso 1: reclama a la empresa
 
 Escribe al banco o a la empresa de inversión, describe el problema, adjunta documentos (notas de operaciones, extractos, correspondencia) y di qué solución esperas. Guarda copias y apunta las fechas. Tanto la FMA como el servicio de conciliación bancaria esperan que primero lo hayas intentado por esta vía.

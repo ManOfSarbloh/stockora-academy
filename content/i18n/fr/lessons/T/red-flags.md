@@ -21,6 +21,8 @@ La FMA conseille aussi : n'investissez que dans des produits que vous **comprene
 > [!WARNING] N'installez jamais de logiciel d'accès à distance pour un « conseiller en investissement »
 > L'accès à distance permet à un inconnu de contrôler votre ordinateur et, potentiellement, votre banque en ligne. Aucune entreprise d'investissement légitime n'en a besoin.
 
+![Les signaux d’alerte de fraude de la FMA : des rendements exceptionnellement élevés ou apparemment sans risque, la pression du temps, un contact uniquement par messagerie, la demande d’installer un logiciel d’accès à distance et la demande de partager mots de passe ou codes](../../../../lessons/T/img/fma-warning-signs.svg)
+
 ## Les contacts non sollicités
 
 La FMA a averti en 2018 de ne jamais conclure d'opérations financières si un prestataire vous avait contacté **sans sollicitation** par téléphone, fax ou e-mail, qualifiant ce démarchage non sollicité d'**interdit par la loi en Autriche** et de signe certain d'intentions frauduleuses.

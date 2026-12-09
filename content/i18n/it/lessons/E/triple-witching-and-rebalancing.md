@@ -22,6 +22,8 @@ Gli indici vengono rivisti regolarmente: si aggiungono o si tolgono società e s
 > [!EXAMPLE]
 > Una società viene aggiunta a un indice con effetto dopo la chiusura di un terzo venerdì. I fondi indicizzati che replicano quell'indice devono possedere l'azione entro quel momento. Molti di loro comprano nell'**asta di chiusura** di quel giorno, quindi l'azione può registrare in chiusura un volume molto alto, molte volte il suo volume giornaliero normale.
 
+![Ogni anno i terzi venerdì di marzo, giugno, settembre e dicembre sono giorni di regolamento finale dei future sull'EURO STOXX 50 su Eurex; il comitato dell'ATX decide le modifiche alla composizione a marzo e settembre](../../../../lessons/E/img/expiry-calendar.svg)
+
 ## Che cosa significa per te
 
 Per chi investe a lungo termine, questi giorni di solito contano poco. Ma tieni presente che i prezzi intorno all'asta di chiusura di questi venerdì possono essere influenzati da grandi ordini meccanici, non da notizie sulla società.

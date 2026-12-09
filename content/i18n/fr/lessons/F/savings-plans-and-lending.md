@@ -34,6 +34,8 @@ Comme vous investissez **le même montant** à chaque fois, vous achetez automat
 
 **Les coûts comptent :** les frais par exécution d'un plan d'épargne peuvent représenter un pourcentage élevé de petits montants. Des frais de 1,50 € sur un achat mensuel de 25 €, c'est 6 % de chaque versement.
 
+![Des frais de 1,50 € par achat du plan d’épargne représentent 6 % d’un versement mensuel de 25 €, 3 % de 50 €, 1,5 % de 100 € et 0,3 % de 500 €](../../../../lessons/F/img/savings-plan-fees.svg)
+
 ## Le prêt de titres
 
 Le **prêt de titres** consiste à prêter des titres à quelqu'un pour une période, généralement contre une garantie et une rémunération ; l'emprunteur doit ensuite restituer des titres de même nature et en même nombre. Les emprunteurs utilisent souvent les actions empruntées pour des **ventes à découvert** (catégorie N).

@@ -22,6 +22,8 @@ Los índices se revisan con regularidad: se añaden o se quitan empresas y se aj
 > [!EXAMPLE]
 > Una empresa entra en un índice con efecto tras el cierre de un tercer viernes. Los fondos indexados que siguen ese índice tienen que tener la acción para entonces. Muchos compran en la **subasta de cierre** de ese día, así que la acción puede tener un volumen enorme al cierre, muchas veces su volumen diario normal.
 
+![Cada año, los terceros viernes de marzo, junio, septiembre y diciembre son días de liquidación final de los futuros sobre el EURO STOXX 50 en Eurex; el comité del ATX decide los cambios de composición en marzo y septiembre](../../../../lessons/E/img/expiry-calendar.svg)
+
 ## Qué significa para ti
 
 Para los inversores a largo plazo, estos días no suelen importar mucho. Pero ten en cuenta que los precios en torno a la subasta de cierre de esos viernes pueden estar influidos por grandes órdenes mecánicas, no por noticias de la empresa.

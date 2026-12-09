@@ -755,6 +755,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Sector names | The GICS sectors use each translated lesson's own names (Roh-, Hilfs- und Betriebsstoffe, Consumo discrecional, Biens de consommation de base, Beni di prima necessità) |
 | Translations | About 190 new strings. "Cash" was already used in the balance-sheet picture (Kassa in German), so the four-assets card uses "Cash and deposits". Checked in all four languages; long labels were shortened |
 
+## Pictures for 8 more advanced and 4 more beginner lessons (2026-12-09)
+
+| Topic | Decision |
+|---|---|
+| Lessons | how-a-share-exists (the chain of accounts), overnight-trading (Nasdaq's 23/5 day in New York and Vienna time), warrants-and-leverage-certificates (a knock-out certificate), tick-sizes-lots-and-fees (€0.01 and €0.05 steps), triple-witching-and-rebalancing (third Fridays and ATX reviews), monetary-policy-transmission (six steps), funds-etfs-and-crypto (crypto tax dates), convertibles-warrants-rights-certificates (a warrant at €45, €60 and below €50), red-flags (the FMA's five warning signs), complaints-and-redress (four steps), research-routine (six steps before acting) and savings-plans-and-lending (a €1.50 fee on €25 to €500), in all five languages |
+| Numbers | From each lesson. The Nasdaq picture uses 24-hour times and says that Vienna is usually six hours ahead (a few weeks a year the gap is five hours); the savings-plan fee bars beyond €25 are arithmetic on the lesson's €1.50 |
+| Translations | About 150 new strings in the lessons' terms (Depotbank and Zentralverwahrer, Optionsschein, Altvermögen and Neuvermögen, Bankenschlichtung kept as the name in every language). Checked in all four languages; long labels were shortened |
+| Still without pictures | 14 intermediate lessons (mostly behaviour and Chart School routines), 1 advanced (high-frequency trading) and 15 beginner lessons, where a drawing would add little to the text |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

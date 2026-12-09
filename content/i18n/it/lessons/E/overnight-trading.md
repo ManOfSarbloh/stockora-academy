@@ -13,6 +13,8 @@ Secondo il Nasdaq, la negoziazione sul Nasdaq Stock Market va ora dalle **21:00 
 > [!VERIFY]
 > Questa sezione è stata aggiornata nel dicembre 2026, all'avvio della negoziazione 23/5 del Nasdaq. Quali azioni si negoziano di notte, e con quali tipi di ordine, dipende dalla Borsa e dal tuo broker: consulta le loro pagine ufficiali.
 
+![La giornata 23/5 del Nasdaq in ora di New York: sessione notturna 21:00–4:00 (nuova dal 6 dicembre 2026), sessione mattutina 4:00–9:30, sessione regolare 9:30–16:00, sessione serale 16:00–20:00 e una pausa di un'ora 20:00–21:00; Vienna è di solito sei ore avanti](../../../../lessons/E/img/nasdaq-23-5-day.svg)
+
 ## Perché orari più lunghi?
 
 - **Investitori globali:** le persone in Asia e in Europa vogliono negoziare azioni statunitensi durante il proprio giorno.

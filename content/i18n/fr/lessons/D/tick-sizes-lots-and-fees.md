@@ -24,6 +24,8 @@ Les pas de cotation comptent plus qu'il n'y paraît :
 >
 > (Ces chiffres ne font qu'illustrer le principe ; les valeurs exactes proviennent des tables officielles des pas de cotation.)
 
+![Deux actions à environ 25 € : une grande valeur très liquide pourrait coter par pas de 0,01 € (25,00 €, 25,01 €, 25,02 €…), une petite société peu échangée par pas de 0,05 € (25,00 €, 25,05 €, 25,10 €…) ; selon MiFID II, le pas dépend du prix et de la liquidité](../../../../lessons/D/img/tick-ladders.svg)
+
 ## La quotité : la quantité minimale
 
 Sur la plupart des Bourses européennes, vous pouvez acheter **une seule action**. Certains marchés, en revanche, se négocient par **lots** ou unités de négociation fixes : vous ne pouvez acheter que des multiples d'un nombre d'actions fixé. Quand c'est le cas, c'est indiqué sur les pages pays de Bourses du monde.

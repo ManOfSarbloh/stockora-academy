@@ -35,6 +35,8 @@ Il BMF spiega che dal **1° marzo 2022** i redditi da criptovalute fanno parte d
 
 La categoria U spiega che cosa sono le criptovalute e quali rischi comportano.
 
+![Fisco sulle cripto in Austria: le criptovalute acquistate fino al 28 febbraio 2021 sono posizioni vecchie con le regole precedenti; dal 1 marzo 2022 i redditi di quelle più recenti sono redditi da capitale tassati al 27,5%, e dal 2024 i fornitori austriaci trattengono la KESt](../../../../lessons/Q/img/crypto-tax-timeline.svg)
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

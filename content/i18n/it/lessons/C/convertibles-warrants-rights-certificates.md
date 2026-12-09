@@ -27,6 +27,8 @@ Un **warrant** (in tedesco: Optionsschein) dà il diritto, ma non l'obbligo, di 
 > - Se l'azione sale a **60 €** prima della scadenza, il diritto di comprare a 50 € vale circa **10 €**.
 > - Se l'azione resta sotto i 50 € fino alla scadenza, nessuno userebbe il diritto, e il warrant scade **senza valore**.
 
+![Un warrant dà il diritto di comprare un'azione a 50 € fino alla fine del prossimo anno; con l'azione a 45 € usarlo non rende nulla, se l'azione sale a 60 € il diritto vale circa 10 € e se resta sotto 50 € fino alla scadenza il warrant scade senza valore](../../../../lessons/C/img/warrant-value.svg)
+
 ## I diritti di opzione
 
 Quando una società emette nuove azioni con un aumento di capitale, gli azionisti esistenti ricevono spesso dei **diritti di opzione** (in tedesco: Bezugsrechte): il diritto di comprare le nuove azioni prima di chiunque altro, in proporzione a quanto già possiedono. Questo li protegge dalla diluizione. I diritti di opzione si possono spesso negoziare, quindi gli azionisti che non vogliono comprare possono invece vendere i loro diritti (categoria V).

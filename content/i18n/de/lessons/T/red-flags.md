@@ -21,6 +21,8 @@ Die FMA rät außerdem: Investiere nur in Produkte, die du **verstehst**, prüfe
 > [!WARNING] Installiere nie Fernwartungssoftware für einen „Anlageberater“
 > Fernzugriff lässt eine fremde Person deinen Computer steuern und möglicherweise dein Online-Banking. Keine seriöse Wertpapierfirma braucht das.
 
+![Die Warnsignale der FMA für Anlagebetrug: außergewöhnlich hohe oder scheinbar risikolose Renditen, Zeitdruck, Kontakt nur über Messengerdienste, die Aufforderung, Fernwartungssoftware zu installieren, und die Aufforderung, Passwörter oder Zugangscodes zu teilen](../../../../lessons/T/img/fma-warning-signs.svg)
+
 ## Unaufgeforderte Kontaktaufnahme
 
 Die FMA warnte 2018, nie Finanzgeschäfte abzuschließen, wenn ein Anbieter dich **unaufgefordert** per Telefon, Fax oder E-Mail kontaktiert hat. Sie beschrieb dieses „Cold Calling“ als **in Österreich gesetzlich verboten** und als sicheres Warnsignal für betrügerische Absichten.

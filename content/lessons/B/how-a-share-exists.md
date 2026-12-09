@@ -45,6 +45,8 @@ Each link keeps records of what it holds for the next one. Your broker's records
 > - at the CSD, the account of your broker's custodian increases by 50 shares (together with all its other clients' shares);
 > - nothing is printed and nothing is posted.
 
+![The chain behind a share: you, your broker (your Depot shows 50 shares), the broker’s custodian bank if it uses one, the central securities depository (OeKB CSD in Austria) and the issuing company; after settlement the custodian’s account at the CSD rises by 50 shares, and nothing is printed](./img/share-account-chain.svg)
+
 ## Where does the share register fit in?
 
 For **registered shares**, the company also keeps a **share register** with the names of its shareholders. In Austria, only the person entered in the register counts as a shareholder towards the company. For listed companies with bearer shares, there is no register by name, and the chain of accounts is what proves ownership.

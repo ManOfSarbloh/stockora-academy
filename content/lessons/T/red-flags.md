@@ -37,6 +37,8 @@ The FMA also advises: invest only in products you **understand**, check the **pr
 > [!WARNING] Never install remote access software for an "investment adviser"
 > Remote access lets a stranger control your computer and, potentially, your online banking. No legitimate investment firm needs it.
 
+![The FMA’s warning signs of investment fraud: exceptionally high or seemingly risk-free returns, time pressure, contact only through messenger services, requests to install remote access software, and requests to share passwords or login codes](./img/fma-warning-signs.svg)
+
 ## Unsolicited contact
 
 The FMA warned in 2018 never to conclude financial transactions if a provider contacted you **unsolicited** by phone, fax or email, describing such "cold calling" as **prohibited by law in Austria** and a sure warning sign of fraudulent intentions.

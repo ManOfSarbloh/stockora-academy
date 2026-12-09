@@ -34,6 +34,8 @@ Como inviertes **la misma cantidad** cada vez, compras automáticamente **más p
 
 **Los costes importan:** las comisiones por cada ejecución de un plan de ahorro pueden ser un porcentaje grande de cantidades pequeñas. Una comisión de 1,50 € sobre una compra mensual de 25 € es el 6 % de cada pago.
 
+![Una comisión de 1,50 € por compra del plan de ahorro es un 6 % de una aportación mensual de 25 €, un 3 % de 50 €, un 1,5 % de 100 € y un 0,3 % de 500 €](../../../../lessons/F/img/savings-plan-fees.svg)
+
 ## Préstamo de valores
 
 El **préstamo de valores** consiste en prestar valores a otra persona durante un tiempo, normalmente a cambio de garantías y de una comisión; quien los toma prestados debe devolver después valores del mismo tipo y número. Quienes toman acciones prestadas suelen usarlas para **ventas en corto** (categoría N).

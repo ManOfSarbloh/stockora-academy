@@ -34,6 +34,8 @@ Weil du jedes Mal **denselben Betrag** investierst, kaufst du automatisch **mehr
 
 **Kosten zählen:** Gebühren je Sparplanausführung können bei kleinen Beträgen einen großen Prozentsatz ausmachen. 1,50 € Gebühr auf einen monatlichen Kauf von 25 € sind 6 % jeder Einzahlung.
 
+![Eine Gebühr von € 1,50 je Sparplan-Kauf sind 6 % bei € 25 im Monat, 3 % bei € 50, 1,5 % bei € 100 und 0,3 % bei € 500](../../../../lessons/F/img/savings-plan-fees.svg)
+
 ## Wertpapierleihe
 
 **Wertpapierleihe** bedeutet, Wertpapiere für eine Zeit an jemand anderen zu verleihen, meist gegen Sicherheiten und eine Gebühr; der Entleiher muss später Wertpapiere derselben Art und Anzahl zurückgeben. Entleiher nutzen geliehene Aktien oft für **Leerverkäufe** (Kategorie N).

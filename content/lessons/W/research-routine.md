@@ -29,6 +29,8 @@ Good habits matter more than any single tool (Category O). This lesson puts the 
 5. **Does it fit your plan?** Compare with your goals, time horizon and risk tolerance (Category M).
 6. **Wait a day.** Urgency is a fraud red flag and a source of bias (Categories O and T).
 
+![Six steps before acting on an investment tip: who is offering it (FMA database and warning list), what exactly it is, whether it is news, opinion or advertising, what the original says, whether it fits your plan, and waiting a day](./img/research-six-steps.svg)
+
 ## When you look at a company
 
 | Step | What to look at | Category |

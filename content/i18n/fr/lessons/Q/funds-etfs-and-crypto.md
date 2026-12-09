@@ -35,6 +35,8 @@ Le BMF explique que, depuis le **1er mars 2022**, les revenus des cryptomonnaies
 
 La catégorie U explique ce que sont les cryptomonnaies et leurs risques.
 
+![Fiscalité des crypto-actifs en Autriche : les cryptomonnaies acquises jusqu’au 28 février 2021 sont des avoirs anciens soumis aux anciennes règles ; depuis le 1 mars 2022, les revenus des plus récentes sont des revenus de capitaux imposés à 27,5 %, et depuis 2024 les prestataires autrichiens retiennent la KESt](../../../../lessons/Q/img/crypto-tax-timeline.svg)
+
 ## À retenir
 
 > [!TAKEAWAYS]

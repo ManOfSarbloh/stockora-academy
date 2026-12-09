@@ -34,6 +34,8 @@ Poiché investi ogni volta lo **stesso importo**, compri automaticamente **più 
 
 **I costi contano:** le commissioni per ogni esecuzione del piano possono essere una percentuale elevata di piccoli importi. Una commissione di 1,50 € su un acquisto mensile di 25 € è il 6% di ogni versamento.
 
+![Una commissione di 1,50 € per acquisto del piano di accumulo è il 6% di un versamento mensile di 25 €, il 3% di 50 €, l'1,5% di 100 € e lo 0,3% di 500 €](../../../../lessons/F/img/savings-plan-fees.svg)
+
 ## Il prestito titoli
 
 Il **prestito titoli** consiste nel prestare titoli a qualcun altro per un periodo, di solito contro una garanzia e una commissione; chi li prende in prestito deve poi restituire titoli dello stesso tipo e nella stessa quantità. Chi prende in prestito usa spesso le azioni per la **vendita allo scoperto** (categoria N).

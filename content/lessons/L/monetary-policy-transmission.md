@@ -34,6 +34,8 @@ The ECB's own description of the main channels:
 > [!NOTE] Long, variable and uncertain lags
 > The ECB stresses that transmission is characterised by **long, variable and uncertain time lags**, which makes it difficult to predict the precise effect of a decision. This is why the ECB targets inflation over the **medium term** rather than month by month.
 
+![How monetary policy works, step by step: official rates change, market and bank rates follow, expectations shift, asset prices and the exchange rate adjust, saving and investment decisions change, and finally demand and prices change; markets react in seconds, the economy over long and variable lags](./img/transmission-chain.svg)
+
 ## Why markets react immediately
 
 The economy responds slowly, but markets respond in seconds, because prices reflect expectations. A surprise rate change, or a change in what the central bank signals about the future, instantly changes the discount rates investors apply (lesson 1) and expectations of growth.

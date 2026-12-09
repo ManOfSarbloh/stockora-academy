@@ -33,6 +33,8 @@ Jedes Glied führt Aufzeichnungen darüber, was es für das nächste hält. Die 
 > - steigt beim Zentralverwahrer das Konto der Depotbank deines Brokers um 50 Aktien (zusammen mit den Aktien all ihrer anderen Kunden);
 > - wird nichts gedruckt und nichts verschickt.
 
+![Die Kette hinter einer Aktie: du, dein Broker (dein Depot zeigt 50 Aktien), die Depotbank des Brokers, falls er eine nutzt, der Zentralverwahrer (in Österreich die OeKB CSD) und das ausgebende Unternehmen; nach der Abwicklung steigt das Konto der Depotbank beim Zentralverwahrer um 50 Aktien, und nichts wird gedruckt](../../../../lessons/B/img/share-account-chain.svg)
+
 ## Wo passt das Aktienbuch hinein?
 
 Bei **Namensaktien** führt die Gesellschaft zusätzlich ein **Aktienbuch** mit den Namen ihrer Aktionäre. In Österreich gilt gegenüber der Gesellschaft nur als Aktionär, wer im Aktienbuch eingetragen ist. Bei börsennotierten Gesellschaften mit Inhaberaktien gibt es kein namentliches Register, und die Kette der Konten belegt das Eigentum.

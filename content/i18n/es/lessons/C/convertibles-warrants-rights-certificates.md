@@ -27,6 +27,8 @@ Un **warrant** (en alemán, Optionsschein) da el derecho, pero no la obligación
 > - Si la acción sube a **60 €** antes del vencimiento, el derecho a comprar a 50 € vale unos **10 €**.
 > - Si la acción se queda por debajo de 50 € hasta el vencimiento, nadie usaría el derecho, y el warrant vence **sin valor**.
 
+![Un warrant da derecho a comprar una acción a 50 € hasta finales del año próximo; con la acción a 45 € usarlo no aporta nada, si la acción sube a 60 € el derecho vale unos 10 € y si se queda por debajo de 50 € hasta el vencimiento, el warrant vence sin valor](../../../../lessons/C/img/warrant-value.svg)
+
 ## Derechos de suscripción
 
 Cuando una empresa emite acciones nuevas en una ampliación de capital, los accionistas existentes suelen recibir **derechos de suscripción** (en alemán, Bezugsrechte): el derecho a comprar las acciones nuevas antes que nadie, en proporción a lo que ya tienen. Eso les protege de la dilución. Los derechos de suscripción a menudo se pueden negociar, así que los accionistas que no quieren comprar pueden vender sus derechos (categoría V).

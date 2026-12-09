@@ -44,6 +44,8 @@ Banks offer many types of leverage certificates, with names and mechanics that v
 > [!EXAMPLE] A knock-out certificate, step by step
 > A made-up example: a share costs €100 and a long knock-out certificate on it has its barrier at €90, so it costs about €10 (the distance to the barrier, plus the issuer's fee). If the share rises 5% to €105, the certificate is worth about €15: **+50%**. If the share falls to €90, the barrier is hit and the certificate ends: depending on its terms you get nothing or a small residual value, even if the share recovers the next day. The exact rules are in the product's KID and terms.
 
+![A made-up long knock-out certificate on a €100 share with a barrier at €90 costs about €10; if the share rises 5% to €105 it is worth about €15 (+50%); if the share falls to €90 the barrier is hit and the certificate ends, with nothing or a small residual value](./img/knock-out-certificate.svg)
+
 ## Using the KID
 
 The FMA's Zertifikate-Lupe explains three parts of the KID that help compare products:

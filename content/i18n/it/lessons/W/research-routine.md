@@ -15,6 +15,8 @@ Le buone abitudini contano più di qualsiasi singolo strumento (categoria O). Qu
 5. **È coerente con il tuo piano?** Confrontala con i tuoi obiettivi, il tuo orizzonte temporale e la tua tolleranza al rischio (categoria M).
 6. **Aspetta un giorno.** L'urgenza è un segnale d'allarme di frode e una fonte di bias (categorie O e T).
 
+![Sei passi prima di agire su una dritta: chi la offre (banca dati e lista di allerta della FMA), che cos'è esattamente, se è notizia, opinione o pubblicità, che cosa dice l'originale, se rientra nel tuo piano e aspettare un giorno](../../../../lessons/W/img/research-six-steps.svg)
+
 ## Quando esamini una società
 
 | Passo | Che cosa guardare | Categoria |

@@ -20,6 +20,8 @@ La description par la BCE de ses principaux canaux :
 > [!NOTE] Des délais longs, variables et incertains
 > La BCE souligne que la transmission se caractérise par des **délais longs, variables et incertains**, ce qui rend difficile la prévision de l'effet précis d'une décision. C'est pourquoi la BCE vise l'inflation à **moyen terme** plutôt que mois par mois.
 
+![Comment agit la politique monétaire, étape par étape : les taux directeurs changent, les taux de marché et des banques suivent, les anticipations évoluent, les prix des actifs et le taux de change s’ajustent, les décisions d’épargne et d’investissement changent, et enfin la demande et les prix ; les marchés réagissent en quelques secondes, l’économie avec des délais longs et variables](../../../../lessons/L/img/transmission-chain.svg)
+
 ## Pourquoi les marchés réagissent immédiatement
 
 L'économie réagit lentement, mais les marchés réagissent en quelques secondes, parce que les prix reflètent les anticipations. Un changement de taux surprise, ou une modification de ce que la banque centrale annonce pour l'avenir, modifie instantanément les taux d'actualisation que les investisseurs appliquent (leçon 1) et les anticipations de croissance.

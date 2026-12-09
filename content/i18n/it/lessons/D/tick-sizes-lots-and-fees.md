@@ -24,6 +24,8 @@ Le tick size contano più di quanto sembri:
 >
 > (Questi numeri illustrano solo il principio; i valori esatti vengono dalle tabelle ufficiali delle tick size.)
 
+![Due azioni a circa 25 €: un titolo molto liquido potrebbe muoversi a passi di 0,01 € (25,00 €, 25,01 €, 25,02 €…), una piccola società poco scambiata a passi di 0,05 € (25,00 €, 25,05 €, 25,10 €…); con MiFID II il tick dipende da prezzo e liquidità](../../../../lessons/D/img/tick-ladders.svg)
+
 ## Il lotto minimo: la quantità minima
 
 Sulla maggior parte delle Borse europee puoi comprare **una sola azione**. Alcuni mercati, però, negoziano per **lotti** o unità di negoziazione fisse: puoi comprare solo multipli di un certo numero di azioni. Dove è così, lo trovi nelle pagine dei Paesi in Borse del mondo.

@@ -46,6 +46,8 @@ Because you invest the **same amount** each time, you automatically buy **more u
 
 **Costs matter:** fees per savings-plan execution can be a large percentage of small amounts. A €1.50 fee on a €25 monthly purchase is 6% of each payment.
 
+![A €1.50 fee per savings-plan purchase is 6% of a €25 monthly amount, 3% of €50, 1.5% of €100 and 0.3% of €500](./img/savings-plan-fees.svg)
+
 ## Securities lending
 
 **Securities lending** means lending securities to someone else for a period, usually against collateral and a fee; the borrower must later return securities of the same kind and number. Borrowers often use borrowed shares for **short selling** (Category N).

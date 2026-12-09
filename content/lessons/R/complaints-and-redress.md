@@ -18,6 +18,8 @@ sources:
 
 Most problems with banks and brokers, such as wrong fees, a badly executed order or unsuitable advice, can be solved. Knowing the right sequence of steps saves time.
 
+![A complaint in four steps: first write to the bank or firm with your documents and proposed solution; then the free Bankenschlichtung for Austrian banks; the FMA, which checks the rules but does not award compensation; and a lawyer or the courts for larger losses, where deadlines apply](./img/complaint-steps.svg)
+
 ## Step 1: complain to the firm
 
 Write to the bank or investment firm, describe the problem, include documents (contract notes, statements, correspondence), and say what solution you expect. Keep copies and note dates. Both the FMA and the banking ombudsman expect you to have tried this first.

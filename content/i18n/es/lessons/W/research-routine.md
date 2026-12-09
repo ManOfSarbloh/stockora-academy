@@ -15,6 +15,8 @@ Los buenos hábitos importan más que cualquier herramienta concreta (categoría
 5. **¿Encaja con tu plan?** Compáralo con tus objetivos, tu horizonte temporal y tu tolerancia al riesgo (categoría M).
 6. **Espera un día.** La urgencia es una señal de alarma de fraude y una fuente de sesgos (categorías O y T).
 
+![Seis pasos antes de actuar ante un consejo de inversión: quién lo ofrece (base de datos y lista de advertencias de la FMA), qué es exactamente, si es noticia, opinión o publicidad, qué dice el original, si encaja en tu plan y esperar un día](../../../../lessons/W/img/research-six-steps.svg)
+
 ## Cuando estudias una empresa
 
 | Paso | Qué mirar | Categoría |

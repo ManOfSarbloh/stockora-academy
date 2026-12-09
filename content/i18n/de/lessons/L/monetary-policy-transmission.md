@@ -20,6 +20,8 @@ Die eigene Beschreibung der wichtigsten Kanäle durch die EZB:
 > [!NOTE] Lange, unterschiedliche und unsichere Verzögerungen
 > Die EZB betont, dass die Transmission von **langen, unterschiedlichen und unsicheren Zeitverzögerungen** geprägt ist, was es schwierig macht, die genaue Wirkung einer Entscheidung vorherzusagen. Deshalb strebt die EZB ihr Inflationsziel **mittelfristig** an statt Monat für Monat.
 
+![Wie Geldpolitik wirkt, Schritt für Schritt: Die Leitzinsen ändern sich, Markt- und Bankzinsen folgen, Erwartungen verschieben sich, Vermögenspreise und Wechselkurs passen sich an, Spar- und Investitionsentscheidungen ändern sich, und schließlich ändern sich Nachfrage und Preise; Märkte reagieren in Sekunden, die Wirtschaft mit langen, schwankenden Verzögerungen](../../../../lessons/L/img/transmission-chain.svg)
+
 ## Warum Märkte sofort reagieren
 
 Die Wirtschaft reagiert langsam, Märkte aber in Sekunden, weil Kurse Erwartungen widerspiegeln. Eine überraschende Zinsänderung oder eine Änderung dessen, was die Zentralbank über die Zukunft signalisiert, ändert sofort die Abzinsungssätze der Anleger (Lektion 1) und die Wachstumserwartungen.

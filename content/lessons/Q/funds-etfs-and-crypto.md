@@ -51,6 +51,8 @@ The BMF explains that since **1 March 2022**, income from cryptocurrencies has b
 
 Category U explains what cryptocurrencies are and their risks.
 
+![Crypto tax in Austria: cryptocurrencies acquired up to 28 February 2021 are old holdings under the previous rules; since 1 March 2022 income from newer ones is capital income taxed at 27.5%, and from 2024 Austrian crypto service providers withhold KESt](./img/crypto-tax-timeline.svg)
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

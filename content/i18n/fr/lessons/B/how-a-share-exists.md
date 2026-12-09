@@ -33,6 +33,8 @@ Chaque maillon tient des registres de ce qu'il détient pour le suivant. Les reg
 > - au DCT, le compte de la banque dépositaire de votre courtier augmente de 50 actions (avec les actions de tous ses autres clients) ;
 > - rien n'est imprimé et rien n'est envoyé par la poste.
 
+![La chaîne derrière une action : vous, votre courtier (votre compte-titres affiche 50 actions), la banque dépositaire du courtier s’il en utilise une, le dépositaire central (OeKB CSD en Autriche) et la société émettrice ; après le règlement, le compte du dépositaire chez le dépositaire central augmente de 50 actions, et rien n’est imprimé](../../../../lessons/B/img/share-account-chain.svg)
+
 ## Et le registre des actions ?
 
 Pour les **actions nominatives**, la société tient aussi un **registre des actions** avec le nom de ses actionnaires. En Autriche, seule la personne inscrite au registre est considérée comme actionnaire vis-à-vis de la société. Pour les sociétés cotées dont les actions sont au porteur, il n'y a pas de registre nominatif, et c'est la chaîne de comptes qui prouve la propriété.

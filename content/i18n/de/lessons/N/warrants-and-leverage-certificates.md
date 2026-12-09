@@ -30,6 +30,8 @@ Banken bieten viele Arten von Hebelzertifikaten an, mit Namen und Mechanismen, d
 > [!EXAMPLE] Ein Knock-out-Zertifikat Schritt für Schritt
 > Ein erfundenes Beispiel: Eine Aktie kostet 100 €, ein Long-Knock-out-Zertifikat darauf hat seine Schwelle (Barriere) bei 90 € und kostet daher etwa 10 € (der Abstand zur Schwelle plus die Gebühr des Emittenten). Steigt die Aktie um 5 % auf 105 €, ist das Zertifikat etwa 15 € wert: **+50 %**. Fällt die Aktie auf 90 €, wird die Schwelle berührt und das Zertifikat endet: Je nach Bedingungen bekommst du nichts oder einen kleinen Restwert, selbst wenn sich die Aktie am nächsten Tag erholt. Die genauen Regeln stehen im KID und in den Bedingungen des Produkts.
 
+![Ein erfundenes Long-Knock-out-Zertifikat auf eine Aktie zu € 100 mit Barriere bei € 90 kostet rund € 10; steigt die Aktie um 5 % auf € 105, ist es rund € 15 wert (+50 %); fällt die Aktie auf € 90, wird die Barriere berührt und das Zertifikat endet, mit nichts oder einem kleinen Restwert](../../../../lessons/N/img/knock-out-certificate.svg)
+
 ## Das BIB nutzen
 
 Die Zertifikate-Lupe der FMA erklärt drei Teile des BIB, die beim Vergleichen helfen:

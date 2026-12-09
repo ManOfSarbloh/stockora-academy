@@ -27,6 +27,8 @@ Ein **Optionsschein** (Warrant) gibt das Recht, aber nicht die Pflicht, einen Ba
 > - Steigt die Aktie vor dem Verfall auf **60 €**, ist das Recht, um 50 € zu kaufen, etwa **10 €** wert.
 > - Bleibt die Aktie bis zum Verfall unter 50 €, würde niemand das Recht nutzen, und der Optionsschein verfällt **wertlos**.
 
+![Ein Optionsschein gibt das Recht, bis Ende nächsten Jahres eine Aktie zu € 50 zu kaufen; bei einem Aktienkurs von € 45 bringt das nichts, steigt die Aktie auf € 60, ist das Recht rund € 10 wert, und bleibt sie bis zum Verfall unter € 50, verfällt der Optionsschein wertlos](../../../../lessons/C/img/warrant-value.svg)
+
 ## Bezugsrechte
 
 Gibt ein Unternehmen bei einer Kapitalerhöhung neue Aktien aus, bekommen die bisherigen Aktionäre oft **Bezugsrechte**: das Recht, die neuen Aktien vor allen anderen zu kaufen, im Verhältnis zu dem, was sie schon besitzen. Das schützt sie vor Verwässerung. Bezugsrechte lassen sich oft handeln, wer nicht kaufen will, kann also stattdessen seine Rechte verkaufen (Kategorie V).

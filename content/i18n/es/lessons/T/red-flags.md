@@ -21,6 +21,8 @@ La FMA aconseja además: invierte solo en productos que **entiendas**, comprueba
 > [!WARNING] No instales nunca un programa de acceso remoto para un «asesor de inversión»
 > El acceso remoto permite a un desconocido controlar tu ordenador y, potencialmente, tu banca en línea. Ninguna empresa de inversión legítima lo necesita.
 
+![Las señales de alerta de fraude de la FMA: rentabilidades excepcionalmente altas o aparentemente sin riesgo, presión de tiempo, contacto solo por mensajería, peticiones de instalar software de acceso remoto y peticiones de compartir contraseñas o códigos](../../../../lessons/T/img/fma-warning-signs.svg)
+
 ## El contacto no solicitado
 
 La FMA advirtió en 2018 de que nunca hay que cerrar operaciones financieras si un proveedor se ha puesto en contacto contigo **sin que lo pidieras** por teléfono, fax o correo electrónico, y describió esa «venta en frío» como **prohibida por la ley en Austria** y una señal segura de intenciones fraudulentas.

@@ -24,6 +24,8 @@ El tamaño del tick importa más de lo que parece:
 >
 > (Estas cifras solo ilustran el principio; los valores exactos salen de las tablas oficiales de ticks.)
 
+![Dos acciones a unos 25 €: un valor muy líquido podría negociarse en pasos de 0,01 € (25,00 €, 25,01 €, 25,02 €…), una pequeña empresa poco negociada en pasos de 0,05 € (25,00 €, 25,05 €, 25,10 €…); según MiFID II el tick depende del precio y la liquidez](../../../../lessons/D/img/tick-ladders.svg)
+
 ## Tamaño del lote: la cantidad mínima
 
 En la mayoría de las bolsas europeas puedes comprar **una sola acción**. Algunos mercados, sin embargo, negocian en **lotes** fijos o unidades de negociación: solo puedes comprar múltiplos de un número fijo de acciones. Donde es así, se explica en las páginas de cada país en Bolsas del mundo.

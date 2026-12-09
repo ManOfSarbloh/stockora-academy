@@ -6,6 +6,8 @@ translatedFrom: 2026-10-12
 
 La plupart des problèmes avec les banques et les courtiers, comme des frais erronés, un ordre mal exécuté ou un conseil inadapté, peuvent être résolus. Connaître le bon ordre des démarches fait gagner du temps.
 
+![Une réclamation en quatre étapes : d’abord écrire à la banque ou à l’entreprise avec vos documents et votre solution ; puis la Bankenschlichtung, gratuite, pour les banques autrichiennes ; la FMA, qui vérifie les règles mais n’accorde pas d’indemnisation ; et un avocat ou les tribunaux pour les pertes importantes, avec des délais](../../../../lessons/R/img/complaint-steps.svg)
+
 ## Étape 1 : adressez une réclamation à l'entreprise
 
 Écrivez à la banque ou à l'entreprise d'investissement, décrivez le problème, joignez les documents (avis d'opéré, relevés, correspondance) et indiquez la solution que vous attendez. Gardez des copies et notez les dates. La FMA comme l'organe de conciliation bancaire attendent que vous ayez d'abord tenté cette démarche.

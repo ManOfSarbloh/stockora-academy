@@ -33,6 +33,8 @@ Cada eslabón lleva registros de lo que tiene para el siguiente. Los registros d
 > - en el DCV, la cuenta del custodio de tu bróker aumenta en 50 acciones (junto con las acciones de todos sus demás clientes);
 > - no se imprime nada ni se envía nada por correo.
 
+![La cadena detrás de una acción: tú, tu bróker (tu cuenta de valores muestra 50 acciones), el banco custodio del bróker si usa uno, el depositario central de valores (OeKB CSD en Austria) y la empresa emisora; tras la liquidación, la cuenta del custodio en el depositario sube 50 acciones y no se imprime nada](../../../../lessons/B/img/share-account-chain.svg)
+
 ## ¿Dónde encaja el libro registro de acciones?
 
 En las **acciones nominativas**, la empresa lleva además un **libro registro de acciones** con los nombres de sus accionistas. En Austria, frente a la empresa solo cuenta como accionista quien figura en el registro. En las empresas cotizadas con acciones al portador no hay registro con nombres, y lo que prueba la propiedad es la cadena de cuentas.

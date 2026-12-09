@@ -34,6 +34,8 @@ Tick sizes matter more than they seem:
 >
 > (These numbers only illustrate the principle; the exact values come from the official tick size tables.)
 
+![Two shares at about €25: a very liquid blue chip might trade in steps of €0.01 (€25.00, €25.01, €25.02…), a rarely traded small company in steps of €0.05 (€25.00, €25.05, €25.10…); under MiFID II the tick depends on price and liquidity](./img/tick-ladders.svg)
+
 ## Lot size: the minimum quantity
 
 On most European exchanges, you can buy **one single share**. Some markets, however, trade in fixed **lots** or trading units: you can only buy multiples of a set number of shares. Where this is the case, it is covered on the country pages in World Markets.

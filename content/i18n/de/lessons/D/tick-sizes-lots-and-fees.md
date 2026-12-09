@@ -24,6 +24,8 @@ Tickgrößen zählen mehr, als man meint:
 >
 > (Diese Zahlen veranschaulichen nur das Prinzip; die genauen Werte stehen in den offiziellen Tickgrößen-Tabellen.)
 
+![Zwei Aktien um rund € 25: Ein sehr liquider Standardwert könnte in Schritten von € 0,01 gehandelt werden (€ 25,00, € 25,01, € 25,02 …), ein selten gehandeltes kleines Unternehmen in Schritten von € 0,05 (€ 25,00, € 25,05, € 25,10 …); nach MiFID II hängt die Tick-Größe von Preis und Liquidität ab](../../../../lessons/D/img/tick-ladders.svg)
+
 ## Lotgröße: die Mindeststückzahl
 
 An den meisten europäischen Börsen kannst du **eine einzelne Aktie** kaufen. Manche Märkte handeln aber in festen **Lots** oder Handelseinheiten: Du kannst nur Vielfache einer festgelegten Stückzahl kaufen. Wo das so ist, steht es auf den Länderseiten unter Weltbörsen.

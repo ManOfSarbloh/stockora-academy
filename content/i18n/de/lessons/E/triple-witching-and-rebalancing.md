@@ -22,6 +22,8 @@ Indizes werden regelmäßig überprüft: Unternehmen werden aufgenommen oder ent
 > [!EXAMPLE]
 > Ein Unternehmen wird nach Handelsschluss an einem dritten Freitag in einen Index aufgenommen. Indexfonds, die diesen Index abbilden, müssen die Aktie bis dahin besitzen. Viele kaufen an diesem Tag in der **Schlussauktion**, also hat die Aktie zum Schluss vielleicht ein sehr großes Volumen, ein Vielfaches ihres normalen Tagesvolumens.
 
+![Jedes Jahr sind die dritten Freitage im März, Juni, September und Dezember Schlussabrechnungstage der EURO-STOXX-50-Indexfutures an der Eurex; das ATX-Indexkomitee entscheidet im März und September über Änderungen der Zusammensetzung](../../../../lessons/E/img/expiry-calendar.svg)
+
 ## Was das für dich bedeutet
 
 Für langfristige Anleger sind diese Tage meist nicht sehr wichtig. Sei dir aber bewusst, dass Kurse rund um die Schlussauktion an solchen Freitagen von großen mechanischen Orders beeinflusst sein können, nicht von Nachrichten über das Unternehmen.

@@ -6,6 +6,8 @@ translatedFrom: 2026-10-12
 
 La maggior parte dei problemi con banche e broker, come commissioni sbagliate, un ordine eseguito male o una consulenza non adeguata, si può risolvere. Conoscere la giusta sequenza di passi fa risparmiare tempo.
 
+![Un reclamo in quattro passi: prima scrivere alla banca o all'impresa con i documenti e la tua proposta; poi la Bankenschlichtung, gratuita, per le banche austriache; la FMA, che controlla le regole ma non concede risarcimenti; e un avvocato o il tribunale per perdite maggiori, con scadenze](../../../../lessons/R/img/complaint-steps.svg)
+
 ## Passo 1: reclama presso l'impresa
 
 Scrivi alla banca o all'impresa di investimento, descrivi il problema, allega i documenti (fissati bollati, estratti conto, corrispondenza) e indica quale soluzione ti aspetti. Conserva copie e annota le date. Sia la FMA sia l'organismo di conciliazione bancaria si aspettano che tu abbia tentato prima questa strada.

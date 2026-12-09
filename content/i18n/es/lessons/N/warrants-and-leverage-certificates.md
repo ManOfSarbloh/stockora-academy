@@ -30,6 +30,8 @@ Los bancos ofrecen muchos tipos de certificados apalancados, con nombres y mecan
 > [!EXAMPLE] Un certificado knock-out, paso a paso
 > Un ejemplo inventado: una acción cuesta 100 € y un certificado knock-out alcista sobre ella tiene la barrera en 90 €, así que cuesta unos 10 € (la distancia hasta la barrera más la comisión del emisor). Si la acción sube un 5 % hasta 105 €, el certificado vale unos 15 €: **+50 %**. Si la acción cae a 90 €, se toca la barrera y el certificado termina: según sus condiciones, no recibes nada o un pequeño valor residual, aunque la acción se recupere al día siguiente. Las reglas exactas están en el KID y en las condiciones del producto.
 
+![Un certificado knock-out largo inventado sobre una acción de 100 € con barrera en 90 € cuesta unos 10 €; si la acción sube un 5 % hasta 105 €, vale unos 15 € (+50 %); si cae a 90 €, se toca la barrera y el certificado termina, sin nada o con un pequeño valor residual](../../../../lessons/N/img/knock-out-certificate.svg)
+
 ## Usar el KID
 
 La Zertifikate-Lupe de la FMA explica tres partes del KID que ayudan a comparar productos:

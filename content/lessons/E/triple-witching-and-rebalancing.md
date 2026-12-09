@@ -34,6 +34,8 @@ Indexes are reviewed regularly: companies are added or removed, and the weights 
 > [!EXAMPLE]
 > A company is added to an index effective after the close on a third Friday. Index funds tracking that index must own the share by then. Many of them buy in the **closing auction** that day, so the share may see a very large volume at the close, many times its normal daily volume.
 
+![Each year the third Fridays of March, June, September and December are final settlement days for EURO STOXX 50 index futures at Eurex; the ATX index committee decides on changes to the index composition in March and September](./img/expiry-calendar.svg)
+
 ## What this means for you
 
 For long-term investors, these days usually do not matter much. But be aware that prices around the closing auction on such Fridays can be influenced by large mechanical orders, not by news about the company.

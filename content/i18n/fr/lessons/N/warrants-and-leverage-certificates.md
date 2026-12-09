@@ -30,6 +30,8 @@ Les banques proposent de nombreux types de certificats à effet de levier, dont 
 > [!EXAMPLE] Un certificat knock-out, étape par étape
 > Un exemple inventé : une action vaut 100 € et un certificat knock-out haussier sur cette action a sa barrière à 90 €, il coûte donc environ 10 € (l’écart jusqu’à la barrière plus les frais de l’émetteur). Si l’action monte de 5 % à 105 €, le certificat vaut environ 15 € : **+50 %**. Si l’action tombe à 90 €, la barrière est touchée et le certificat prend fin : selon ses conditions, vous ne recevez rien ou une petite valeur résiduelle, même si l’action remonte le lendemain. Les règles exactes figurent dans le KID et les conditions du produit.
 
+![Un certificat knock-out long inventé sur une action à 100 € avec une barrière à 90 € coûte environ 10 € ; si l’action monte de 5 % à 105 €, il vaut environ 15 € (+50 %) ; si elle tombe à 90 €, la barrière est touchée et le certificat prend fin, sans rien ou avec une petite valeur résiduelle](../../../../lessons/N/img/knock-out-certificate.svg)
+
 ## Utiliser le DIC
 
 La Zertifikate-Lupe de la FMA explique trois parties du DIC qui aident à comparer les produits :

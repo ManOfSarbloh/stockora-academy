@@ -41,6 +41,8 @@ A **warrant** (German: Optionsschein) gives the right, but not the obligation, t
 > - If the share rises to **€60** before expiry, the right to buy at €50 is worth about **€10**.
 > - If the share stays below €50 until expiry, nobody would use the right, and the warrant expires **worthless**.
 
+![A warrant gives the right to buy one share at €50 until the end of next year; with the share at €45 using it brings nothing, if the share rises to €60 the right is worth about €10, and if the share stays below €50 until expiry the warrant expires worthless](./img/warrant-value.svg)
+
 ## Subscription rights
 
 When a company issues new shares in a capital increase, existing shareholders often receive **subscription rights** (German: Bezugsrechte): the right to buy the new shares before anyone else, in proportion to what they already own. This protects them from dilution. Subscription rights can often be traded, so shareholders who do not want to buy can sell their rights instead (Category V).

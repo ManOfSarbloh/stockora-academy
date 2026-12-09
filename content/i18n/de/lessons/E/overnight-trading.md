@@ -13,6 +13,8 @@ Laut Nasdaq läuft der Handel am Nasdaq Stock Market jetzt von **Sonntag 21:00 U
 > [!VERIFY]
 > Dieser Abschnitt wurde im Dezember 2026 zum Start des 23/5-Handels der Nasdaq aktualisiert. Welche Aktien nachts gehandelt werden und mit welchen Orderarten, hängt von der Börse und deinem Broker ab: Prüfe ihre offiziellen Seiten.
 
+![Der 23/5-Tag der Nasdaq in New Yorker Zeit: Nachtsitzung 21:00–4:00 (neu seit 6. Dezember 2026), frühe Sitzung 4:00–9:30, reguläre Sitzung 9:30–16:00, späte Sitzung 16:00–20:00 und eine Stunde Pause 20:00–21:00; Wien ist meist sechs Stunden voraus](../../../../lessons/E/img/nasdaq-23-5-day.svg)
+
 ## Warum längere Zeiten?
 
 - **Globale Anleger:** Menschen in Asien und Europa wollen US-Aktien während ihres eigenen Tages handeln.

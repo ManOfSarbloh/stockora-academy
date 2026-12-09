@@ -25,6 +25,8 @@ According to Nasdaq, trading on the Nasdaq Stock Market now runs from **9:00 p.m
 > [!VERIFY]
 > This section was updated in December 2026 for the start of Nasdaq's 23/5 trading. Which shares trade at night, and with which order types, depends on the exchange and your broker: check their official pages.
 
+![Nasdaq’s 23/5 day in New York time: night session 21:00–4:00 (new since 6 December 2026), early session 4:00–9:30, regular session 9:30–16:00, late session 16:00–20:00 and a one-hour pause 20:00–21:00; Vienna is usually six hours ahead](./img/nasdaq-23-5-day.svg)
+
 ## Why longer hours?
 
 - **Global investors:** people in Asia and Europe want to trade US shares during their own daytime.

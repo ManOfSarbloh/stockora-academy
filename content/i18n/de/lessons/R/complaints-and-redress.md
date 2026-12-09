@@ -6,6 +6,8 @@ translatedFrom: 2026-10-12
 
 Die meisten Probleme mit Banken und Brokern, etwa falsche Gebühren, ein schlecht ausgeführter Auftrag oder ungeeignete Beratung, lassen sich lösen. Wer die richtige Reihenfolge der Schritte kennt, spart Zeit.
 
+![Eine Beschwerde in vier Schritten: zuerst schriftlich an die Bank oder Firma, mit Unterlagen und Lösungsvorschlag; dann die kostenlose Bankenschlichtung für österreichische Banken; die FMA, die die Regeln prüft, aber keinen Schadenersatz zuspricht; und bei größeren Verlusten Anwalt oder Gericht, wobei Fristen gelten](../../../../lessons/R/img/complaint-steps.svg)
+
 ## Schritt 1: bei der Firma beschweren
 
 Schreib der Bank oder Wertpapierfirma, beschreib das Problem, leg Unterlagen bei (Abrechnungen, Kontoauszüge, Schriftverkehr) und sag, welche Lösung du erwartest. Bewahre Kopien auf und notiere Daten. Sowohl die FMA als auch die Bankenschlichtung erwarten, dass du das zuerst versucht hast.
