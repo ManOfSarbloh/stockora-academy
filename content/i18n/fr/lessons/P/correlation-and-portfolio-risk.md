@@ -36,6 +36,8 @@ La formule pour deux actifs, pour les amateurs de mathématiques :
 
 où w sont les pondérations, σ les volatilités et ρ la corrélation. Avec ρ inférieur à 1, le dernier terme diminue, et le risque du portefeuille aussi.
 
+![Données américaines 1928–2025 : volatilité du S&P 500 de 19,4 %, obligations du Trésor à 10 ans de 7,9 % ; la moyenne pondérée d’un mélange 60/40 serait de 14,8 %, mais la volatilité réelle d’un 60/40 rééquilibré chaque année était de 12,1 %, car la corrélation était proche de zéro (0,02)](../../../../lessons/P/img/mix-60-40-volatility.svg)
+
 ## Les corrélations changent
 
 La corrélation n'est pas une loi immuable de la nature. Dans les mêmes données :

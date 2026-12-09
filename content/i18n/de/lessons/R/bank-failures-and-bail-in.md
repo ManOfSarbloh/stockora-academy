@@ -40,6 +40,8 @@ In Österreich ist die **FMA** die nationale Abwicklungsbehörde (Lektion 1).
 > [!EXAMPLE] 130.000 € bei einer Bank
 > Anna hat 130.000 € Ersparnisse bei einer österreichischen Bank. Geht die Bank pleite, deckt die Einlagensicherung **100.000 €**; die übrigen **30.000 €** sind davon nicht gedeckt. Auf zwei verschiedene Banken aufgeteilt (nicht zwei Marken derselben Bank), je 65.000 €, läge alles unter der Grenze. Anders ist es mit ihren ETF-Anteilen im Depot bei derselben Bank: Sie bleiben ihr Eigentum und gehören nicht zum Vermögen der Bank.
 
+![€ 130.000 Ersparnisse bei einer österreichischen Bank: Die Einlagensicherung deckt € 100.000, € 30.000 sind nicht gedeckt; je € 65.000 bei zwei verschiedenen Banken sind voll gedeckt](../../../../lessons/R/img/deposit-guarantee-split.svg)
+
 ## Das Wichtigste in Kürze
 
 > [!TAKEAWAYS]

@@ -33,6 +33,8 @@ If you invest €10,000 once and never add or withdraw, the final amount depends
 
 This is **sequence-of-returns risk**: the risk that bad years arrive at the wrong time, typically just before or just after you start withdrawing money.
 
+![Two investors start with €100,000 and withdraw €10,000 at the start of each year; A gets −30%, +10% and +30% and ends with €62,790, B gets the same returns in the order +30%, +10%, −30% and ends with €75,390, €12,600 more](./img/sequence-two-retirees.svg)
+
 ## For savers, the opposite
 
 Someone who invests regularly benefits from low prices **early** (they buy more units cheaply, Category M) and is hurt most by a crash **just before** they need the money, when the pot is largest.

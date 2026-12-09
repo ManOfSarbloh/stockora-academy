@@ -36,6 +36,8 @@ La fórmula para dos activos, para quien le gusten las matemáticas:
 
 donde w son los pesos, σ las volatilidades y ρ la correlación. Con ρ por debajo de 1, el último término se reduce, y con él el riesgo de la cartera.
 
+![Datos de EE. UU. 1928–2025: volatilidad del S&P 500 del 19,4 %, bonos del Tesoro a 10 años del 7,9 %; la media ponderada de una mezcla 60/40 sería del 14,8 %, pero la volatilidad real de una mezcla 60/40 reequilibrada cada año fue del 12,1 %, porque la correlación era casi cero (0,02)](../../../../lessons/P/img/mix-60-40-volatility.svg)
+
 ## Las correlaciones cambian
 
 La correlación no es una ley fija de la naturaleza. En los mismos datos:

@@ -43,6 +43,8 @@ APMs can be genuinely useful, for example to show the trend without a one-off ga
 >
 > Look at the last five reports. If there were "one-off" restructuring costs in four of the five years, they are part of running this business. The honest comparison is the unadjusted €50 m.
 
+![Alpenrad AG (made-up) reports EBIT of €50m but headlines an adjusted EBIT of €62m that excludes €12m of one-off restructuring costs; if such costs appeared in four of the last five years, they are part of the business and the honest comparison is the unadjusted €50m](./img/adjusted-ebit.svg)
+
 > [!TIP] Always read the reconciliation
 > Find the table that bridges the adjusted figure to the IFRS figure. Ask of each adjustment: is it really unusual? Does it consistently make results look better? Is share-based pay (a real cost to shareholders, because it dilutes them) being excluded?
 

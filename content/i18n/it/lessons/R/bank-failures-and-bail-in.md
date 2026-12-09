@@ -40,6 +40,8 @@ In Austria la **FMA** è l'autorità nazionale di risoluzione (lezione 1).
 > [!EXAMPLE] 130.000 € in una sola banca
 > Anna ha 130.000 € di risparmi in una banca austriaca. Se la banca fallisce, la garanzia dei depositi copre **100.000 €**; gli altri **30.000 €** non sono coperti. Divisi tra due banche diverse (non due marchi della stessa banca), 65.000 € ciascuna, tutto resterebbe sotto il limite. Le sue quote di ETF nel conto titoli della stessa banca sono un’altra cosa: restano di sua proprietà e non fanno parte del patrimonio della banca.
 
+![130.000 € di risparmi in una banca austriaca: la garanzia dei depositi copre 100.000 € e 30.000 € restano scoperti; 65.000 € in ciascuna di due banche diverse sono coperti per intero](../../../../lessons/R/img/deposit-guarantee-split.svg)
+
 ## Punti chiave
 
 > [!TAKEAWAYS]

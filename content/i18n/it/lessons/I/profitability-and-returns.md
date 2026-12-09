@@ -60,6 +60,8 @@ Il terzo fattore mostra che una società può aumentare il proprio ROE **semplic
 > [!MISTAKE] «ROE alto = società eccellente»
 > Un ROE alto può venire da un'azienda solida, ma anche da un forte indebitamento, o da un patrimonio netto minuscolo dopo anni di riacquisti di azioni proprie. Guarda sempre il ROE insieme al ROIC e agli indici di indebitamento della lezione 6.
 
+![Alpenrad AG (inventata): un ROE del 15% = margine netto 6% × rotazione delle attività 1,0 × leva 2,5; rendimento del capitale investito = 37,5 mln € ÷ 320 mln € ≈ 11,7%, sopra un costo del capitale ipotizzato del 9%, quindi si crea valore](../../../../lessons/I/img/dupont-roic.svg)
+
 ## Rendimenti e crescita
 
 L'utile non distribuito come dividendo resta nella società e può essere reinvestito. Una regola pratica molto usata collega la crescita ai rendimenti:

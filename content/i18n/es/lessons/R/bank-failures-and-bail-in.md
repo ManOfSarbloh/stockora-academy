@@ -40,6 +40,8 @@ En Austria, la **FMA** es la autoridad nacional de resolución (lección 1).
 > [!EXAMPLE] 130.000 € en un solo banco
 > Anna tiene 130.000 € de ahorros en un banco austriaco. Si el banco quiebra, la garantía de depósitos cubre **100.000 €**; los otros **30.000 €** no están cubiertos por ella. Repartidos entre dos bancos distintos (no dos marcas del mismo banco), 65.000 € en cada uno, todo quedaría por debajo del límite. Sus participaciones en ETF en la cuenta de valores del mismo banco son otra cosa: siguen siendo de su propiedad y no forman parte del patrimonio del banco.
 
+![130.000 € de ahorros en un banco austriaco: la garantía de depósitos cubre 100.000 € y 30.000 € quedan sin cubrir; 65.000 € en cada uno de dos bancos distintos están cubiertos del todo](../../../../lessons/R/img/deposit-guarantee-split.svg)
+
 ## Ideas clave
 
 > [!TAKEAWAYS]

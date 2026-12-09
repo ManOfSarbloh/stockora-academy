@@ -57,6 +57,8 @@ Un modello di **flussi di cassa attualizzati (DCF)** prevede la liquidità che u
 
 Nota che circa il **73%** del valore deriva dal valore terminale: flussi di cassa lontani più di cinque anni, basati sulle ipotesi più approssimative.
 
+![Un DCF semplice: free cash flow di 1,20 € per azione che cresce del 5% all'anno per cinque anni e poi del 2% per sempre, scontato al 9%: gli anni dal 1 al 5 valgono oggi 5,12 € e il valore terminale 13,81 €, in totale 18,93 € per azione, circa il 73% dal valore terminale](../../../../lessons/I/img/dcf-terminal-value.svg)
+
 ## Passo 3: quanto è sensibile il risultato?
 
 Cambia solo il tasso di attualizzazione e il tasso di crescita di lungo periodo, e guarda che cosa succede:

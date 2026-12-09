@@ -23,6 +23,8 @@ Si inviertes 10.000 € una vez y nunca añades ni retiras nada, el importe fina
 
 Es el **riesgo de secuencia de rentabilidades**: el riesgo de que los años malos lleguen en el peor momento, normalmente justo antes o justo después de empezar a retirar dinero.
 
+![Dos inversores empiezan con 100.000 € y retiran 10.000 € al principio de cada año; A obtiene −30 %, +10 % y +30 % y termina con 62.790 €, B obtiene las mismas rentabilidades en el orden +30 %, +10 %, −30 % y termina con 75.390 €, 12.600 € más](../../../../lessons/P/img/sequence-two-retirees.svg)
+
 ## Para quien ahorra, al revés
 
 Quien invierte con regularidad se beneficia de los precios bajos **al principio** (compra más participaciones baratas, categoría M) y sufre más con un crac **justo antes** de necesitar el dinero, cuando la bolsa es mayor.

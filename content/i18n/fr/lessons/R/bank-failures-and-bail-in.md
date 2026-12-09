@@ -40,6 +40,8 @@ En Autriche, la **FMA** est l'autorité nationale de résolution (leçon 1).
 > [!EXAMPLE] 130 000 € dans une seule banque
 > Anna a 130 000 € d’épargne dans une banque autrichienne. Si la banque fait faillite, la garantie des dépôts couvre **100 000 €** ; les **30 000 €** restants ne sont pas couverts par elle. Répartis entre deux banques différentes (et non deux marques de la même banque), 65 000 € dans chacune, tout serait sous la limite. Ses parts d’ETF sur le compte-titres de la même banque sont une autre affaire : elles restent sa propriété et ne font pas partie des actifs de la banque.
 
+![130 000 € d’épargne dans une banque autrichienne : la garantie des dépôts couvre 100 000 € et 30 000 € ne sont pas couverts ; 65 000 € dans chacune de deux banques différentes sont entièrement couverts](../../../../lessons/R/img/deposit-guarantee-split.svg)
+
 ## À retenir
 
 > [!TAKEAWAYS]

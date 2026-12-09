@@ -26,6 +26,8 @@ La **curva de tipos** representa la rentabilidad de los bonos del Estado de un m
 
 El BCE explica que los tipos a más largo plazo dependen en parte de lo que espera el mercado sobre la evolución futura de los tipos a corto plazo. Por eso una curva invertida suele significar que los mercados esperan que los tipos a corto plazo **bajen**, normalmente porque esperan que la economía se debilite y que el banco central baje los tipos.
 
+![Un bono que paga 103 € dentro de un año vale 100 € si los inversores exigen un 3 % y 98,10 € si los tipos suben al 5 %: sube la rentabilidad, baja el precio. La curva de tipos suele ser ascendente; cuando se invierte, los rendimientos a corto superan a los de largo (ilustración)](../../../../lessons/L/img/bond-price-yield.svg)
+
 ## La famosa señal de recesión
 
 El **diferencial de plazos** es la diferencia entre una rentabilidad a largo plazo y otra a corto plazo, por ejemplo la rentabilidad a 10 años menos la rentabilidad a 1 año.

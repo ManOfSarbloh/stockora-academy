@@ -737,6 +737,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | German board names | In German the boxes already carry the German names (Hauptversammlung, Aufsichtsrat, Vorstand), so the bracketed German terms used in the other languages are left out there |
 | Translations | About 150 new strings in the lessons' terms (Junta general and Consejo de supervisión, Directoire and Conseil de surveillance, Consiglio di gestione; exclusión forzosa, retrait obligatoire; the SFDR directions as each lesson words them, shortened to arrows where they did not fit). Checked in all four languages |
 
+## Pictures for 12 advanced lessons (2026-12-09)
+
+| Topic | Decision |
+|---|---|
+| Lessons | leveraged-inverse-etfs (two days, three results), intrinsic-value-and-dcf (73% of €18.93 from the terminal value), bond-yields-and-the-yield-curve (€103 at 3% and 5%, normal and inverted curves), options (a call's payoff), futures (the margin account day by day), sequence-risk (two retirees), correlation-and-portfolio-risk (60/40 volatility 12.1% against a 14.8% weighted average), risk-adjusted-returns (Sharpe 0.45 and 0.60), bank-failures-and-bail-in (€130,000 at one bank or two), red-flags-and-adjusted-figures ("adjusted" EBIT), profitability-and-returns (DuPont and ROIC) and etf-taxes-austria (deemed income raises the tax cost), in all five languages |
+| Numbers | From each lesson's own examples and Damodaran-based tables, or arithmetic on them. The yield-curve shapes are marked as an illustration, not actual yields; the "4 of 5 years" of restructuring costs is labelled as the lesson's example |
+| Word-less amounts | Strings with no word in them ("€50m", "€30m ÷ €200m") get dictionary entries so each language writes them its own way (€ 50 Mio., 50 M€, 50 mln €) |
+| Translations | About 115 new strings in the lessons' terms (Endwert, Zinskurve, ausschüttungsgleiche Erträge, Initial Margin; valor terminal, curva de tipos, ingresos asimilados a distribuidos; valeur terminale, courbe des taux, revenus réputés distribués; valore terminale, curva dei rendimenti, redditi considerati distribuiti). Checked in all four languages |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

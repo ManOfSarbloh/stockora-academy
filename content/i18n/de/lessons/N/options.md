@@ -39,6 +39,8 @@ Das Lexikon merkt an, dass ein Call, der nicht ausgeübt wird, **wertlos verfäl
 >
 > Manche Anleger kaufen Puts als **Versicherung** gegen einen Rückgang von Aktien, die sie besitzen, und zahlen die Prämie wie eine Versicherungsprämie.
 
+![Ein Call mit Basispreis € 100, gekauft um eine Prämie von € 5: Bei Fälligkeit beträgt das Ergebnis −€ 5 bei jedem Aktienkurs bis € 100, null bei € 105 (Basispreis plus Prämie) und +€ 15 bei € 120; mehr als die Prämie kannst du nicht verlieren](../../../../lessons/N/img/call-payoff.svg)
+
 ## Hebel
 
 Das Börsenlexikon der Wiener Börse erklärt den **Hebel** von Optionen: Ihre Kurse ändern sich prozentual viel stärker als der Basiswert, also braucht man viel weniger Kapital, um an einer Kursbewegung teilzuhaben. Im Call-Beispiel wurde aus einem Anstieg der Aktie um 20 % ein Gewinn von **300 %**, aber ein unveränderter Kurs bedeutete einen Verlust von **100 %**.

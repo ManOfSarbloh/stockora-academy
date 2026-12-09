@@ -28,6 +28,8 @@ Para no gravar dos veces los mismos ingresos, los ingresos asimilados que ya han
 >
 > (Simplificado: no tiene en cuenta comisiones, efectos de divisa ni años posteriores.)
 
+![Compras participaciones de un ETF de acumulación por 10.000 €; 200 € de ingresos asimilados a distribuidos tributan al 27,5 % (55 €) aunque no se paga nada, y tu coste de adquisición sube a 10.200 €, así que vender después por 12.000 € da una ganancia tributable de 1800 €, no de 2000 €](../../../../lessons/H/img/deemed-income-etf.svg)
+
 ## Los fondos declarantes y el OeKB
 
 ¿Cómo conoce tu banco los ingresos asimilados? Los fondos pueden comunicar sus datos fiscales al **Oesterreichische Kontrollbank (OeKB)**, la oficina oficial de notificación de los datos fiscales de los fondos. El OeKB determina el tratamiento fiscal según las normas del Ministerio de Finanzas y publica los datos, que los bancos usan para calcular el KESt. A los fondos que lo hacen se les suele llamar **fondos declarantes** («Meldefonds»).

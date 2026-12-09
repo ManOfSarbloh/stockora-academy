@@ -23,6 +23,8 @@ APMs können wirklich nützlich sein, etwa um den Trend ohne einen Einmalgewinn 
 >
 > Schau dir die letzten fünf Berichte an. Gab es in vier von fünf Jahren „einmalige“ Restrukturierungskosten, gehören sie zum Betrieb dieses Geschäfts. Der ehrliche Vergleichswert sind die unbereinigten 50 Mio. €.
 
+![Die Alpenrad AG (erfunden) meldet ein EBIT von € 50 Mio., stellt aber ein bereinigtes EBIT von € 62 Mio. in den Vordergrund, ohne € 12 Mio. einmalige Restrukturierungskosten; gab es solche Kosten in vier der letzten fünf Jahre, gehören sie zum Geschäft, und der ehrliche Vergleich ist das unbereinigte EBIT von € 50 Mio.](../../../../lessons/I/img/adjusted-ebit.svg)
+
 > [!TIP] Lies immer die Überleitung
 > Such die Tabelle, die die bereinigte Zahl auf die IFRS-Zahl überleitet. Frag bei jeder Anpassung: Ist sie wirklich ungewöhnlich? Lässt sie die Ergebnisse beständig besser aussehen? Wird die aktienbasierte Vergütung (echte Kosten für die Aktionäre, weil sie sie verwässert) herausgerechnet?
 

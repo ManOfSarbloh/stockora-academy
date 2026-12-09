@@ -60,6 +60,8 @@ El tercer factor muestra que una empresa puede subir su ROE **simplemente endeud
 > [!MISTAKE] «ROE alto = gran empresa»
 > Un ROE alto puede venir de un negocio sólido, pero también de mucha deuda o de un patrimonio neto diminuto tras años de recompras de acciones. Mira siempre el ROE junto con el ROIC y los ratios de deuda de la lección 6.
 
+![Alpenrad AG (inventada): una rentabilidad sobre recursos propios del 15 % = margen neto 6 % × rotación de activos 1,0 × apalancamiento 2,5; rentabilidad sobre el capital invertido = 37,5 M€ ÷ 320 M€ ≈ 11,7 %, por encima de un coste de capital supuesto del 9 %, así que se crea valor](../../../../lessons/I/img/dupont-roic.svg)
+
 ## Rentabilidad y crecimiento
 
 El beneficio que no se reparte como dividendo se queda en la empresa y puede reinvertirse. Una regla práctica muy usada relaciona el crecimiento con la rentabilidad:

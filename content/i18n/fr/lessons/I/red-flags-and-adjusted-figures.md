@@ -23,6 +23,8 @@ Les IAP peuvent être vraiment utiles, par exemple pour montrer la tendance sans
 >
 > Regardez les cinq derniers rapports. S'il y a eu des coûts de restructuration « exceptionnels » quatre années sur cinq, ils font partie du fonctionnement normal de cette entreprise. La comparaison honnête, ce sont les 50 M€ non ajustés.
 
+![Alpenrad AG (inventée) publie un EBIT de 50 M€ mais met en avant un EBIT ajusté de 62 M€ qui exclut 12 M€ de coûts de restructuration ponctuels ; si ces coûts apparaissent dans quatre des cinq dernières années, ils font partie de l’activité et la comparaison honnête est l’EBIT non ajusté de 50 M€](../../../../lessons/I/img/adjusted-ebit.svg)
+
 > [!TIP] Lisez toujours le rapprochement
 > Trouvez le tableau qui fait le lien entre le chiffre ajusté et le chiffre IFRS. Pour chaque ajustement, demandez-vous : est-il vraiment inhabituel ? Améliore-t-il systématiquement les résultats ? Exclut-on les rémunérations en actions (un vrai coût pour les actionnaires, puisqu'elles les diluent) ?
 

@@ -23,6 +23,8 @@ Diese Produkte sollen ihr Ziel **auf Tagesbasis** erreichen. Die SEC warnt, dass
 
 In Märkten, die ohne klare Richtung auf und ab schwanken, kann dieser Effekt den Wert gehebelter und inverser Produkte stetig aufzehren, selbst wenn der Index am Ende etwa dort steht, wo er begonnen hat. In starken Trends in eine Richtung kann das Ergebnis auch besser sein als das einfache Vielfache. So oder so ist es schwer vorherzusagen.
 
+![Ein Index geht von 100 auf 110 (+10 %) und dann auf 99 (−10 %), ein Verlust von 1 %; ein 2×-gehebelter ETF geht von 100 auf 120 und dann auf 96, ein Verlust von 4 %, nicht 2 %; ein inverser ETF geht von 100 auf 90 und dann auf 99, ebenfalls ein Verlust von 1 %, kein Gewinn](../../../../lessons/H/img/daily-reset.svg)
+
 ## Wer sie nutzt
 
 Sie sind vor allem Werkzeuge für kurzfristige Händler, die ihre Positionen eng beobachten. Die SEC warnt ausdrücklich Buy-and-Hold-Anleger vor ihren zusätzlichen Risiken und empfiehlt, den Prospekt zu lesen und diese Produkte zu verstehen, bevor man investiert.

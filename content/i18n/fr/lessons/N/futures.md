@@ -29,6 +29,8 @@ Pour négocier des contrats à terme, vous déposez une **marge initiale** (*Ein
 >
 > Après deux mauvais jours, vous avez perdu environ **74 %** de l'argent déposé, alors que l'indice n'a baissé que d'environ 6 %. Comme les deux parties sont engagées, les pertes peuvent **dépasser** le dépôt.
 
+![Vous achetez un future sur indice de 100 000 € avec une marge initiale de 8 000 € : une baisse de 3 % retire 3 000 € du compte de marge, une seconde de 3 % encore 2 910 €, il reste environ 2 090 €, donc la chambre de compensation réclame plus d’argent ou clôt la position ; les pertes peuvent dépasser le dépôt](../../../../lessons/N/img/futures-daily-margin.svg)
+
 ## Pourquoi les contrats à terme existent
 
 - **Couverture :** un agriculteur peut fixer le prix d'une récolte à venir ; une compagnie aérienne peut fixer le coût du carburant ; un fonds peut réduire rapidement son exposition aux actions en vendant des contrats à terme sur indice.

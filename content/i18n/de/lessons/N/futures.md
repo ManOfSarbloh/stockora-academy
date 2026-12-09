@@ -29,6 +29,8 @@ Um Futures zu handeln, hinterlegst du eine **Initial Margin** (Einschuss) als Si
 >
 > Nach zwei schlechten Tagen hast du etwa **74 %** des eingezahlten Geldes verloren, obwohl der Index nur um etwa 6 % gefallen ist. Weil beide Seiten verpflichtet sind, können Verluste die Einzahlung **übersteigen**.
 
+![Du kaufst einen Index-Future im Wert von € 100.000 mit € 8.000 Initial Margin: Ein Rückgang um 3 % nimmt € 3.000 vom Margin-Konto, ein zweiter um 3 % weitere € 2.910, es bleiben rund € 2.090, daher verlangt die Clearingstelle mehr Geld oder schließt die Position; Verluste können die Einlage übersteigen](../../../../lessons/N/img/futures-daily-margin.svg)
+
 ## Warum es Futures gibt
 
 - **Absicherung:** Ein Bauer kann den Preis einer künftigen Ernte festlegen; eine Fluglinie die Treibstoffkosten; ein Fonds kann sein Aktienrisiko schnell verringern, indem er Index-Futures verkauft.

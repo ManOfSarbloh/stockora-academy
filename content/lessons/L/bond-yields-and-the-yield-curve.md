@@ -40,6 +40,8 @@ The **yield curve** plots the yields of government bonds of the same issuer agai
 
 The ECB explains that longer-term rates depend partly on market expectations about the future course of short-term rates. An inverted curve therefore often means markets expect short-term rates to **fall**, typically because they expect the economy to weaken and the central bank to cut.
 
+![A bond paying €103 in one year is worth €100 when investors require 3% and €98.10 when rates rise to 5%: yield up, price down. The yield curve is usually upward sloping; when it inverts, short-term yields are above long-term ones (illustration)](./img/bond-price-yield.svg)
+
 ## The famous recession signal
 
 The **term spread** is the difference between a long-term and a short-term yield, for example the 10-year yield minus the 1-year yield.

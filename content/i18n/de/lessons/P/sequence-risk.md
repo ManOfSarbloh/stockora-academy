@@ -23,6 +23,8 @@ Investierst du einmal 10.000 € und zahlst nie etwas ein oder aus, hängt der E
 
 Das ist das **Reihenfolgerisiko** (Sequence-of-Returns Risk): das Risiko, dass schlechte Jahre zur falschen Zeit kommen, typischerweise kurz bevor oder kurz nachdem du mit den Entnahmen beginnst.
 
+![Zwei Anleger starten mit € 100.000 und entnehmen zu Beginn jedes Jahres € 10.000; A erzielt −30 %, +10 % und +30 % und endet bei € 62.790, B erzielt dieselben Renditen in der Reihenfolge +30 %, +10 %, −30 % und endet bei € 75.390, um € 12.600 mehr](../../../../lessons/P/img/sequence-two-retirees.svg)
+
 ## Für Sparer gilt das Gegenteil
 
 Wer regelmäßig investiert, profitiert von niedrigen Kursen **früh** (er kauft billig mehr Anteile, Kategorie M) und wird von einem Crash **kurz bevor** er das Geld braucht am stärksten getroffen, wenn der Topf am größten ist.

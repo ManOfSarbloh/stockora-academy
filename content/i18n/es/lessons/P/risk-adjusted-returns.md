@@ -23,6 +23,8 @@ La referencia suele ser una inversión **sin riesgo**, como las letras del Estad
 
 (Para simplificar, este ejemplo usa la volatilidad de cada fondo, como es habitual en la práctica.)
 
+![Con un tipo sin riesgo del 3 %: el fondo A rinde un 12 % con una volatilidad del 20 %, ratio de Sharpe (12 − 3) ÷ 20 = 0,45; el fondo B rinde un 9 % con una volatilidad del 10 %, ratio de Sharpe (9 − 3) ÷ 10 = 0,60, más rentabilidad por unidad de riesgo](../../../../lessons/P/img/sharpe-two-funds.svg)
+
 ## Ejemplos a largo plazo
 
 Con los datos anuales de EE. UU. de Damodaran de 1928 a 2025, y las letras del Tesoro a 3 meses como referencia sin riesgo (cálculo propio, datos anuales):

@@ -39,6 +39,8 @@ Le lexique note qu'un call qui n'est pas exercé **expire sans valeur**.
 >
 > Certains investisseurs achètent des puts comme **assurance** contre la baisse d'actions qu'ils détiennent, en payant la prime comme une cotisation d'assurance.
 
+![Un call de prix d’exercice 100 € acheté avec une prime de 5 € : à l’échéance, le résultat est de −5 € pour tout cours jusqu’à 100 €, nul à 105 € (exercice plus prime) et de +15 € à 120 € ; vous ne pouvez pas perdre plus que la prime](../../../../lessons/N/img/call-payoff.svg)
+
 ## L'effet de levier
 
 Le lexique de la Wiener Börse explique l'**effet de levier** (*Hebel*) des options : leurs prix varient d'un pourcentage bien plus grand que le sous-jacent, si bien qu'il faut beaucoup moins de capital pour participer à une variation de cours. Dans l'exemple du call, une hausse de 20 % de l'action s'est transformée en gain de **300 %**, mais un cours inchangé a signifié une perte de **100 %**.

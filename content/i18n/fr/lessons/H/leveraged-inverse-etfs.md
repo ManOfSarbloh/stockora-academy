@@ -23,6 +23,8 @@ Ces produits sont conçus pour atteindre leur objectif **sur une base quotidienn
 
 Sur des marchés qui montent et descendent sans direction claire, cet effet peut éroder régulièrement la valeur des produits à effet de levier et inverses, même si l'indice finit à peu près là où il avait commencé. Lors de fortes tendances à sens unique, le résultat peut aussi être meilleur que le simple multiple. Dans tous les cas, il est difficile à prévoir.
 
+![Un indice passe de 100 à 110 (+10 %) puis à 99 (−10 %), une perte de 1 % ; un ETF à effet de levier 2× passe de 100 à 120 puis à 96, une perte de 4 %, pas de 2 % ; un ETF inverse passe de 100 à 90 puis à 99, lui aussi une perte de 1 %, pas un gain](../../../../lessons/H/img/daily-reset.svg)
+
 ## Qui les utilise
 
 Ce sont surtout des outils pour les traders de court terme qui surveillent étroitement leurs positions. La SEC met spécifiquement en garde les investisseurs qui achètent pour conserver contre leurs risques supplémentaires et recommande de lire le prospectus et de comprendre ces produits avant d'investir.

@@ -23,6 +23,8 @@ La référence est généralement un placement **sans risque**, comme les bons d
 
 (Par souci de simplicité, cet exemple utilise la volatilité propre de chaque fonds, comme c'est courant en pratique.)
 
+![Avec un taux sans risque de 3 % : le fonds A rapporte 12 % avec 20 % de volatilité, un ratio de Sharpe de (12 − 3) ÷ 20 = 0,45 ; le fonds B rapporte 9 % avec 10 % de volatilité, un ratio de Sharpe de (9 − 3) ÷ 10 = 0,60, plus de rendement par unité de risque](../../../../lessons/P/img/sharpe-two-funds.svg)
+
 ## Des exemples de long terme
 
 D'après les données annuelles américaines de Damodaran, 1928–2025, avec les bons du Trésor à 3 mois comme référence sans risque (calcul propre, données annuelles) :

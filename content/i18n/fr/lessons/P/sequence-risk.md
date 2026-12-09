@@ -23,6 +23,8 @@ Si vous investissez 10 000 € une seule fois sans jamais rien ajouter ni retire
 
 C'est le **risque de séquence des rendements** : le risque que les mauvaises années arrivent au mauvais moment, généralement juste avant ou juste après le début des retraits.
 
+![Deux investisseurs partent de 100 000 € et retirent 10 000 € au début de chaque année ; A obtient −30 %, +10 % et +30 % et finit à 62 790 €, B obtient les mêmes rendements dans l’ordre +30 %, +10 %, −30 % et finit à 75 390 €, soit 12 600 € de plus](../../../../lessons/P/img/sequence-two-retirees.svg)
+
 ## Pour les épargnants, c'est l'inverse
 
 Quelqu'un qui investit régulièrement profite de cours bas **au début** (il achète plus de parts à bon prix, catégorie M) et souffre le plus d'un krach **juste avant** d'avoir besoin de l'argent, quand la cagnotte est la plus grosse.

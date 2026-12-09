@@ -23,6 +23,8 @@ Der Vergleichsmaßstab ist meist eine **risikolose** Anlage wie kurzfristige Sta
 
 (Der Einfachheit halber verwendet dieses Beispiel die eigene Volatilität jedes Fonds, wie es in der Praxis üblich ist.)
 
+![Bei einem risikofreien Zins von 3 %: Fonds A bringt 12 % bei 20 % Volatilität, eine Sharpe Ratio von (12 − 3) ÷ 20 = 0,45; Fonds B bringt 9 % bei 10 % Volatilität, eine Sharpe Ratio von (9 − 3) ÷ 10 = 0,60, mehr Rendite je Einheit Risiko](../../../../lessons/P/img/sharpe-two-funds.svg)
+
 ## Langfristige Beispiele
 
 Aus Damodarans jährlichen US-Daten, 1928–2025, mit 3-monatigen US-Schatzwechseln als risikolosem Maßstab (eigene Berechnung, Jahresdaten):

@@ -23,6 +23,8 @@ Se investi 10.000 € una sola volta e non aggiungi né prelevi mai nulla, l'imp
 
 Questo è il **rischio di sequenza dei rendimenti**: il rischio che gli anni negativi arrivino nel momento sbagliato, tipicamente appena prima o appena dopo l'inizio dei prelievi.
 
+![Due investitori partono da 100.000 € e prelevano 10.000 € all'inizio di ogni anno; A ottiene −30%, +10% e +30% e finisce a 62.790 €, B ottiene gli stessi rendimenti nell'ordine +30%, +10%, −30% e finisce a 75.390 €, 12.600 € in più](../../../../lessons/P/img/sequence-two-retirees.svg)
+
 ## Per chi risparmia, il contrario
 
 Chi investe regolarmente trae vantaggio dai prezzi bassi **all'inizio** (compra più quote a buon mercato, categoria M) ed è colpito di più da un crollo **appena prima** che gli serva il denaro, quando il salvadanaio è più grande.

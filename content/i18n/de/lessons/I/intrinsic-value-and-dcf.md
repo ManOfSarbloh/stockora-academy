@@ -57,6 +57,8 @@ Ein **Discounted-Cashflow-Modell (DCF)** prognostiziert das Geld, das ein Untern
 
 Beachte, dass etwa **73 %** des Werts aus dem Endwert stammen: aus Cashflows, die mehr als fünf Jahre entfernt liegen und auf den gröbsten Annahmen beruhen.
 
+![Ein einfaches DCF: Free Cashflow von € 1,20 je Aktie, der fünf Jahre um 5 % pro Jahr und danach dauerhaft um 2 % wächst, abgezinst mit 9 %: Die Jahre 1 bis 5 sind heute € 5,12 wert, der Endwert € 13,81, zusammen € 18,93 je Aktie, rund 73 % davon aus dem Endwert](../../../../lessons/I/img/dcf-terminal-value.svg)
+
 ## Schritt 3: Wie empfindlich ist das Ergebnis?
 
 Ändere nur den Abzinsungssatz und das langfristige Wachstum und sieh, was passiert:

@@ -43,6 +43,8 @@ To trade futures you deposit an **initial margin** (*Einschuss*) as collateral. 
 >
 > After two bad days you have lost about **74%** of the money you deposited, although the index only fell about 6%. Because both sides are obliged, losses can **exceed** the deposit.
 
+![You buy an index future worth €100,000 with €8,000 initial margin: a 3% fall takes €3,000 from the margin account, a second 3% fall another €2,910, leaving about €2,090, so the clearing house demands more money or closes the position; losses can exceed the deposit](./img/futures-daily-margin.svg)
+
 ## Why futures exist
 
 - **Hedging:** a farmer can fix the price of a future harvest; an airline can fix fuel costs; a fund can quickly reduce its share exposure by selling index futures.

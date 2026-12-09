@@ -23,6 +23,8 @@ Il riferimento è di solito un investimento **privo di rischio**, come i titoli 
 
 (Per semplicità, questo esempio usa la volatilità propria di ciascun fondo, come è comune nella pratica.)
 
+![Con un tasso privo di rischio del 3%: il fondo A rende il 12% con una volatilità del 20%, indice di Sharpe (12 − 3) ÷ 20 = 0,45; il fondo B rende il 9% con una volatilità del 10%, indice di Sharpe (9 − 3) ÷ 10 = 0,60, più rendimento per unità di rischio](../../../../lessons/P/img/sharpe-two-funds.svg)
+
 ## Esempi di lungo periodo
 
 Dai dati annui statunitensi di Damodaran, 1928–2025, usando i titoli del Tesoro a 3 mesi come riferimento privo di rischio (calcolo nostro, dati annui):

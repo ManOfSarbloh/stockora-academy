@@ -57,6 +57,8 @@ Un modelo de **descuento de flujos de caja (DCF)** prevé el efectivo que genera
 
 Fíjate en que alrededor del **73 %** del valor procede del valor terminal: flujos de caja a más de cinco años vista, basados en las hipótesis más toscas.
 
+![Un DCF sencillo: flujo de caja libre de 1,20 € por acción que crece un 5 % al año durante cinco años y luego un 2 % para siempre, descontado al 9 %: los años 1 a 5 valen hoy 5,12 € y el valor terminal 13,81 €, un total de 18,93 € por acción, alrededor del 73 % procedente del valor terminal](../../../../lessons/I/img/dcf-terminal-value.svg)
+
 ## Paso 3: ¿qué sensibilidad tiene el resultado?
 
 Cambia solo la tasa de descuento y el crecimiento a largo plazo, y mira qué pasa:

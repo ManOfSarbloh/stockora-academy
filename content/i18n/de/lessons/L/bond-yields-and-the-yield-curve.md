@@ -26,6 +26,8 @@ Die **Zinskurve** trägt die Renditen von Staatsanleihen desselben Emittenten ge
 
 Die EZB erklärt, dass längerfristige Zinsen zum Teil von den Markterwartungen über den künftigen Verlauf der kurzfristigen Zinsen abhängen. Eine inverse Kurve bedeutet daher oft, dass die Märkte erwarten, dass die kurzfristigen Zinsen **fallen**, meist weil sie eine Abschwächung der Wirtschaft und Zinssenkungen der Zentralbank erwarten.
 
+![Eine Anleihe, die in einem Jahr € 103 zahlt, ist € 100 wert, wenn Anleger 3 % verlangen, und € 98,10, wenn die Zinsen auf 5 % steigen: Rendite rauf, Kurs runter. Die Zinskurve steigt normalerweise an; ist sie invers, liegen die kurzfristigen Renditen über den langfristigen (Veranschaulichung)](../../../../lessons/L/img/bond-price-yield.svg)
+
 ## Das berühmte Rezessionssignal
 
 Die **Zinsdifferenz** (Term Spread) ist der Unterschied zwischen einer langfristigen und einer kurzfristigen Rendite, zum Beispiel die 10-jährige minus die 1-jährige Rendite.

@@ -39,6 +39,8 @@ Il lessico osserva che una call non esercitata **scade senza valore**.
 >
 > Alcuni investitori comprano put come **assicurazione** contro il calo di azioni che possiedono, pagando il premio come un premio assicurativo.
 
+![Una call con strike 100 € comprata con un premio di 5 €: a scadenza il risultato è −5 € per qualsiasi prezzo fino a 100 €, zero a 105 € (strike più premio) e +15 € a 120 €; al massimo perdi il premio](../../../../lessons/N/img/call-payoff.svg)
+
 ## La leva
 
 Il lessico della Wiener Börse spiega la **leva** (*Hebel*) delle opzioni: i loro prezzi cambiano di una percentuale molto più grande del sottostante, quindi serve molto meno capitale per partecipare a un movimento di prezzo. Nell'esempio della call, un rialzo del 20% dell'azione si è trasformato in un guadagno del **300%**, ma un prezzo invariato ha significato una perdita del **100%**.

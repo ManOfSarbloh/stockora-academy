@@ -42,6 +42,8 @@ To avoid taxing the same income twice, deemed distributed income that has alread
 >
 > (Simplified: ignores fees, currency effects and later years.)
 
+![You buy accumulating ETF units for €10,000; €200 of deemed distributed income is taxed at 27.5% (€55) although no cash is paid, and your acquisition cost rises to €10,200, so selling later for €12,000 gives a taxable gain of €1,800, not €2,000](./img/deemed-income-etf.svg)
+
 ## Reporting funds and the OeKB
 
 How does your bank know the deemed income? Funds can report their tax data to the **Oesterreichische Kontrollbank (OeKB)**, which is the official reporting office for fund tax data. The OeKB determines the tax treatment based on the Ministry of Finance's rules and publishes the data, which banks use to calculate KESt. Funds that do this are often called **reporting funds** ("Meldefonds").

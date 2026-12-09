@@ -23,6 +23,8 @@ Questi prodotti sono progettati per raggiungere il loro obiettivo **su base gior
 
 Nei mercati che oscillano su e giù senza una direzione chiara, questo effetto può erodere costantemente il valore dei prodotti a leva e inversi, anche se l'indice finisce più o meno dove era partito. In tendenze forti e unidirezionali, il risultato può anche essere migliore del semplice multiplo. In ogni caso è difficile da prevedere.
 
+![Un indice passa da 100 a 110 (+10%) e poi a 99 (−10%), una perdita dell'1%; un ETF con leva 2× passa da 100 a 120 e poi a 96, una perdita del 4%, non del 2%; un ETF inverso passa da 100 a 90 e poi a 99, anch'esso una perdita dell'1%, non un guadagno](../../../../lessons/H/img/daily-reset.svg)
+
 ## Chi li usa
 
 Sono soprattutto strumenti per trader di breve periodo che seguono da vicino le proprie posizioni. La SEC mette espressamente in guardia chi investe con un'ottica di acquisto e mantenimento sui loro rischi aggiuntivi e consiglia di leggere il prospetto e capire questi prodotti prima di investire.

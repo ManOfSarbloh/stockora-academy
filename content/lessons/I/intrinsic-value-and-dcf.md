@@ -73,6 +73,8 @@ A **discounted cash flow (DCF)** model forecasts the cash a company will generat
 
 Notice that about **73%** of the value comes from the terminal value: cash flows more than five years away, based on the roughest assumptions.
 
+![A simple DCF: free cash flow of €1.20 a share growing 5% a year for five years, then 2% forever, discounted at 9%: years 1 to 5 are worth €5.12 today and the terminal value €13.81, a total of €18.93 per share, about 73% of it from the terminal value](./img/dcf-terminal-value.svg)
+
 ## Step 3: how sensitive is the answer?
 
 Change only the discount rate and the long-term growth rate, and see what happens:

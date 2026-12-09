@@ -31,6 +31,8 @@ These products are designed to achieve their objective **on a daily basis**. The
 
 In markets that swing up and down without a clear direction, this effect can steadily erode the value of leveraged and inverse products, even if the index ends up roughly where it started. In strong one-way trends, the result can also be better than the simple multiple. Either way, it is hard to predict.
 
+![An index goes from 100 to 110 (+10%) and then to 99 (−10%), a loss of 1%; a 2× leveraged ETF goes from 100 to 120 and then to 96, a loss of 4%, not 2%; an inverse ETF goes from 100 to 90 and then to 99, also a loss of 1%, not a gain](./img/daily-reset.svg)
+
 ## Who uses them
 
 They are mainly tools for short-term traders who monitor their positions closely. The SEC specifically warns buy-and-hold investors about their extra risks and suggests reading the prospectus and understanding these products before investing.

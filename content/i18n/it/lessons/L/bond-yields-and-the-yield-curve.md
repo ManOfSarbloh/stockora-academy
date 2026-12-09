@@ -26,6 +26,8 @@ La **curva dei rendimenti** rappresenta i rendimenti dei titoli di Stato dello s
 
 La BCE spiega che i tassi a più lungo termine dipendono in parte dalle aspettative del mercato sull'andamento futuro dei tassi a breve. Una curva invertita significa quindi spesso che i mercati si aspettano un **calo** dei tassi a breve, di solito perché prevedono un indebolimento dell'economia e tagli della banca centrale.
 
+![Un'obbligazione che paga 103 € tra un anno vale 100 € se gli investitori chiedono il 3% e 98,10 € se i tassi salgono al 5%: rendimento su, prezzo giù. La curva dei rendimenti di solito sale; quando si inverte, i rendimenti a breve superano quelli a lungo (illustrazione)](../../../../lessons/L/img/bond-price-yield.svg)
+
 ## Il famoso segnale di recessione
 
 Lo **spread per scadenza** è la differenza tra un rendimento a lungo termine e uno a breve, per esempio il rendimento a 10 anni meno quello a 1 anno.

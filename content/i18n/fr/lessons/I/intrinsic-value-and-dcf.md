@@ -57,6 +57,8 @@ Un modèle d'**actualisation des flux de trésorerie (DCF)** prévoit l'argent q
 
 Remarquez qu'environ **73 %** de la valeur vient de la valeur terminale : des flux de trésorerie à plus de cinq ans, fondés sur les hypothèses les plus grossières.
 
+![Un DCF simple : un flux de trésorerie disponible de 1,20 € par action, en hausse de 5 % par an pendant cinq ans puis de 2 % à perpétuité, actualisé à 9 % : les années 1 à 5 valent 5,12 € aujourd’hui et la valeur terminale 13,81 €, soit 18,93 € par action, dont environ 73 % issus de la valeur terminale](../../../../lessons/I/img/dcf-terminal-value.svg)
+
 ## Étape 3 : à quel point la réponse est-elle sensible ?
 
 Changez seulement le taux d'actualisation et le taux de croissance à long terme, et voyez ce qui se passe :

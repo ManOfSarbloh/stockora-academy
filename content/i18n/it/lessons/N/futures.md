@@ -29,6 +29,8 @@ Per negoziare future versi un **margine iniziale** (*Einschuss*) come garanzia. 
 >
 > Dopo due giorni negativi hai perso circa il **74%** del denaro versato, anche se l'indice è sceso solo di circa il 6%. Poiché entrambe le parti sono obbligate, le perdite possono **superare** il deposito.
 
+![Compri un future su indice da 100.000 € con un margine iniziale di 8000 €: un calo del 3% toglie 3000 € dal conto margini, un secondo calo del 3% altri 2910 €, restano circa 2090 €, quindi la cassa di compensazione chiede altro denaro o chiude la posizione; le perdite possono superare il deposito](../../../../lessons/N/img/futures-daily-margin.svg)
+
 ## Perché esistono i future
 
 - **Copertura:** un agricoltore può fissare il prezzo di un raccolto futuro; una compagnia aerea può fissare i costi del carburante; un fondo può ridurre rapidamente la propria esposizione azionaria vendendo future su indici.

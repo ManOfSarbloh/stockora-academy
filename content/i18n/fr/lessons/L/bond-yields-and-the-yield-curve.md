@@ -26,6 +26,8 @@ La **courbe des taux** représente les rendements des obligations d'État d'un m
 
 La BCE explique que les taux à plus long terme dépendent en partie des anticipations du marché sur l'évolution future des taux à court terme. Une courbe inversée signifie donc souvent que les marchés s'attendent à une **baisse** des taux courts, généralement parce qu'ils s'attendent à un ralentissement de l'économie et à des baisses de taux de la banque centrale.
 
+![Une obligation qui paie 103 € dans un an vaut 100 € si les investisseurs exigent 3 % et 98,10 € si les taux montent à 5 % : rendement en hausse, prix en baisse. La courbe des taux est en général croissante ; quand elle s’inverse, les taux courts dépassent les taux longs (illustration)](../../../../lessons/L/img/bond-price-yield.svg)
+
 ## Le célèbre signal de récession
 
 L'**écart de taux** (term spread) est la différence entre un rendement à long terme et un rendement à court terme, par exemple le rendement à 10 ans moins le rendement à 1 an.

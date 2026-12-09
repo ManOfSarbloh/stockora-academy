@@ -60,6 +60,8 @@ Der dritte Faktor zeigt, dass ein Unternehmen seine Eigenkapitalrendite **einfac
 > [!MISTAKE] „Hohe Eigenkapitalrendite = großartiges Unternehmen“
 > Eine hohe Eigenkapitalrendite kann von einem starken Geschäft kommen, aber auch von hohen Schulden oder von einem winzigen Eigenkapital nach Jahren von Aktienrückkäufen. Schau dir die Eigenkapitalrendite immer zusammen mit dem ROIC und den Verschuldungskennzahlen aus Lektion 6 an.
 
+![Alpenrad AG (erfunden): eine Eigenkapitalrendite von 15 % = Nettomarge 6 % × Kapitalumschlag 1,0 × Verschuldung 2,5; Rendite auf das investierte Kapital = € 37,5 Mio. ÷ € 320 Mio. ≈ 11,7 %, über angenommenen Kapitalkosten von 9 %, es wird also Wert geschaffen](../../../../lessons/I/img/dupont-roic.svg)
+
 ## Renditen und Wachstum
 
 Gewinn, der nicht als Dividende ausgeschüttet wird, bleibt im Unternehmen und kann reinvestiert werden. Eine weit verbreitete Faustregel verknüpft Wachstum mit Renditen:

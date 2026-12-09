@@ -23,6 +23,8 @@ Gli IAP possono essere davvero utili, per esempio per mostrare la tendenza senza
 >
 > Guarda gli ultimi cinque rendiconti. Se ci sono stati costi di ristrutturazione «una tantum» in quattro anni su cinque, fanno parte della gestione di quest'azienda. Il confronto onesto è con i 50 M€ non rettificati.
 
+![Alpenrad AG (inventata) pubblica un EBIT di 50 mln € ma mette in evidenza un EBIT rettificato di 62 mln € che esclude 12 mln € di costi di ristrutturazione una tantum; se tali costi sono comparsi in quattro degli ultimi cinque anni, fanno parte dell'attività e il confronto onesto è l'EBIT non rettificato di 50 mln €](../../../../lessons/I/img/adjusted-ebit.svg)
+
 > [!TIP] Leggi sempre la riconciliazione
 > Trova la tabella che collega il dato rettificato al dato IFRS. Per ogni rettifica chiediti: è davvero insolita? Fa sistematicamente apparire migliori i risultati? Vengono esclusi i compensi in azioni (un costo reale per gli azionisti, perché li diluiscono)?
 

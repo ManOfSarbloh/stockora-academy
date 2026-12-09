@@ -60,6 +60,8 @@ Le troisième facteur montre qu'une entreprise peut augmenter son ROE **simpleme
 > [!MISTAKE] « ROE élevé = excellente entreprise »
 > Un ROE élevé peut venir d'une activité solide, mais aussi d'une forte dette, ou de capitaux propres minuscules après des années de rachats d'actions. Regardez toujours le ROE avec le ROIC et les ratios d'endettement de la leçon 6.
 
+![Alpenrad AG (inventée) : une rentabilité des capitaux propres de 15 % = marge nette 6 % × rotation des actifs 1,0 × levier 2,5 ; rentabilité des capitaux investis = 37,5 M€ ÷ 320 M€ ≈ 11,7 %, au-dessus d’un coût du capital supposé de 9 %, donc de la valeur est créée](../../../../lessons/I/img/dupont-roic.svg)
+
 ## Rentabilité et croissance
 
 Le bénéfice qui n'est pas versé en dividendes reste dans l'entreprise et peut être réinvesti. Une règle empirique très utilisée relie la croissance à la rentabilité :

@@ -36,6 +36,8 @@ Die Formel für zwei Anlagen, für alle, die Mathematik mögen:
 
 wobei w die Gewichte, σ die Volatilitäten und ρ die Korrelation sind. Mit ρ unter 1 schrumpft der letzte Term und damit das Risiko des Portfolios.
 
+![US-Daten 1928–2025: Volatilität des S&P 500 19,4 %, 10-jährige Staatsanleihen 7,9 %; der gewichtete Durchschnitt für eine 60/40-Mischung wäre 14,8 %, die tatsächliche Volatilität einer jährlich ausgeglichenen 60/40-Mischung lag aber bei 12,1 %, weil die Korrelation nahe null war (0,02)](../../../../lessons/P/img/mix-60-40-volatility.svg)
+
 ## Korrelationen ändern sich
 
 Die Korrelation ist kein festes Naturgesetz. In denselben Daten:

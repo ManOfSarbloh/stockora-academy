@@ -39,6 +39,8 @@ El léxico señala que una call que no se ejerce **vence sin valor**.
 >
 > Algunos inversores compran puts como **seguro** contra la caída de acciones que tienen, pagando la prima como si fuera la cuota de un seguro.
 
+![Una call con precio de ejercicio 100 € comprada con una prima de 5 €: al vencimiento el resultado es −5 € con cualquier precio hasta 100 €, cero a 105 € (ejercicio más prima) y +15 € a 120 €; lo máximo que puedes perder es la prima](../../../../lessons/N/img/call-payoff.svg)
+
 ## Apalancamiento
 
 El léxico de la Wiener Börse explica el **apalancamiento** (*Hebel*) de las opciones: su precio cambia en un porcentaje mucho mayor que el del subyacente, así que hace falta mucho menos capital para participar de un movimiento del precio. En el ejemplo de la call, una subida del 20 % de la acción se convirtió en una ganancia del **300 %**, pero un precio sin cambios supuso una pérdida del **100 %**.

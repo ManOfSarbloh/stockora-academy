@@ -48,6 +48,8 @@ The formula for two assets, for those who like maths:
 
 where w are the weights, σ the volatilities and ρ the correlation. With ρ below 1, the last term shrinks, and so does the portfolio's risk.
 
+![US data 1928–2025: S&P 500 volatility 19.4%, 10-year Treasury bonds 7.9%; the weighted average for a 60/40 mix would be 14.8%, but the actual volatility of a 60/40 mix rebalanced every year was 12.1%, because the correlation was close to zero (0.02)](./img/mix-60-40-volatility.svg)
+
 ## Correlations change
 
 Correlation is not a fixed law of nature. In the same data:

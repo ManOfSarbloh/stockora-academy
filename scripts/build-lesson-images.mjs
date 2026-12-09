@@ -2927,4 +2927,272 @@ function write(topic, name, svg) {
   write('B', 'how-listings-end.svg', doc(W, H, b, 'Five ways a share can stop trading: a takeover or merger (paid in cash, shares or both), a squeeze-out (from 90% the main shareholder can buy out the rest for cash), a delisting (the shares still exist but are hard to sell), going private, and bankruptcy (creditors first, shareholders often nothing)'));
 }
 
+// ---- H: the daily reset of leveraged and inverse ETFs (lesson: leveraged-inverse-etfs) --------------------
+{
+  const W = 760;
+  const H = 314;
+  const y = (v) => 204 - (v - 85) * 2.8;
+  const dot = (cx, cy, fill) => `<circle cx="${r1(cx)}" cy="${r1(cy)}" r="5" fill="${fill}"/>`;
+  const panels = [
+    [24, 'Index', [100, 110, 99], C.navy, '−1%', ''],
+    [268, '2× leveraged ETF', [100, 120, 96], C.slate, '−4%', '(not −2%)'],
+    [512, 'Inverse ETF', [100, 90, 99], C.teal, '−1%', '(not +1%)'],
+  ];
+  let b = T(40, 36, 'Two days, three results: leveraged and inverse ETFs reset every day', { size: 16, weight: 700 });
+  for (const [px, name, vals, col, res, note] of panels) {
+    b += R(px, 52, 224, 204, C.white, { rx: 12, stroke: C.light });
+    b += T(px + 112, 74, name, { anchor: 'middle', size: 13, weight: 700 });
+    const xs = [px + 34, px + 112, px + 190];
+    b += P(`M${xs[0]} ${r1(y(vals[0]))} L${xs[1]} ${r1(y(vals[1]))} L${xs[2]} ${r1(y(vals[2]))}`, { stroke: col, w: 2.5 });
+    vals.forEach((v, i) => (b += dot(xs[i], y(v), col) + T(xs[i], y(v) - 10, String(v), { anchor: 'middle', size: 12.5, weight: 700 })));
+    ['start', 'day 1', 'day 2'].forEach((d, i) => (b += T(xs[i], 222, d, { anchor: 'middle', size: 11.5, fill: C.muted })));
+    b += T(px + 112, 244, `${res} ${note}`.trim(), { anchor: 'middle', size: 13, weight: 700 });
+  }
+  b += R(24, 266, 712, 36, C.pale, { rx: 8 });
+  b += T(40, 289, 'The 2× and the inverse apply to each single day, not to the whole period.', { size: 13, weight: 700, fill: C.redText });
+  write('H', 'daily-reset.svg', doc(W, H, b, 'An index goes from 100 to 110 (+10%) and then to 99 (−10%), a loss of 1%; a 2× leveraged ETF goes from 100 to 120 and then to 96, a loss of 4%, not 2%; an inverse ETF goes from 100 to 90 and then to 99, also a loss of 1%, not a gain'));
+}
+
+// ---- I: where a DCF value comes from (lesson: intrinsic-value-and-dcf) ------------------------------------
+{
+  const W = 760;
+  const H = 262;
+  const x0 = 40;
+  const k = 34; // px per euro
+  const years = [1.1, 1.06, 1.02, 0.98, 0.95];
+  let b = T(40, 36, 'A simple DCF: where the €18.93 per share comes from', { size: 16, weight: 700 });
+  b += T(40, 58, 'Free cash flow €1.20 a share, +5% a year for five years, then +2% forever, discounted at 9%', { size: 12.5, fill: C.muted });
+  let x = x0;
+  years.forEach((v, i) => {
+    b += R(x, 76, v * k - 2, 44, i % 2 ? C.teal : C.slate, { rx: 3 }) + T(x + (v * k - 2) / 2, 103, String(i + 1), { anchor: 'middle', size: 12, weight: 700, fill: C.white });
+    x += v * k;
+  });
+  b += R(x, 76, 13.81 * k, 44, C.red, { rx: 3 }) + T(x + 13.81 * k / 2, 103, 'terminal value: €13.81', { anchor: 'middle', size: 13, weight: 700, fill: C.white });
+  b += L(x0, 130, x - 4, 130, { stroke: C.slate, w: 1.5 }) + T(x0, 148, 'years 1–5: €5.12 (27%)', { size: 12.5, weight: 700, fill: C.slate });
+  b += L(x + 2, 130, x + 13.81 * k, 130, { stroke: C.red, w: 1.5 }) + T(x + 8, 148, 'everything after year 5, discounted: about 73% of the value', { size: 12.5, weight: 700, fill: C.redText });
+  b += T(40, 184, 'Total: €5.12 + €13.81 = €18.93 per share', { size: 14, weight: 700 });
+  b += R(24, 202, 712, 46, C.pale, { rx: 10 });
+  b += T(40, 222, 'Most of the value rests on the roughest assumptions: growth and the discount rate far in the future.', { size: 12.5, fill: C.muted });
+  b += T(40, 240, 'Small changes to them move the answer a lot.', { size: 12.5, fill: C.muted });
+  write('I', 'dcf-terminal-value.svg', doc(W, H, b, 'A simple DCF: free cash flow of €1.20 a share growing 5% a year for five years, then 2% forever, discounted at 9%: years 1 to 5 are worth €5.12 today and the terminal value €13.81, a total of €18.93 per share, about 73% of it from the terminal value'));
+}
+
+// ---- L: bond price and yield, and the curve (lesson: bond-yields-and-the-yield-curve) ---------------------
+{
+  const W = 760;
+  const H = 292;
+  const mx = [420, 470, 520, 640, 710];
+  const curve = (ys) => `M${mx.map((x, i) => `${x} ${ys[i]}`).join(' L')}`;
+  let b = T(40, 36, 'Bond prices and yields, and the shape of the yield curve', { size: 16, weight: 700 });
+  b += L(380, 56, 380, 268, { stroke: C.grid, w: 1.5 });
+  b += T(24, 72, 'Price and yield move in opposite directions', { size: 13.5, weight: 700 });
+  b += T(24, 92, 'A bond pays €103 in one year (€100 + €3 interest).', { size: 12, fill: C.muted });
+  b += T(24, 124, 'Investors require 3%:', { size: 12.5, fill: C.muted }) + T(24, 144, '€103 ÷ 1.03 = €100.00', { size: 14, weight: 700 });
+  b += T(24, 172, 'Rates rise to 5%:', { size: 12.5, fill: C.muted }) + T(24, 192, '€103 ÷ 1.05 = €98.10', { size: 14, weight: 700 });
+  b += T(24, 222, 'Yield up, price down.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 244, 'Longer bonds react more: 10-year US', { size: 12, fill: C.muted }) + T(24, 260, 'Treasuries returned −17.8% in 2022.', { size: 12, fill: C.muted });
+  b += T(400, 72, 'The yield curve: two shapes', { size: 13.5, weight: 700 });
+  b += L(410, 216, 724, 216, { stroke: C.navy, w: 1.2 }) + L(410, 96, 410, 216, { stroke: C.navy, w: 1.2 });
+  b += T(414, 92, 'yield', { size: 11, fill: C.muted });
+  ['3 m', '1 y', '2 y', '10 y', '30 y'].forEach((m, i) => (b += T(mx[i], 232, m, { anchor: 'middle', size: 11.5, fill: C.muted })));
+  b += P(curve([190, 176, 166, 136, 126]), { stroke: C.teal, w: 3 });
+  b += P(curve([118, 128, 140, 170, 176]), { stroke: C.red, w: 3 });
+  b += R(410, 248, 18, 4, C.teal, { rx: 1 }) + T(434, 254, 'normal: long above short', { size: 12, fill: C.muted });
+  b += R(410, 268, 18, 4, C.red, { rx: 1 }) + T(434, 274, 'inverted: a famous recession signal', { size: 12, weight: 700, fill: C.redText });
+  b += T(724, 92, 'illustration', { anchor: 'end', size: 11, fill: C.muted });
+  write('L', 'bond-price-yield.svg', doc(W, H, b, 'A bond paying €103 in one year is worth €100 when investors require 3% and €98.10 when rates rise to 5%: yield up, price down. The yield curve is usually upward sloping; when it inverts, short-term yields are above long-term ones (illustration)'));
+}
+
+// ---- N: a call's payoff at expiry (lesson: options) --------------------------------------------------------
+{
+  const W = 760;
+  const H = 290;
+  const x = (p) => 110 + (p - 80) * 14;
+  const y = (r) => 170 - r * 6;
+  let b = T(40, 36, 'Buying a call: strike €100, premium €5, result per share at expiry', { size: 16, weight: 700 });
+  b += L(x(80), y(0), x(120), y(0), { stroke: C.navy, w: 1.2 });
+  for (const p of [80, 90, 100, 110, 120]) b += L(x(p), y(0) - 4, x(p), y(0) + 4, { stroke: C.navy, w: 1.2 }) + T(x(p), 250, `€${p}`, { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(x(100), 270, 'share price at expiry', { anchor: 'middle', size: 12, fill: C.muted });
+  for (const [r, s] of [[15, '+€15'], [0, '€0'], [-5, '−€5']]) b += T(x(80) - 10, y(r) + 4, s, { anchor: 'end', size: 12, fill: C.muted });
+  b += P(`M${x(80)} ${y(-5)} L${x(100)} ${y(-5)} L${x(120)} ${y(15)}`, { stroke: C.teal, w: 3 });
+  b += T(x(88), y(-5) + 20, 'the most you can lose: the €5 premium', { anchor: 'middle', size: 12, fill: C.muted });
+  b += `<circle cx="${x(105)}" cy="${y(0)}" r="6" fill="${C.red}"/>` + T(x(105) - 12, y(0) - 12, 'break-even €105: strike + premium', { anchor: 'end', size: 12.5, weight: 700, fill: C.redText });
+  b += `<circle cx="${x(120)}" cy="${y(15)}" r="5" fill="${C.teal}"/>` + T(x(120) - 10, y(15) - 10, '+€15 at €120 (+300% on the €5)', { anchor: 'end', size: 12.5, weight: 700 });
+  write('N', 'call-payoff.svg', doc(W, H, b, 'A call with strike €100 bought for a €5 premium: at expiry the result is −€5 at any share price up to €100, zero at €105 (strike plus premium) and +€15 at €120; the most you can lose is the premium'));
+}
+
+// ---- N: daily margin on a future (lesson: futures) ---------------------------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const base = 216;
+  const k = 0.018; // px per euro
+  const bars = [
+    [120, 8000, 'Initial margin', 'deposited'],
+    [300, 5000, 'Day 1: index −3%', '−€3,000'],
+    [480, 2090, 'Day 2: index −3%', '−€2,910'],
+  ];
+  let b = T(40, 36, 'An index future worth €100,000: the margin account day by day', { size: 16, weight: 700 });
+  b += L(40, base, 580, base, { stroke: C.navy, w: 1.2 });
+  for (const [cx, v, a, s] of bars) {
+    b += R(cx - 50, base - v * k, 100, v * k, C.teal, { rx: 4 });
+    b += T(cx, base - v * k - 8, v === 2090 ? 'about €2,090' : eur(v), { anchor: 'middle', size: 14, weight: 700 });
+    b += T(cx, 236, a, { anchor: 'middle', size: 12.5, weight: 700 }) + T(cx, 254, s, { anchor: 'middle', size: 12, fill: C.muted });
+  }
+  b += R(600, 66, 136, 150, C.white, { rx: 12, stroke: C.light });
+  b += T(668, 92, 'Gains and losses', { anchor: 'middle', size: 12.5, weight: 700 }) + T(668, 110, 'are settled', { anchor: 'middle', size: 12.5, weight: 700 }) + T(668, 128, 'every day', { anchor: 'middle', size: 12.5, weight: 700 });
+  b += T(668, 156, 'then: more money,', { anchor: 'middle', size: 12, fill: C.muted }) + T(668, 174, 'or the position', { anchor: 'middle', size: 12, fill: C.muted }) + T(668, 192, 'is closed', { anchor: 'middle', size: 12, fill: C.muted });
+  b += R(24, 266, 712, 26, C.pale, { rx: 8 });
+  b += T(40, 284, 'Both sides are obliged, so losses can exceed the deposit.', { size: 13, weight: 700, fill: C.redText });
+  write('N', 'futures-daily-margin.svg', doc(W, H, b, 'You buy an index future worth €100,000 with €8,000 initial margin: a 3% fall takes €3,000 from the margin account, a second 3% fall another €2,910, leaving about €2,090, so the clearing house demands more money or closes the position; losses can exceed the deposit'));
+}
+
+// ---- P: sequence risk (lesson: sequence-risk) --------------------------------------------------------------
+{
+  const W = 760;
+  const H = 314;
+  const xs = [90, 250, 410, 570];
+  const y = (v) => 236 - (v - 50000) * 0.0022;
+  const dot = (cx, cy, fill) => `<circle cx="${r1(cx)}" cy="${r1(cy)}" r="5" fill="${fill}"/>`;
+  const a = [100000, 63000, 58300, 62790];
+  const bb = [100000, 117000, 117700, 75390];
+  let b = T(40, 36, 'Same returns, different order: two people taking €10,000 a year', { size: 16, weight: 700 });
+  b += T(40, 58, '€100,000 each, €10,000 withdrawn at the start of each year; returns −30%, +10%, +30% in a different order', { size: 12, fill: C.muted });
+  b += P(`M${xs.map((x, i) => `${x} ${r1(y(bb[i]))}`).join(' L')}`, { stroke: C.teal, w: 3 }) + P(`M${xs.map((x, i) => `${x} ${r1(y(a[i]))}`).join(' L')}`, { stroke: C.slate, w: 3 });
+  xs.forEach((x, i) => (b += dot(x, y(bb[i]), C.teal) + dot(x, y(a[i]), C.slate)));
+  b += T(170, 92, '+30%', { anchor: 'middle', size: 12, weight: 700, fill: C.teal }) + T(500, 122, '−30%', { size: 12, weight: 700, fill: C.teal });
+  b += T(160, 178, '−30%', { anchor: 'end', size: 12, weight: 700, fill: C.slate }) + T(490, 236, '+30%', { anchor: 'middle', size: 12, weight: 700, fill: C.slate });
+  b += T(xs[3] + 12, y(bb[3]) + 4, 'B: €75,390', { size: 13, weight: 700 }) + T(xs[3] + 12, y(a[3]) + 4, 'A: €62,790', { size: 13, weight: 700 });
+  ['start', 'year 1', 'year 2', 'year 3'].forEach((d, i) => (b += T(xs[i], 262, d, { anchor: 'middle', size: 12, fill: C.muted })));
+  b += R(24, 274, 712, 30, C.pale, { rx: 8 });
+  b += T(40, 294, 'Only the order differs: A had to sell right after the fall, and ends €12,600 below B.', { size: 13, weight: 700, fill: C.redText });
+  write('P', 'sequence-two-retirees.svg', doc(W, H, b, 'Two investors start with €100,000 and withdraw €10,000 at the start of each year; A gets −30%, +10% and +30% and ends with €62,790, B gets the same returns in the order +30%, +10%, −30% and ends with €75,390, €12,600 more'));
+}
+
+// ---- P: a 60/40 mix is smoother than its parts (lesson: correlation-and-portfolio-risk) --------------------
+{
+  const W = 760;
+  const H = 288;
+  const x0 = 290;
+  const k = 20; // px per percentage point
+  const rows = [
+    ['S&P 500', 19.4, C.slate],
+    ['10-year US Treasuries', 7.9, C.teal],
+    ['60/40, weighted average', 14.8, C.light],
+    ['60/40, actual (rebalanced yearly)', 12.1, C.red],
+  ];
+  let b = T(40, 36, 'Volatility of shares, bonds and a 60/40 mix, US 1928–2025', { size: 16, weight: 700 });
+  rows.forEach(([label, v, fill], i) => {
+    const y = 58 + i * 40;
+    b += T(24, y + 19, label, { size: 13, weight: 700, fill: fill === C.red ? C.redText : C.text });
+    b += R(x0, y, v * k, 28, fill, { rx: 4 });
+    b += T(x0 + v * k + 8, y + 19, `${v.toFixed(1)}%`, { size: 13, weight: 700, fill: fill === C.red ? C.redText : C.text });
+  });
+  b += R(24, 222, 712, 54, C.pale, { rx: 10 });
+  b += T(40, 244, 'Shares and bonds barely moved together over the whole period (correlation 0.02).', { size: 12.5, fill: C.muted });
+  b += T(40, 263, 'But correlations change: about −0.36 in 2000–2025, yet in 2022 both fell about 18%.', { size: 12.5, fill: C.muted });
+  write('P', 'mix-60-40-volatility.svg', doc(W, H, b, 'US data 1928–2025: S&P 500 volatility 19.4%, 10-year Treasury bonds 7.9%; the weighted average for a 60/40 mix would be 14.8%, but the actual volatility of a 60/40 mix rebalanced every year was 12.1%, because the correlation was close to zero (0.02)'));
+}
+
+// ---- P: two funds and their Sharpe ratios (lesson: risk-adjusted-returns) ---------------------------------
+{
+  const W = 760;
+  const H = 262;
+  const card = (x, name, line, calc, red) =>
+    R(x, 56, 348, 118, C.white, { rx: 12, stroke: red ? C.red : C.light, sw: red ? 2 : 1.5 }) +
+    T(x + 20, 84, name, { size: 14, weight: 700 }) + T(x + 20, 106, line, { size: 12.5, fill: C.muted }) +
+    T(x + 20, 148, calc, { size: 20, weight: 700, fill: red ? C.redText : C.text });
+  let b = T(40, 36, 'Fund A returned more; fund B earned more per unit of risk', { size: 16, weight: 700 });
+  b += card(24, 'Fund A', 'return 12% a year, volatility 20%', 'Sharpe (12 − 3) ÷ 20 = 0.45');
+  b += card(388, 'Fund B', 'return 9% a year, volatility 10%', 'Sharpe (9 − 3) ÷ 10 = 0.60', true);
+  b += R(24, 190, 712, 58, C.pale, { rx: 10 });
+  b += T(40, 212, 'Sharpe ratio = (return − risk-free rate) ÷ volatility, here with a risk-free rate of 3%.', { size: 12.5, fill: C.muted });
+  b += T(40, 232, 'US 1928–2025: S&P 500 0.43, a 60/40 mix 0.46, 10-year bonds 0.18.', { size: 12.5, fill: C.muted });
+  write('P', 'sharpe-two-funds.svg', doc(W, H, b, 'With a risk-free rate of 3%: fund A returns 12% with 20% volatility, a Sharpe ratio of (12 − 3) ÷ 20 = 0.45; fund B returns 9% with 10% volatility, a Sharpe ratio of (9 − 3) ÷ 10 = 0.60, more return per unit of risk'));
+}
+
+// ---- R: savings above the deposit guarantee (lesson: bank-failures-and-bail-in) ---------------------------
+{
+  const W = 760;
+  const H = 262;
+  const x0 = 170;
+  const k = 0.003; // px per euro
+  let b = T(40, 36, '€130,000 in savings: at one bank, or split between two', { size: 16, weight: 700 });
+  b += T(40, 58, 'The deposit guarantee covers up to €100,000 per person and bank', { size: 12.5, fill: C.muted });
+  b += T(24, 96, 'One bank', { size: 13.5, weight: 700 });
+  b += R(x0, 76, 100000 * k, 34, C.teal, { rx: 4 }) + T(x0 + 12, 98, 'covered: €100,000', { size: 12.5, weight: 700, fill: C.white });
+  b += R(x0 + 100000 * k + 3, 76, 30000 * k - 3, 34, C.white, { rx: 4, stroke: C.slate, dash: '5 4' });
+  b += T(x0 + 130000 * k + 10, 98, '€30,000 not covered', { size: 12.5, weight: 700, fill: C.slate });
+  b += T(24, 150, 'Two banks', { size: 13.5, weight: 700 });
+  b += R(x0, 130, 65000 * k, 34, C.teal, { rx: 4 }) + T(x0 + 12, 152, '€65,000', { size: 12.5, weight: 700, fill: C.white });
+  b += R(x0 + 65000 * k + 6, 130, 65000 * k, 34, C.teal, { rx: 4 }) + T(x0 + 65000 * k + 18, 152, '€65,000', { size: 12.5, weight: 700, fill: C.white });
+  b += T(x0 + 130000 * k + 16, 152, 'all covered', { size: 13, weight: 700, fill: C.redText });
+  b += R(24, 186, 712, 62, C.pale, { rx: 10 });
+  b += T(40, 208, 'Only at two different banks, not two brands of the same bank.', { size: 12.5, fill: C.muted });
+  b += T(40, 228, 'In a bail-in, shareholders lose first, then creditors; securities in your account stay yours.', { size: 12.5, fill: C.muted });
+  write('R', 'deposit-guarantee-split.svg', doc(W, H, b, '€130,000 of savings at one Austrian bank: the deposit guarantee covers €100,000 and €30,000 is not covered; €65,000 at each of two different banks is fully covered'));
+}
+
+// ---- I: "adjusted" figures (lesson: red-flags-and-adjusted-figures) --------------------------------------
+{
+  const W = 760;
+  const H = 296;
+  const x0 = 230;
+  const k = 6; // px per € million
+  let b = T(40, 36, 'Alpenrad AG (made-up): reported and “adjusted” EBIT', { size: 16, weight: 700 });
+  b += T(24, 82, 'EBIT (IFRS)', { size: 13.5, weight: 700 }) + R(x0, 62, 50 * k, 32, C.teal, { rx: 4 }) + T(x0 + 50 * k + 10, 83, '€50m', { size: 13, weight: 700 });
+  b += T(24, 128, '“Adjusted” EBIT', { size: 13.5, weight: 700 }) + R(x0, 108, 50 * k, 32, C.teal, { rx: 4 });
+  b += R(x0 + 50 * k + 3, 108, 12 * k - 3, 32, C.white, { rx: 4, stroke: C.slate, dash: '5 4' }) + T(x0 + 62 * k + 10, 129, '€62m', { size: 13, weight: 700 });
+  b += T(x0 + 50 * k + 36, 160, '€12m of “one-off” restructuring costs left out', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(24, 190, 'Restructuring costs in the last five reports (example):', { size: 12.5, fill: C.muted });
+  [1, 1, 0, 1, 1].forEach((v, i) => (b += R(24 + i * 30, 200, 20, 16, v ? C.slate : C.white, { rx: 3, stroke: C.slate, sw: 1.2 })));
+  b += T(180, 213, '4 of 5 years', { size: 12.5, weight: 700 });
+  b += R(24, 230, 712, 52, C.pale, { rx: 10 });
+  b += T(40, 252, 'Costs that come back most years are part of the business.', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 271, 'Read the reconciliation, and compare the unadjusted €50m.', { size: 12.5, fill: C.muted });
+  write('I', 'adjusted-ebit.svg', doc(W, H, b, 'Alpenrad AG (made-up) reports EBIT of €50m but headlines an adjusted EBIT of €62m that excludes €12m of one-off restructuring costs; if such costs appeared in four of the last five years, they are part of the business and the honest comparison is the unadjusted €50m'));
+}
+
+// ---- I: DuPont and ROIC (lesson: profitability-and-returns) ----------------------------------------------
+{
+  const W = 760;
+  const H = 286;
+  const card = (x, head, value, sub) =>
+    R(x, 56, 160, 86, C.white, { rx: 12, stroke: C.light }) + T(x + 80, 80, head, { anchor: 'middle', size: 12.5, weight: 700 }) +
+    T(x + 80, 108, value, { anchor: 'middle', size: 18, weight: 700 }) + T(x + 80, 130, sub, { anchor: 'middle', size: 11, fill: C.muted });
+  let b = T(40, 36, 'Alpenrad AG (made-up): what is behind a 15% return on equity', { size: 16, weight: 700 });
+  b += card(24, 'Net margin', '6%', '€30m ÷ €500m sales');
+  b += card(208, 'Asset turnover', '1.0', '€500m ÷ €500m assets');
+  b += card(392, 'Leverage', '2.5', '€500m ÷ €200m equity');
+  b += card(576, 'Return on equity', '15%', '€30m ÷ €200m');
+  b += T(196, 106, '×', { anchor: 'middle', size: 18, weight: 700, fill: C.slate }) + T(380, 106, '×', { anchor: 'middle', size: 18, weight: 700, fill: C.slate }) + T(564, 106, '=', { anchor: 'middle', size: 18, weight: 700, fill: C.slate });
+  const x0 = 250;
+  const k = 30; // px per percentage point
+  b += T(24, 184, 'Return on invested capital', { size: 13, weight: 700, fill: C.redText }) + R(x0, 166, 11.7 * k, 26, C.red, { rx: 4 }) + T(x0 + 11.7 * k + 8, 184, '11.7%', { size: 13, weight: 700, fill: C.redText });
+  b += T(24, 220, 'What the capital costs (example)', { size: 13, weight: 700 }) + R(x0, 202, 9 * k, 26, C.light, { rx: 4 }) + T(x0 + 9 * k + 8, 220, '9%', { size: 13, weight: 700 });
+  b += T(24, 254, 'ROIC = €37.5m after-tax operating profit ÷ €320m (debt + equity − cash).', { size: 12.5, fill: C.muted });
+  b += T(24, 274, 'Value is created only when ROIC is above what the capital costs; debt alone can lift ROE.', { size: 12.5, fill: C.muted });
+  write('I', 'dupont-roic.svg', doc(W, H, b, 'Alpenrad AG (made-up): a return on equity of 15% = net margin 6% × asset turnover 1.0 × leverage 2.5; return on invested capital = €37.5m ÷ €320m ≈ 11.7%, above an assumed 9% cost of capital, so value is being created'));
+}
+
+// ---- H: deemed distributed income of an ETF (lesson: etf-taxes-austria) -----------------------------------
+{
+  const W = 760;
+  const H = 252;
+  const defs = arrowDef('dd', C.slate);
+  const card = (x, head, value, l1, l2, red) =>
+    R(x, 56, 162, 120, C.white, { rx: 12, stroke: red ? C.red : C.light, sw: red ? 2 : 1.5 }) + T(x + 14, 80, head, { size: 12.5, weight: 700 }) +
+    T(x + 14, 112, value, { size: 20, weight: 700, fill: red ? C.redText : C.text }) + T(x + 14, 138, l1, { size: 11.5, fill: C.muted }) + T(x + 14, 155, l2, { size: 11.5, fill: C.muted });
+  let b = T(40, 36, 'An accumulating ETF in Austria: taxed along the way, not twice', { size: 16, weight: 700 });
+  b += card(24, 'You buy', '€10,000', 'accumulating', 'ETF units');
+  b += card(212, 'Deemed income', '€200', 'taxed now: €55 (27.5%)', 'no cash paid out');
+  b += card(400, 'New tax cost', '€10,200', '€10,000 + €200', 'already taxed');
+  b += card(588, 'You sell for €12,000', '€1,800', 'taxable gain,', 'not €2,000', true);
+  for (const x of [190, 378, 566]) b += L(x, 116, x + 18, 116, { stroke: C.slate, w: 2, arrow: 'dd' });
+  b += R(24, 192, 712, 46, C.pale, { rx: 10 });
+  b += T(40, 213, 'Deemed income that has been taxed raises your acquisition cost (§ 186 Abs. 3 InvFG).', { size: 12.5, fill: C.muted });
+  b += T(40, 230, 'Austrian banks use the OeKB data to calculate the KESt; abroad, you generally declare it yourself.', { size: 12.5, fill: C.muted });
+  write('H', 'deemed-income-etf.svg', doc(W, H, b, 'You buy accumulating ETF units for €10,000; €200 of deemed distributed income is taxed at 27.5% (€55) although no cash is paid, and your acquisition cost rises to €10,200, so selling later for €12,000 gives a taxable gain of €1,800, not €2,000', defs));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

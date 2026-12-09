@@ -33,6 +33,8 @@ The benchmark is usually a **risk-free** investment such as short-term governmen
 
 (For simplicity, this example uses each fund's own volatility, as is common in practice.)
 
+![With a risk-free rate of 3%: fund A returns 12% with 20% volatility, a Sharpe ratio of (12 − 3) ÷ 20 = 0.45; fund B returns 9% with 10% volatility, a Sharpe ratio of (9 − 3) ÷ 10 = 0.60, more return per unit of risk](./img/sharpe-two-funds.svg)
+
 ## Long-run examples
 
 From Damodaran's yearly US data, 1928–2025, using 3-month Treasury bills as the risk-free benchmark (own calculation, annual data):

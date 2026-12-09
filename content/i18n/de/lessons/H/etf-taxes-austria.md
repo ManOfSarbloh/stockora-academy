@@ -28,6 +28,8 @@ Damit dieselben Erträge nicht doppelt besteuert werden, **erhöhen** bereits ve
 >
 > (Vereinfacht: ohne Gebühren, Währungseffekte und spätere Jahre.)
 
+![Du kaufst Anteile eines thesaurierenden ETF um € 10.000; € 200 ausschüttungsgleiche Erträge werden mit 27,5 % besteuert (€ 55), obwohl kein Geld fließt, und deine Anschaffungskosten steigen auf € 10.200, ein späterer Verkauf um € 12.000 ergibt daher einen steuerpflichtigen Gewinn von € 1.800, nicht € 2.000](../../../../lessons/H/img/deemed-income-etf.svg)
+
 ## Meldefonds und die OeKB
 
 Woher kennt deine Bank die ausschüttungsgleichen Erträge? Fonds können ihre Steuerdaten an die **Oesterreichische Kontrollbank (OeKB)** melden, die offizielle Meldestelle für Fondssteuerdaten. Die OeKB ermittelt die steuerliche Behandlung nach den Vorgaben des Finanzministeriums und veröffentlicht die Daten, mit denen die Banken die KESt berechnen. Fonds, die das tun, heißen oft **Meldefonds**.

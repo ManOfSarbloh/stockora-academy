@@ -72,6 +72,8 @@ The third factor shows that a company can raise its ROE **simply by borrowing mo
 > [!MISTAKE] "High ROE = great company"
 > A high ROE can come from a strong business, but also from heavy debt, or from a tiny equity figure after years of share buybacks. Always look at ROE together with ROIC and the debt ratios in lesson 6.
 
+![Alpenrad AG (made-up): a return on equity of 15% = net margin 6% × asset turnover 1.0 × leverage 2.5; return on invested capital = €37.5m ÷ €320m ≈ 11.7%, above an assumed 9% cost of capital, so value is being created](./img/dupont-roic.svg)
+
 ## Returns and growth
 
 Profit that is not paid out as dividends stays in the company and can be reinvested. A widely used rule of thumb links growth to returns:

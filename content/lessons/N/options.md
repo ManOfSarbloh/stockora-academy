@@ -61,6 +61,8 @@ The lexicon notes that a call that is not exercised **expires worthless**.
 >
 > Some investors buy puts as **insurance** against a fall in shares they own, paying the premium like an insurance fee.
 
+![A call with strike €100 bought for a €5 premium: at expiry the result is −€5 at any share price up to €100, zero at €105 (strike plus premium) and +€15 at €120; the most you can lose is the premium](./img/call-payoff.svg)
+
 ## Leverage
 
 The Wiener Börse lexicon explains the **leverage** (*Hebel*) of options: their prices change by a much larger percentage than the underlying, so far less capital is needed to take part in a price move. In the call example, a 20% rise in the share turned into a **300%** gain, but an unchanged price meant a **100%** loss.

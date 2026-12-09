@@ -23,6 +23,8 @@ Estos productos están diseñados para alcanzar su objetivo **día a día**. La 
 
 En mercados que suben y bajan sin una dirección clara, este efecto puede ir erosionando el valor de los productos apalancados e inversos, aunque el índice termine más o menos donde empezó. En tendencias fuertes en una sola dirección, el resultado también puede ser mejor que el múltiplo simple. En cualquier caso, es difícil de predecir.
 
+![Un índice pasa de 100 a 110 (+10 %) y luego a 99 (−10 %), una pérdida del 1 %; un ETF apalancado 2× pasa de 100 a 120 y luego a 96, una pérdida del 4 %, no del 2 %; un ETF inverso pasa de 100 a 90 y luego a 99, también una pérdida del 1 %, no una ganancia](../../../../lessons/H/img/daily-reset.svg)
+
 ## Quién los usa
 
 Son sobre todo herramientas para operadores a corto plazo que vigilan de cerca sus posiciones. La SEC advierte expresamente a los inversores que compran y mantienen de sus riesgos adicionales y recomienda leer el folleto y entender estos productos antes de invertir.

@@ -54,6 +54,8 @@ In Austria, the **FMA** is the national resolution authority (lesson 1).
 > [!EXAMPLE] €130,000 at one bank
 > Anna keeps €130,000 in savings at one Austrian bank. If the bank fails, the deposit guarantee covers **€100,000**; the other **€30,000** is not covered by it. Split between two different banks (not two brands of the same bank), €65,000 at each, everything would be under the limit. Her ETF shares in the custody account at the same bank are a different matter: they remain her property and are not part of the bank's assets.
 
+![€130,000 of savings at one Austrian bank: the deposit guarantee covers €100,000 and €30,000 is not covered; €65,000 at each of two different banks is fully covered](./img/deposit-guarantee-split.svg)
+
 ## Key takeaways
 
 > [!TAKEAWAYS]

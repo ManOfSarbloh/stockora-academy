@@ -36,6 +36,8 @@ La formula per due attività, per chi ama la matematica:
 
 dove w sono i pesi, σ le volatilità e ρ la correlazione. Con ρ sotto 1, l'ultimo termine si riduce, e con esso il rischio del portafoglio.
 
+![Dati USA 1928–2025: volatilità dell'S&P 500 del 19,4%, titoli del Tesoro a 10 anni del 7,9%; la media ponderata di un mix 60/40 sarebbe del 14,8%, ma la volatilità effettiva di un 60/40 ribilanciato ogni anno è stata del 12,1%, perché la correlazione era quasi zero (0,02)](../../../../lessons/P/img/mix-60-40-volatility.svg)
+
 ## Le correlazioni cambiano
 
 La correlazione non è una legge di natura fissa. Negli stessi dati:

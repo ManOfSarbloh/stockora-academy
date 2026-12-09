@@ -23,6 +23,8 @@ Las APM pueden ser realmente útiles, por ejemplo para mostrar la tendencia sin 
 >
 > Mira los cinco últimos informes. Si hubo costes de reestructuración «puntuales» en cuatro de los cinco años, forman parte de llevar este negocio. La comparación honesta es la de los 50 M€ sin ajustar.
 
+![Alpenrad AG (inventada) publica un EBIT de 50 M€ pero destaca un EBIT ajustado de 62 M€ que excluye 12 M€ de costes de reestructuración puntuales; si esos costes aparecieron en cuatro de los últimos cinco años, forman parte del negocio y la comparación honesta es el EBIT sin ajustar de 50 M€](../../../../lessons/I/img/adjusted-ebit.svg)
+
 > [!TIP] Lee siempre la conciliación
 > Busca la tabla que enlaza la cifra ajustada con la cifra NIIF. Pregúntate de cada ajuste: ¿es de verdad inusual? ¿Mejora siempre los resultados? ¿Se excluye la retribución en acciones (un coste real para los accionistas, porque los diluye)?
 

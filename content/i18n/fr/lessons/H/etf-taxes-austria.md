@@ -28,6 +28,8 @@ Pour éviter d'imposer deux fois les mêmes revenus, les revenus réputés distr
 >
 > (Simplifié : sans tenir compte des frais, des effets de change et des années suivantes.)
 
+![Vous achetez des parts d’un ETF de capitalisation pour 10 000 € ; 200 € de revenus réputés distribués sont imposés à 27,5 % (55 €) alors qu’aucun argent n’est versé, et votre coût d’acquisition passe à 10 200 €, donc vendre plus tard pour 12 000 € donne une plus-value imposable de 1 800 €, pas de 2 000 €](../../../../lessons/H/img/deemed-income-etf.svg)
+
 ## Les fonds déclarants et l'OeKB
 
 Comment votre banque connaît-elle les revenus réputés distribués ? Les fonds peuvent déclarer leurs données fiscales à l'**Oesterreichische Kontrollbank (OeKB)**, qui est l'organisme officiel de déclaration des données fiscales des fonds. L'OeKB détermine le traitement fiscal selon les règles du ministère des Finances et publie les données, que les banques utilisent pour calculer la KESt. Les fonds qui le font sont souvent appelés **fonds déclarants** (« Meldefonds »).
