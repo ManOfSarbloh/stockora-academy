@@ -15,6 +15,8 @@ La plupart des économies et des placements se rangent dans quelques grands grou
 | **Liquidités** | De l'argent sur un compte ou des dépôts à très court terme | Intérêts (souvent faibles) | Très faibles | Très facile |
 | **Immobilier** | Un bâtiment ou un terrain | Loyers | Les prix changent plus lentement, mais peuvent baisser | Vente lente et coûteuse |
 
+![Quatre types de placement en un coup d’œil : les actions (une part d’entreprise, dividendes non garantis, fortes variations, en général faciles à vendre), les obligations (un prêt, des intérêts, en général des variations plus faibles), les liquidités (de l’argent sur un compte, intérêts faibles, très faibles variations) et l’immobilier (un bâtiment ou un terrain, des loyers, lent et coûteux à vendre)](../../../../lessons/A/img/four-assets.svg)
+
 ## Les actions
 
 La propriété d'entreprises. Sur de longues périodes, les actions ont historiquement offert les rendements les plus élevés des trois grandes classes d'actifs financiers (actions, obligations, liquidités), avec les plus fortes variations. Vous pouvez perdre une grande partie de ce que vous investissez, voire tout pour une seule entreprise.

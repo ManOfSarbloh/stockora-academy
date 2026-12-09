@@ -47,6 +47,8 @@ Risk management does not require complex models. Most damage comes from a few av
 >
 > One clear "no" is enough to stop; here there are five. And 8% a month would mean more than 150% a year (1.08¹² ≈ 2.5), a promise Category T describes as a classic fraud signal.
 
+![The offer “Pay in €2,000 and earn 8% a month, guaranteed” against the 12-question checklist: five questions get a clear no (do I understand it, is the seller authorised, the worst loss, position size and why now), and one no is enough to stop](./img/checklist-scam-offer.svg)
+
 ## Once a year: the portfolio review
 
 - **Allocation:** is the mix of shares, bonds and cash still on target? Rebalance if needed (Category M).

@@ -22,6 +22,8 @@ Le NYSE publie ses jours de fermeture plusieurs années à l'avance. En 2027, il
 >
 > Si vous détenez des actions américaines via un courtier basé à Vienne, vous pouvez donc voir leurs cours bouger des jours où la Bourse de Vienne est fermée.
 
+![Pâques 2027 : le Vendredi saint, 26 mars, la Bourse de Vienne et le NYSE sont fermés ; le lundi de Pâques, 29 mars, Vienne est fermée mais New York est ouvert](../../../../lessons/E/img/easter-2027.svg)
+
 ## Pourquoi les jours fériés comptent
 
 - **Les ordres attendent :** un ordre passé un jour de fermeture est exécuté (au plus tôt) le jour de Bourse suivant.

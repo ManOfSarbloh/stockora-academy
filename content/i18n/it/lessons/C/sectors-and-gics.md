@@ -36,6 +36,8 @@ Ogni società viene collocata in una sotto-industria, principalmente in base a d
 > [!VERIFY]
 > Questi numeri sono aggiornati alla data di revisione della lezione. Il GICS viene modificato di tanto in tanto (l'ultima revisione importante è entrata in vigore nel 2023), quindi consulta la pagina ufficiale del GICS per la struttura attuale.
 
+![GICS ha quattro livelli: 11 settori, 25 gruppi di industrie, 74 industrie e 163 sottoindustrie; gli 11 settori sono Energia, Materiali, Industria, Beni di consumo discrezionali, Beni di consumo di prima necessità, Sanità, Finanza, Tecnologia dell'informazione, Servizi di comunicazione, Servizi di pubblica utilità e Immobiliare](../../../../lessons/C/img/gics-levels.svg)
+
 ## Perché i settori contano
 
 - **Confronto:** un margine di profitto o una valutazione tipici nel software sono molto diversi da quelli di una catena di supermercati. Confrontare una società con le altre della sua industria è molto più significativo.

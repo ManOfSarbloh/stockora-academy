@@ -37,6 +37,8 @@ Quand les journaux disent « la BCE a relevé ses taux », ils parlent désormai
 > - **De juillet 2022 à septembre 2023 :** dix hausses l'ont fait passer de −0,50 % à **4,00 %**, pendant la flambée de l'inflation.
 > - **De juin 2024 à juin 2025 :** une série de baisses l'a ramené à **2,00 %**.
 
+![Taux de la facilité de dépôt de la BCE : sous zéro pour la première fois en juin 2014 (−0,10 %), −0,50 % à partir de septembre 2019, puis dix hausses de juillet 2022 à 4,00 % en septembre 2023, et des baisses à partir de juin 2024 jusqu’à 2,00 % en juin 2025](../../../../lessons/L/img/ecb-deposit-rate.svg)
+
 > [!VERIFY] Les taux actuels
 > Les taux d'intérêt changent plusieurs fois par an. Consultez les taux directeurs actuels sur la page « Key ECB interest rates » de la BCE, qui recense chaque changement avec sa date d'effet.
 

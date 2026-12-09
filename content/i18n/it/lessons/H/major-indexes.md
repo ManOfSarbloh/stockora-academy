@@ -23,6 +23,8 @@ Quando il telegiornale dice «oggi i mercati sono saliti», di solito si riferis
 | **MSCI World** | Società grandi e medie solo dei **mercati sviluppati**, circa l'85% del valore di mercato del flottante di ogni Paese | 1.249 (30 settembre 2026) |
 | **FTSE All-World** | Società grandi e medie dei **mercati sviluppati ed emergenti**, oltre 45 Paesi | circa 4.200 |
 
+![Numero di società nei principali indici: l'ATX circa 20, il Dow Jones 30, il DAX 40, il Nikkei 225, l'S&P 500 500, l'MSCI World 1.249 (30 settembre 2026) e il FTSE All-World circa 4.200](../../../../lessons/H/img/index-member-counts.svg)
+
 ## MSCI World, FTSE All-World e S&P 500 a confronto
 
 Questi tre sono tra gli indici più diffusi alla base degli ETF, ma sono molto diversi:

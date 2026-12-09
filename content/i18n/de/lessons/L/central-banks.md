@@ -37,6 +37,8 @@ Wenn es in den Nachrichten heißt „die EZB hat die Zinsen erhöht“, ist heut
 > - **Juli 2022 bis September 2023:** Zehn Erhöhungen brachten ihn von −0,50 % auf **4,00 %**, als die Inflation in die Höhe schoss.
 > - **Juni 2024 bis Juni 2025:** Eine Reihe von Senkungen brachte ihn zurück auf **2,00 %**.
 
+![Einlagesatz der EZB: im Juni 2014 erstmals unter null (−0,10 %), ab September 2019 −0,50 %, dann zehn Erhöhungen ab Juli 2022 auf 4,00 % im September 2023 und Senkungen ab Juni 2024 zurück auf 2,00 % im Juni 2025](../../../../lessons/L/img/ecb-deposit-rate.svg)
+
 > [!VERIFY] Aktuelle Zinsen
 > Die Zinsen ändern sich mehrmals im Jahr. Prüfe die aktuellen Leitzinsen auf der Seite „Key ECB interest rates“ der EZB, die jede Änderung mit ihrem Gültigkeitsdatum auflistet.
 

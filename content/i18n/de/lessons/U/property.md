@@ -39,6 +39,8 @@ Ein **REIT** ist ein Unternehmen, das ertragbringende Immobilien wie Büros, Woh
 
 In Damodarans US-Daten für 1928–2025 (Lektion 1) brachten Immobilien **4,2 % im Jahr** bei **6,2 %** Volatilität und **15** Verlustjahren; das schlechteste Jahr war **−12,0 % im Jahr 2008**. Das sind Zahlen für eine breite Preisreihe, ohne Hebel. Eine einzelne Immobilie, mit Kredit gekauft, kann sich viel besser oder viel schlechter entwickeln.
 
+![Drei Wege zu Immobilien und wie man wieder herauskommt: Eine Wohnung zu verkaufen dauert Monate und kostet viel; bei einem österreichischen offenen Immobilienfonds müssen Anteile mindestens 12 Monate gehalten und mit 12 Monaten Frist gekündigt werden; ein börsennotierter REIT lässt sich an jedem Handelstag verkaufen](../../../../lessons/U/img/property-routes.svg)
+
 ## Die Wege im Vergleich
 
 | | Direkter Immobilienbesitz | Offener Fonds | Börsennotierter REIT / Immobilienaktien |

@@ -15,6 +15,8 @@ En marzo de 2022, las tres Autoridades Europeas de Supervisión (**ABE, ESMA y A
 > [!EXAMPLE] Lo que supone una gran caída
 > Compras **1.000 €** de un criptoactivo y su precio cae un **60 %**. Tu posición vale ahora **400 €**. Para volver a 1.000 €, el precio tiene que subir un **150 %** (400 € × 2,5 = 1.000 €), no un 60 %. Las cifras son inventadas; muestran por qué cuesta tanto recuperarse de las grandes caídas.
 
+![1000 € en un criptoactivo que cae un 60 % valen 400 €; para volver a 1000 € el precio tiene que subir un 150 %, no un 60 % (cifras inventadas)](../../../../lessons/U/img/crypto-fall-recovery.svg)
+
 ## Tres tipos de criptoactivos según el MiCAR
 
 El **Reglamento de la UE relativo a los mercados de criptoactivos (MiCAR)** fija normas comunes en toda la UE. La FMA explica tres categorías:

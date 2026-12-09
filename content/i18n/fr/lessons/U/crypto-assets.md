@@ -15,6 +15,8 @@ En mars 2022, les trois autorités européennes de surveillance (**ABE, ESMA et 
 > [!EXAMPLE] Ce que signifie une forte baisse
 > Vous achetez pour **1 000 €** d'un crypto-actif et son cours baisse de **60 %**. Votre position ne vaut plus que **400 €**. Pour revenir à 1 000 €, le cours doit monter de **150 %** (400 € × 2,5 = 1 000 €), pas de 60 %. Les chiffres sont inventés ; ils montrent pourquoi il est si difficile de se remettre de fortes baisses.
 
+![1 000 € dans un crypto-actif qui chute de 60 % ne valent plus que 400 € ; pour revenir à 1 000 €, le prix doit monter de 150 %, pas de 60 % (chiffres inventés)](../../../../lessons/U/img/crypto-fall-recovery.svg)
+
 ## Trois types de crypto-actifs selon MiCAR
 
 Le **règlement européen sur les marchés de crypto-actifs (MiCA, ou MiCAR)** fixe des règles communes dans toute l'UE. La FMA explique trois catégories :

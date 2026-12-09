@@ -51,6 +51,8 @@ When news reports say "the ECB raised rates", they now usually mean the deposit 
 > - **July 2022 to September 2023:** ten increases took it from −0.50% to **4.00%**, as inflation surged.
 > - **June 2024 to June 2025:** a series of cuts took it back to **2.00%**.
 
+![ECB deposit facility rate: below zero for the first time in June 2014 (−0.10%), −0.50% from September 2019, then ten increases from July 2022 to 4.00% in September 2023, and cuts from June 2024 back to 2.00% in June 2025](./img/ecb-deposit-rate.svg)
+
 > [!VERIFY] Current rates
 > Interest rates change several times a year. Check the current key rates on the ECB's "Key ECB interest rates" page, which lists every change with its effective date.
 

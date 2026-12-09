@@ -22,6 +22,8 @@ sources:
 
 When you own shares, you are a part-owner of the company. That comes with rights, but they work differently from owning, say, a bicycle. You cannot use the company's things or tell its staff what to do. Instead, your rights work through a few clear channels.
 
+![Five rights of a shareholder: to vote (one vote per share), to dividends when declared (200 shares × €1.50 = €300), to information, to what is left after everyone else is paid, and limited liability: you cannot lose more than you paid](./img/shareholder-rights.svg)
+
 ## 1. The right to vote
 
 Ordinary (common) shareholders can vote at the company's **general meeting**, usually held once a year. What exactly shareholders decide depends on the country's company law, but typical items include electing members of the board, choosing the auditor and approving big changes such as mergers. In Austria, for example, the ordinary general meeting also decides how the company's distributable profit is used, which includes how much dividend is paid (§ 104 Aktiengesetz).

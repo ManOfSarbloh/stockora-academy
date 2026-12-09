@@ -15,6 +15,8 @@ Die meisten Ersparnisse und Anlagen fallen in einige große Gruppen, die **Anlag
 | **Bargeld** | Geld auf einem Konto oder sehr kurzfristige Einlagen | Zinsen (oft niedrig) | Sehr klein | Sehr leicht |
 | **Immobilien** | Ein Gebäude oder Grund | Miete | Preise ändern sich langsamer, können aber fallen | Langsam und teuer zu verkaufen |
 
+![Vier Anlageformen auf einen Blick: Aktien (Teil eines Unternehmens, Dividenden nicht garantiert, große Schwankungen, meist leicht verkäuflich), Anleihen (ein Kredit, Zinsen, meist kleinere Schwankungen), Bargeld (Geld auf einem Konto, niedrige Zinsen, sehr kleine Schwankungen) und Immobilien (ein Gebäude oder Grund, Miete, langsam und teuer zu verkaufen)](../../../../lessons/A/img/four-assets.svg)
+
 ## Aktien
 
 Eigentum an Unternehmen. Über lange Zeiträume brachten Aktien historisch die höchsten Renditen der drei wichtigsten Finanzanlageklassen (Aktien, Anleihen, Bargeld), mit den größten Schwankungen. Du kannst einen großen Teil dessen verlieren, was du investierst, bei einem einzelnen Unternehmen sogar alles.

@@ -37,6 +37,8 @@ Quando le notizie dicono che «la BCE ha alzato i tassi», oggi di solito intend
 > - **Da luglio 2022 a settembre 2023:** dieci aumenti lo hanno portato da −0,50% a **4,00%**, mentre l'inflazione esplodeva.
 > - **Da giugno 2024 a giugno 2025:** una serie di tagli lo ha riportato al **2,00%**.
 
+![Tasso sui depositi della BCE: sotto zero per la prima volta nel giugno 2014 (−0,10%), −0,50% da settembre 2019, poi dieci rialzi da luglio 2022 fino al 4,00% a settembre 2023 e tagli da giugno 2024 fino al 2,00% a giugno 2025](../../../../lessons/L/img/ecb-deposit-rate.svg)
+
 > [!VERIFY] I tassi attuali
 > I tassi d'interesse cambiano più volte all'anno. Controlla i tassi di riferimento attuali sulla pagina «Tassi di interesse di riferimento della BCE» del sito della BCE, che elenca ogni variazione con la data di decorrenza.
 

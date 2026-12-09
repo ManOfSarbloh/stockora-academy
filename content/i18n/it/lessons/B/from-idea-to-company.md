@@ -40,6 +40,8 @@ I dettagli variano da Paese a Paese, ma lo schema è lo stesso: di solito c'è u
 > [!VERIFY]
 > Gli importi minimi di capitale e le regole di costituzione cambiano di tanto in tanto (l'Austria ha abbassato il minimo della GmbH a 10.000 € dal 2024). Prima di costituire una società, verifica sempre la fonte ufficiale del Paese interessato.
 
+![In Austria una GmbH deve avere almeno 10.000 € di capitale sociale e le sue quote non sono negoziate in borsa; una AG deve avere almeno 70.000 €, suddiviso in azioni, ed è la forma che può essere quotata](../../../../lessons/B/img/gmbh-vs-ag.svg)
+
 ## Perché la forma giuridica conta per gli investitori
 
 Quando compri un'azione quotata, compri una parte di una società di capitali come una AG o una plc. Poiché la società è una persona giuridica autonoma, il tuo rischio come azionista è limitato a quanto hai pagato per le azioni (vedi «I tuoi diritti di azionista» nella categoria A).

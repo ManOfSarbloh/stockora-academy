@@ -29,6 +29,8 @@ In March 2022, the three European Supervisory Authorities (**EBA, ESMA and EIOPA
 > [!EXAMPLE] What a big fall means
 > You buy **€1,000** of a crypto-asset and its price falls **60%**. Your position is now worth **€400**. To get back to €1,000, the price has to rise by **150%** (€400 × 2.5 = €1,000), not by 60%. The numbers are made up; they show why large falls are so hard to recover from.
 
+![€1,000 of a crypto-asset that falls 60% is worth €400; to get back to €1,000 the price has to rise 150%, not 60% (made-up numbers)](./img/crypto-fall-recovery.svg)
+
 ## Three kinds of crypto-assets under MiCAR
 
 The EU's **Markets in Crypto-Assets Regulation (MiCAR)** sets common rules across the EU. The FMA explains three categories:

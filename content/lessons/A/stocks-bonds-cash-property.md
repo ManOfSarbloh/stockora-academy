@@ -27,6 +27,8 @@ Most savings and investments fall into a few big groups, called **asset classes*
 | **Cash** | Money in an account or very short-term deposits | Interest (often low) | Very small | Very easy |
 | **Property** | A building or land | Rent | Prices change more slowly, but can fall | Slow and expensive to sell |
 
+![Four kinds of investment at a glance: stocks (part of a company, dividends not guaranteed, large ups and downs, usually easy to sell), bonds (a loan, interest, usually smaller swings), cash (money in an account, low interest, very small swings) and property (a building or land, rent, slow and expensive to sell)](./img/four-assets.svg)
+
 ## Stocks
 
 Ownership in companies. Over long periods, stocks have historically offered the highest returns of the three main financial asset classes (stocks, bonds, cash), with the biggest swings. You can lose a large part, or in a single company even all, of what you invest.

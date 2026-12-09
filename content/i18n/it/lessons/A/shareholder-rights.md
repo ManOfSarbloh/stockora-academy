@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Quando possiedi azioni, sei comproprietario dell'impresa. Questo comporta dei diritti, che però funzionano in modo diverso dal possedere, per esempio, una bicicletta. Non puoi usare i beni dell'impresa né dire al personale che cosa fare. I tuoi diritti passano invece per alcuni canali precisi.
 
+![Cinque diritti dell'azionista: votare (un voto per azione), i dividendi quando deliberati (200 azioni × 1,50 € = 300 €), l'informazione, ciò che resta dopo aver pagato tutti gli altri e la responsabilità limitata: non puoi perdere più di quanto hai pagato](../../../../lessons/A/img/shareholder-rights.svg)
+
 ## 1. Il diritto di voto
 
 Gli azionisti ordinari possono votare all'**assemblea degli azionisti** dell'impresa, che di solito si tiene una volta all'anno. Che cosa decidano esattamente gli azionisti dipende dal diritto societario del Paese, ma i punti tipici comprendono l'elezione dei membri degli organi sociali, la scelta del revisore e l'approvazione di grandi cambiamenti come le fusioni. In Austria, per esempio, l'assemblea ordinaria decide anche come impiegare l'utile distribuibile, compreso l'ammontare del dividendo (§ 104 Aktiengesetz).

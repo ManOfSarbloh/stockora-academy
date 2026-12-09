@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Cuando tienes acciones, eres copropietario de la empresa. Eso conlleva derechos, pero funcionan de forma distinta a ser dueño de, por ejemplo, una bicicleta. No puedes usar las cosas de la empresa ni decirle a su personal qué hacer. Tus derechos funcionan a través de unos pocos canales claros.
 
+![Cinco derechos del accionista: votar (un voto por acción), los dividendos cuando se acuerdan (200 acciones × 1,50 € = 300 €), la información, lo que queda tras pagar a los demás y la responsabilidad limitada: no puedes perder más de lo que pagaste](../../../../lessons/A/img/shareholder-rights.svg)
+
 ## 1. El derecho a votar
 
 Los accionistas ordinarios pueden votar en la **junta general** de la empresa, que suele celebrarse una vez al año. Qué deciden exactamente depende del derecho de sociedades de cada país, pero los puntos típicos incluyen elegir a los miembros del consejo, nombrar al auditor y aprobar grandes cambios como fusiones. En Austria, por ejemplo, la junta general ordinaria también decide cómo se usa el beneficio distribuible de la empresa, lo que incluye cuánto dividendo se paga (§ 104 Aktiengesetz).

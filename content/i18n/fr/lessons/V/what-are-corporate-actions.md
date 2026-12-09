@@ -14,6 +14,8 @@ Une **opération sur titres** est tout événement décidé par une entreprise q
 | **Avec un choix** | Vous pouvez choisir entre plusieurs solutions | Augmentation de capital (souscrire, vendre les droits ou les laisser expirer) | Décider avant une date limite, sinon une solution par défaut s'applique |
 | **Volontaire** | Vous décidez de participer ou non | Offre publique d'achat, offre de rachat de l'émetteur (l'entreprise propose de racheter ses propres actions) | Accepter, ou conserver vos actions |
 
+![Trois types d’opérations sur titres : automatiques comme les dividendes et les divisions (rien à faire), avec un choix comme une augmentation de capital avec droits (décider avant l’échéance, sinon une option par défaut s’applique) et volontaires comme une offre publique (accepter ou garder vos actions)](../../../../lessons/V/img/corporate-action-kinds.svg)
+
 ## Comment vous en êtes informé
 
 - Les entreprises publient les opérations sur titres dans des communiqués officiels (catégorie R).

@@ -40,6 +40,8 @@ Les détails varient selon les pays, mais le schéma est le même : il existe g�
 > [!VERIFY]
 > Les montants minimaux de capital et les règles de constitution changent de temps en temps (l'Autriche a abaissé le minimum de la GmbH à 10 000 € à partir de 2024). Vérifiez toujours la source officielle du pays concerné avant de créer une société.
 
+![En Autriche, une GmbH doit avoir au moins 10 000 € de capital social et ses parts ne sont pas négociées en Bourse ; une AG doit avoir au moins 70 000 €, divisé en actions, et c’est la forme qui peut être cotée](../../../../lessons/B/img/gmbh-vs-ag.svg)
+
 ## Pourquoi la forme juridique compte pour les investisseurs
 
 Quand vous achetez une action cotée, vous achetez une part d'une société de capitaux comme une AG ou une plc. Comme la société est une personne morale distincte, votre risque d'actionnaire se limite à ce que vous avez payé pour vos actions (voir « Vos droits d'actionnaire » dans la catégorie A).

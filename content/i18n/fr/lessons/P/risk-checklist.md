@@ -33,6 +33,8 @@ La gestion des risques n'exige pas de modèles complexes. L'essentiel des dégâ
 >
 > Un « non » clair suffit pour s'arrêter ; ici, il y en a cinq. Et 8 % par mois feraient plus de 150 % par an (1,08¹² ≈ 2,5), une promesse que la catégorie T décrit comme un signal classique de fraude.
 
+![L’offre « Versez 2 000 € et gagnez 8 % par mois, garanti » face à la liste de 12 questions : cinq reçoivent un non clair (est-ce que je comprends, le vendeur est-il agréé, la pire perte, la taille de la position et pourquoi maintenant), et un seul non suffit pour s’arrêter](../../../../lessons/P/img/checklist-scam-offer.svg)
+
 ## Une fois par an : l'examen du portefeuille
 
 - **Allocation :** le mélange d'actions, d'obligations et de liquidités est-il toujours sur la cible ? Rééquilibrez si nécessaire (catégorie M).

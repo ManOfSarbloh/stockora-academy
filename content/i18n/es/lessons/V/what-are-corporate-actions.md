@@ -14,6 +14,8 @@ Una **operación corporativa** es cualquier hecho que decide una empresa y que c
 | **Con elección** | Puedes elegir entre opciones | Ampliación con derechos (suscribir, vender los derechos o dejarlos caducar) | Decide antes de un plazo, o se aplica una opción por defecto |
 | **Voluntarias** | Decides si participas | Oferta de adquisición, oferta de recompra del emisor (la empresa se ofrece a recomprar sus propias acciones) | Aceptar o quedarte con tus acciones |
 
+![Tres tipos de operaciones corporativas: automáticas, como dividendos y splits (nada que hacer), con elección, como una ampliación con derechos (decidir antes del plazo o se aplica una opción por defecto), y voluntarias, como una opa (aceptar o quedarte las acciones)](../../../../lessons/V/img/corporate-action-kinds.svg)
+
 ## Cómo te enteras
 
 - Las empresas publican las operaciones corporativas en comunicaciones oficiales (categoría R).

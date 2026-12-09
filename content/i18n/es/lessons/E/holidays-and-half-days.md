@@ -22,6 +22,8 @@ La NYSE publica sus festivos con varios años de antelación. En 2027 cierra die
 >
 > Así que si tienes acciones estadounidenses a través de un bróker de Viena, puedes ver movimientos de precio en días en que la bolsa de Viena está cerrada.
 
+![Semana Santa 2027: el Viernes Santo, 26 de marzo, cierran la Bolsa de Viena y la NYSE; el Lunes de Pascua, 29 de marzo, Viena cierra pero Nueva York abre](../../../../lessons/E/img/easter-2027.svg)
+
 ## Por qué importan los festivos
 
 - **Las órdenes esperan:** una orden dada en un festivo se ejecuta (como pronto) el siguiente día de negociación.

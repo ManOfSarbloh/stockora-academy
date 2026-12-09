@@ -39,6 +39,8 @@ Un **REIT** est une société qui détient et exploite généralement des biens 
 
 Dans les données américaines de Damodaran pour 1928–2025 (leçon 1), l'immobilier a rapporté **4,2 % par an** avec une volatilité de **6,2 %** et **15** années de perte ; sa pire année a été **−12,0 % en 2008**. Ce sont les chiffres d'une série de prix large, sans effet de levier. Un bien particulier, acheté à crédit, peut faire bien mieux ou bien pire.
 
+![Trois voies vers l’immobilier et comment en sortir : un appartement met des mois à se vendre et coûte cher ; un fonds immobilier ouvert autrichien exige de détenir les parts au moins 12 mois et un préavis de 12 mois ; un REIT coté se vend chaque jour de Bourse](../../../../lessons/U/img/property-routes.svg)
+
 ## Comparer les voies
 
 | | Immobilier direct | Fonds ouvert | REIT cotés / actions immobilières |

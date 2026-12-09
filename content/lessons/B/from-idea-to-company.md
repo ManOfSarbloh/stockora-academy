@@ -54,6 +54,8 @@ The details differ by country, but the pattern is the same: there is usually a l
 > [!VERIFY]
 > Minimum capital amounts and founding rules change from time to time (Austria lowered the GmbH minimum to €10,000 from 2024). Always check the official source of the country concerned before founding a company.
 
+![In Austria a GmbH needs at least €10,000 of share capital and its stakes are not traded on an exchange; an AG needs at least €70,000, divided into shares, and is the form that can be listed](./img/gmbh-vs-ag.svg)
+
 ## Why the legal form matters to investors
 
 When you buy a listed share, you are buying a piece of a corporation such as an AG or a plc. Because the company is a separate legal person, your risk as a shareholder is limited to what you paid for your shares (see "Your rights as a shareholder" in Category A).

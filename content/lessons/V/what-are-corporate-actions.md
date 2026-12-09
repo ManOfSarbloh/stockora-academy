@@ -28,6 +28,8 @@ A **corporate action** is any event decided by a company that changes something 
 | **With a choice** | You can pick between options | Rights issue (subscribe, sell the rights, or let them lapse) | Decide by a deadline, or a default applies |
 | **Voluntary** | You decide whether to take part | Takeover offer, issuer tender offer (the company offers to buy back its own shares) | Accept, or keep your shares |
 
+![Three kinds of corporate action: automatic ones such as dividends and splits (nothing to do), ones with a choice such as a rights issue (decide by a deadline, or a default applies) and voluntary ones such as a takeover offer (accept or keep your shares)](./img/corporate-action-kinds.svg)
+
 ## How you hear about them
 
 - Companies publish corporate actions in official announcements (Category R).

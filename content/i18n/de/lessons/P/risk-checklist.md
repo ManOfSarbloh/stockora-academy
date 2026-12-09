@@ -33,6 +33,8 @@ Risikomanagement braucht keine komplexen Modelle. Der meiste Schaden kommt von w
 >
 > Ein klares „Nein“ reicht, um aufzuhören; hier sind es fünf. Und 8 % im Monat wären mehr als 150 % im Jahr (1,08¹² ≈ 2,5), ein Versprechen, das Kategorie T als klassisches Betrugssignal beschreibt.
 
+![Das Angebot „Zahle € 2.000 ein und verdiene 8 % im Monat, garantiert“ gegen die Checkliste mit 12 Fragen: Fünf Fragen bekommen ein klares Nein (verstehe ich es, ist der Anbieter zugelassen, der schlimmste Verlust, die Positionsgröße und warum jetzt), und ein Nein reicht zum Aufhören](../../../../lessons/P/img/checklist-scam-offer.svg)
+
 ## Einmal im Jahr: die Portfolio-Überprüfung
 
 - **Aufteilung:** Ist die Mischung aus Aktien, Anleihen und Bargeld noch im Ziel? Rebalanciere bei Bedarf (Kategorie M).

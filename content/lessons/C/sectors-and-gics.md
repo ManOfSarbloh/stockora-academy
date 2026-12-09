@@ -44,6 +44,8 @@ Each company is placed in one sub-industry, mainly based on where it earns its r
 > [!VERIFY]
 > These counts are as of the date this lesson was reviewed. GICS is revised from time to time (the last larger revision took effect in 2023), so check the official GICS page for the current structure.
 
+![GICS has four levels: 11 sectors, 25 industry groups, 74 industries and 163 sub-industries; the 11 sectors are Energy, Materials, Industrials, Consumer Discretionary, Consumer Staples, Health Care, Financials, Information Technology, Communication Services, Utilities and Real Estate](./img/gics-levels.svg)
+
 ## Why sectors matter
 
 - **Comparison:** a typical profit margin or valuation in software is very different from one in a supermarket chain. Comparing a company with others in its own industry is much more meaningful.

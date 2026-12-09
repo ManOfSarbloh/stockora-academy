@@ -40,6 +40,8 @@ Die Einzelheiten unterscheiden sich von Land zu Land, das Muster ist aber dassel
 > [!VERIFY]
 > Mindestkapital und Gründungsregeln ändern sich von Zeit zu Zeit (Österreich hat das Mindeststammkapital der GmbH ab 2024 auf 10.000 € gesenkt). Prüfe vor einer Gründung immer die offizielle Quelle des betreffenden Landes.
 
+![In Österreich braucht eine GmbH mindestens € 10.000 Stammkapital, und ihre Anteile werden nicht an einer Börse gehandelt; eine AG braucht mindestens € 70.000, aufgeteilt in Aktien, und ist die Form, die an die Börse gehen kann](../../../../lessons/B/img/gmbh-vs-ag.svg)
+
 ## Warum die Rechtsform für Anleger zählt
 
 Wenn du eine börsennotierte Aktie kaufst, kaufst du ein Stück einer Kapitalgesellschaft wie einer AG oder einer plc. Weil die Gesellschaft eine eigene juristische Person ist, ist dein Risiko als Aktionär auf das begrenzt, was du für deine Aktien bezahlt hast (siehe „Deine Rechte als Aktionär“ in Kategorie A).

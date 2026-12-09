@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Wenn du Aktien besitzt, bist du Miteigentümer des Unternehmens. Das bringt Rechte mit sich, aber sie funktionieren anders als beim Besitz etwa eines Fahrrads. Du kannst die Sachen des Unternehmens nicht benutzen und seinen Mitarbeitern nicht sagen, was sie tun sollen. Stattdessen wirken deine Rechte über einige klare Kanäle.
 
+![Fünf Rechte eines Aktionärs: das Stimmrecht (eine Stimme je Aktie), Dividenden, wenn beschlossen (200 Aktien × € 1,50 = € 300), Information, der Rest nach allen anderen, und beschränkte Haftung: Du kannst nicht mehr verlieren, als du bezahlt hast](../../../../lessons/A/img/shareholder-rights.svg)
+
 ## 1. Das Stimmrecht
 
 Stammaktionäre können in der **Hauptversammlung** des Unternehmens abstimmen, die meist einmal im Jahr stattfindet. Was genau die Aktionäre entscheiden, hängt vom Gesellschaftsrecht des Landes ab, typisch sind aber die Wahl von Aufsichtsratsmitgliedern, die Wahl des Abschlussprüfers und die Zustimmung zu großen Veränderungen wie Fusionen. In Österreich zum Beispiel beschließt die ordentliche Hauptversammlung auch über die Verwendung des Bilanzgewinns, also auch darüber, wie viel Dividende gezahlt wird (§ 104 Aktiengesetz).

@@ -15,6 +15,8 @@ La mayoría de los ahorros e inversiones entran en unos pocos grandes grupos, ll
 | **Efectivo** | Dinero en una cuenta o depósitos a muy corto plazo | Intereses (a menudo bajos) | Muy pequeñas | Muy fácil |
 | **Inmuebles** | Un edificio o un terreno | Alquiler | Los precios cambian más despacio, pero pueden bajar | Lento y caro de vender |
 
+![Cuatro tipos de inversión de un vistazo: acciones (parte de una empresa, dividendos no garantizados, grandes altibajos, normalmente fáciles de vender), bonos (un préstamo, intereses, normalmente oscilaciones menores), efectivo (dinero en una cuenta, intereses bajos, oscilaciones muy pequeñas) e inmuebles (un edificio o terreno, alquiler, lentos y caros de vender)](../../../../lessons/A/img/four-assets.svg)
+
 ## Acciones
 
 Propiedad en empresas. En periodos largos, las acciones han ofrecido históricamente las rentabilidades más altas de las tres principales clases de activos financieros (acciones, bonos, efectivo), con las mayores oscilaciones. Puedes perder una gran parte de lo que inviertes, o incluso todo si es una sola empresa.

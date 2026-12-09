@@ -15,6 +15,8 @@ Nel marzo 2022 le tre Autorità europee di vigilanza (**EBA, ESMA ed EIOPA**) ha
 > [!EXAMPLE] Che cosa significa un forte calo
 > Compri **1.000 €** di una cripto-attività e il suo prezzo scende del **60%**. La tua posizione vale ora **400 €**. Per tornare a 1.000 €, il prezzo deve salire del **150%** (400 € × 2,5 = 1.000 €), non del 60%. I numeri sono inventati; mostrano perché è così difficile recuperare da grandi cali.
 
+![1000 € in una cripto-attività che scende del 60% valgono 400 €; per tornare a 1000 € il prezzo deve salire del 150%, non del 60% (numeri inventati)](../../../../lessons/U/img/crypto-fall-recovery.svg)
+
 ## Tre tipi di cripto-attività secondo il MiCAR
 
 Il **regolamento UE relativo ai mercati delle cripto-attività (MiCAR)** fissa regole comuni in tutta l'UE. La FMA spiega tre categorie:

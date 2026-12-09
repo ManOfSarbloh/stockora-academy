@@ -36,6 +36,8 @@ Cada empresa se asigna a una subindustria, sobre todo según dónde obtiene sus 
 > [!VERIFY]
 > Estas cifras corresponden a la fecha de revisión de esta lección. GICS se modifica de vez en cuando (la última revisión importante entró en vigor en 2023), así que consulta la página oficial de GICS para ver la estructura actual.
 
+![GICS tiene cuatro niveles: 11 sectores, 25 grupos de industrias, 74 industrias y 163 subindustrias; los 11 sectores son Energía, Materiales, Industria, Consumo discrecional, Consumo básico, Salud, Finanzas, Tecnologías de la información, Servicios de comunicación, Servicios públicos e Inmobiliario](../../../../lessons/C/img/gics-levels.svg)
+
 ## Por qué importan los sectores
 
 - **Comparación:** un margen de beneficio o una valoración típicos en software son muy distintos de los de una cadena de supermercados. Comparar una empresa con otras de su misma industria tiene mucho más sentido.

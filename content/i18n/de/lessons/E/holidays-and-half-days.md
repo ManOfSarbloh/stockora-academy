@@ -22,6 +22,8 @@ Die NYSE veröffentlicht ihre Feiertage mehrere Jahre im Voraus. 2027 ist sie an
 >
 > Hältst du also US-Aktien über einen Broker in Wien, siehst du vielleicht Kursbewegungen an Tagen, an denen die Wiener Börse geschlossen ist.
 
+![Ostern 2027: Am Karfreitag, 26. März, sind die Wiener Börse und die NYSE geschlossen; am Ostermontag, 29. März, ist Wien geschlossen, New York aber geöffnet](../../../../lessons/E/img/easter-2027.svg)
+
 ## Warum Feiertage wichtig sind
 
 - **Orders warten:** Eine an einem Feiertag aufgegebene Order wird frühestens am nächsten Handelstag ausgeführt.

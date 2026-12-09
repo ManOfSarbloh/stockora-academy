@@ -746,6 +746,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Word-less amounts | Strings with no word in them ("€50m", "€30m ÷ €200m") get dictionary entries so each language writes them its own way (€ 50 Mio., 50 M€, 50 mln €) |
 | Translations | About 115 new strings in the lessons' terms (Endwert, Zinskurve, ausschüttungsgleiche Erträge, Initial Margin; valor terminal, curva de tipos, ingresos asimilados a distribuidos; valeur terminale, courbe des taux, revenus réputés distribués; valore terminale, curva dei rendimenti, redditi considerati distribuiti). Checked in all four languages |
 
+## Pictures for a fourth set of 12 beginner lessons (2026-12-09)
+
+| Topic | Decision |
+|---|---|
+| Lessons | stocks-bonds-cash-property (four kinds of investment), shareholder-rights (five rights), from-idea-to-company (GmbH €10,000, AG €70,000), sectors-and-gics (four levels, 11 sectors), holidays-and-half-days (Easter 2027 in Vienna and New York), major-indexes (from about 20 to about 4,200 companies), central-banks (the ECB deposit rate since 2014), investment-plan (eight parts on one page), risk-checklist (twelve questions against a scam offer), crypto-assets (−60% needs +150%), property (three routes and how to get out) and what-are-corporate-actions (three kinds), in all five languages |
+| Numbers | From each lesson's tables and examples. The ECB rate chart joins only the key dates the lesson names and says so; the index chart is to scale, so the ATX's 20 companies are a sliver next to the FTSE All-World |
+| Sector names | The GICS sectors use each translated lesson's own names (Roh-, Hilfs- und Betriebsstoffe, Consumo discrecional, Biens de consommation de base, Beni di prima necessità) |
+| Translations | About 190 new strings. "Cash" was already used in the balance-sheet picture (Kassa in German), so the four-assets card uses "Cash and deposits". Checked in all four languages; long labels were shortened |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

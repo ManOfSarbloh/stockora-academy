@@ -34,6 +34,8 @@ The NYSE publishes its holidays several years ahead. In 2027, it is closed on te
 >
 > So if you hold US shares through a Vienna-based broker, you may still see price moves on days when the Vienna exchange is closed.
 
+![Easter 2027: on Good Friday, 26 March, both the Vienna Stock Exchange and the NYSE are closed; on Easter Monday, 29 March, Vienna is closed but New York is open](./img/easter-2027.svg)
+
 ## Why holidays matter
 
 - **Orders wait:** an order placed on a holiday is executed (at the earliest) on the next trading day.

@@ -37,6 +37,8 @@ Cuando las noticias dicen que «el BCE ha subido los tipos», ahora suelen refer
 > - **De julio de 2022 a septiembre de 2023:** diez subidas lo llevaron del −0,50 % al **4,00 %**, mientras se disparaba la inflación.
 > - **De junio de 2024 a junio de 2025:** una serie de bajadas lo devolvió al **2,00 %**.
 
+![Tipo de la facilidad de depósito del BCE: por debajo de cero por primera vez en junio de 2014 (−0,10 %), −0,50 % desde septiembre de 2019, luego diez subidas desde julio de 2022 hasta el 4,00 % en septiembre de 2023 y recortes desde junio de 2024 hasta el 2,00 % en junio de 2025](../../../../lessons/L/img/ecb-deposit-rate.svg)
+
 > [!VERIFY] Tipos actuales
 > Los tipos de interés cambian varias veces al año. Consulta los tipos oficiales vigentes en la página «Key ECB interest rates» del BCE, que recoge cada cambio con su fecha de entrada en vigor.
 

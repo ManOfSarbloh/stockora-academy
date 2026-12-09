@@ -36,6 +36,8 @@ Les investisseurs professionnels travaillent souvent avec une **déclaration de 
 > **8. Quand je revois le plan**
 > - Une fois par an, et après les grands événements de la vie.
 
+![Un plan d’investissement sur une page en huit parties : objectifs, la sécurité d’abord, tolérance au risque, mélange cible, comment j’investis, une règle de rééquilibrage, ce que je fais lors d’un krach et quand je revois le plan](../../../../lessons/M/img/plan-on-one-page.svg)
+
 ## Des règles pour vérifier tout nouveau placement
 
 Les **cinq questions à poser avant d'investir** de la SEC méritent une place permanente dans tout plan :

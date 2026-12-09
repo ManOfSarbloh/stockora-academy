@@ -36,6 +36,8 @@ Gli investitori professionali lavorano spesso con una **dichiarazione di politic
 > **8. Quando rivedo il piano**
 > - Una volta all'anno, e dopo eventi importanti della vita.
 
+![Un piano di investimento in una pagina, in otto parti: obiettivi, prima la sicurezza, tolleranza al rischio, mix obiettivo, come investo, una regola di ribilanciamento, che cosa faccio in un crollo e quando rivedo il piano](../../../../lessons/M/img/plan-on-one-page.svg)
+
 ## Regole per verificare qualsiasi nuovo investimento
 
 Le **cinque domande da porsi prima di investire** della SEC sono un'ottima sezione permanente di qualsiasi piano:

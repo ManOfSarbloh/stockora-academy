@@ -39,6 +39,8 @@ Un **REIT** es una empresa que posee y normalmente gestiona inmuebles que genera
 
 En los datos de EE. UU. de Damodaran de 1928 a 2025 (lección 1), los inmuebles rindieron un **4,2 % anual** con una volatilidad del **6,2 %** y **15** años de pérdidas; su peor año fue **2008, con un −12,0 %**. Son cifras de una serie amplia de precios, sin apalancamiento. Un inmueble concreto, comprado con hipoteca, puede ir mucho mejor o mucho peor.
 
+![Tres vías hacia los inmuebles y cómo salir: un piso tarda meses en venderse y cuesta mucho; un fondo inmobiliario abierto austriaco exige mantener las participaciones al menos 12 meses y un preaviso de 12 meses; un REIT cotizado se puede vender cualquier día hábil](../../../../lessons/U/img/property-routes.svg)
+
 ## Comparar las vías
 
 | | Inmueble directo | Fondo abierto | REIT / acciones inmobiliarias cotizadas |

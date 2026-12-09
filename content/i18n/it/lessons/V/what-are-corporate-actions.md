@@ -14,6 +14,8 @@ Un'**operazione sul capitale** (corporate action) è qualsiasi evento deciso da 
 | **Con una scelta** | Puoi scegliere tra più possibilità | Aumento in opzione (sottoscrivere, vendere i diritti o lasciarli scadere) | Decidi entro una scadenza, altrimenti si applica una scelta predefinita |
 | **Volontarie** | Decidi tu se partecipare | Offerta di acquisizione, offerta della società per riacquistare le proprie azioni | Aderisci, o tieni le tue azioni |
 
+![Tre tipi di operazioni societarie: automatiche come dividendi e frazionamenti (niente da fare), con una scelta come un aumento con diritti (decidere entro la scadenza o si applica una scelta predefinita) e volontarie come un'offerta pubblica (aderire o tenere le azioni)](../../../../lessons/V/img/corporate-action-kinds.svg)
+
 ## Come ne vieni a conoscenza
 
 - Le società pubblicano le operazioni sul capitale in comunicazioni ufficiali (categoria R).

@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Quand vous détenez des actions, vous êtes copropriétaire de l'entreprise. Cela s'accompagne de droits, mais ils fonctionnent autrement que la propriété d'un vélo, par exemple. Vous ne pouvez pas utiliser les biens de l'entreprise ni dire à son personnel quoi faire. Vos droits passent par quelques canaux bien définis.
 
+![Cinq droits de l’actionnaire : voter (une voix par action), les dividendes lorsqu’ils sont décidés (200 actions × 1,50 € = 300 €), l’information, ce qui reste une fois tous les autres payés, et la responsabilité limitée : vous ne pouvez pas perdre plus que ce que vous avez payé](../../../../lessons/A/img/shareholder-rights.svg)
+
 ## 1. Le droit de vote
 
 Les détenteurs d'actions ordinaires peuvent voter à l'**assemblée générale** de l'entreprise, qui se tient généralement une fois par an. Ce que décident exactement les actionnaires dépend du droit des sociétés de chaque pays, mais on y trouve typiquement l'élection des administrateurs, le choix du commissaire aux comptes et l'approbation de grands changements comme les fusions. En Autriche, par exemple, l'assemblée générale ordinaire décide aussi de l'affectation du bénéfice distribuable, ce qui inclut le montant du dividende (§ 104 Aktiengesetz).

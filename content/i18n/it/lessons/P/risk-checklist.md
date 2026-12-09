@@ -33,6 +33,8 @@ Gestire il rischio non richiede modelli complessi. La maggior parte dei danni vi
 >
 > Un «no» chiaro basta per fermarsi; qui ce ne sono cinque. E l'8% al mese significherebbe più del 150% all'anno (1,08¹² ≈ 2,5), una promessa che la categoria T descrive come classico segnale di frode.
 
+![L'offerta «Versa 2000 € e guadagna il 8% al mese, garantito» contro la lista di 12 domande: cinque ricevono un no chiaro (lo capisco, il venditore è autorizzato, la perdita peggiore, la dimensione della posizione e perché ora), e un solo no basta per fermarsi](../../../../lessons/P/img/checklist-scam-offer.svg)
+
 ## Una volta all'anno: la revisione del portafoglio
 
 - **Allocazione:** il mix di azioni, obbligazioni e liquidità è ancora sull'obiettivo? Ribilancia se necessario (categoria M).

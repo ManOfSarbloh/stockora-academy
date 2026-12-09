@@ -23,6 +23,8 @@ Wenn es in den Nachrichten heißt „die Märkte sind heute gestiegen“, ist me
 | **MSCI World** | Große und mittelgroße Unternehmen nur aus **Industrieländern**, etwa 85 % des Streubesitz-Marktwerts jedes Landes | 1.249 (30. September 2026) |
 | **FTSE All-World** | Große und mittelgroße Unternehmen aus **Industrie- und Schwellenländern**, mehr als 45 Länder | etwa 4.200 |
 
+![Zahl der Unternehmen in wichtigen Indizes: ATX rund 20, Dow Jones 30, DAX 40, Nikkei 225, S&P 500 500, MSCI World 1.249 (30. September 2026) und FTSE All-World rund 4.200](../../../../lessons/H/img/index-member-counts.svg)
+
 ## MSCI World, FTSE All-World und S&P 500 im Vergleich
 
 Diese drei gehören zu den beliebtesten Indizes hinter ETFs, sind aber ziemlich verschieden:

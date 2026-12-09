@@ -15,6 +15,8 @@ La maggior parte dei risparmi e degli investimenti rientra in pochi grandi grupp
 | **Liquidità** | Denaro su un conto o depositi a brevissimo termine | Interessi (spesso bassi) | Molto ridotte | Molto facile |
 | **Immobili** | Un edificio o un terreno | Affitto | I prezzi cambiano più lentamente, ma possono scendere | Lento e costoso da vendere |
 
+![Quattro tipi di investimento in sintesi: azioni (una parte di un'azienda, dividendi non garantiti, forti oscillazioni, di solito facili da vendere), obbligazioni (un prestito, interessi, di solito oscillazioni minori), liquidità (denaro su un conto, interessi bassi, oscillazioni minime) e immobili (un edificio o un terreno, affitto, lenti e costosi da vendere)](../../../../lessons/A/img/four-assets.svg)
+
 ## Azioni
 
 Proprietà di imprese. Su lunghi periodi, le azioni hanno offerto storicamente i rendimenti più alti delle tre principali classi di attività finanziarie (azioni, obbligazioni, liquidità), con le oscillazioni più ampie. Puoi perdere gran parte, o in una singola impresa perfino tutto, di ciò che investi.

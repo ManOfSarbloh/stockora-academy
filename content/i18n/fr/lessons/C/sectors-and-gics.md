@@ -36,6 +36,8 @@ Chaque entreprise est classée dans une sous-industrie, principalement selon l'o
 > [!VERIFY]
 > Ces chiffres sont ceux de la date de relecture de cette leçon. La GICS est révisée de temps en temps (la dernière révision d'envergure est entrée en vigueur en 2023) ; consultez la page officielle de la GICS pour la structure actuelle.
 
+![GICS compte quatre niveaux : 11 secteurs, 25 groupes d’industries, 74 industries et 163 sous-industries ; les 11 secteurs sont Énergie, Matériaux, Industrie, Consommation discrétionnaire, Biens de consommation de base, Santé, Finance, Technologies de l’information, Services de communication, Services aux collectivités et Immobilier](../../../../lessons/C/img/gics-levels.svg)
+
 ## Pourquoi les secteurs comptent
 
 - **La comparaison :** une marge bénéficiaire ou une valorisation typique dans le logiciel est très différente de celle d'une chaîne de supermarchés. Comparer une entreprise avec d'autres de sa propre industrie est bien plus parlant.

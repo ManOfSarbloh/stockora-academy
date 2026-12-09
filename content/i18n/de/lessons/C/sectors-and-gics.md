@@ -36,6 +36,8 @@ Jedes Unternehmen wird einer Unterbranche zugeordnet, vor allem danach, womit es
 > [!VERIFY]
 > Diese Zahlen gelten zum Zeitpunkt, an dem diese Lektion geprüft wurde. GICS wird von Zeit zu Zeit überarbeitet (die letzte größere Überarbeitung trat 2023 in Kraft), prüfe also die offizielle GICS-Seite für die aktuelle Struktur.
 
+![GICS hat vier Ebenen: 11 Sektoren, 25 Branchengruppen, 74 Branchen und 163 Teilbranchen; die 11 Sektoren sind Energie, Roh-, Hilfs- und Betriebsstoffe, Industrie, Nicht-Basiskonsumgüter, Basiskonsumgüter, Gesundheitswesen, Finanzwesen, Informationstechnologie, Kommunikationsdienste, Versorger und Immobilien](../../../../lessons/C/img/gics-levels.svg)
+
 ## Warum Sektoren wichtig sind
 
 - **Vergleich:** Eine typische Gewinnmarge oder Bewertung bei Software ist ganz anders als bei einer Supermarktkette. Ein Unternehmen mit anderen aus seiner eigenen Branche zu vergleichen ist viel aussagekräftiger.

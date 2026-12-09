@@ -36,6 +36,8 @@ Professionelle Anleger arbeiten oft mit einer schriftlichen **Anlagerichtlinie**
 > **8. Wann ich den Plan überprüfe**
 > - Einmal im Jahr und nach großen Lebensereignissen.
 
+![Ein Anlageplan auf einer Seite in acht Teilen: Ziele, Sicherheit zuerst, Risikotoleranz, Zielmischung, wie ich investiere, eine Rebalancing-Regel, was ich in einem Crash tue und wann ich den Plan überprüfe](../../../../lessons/M/img/plan-on-one-page.svg)
+
 ## Regeln für die Prüfung jeder neuen Anlage
 
 Die **Fünf Fragen vor dem Investieren** der SEC sind ein guter dauerhafter Teil jedes Plans:

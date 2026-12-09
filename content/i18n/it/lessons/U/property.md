@@ -39,6 +39,8 @@ Un **REIT** è una società che possiede e di solito gestisce immobili che produ
 
 Nei dati statunitensi di Damodaran per il periodo 1928–2025 (lezione 1), gli immobili hanno reso il **4,2% all'anno** con una volatilità del **6,2%** e **15** anni in perdita; l'anno peggiore è stato il **−12,0% del 2008**. Sono dati di un'ampia serie di prezzi, senza leva. Un singolo immobile, comprato con un mutuo, può andare molto meglio o molto peggio.
 
+![Tre strade verso gli immobili e come uscirne: un appartamento richiede mesi per essere venduto e costa molto; un fondo immobiliare aperto austriaco richiede di detenere le quote almeno 12 mesi e un preavviso di 12 mesi; un REIT quotato si vende in qualsiasi giorno di borsa](../../../../lessons/U/img/property-routes.svg)
+
 ## Le strade a confronto
 
 | | Immobile diretto | Fondo aperto | REIT / azioni immobiliari quotati |

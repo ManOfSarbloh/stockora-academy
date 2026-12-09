@@ -22,6 +22,8 @@ Il NYSE pubblica le sue festività con diversi anni di anticipo. Nel 2027 è chi
 >
 > Quindi, se possiedi azioni statunitensi tramite un broker con sede a Vienna, potresti vedere variazioni di prezzo anche nei giorni in cui la Borsa di Vienna è chiusa.
 
+![Pasqua 2027: il Venerdì santo, 26 marzo, sono chiuse sia la Borsa di Vienna sia la NYSE; il lunedì di Pasqua, 29 marzo, Vienna è chiusa ma New York è aperta](../../../../lessons/E/img/easter-2027.svg)
+
 ## Perché le festività contano
 
 - **Gli ordini attendono:** un ordine inserito in un giorno festivo viene eseguito (al più presto) il giorno di Borsa successivo.

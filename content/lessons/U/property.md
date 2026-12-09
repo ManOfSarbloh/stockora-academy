@@ -51,6 +51,8 @@ A **REIT** is a company that owns and typically operates income-producing real e
 
 In Damodaran's US data for 1928–2025 (lesson 1), real estate returned **4.2% a year** with **6.2%** volatility and **15** losing years; its worst year was **−12.0% in 2008**. These are figures for a broad price series, without leverage. An individual property, bought with a mortgage, can do much better or much worse.
 
+![Three routes into property and how you get out: a flat takes months to sell and costs a lot; an Austrian open-ended property fund requires units to be held for at least 12 months and a 12-month notice period; a listed REIT can be sold on any trading day](./img/property-routes.svg)
+
 ## Comparing the routes
 
 | | Direct property | Open-ended fund | Listed REIT / property shares |

@@ -23,6 +23,8 @@ Quand les journaux disent « les marchés ont monté aujourd'hui », ils parlent
 | **MSCI World** | Les grandes et moyennes entreprises des **pays développés** uniquement, environ 85 % de la valeur de marché du flottant de chaque pays | 1 249 (30 septembre 2026) |
 | **FTSE All-World** | Les grandes et moyennes entreprises des **pays développés et émergents**, plus de 45 pays | environ 4 200 |
 
+![Nombre de sociétés dans les grands indices : l’ATX environ 20, le Dow Jones 30, le DAX 40, le Nikkei 225, le S&P 500 500, le MSCI World 1 249 (30 septembre 2026) et le FTSE All-World environ 4 200](../../../../lessons/H/img/index-member-counts.svg)
+
 ## MSCI World, FTSE All-World et S&P 500 comparés
 
 Ces trois indices font partie des plus utilisés par les ETF, mais ils sont assez différents :

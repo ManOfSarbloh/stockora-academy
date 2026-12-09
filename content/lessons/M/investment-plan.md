@@ -48,6 +48,8 @@ Professional investors often work with a written **investment policy statement**
 > **8. When I review the plan**
 > - Once a year, and after major life events.
 
+![An investment plan on one page in eight parts: goals, safety first, risk tolerance, target mix, how I invest, a rebalancing rule, what I do in a crash and when I review the plan](./img/plan-on-one-page.svg)
+
 ## Rules for checking any new investment
 
 The SEC's **Five Questions to Ask Before You Invest** make a good permanent section of any plan:

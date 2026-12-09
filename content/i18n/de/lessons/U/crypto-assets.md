@@ -15,6 +15,8 @@ Im März 2022 warnten die drei Europäischen Aufsichtsbehörden (**EBA, ESMA und
 > [!EXAMPLE] Was ein großer Kursrückgang bedeutet
 > Du kaufst um **1.000 €** ein Krypto-Asset, und sein Kurs fällt um **60 %**. Deine Position ist jetzt **400 €** wert. Um wieder auf 1.000 € zu kommen, muss der Kurs um **150 %** steigen (400 € × 2,5 = 1.000 €), nicht um 60 %. Die Zahlen sind erfunden; sie zeigen, warum man sich von großen Verlusten so schwer erholt.
 
+![€ 1.000 in einem Krypto-Asset, das um 60 % fällt, sind € 400 wert; um wieder auf € 1.000 zu kommen, muss der Kurs um 150 % steigen, nicht um 60 % (erfundene Zahlen)](../../../../lessons/U/img/crypto-fall-recovery.svg)
+
 ## Drei Arten von Krypto-Assets nach MiCAR
 
 Die EU-Verordnung über **Märkte für Krypto-Assets (MiCAR)** legt EU-weit einheitliche Regeln fest. Die FMA erklärt drei Kategorien:

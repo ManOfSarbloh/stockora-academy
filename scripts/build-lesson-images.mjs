@@ -3195,4 +3195,257 @@ function write(topic, name, svg) {
   write('H', 'deemed-income-etf.svg', doc(W, H, b, 'You buy accumulating ETF units for €10,000; €200 of deemed distributed income is taxed at 27.5% (€55) although no cash is paid, and your acquisition cost rises to €10,200, so selling later for €12,000 gives a taxable gain of €1,800, not €2,000', defs));
 }
 
+// ---- C: GICS levels and sectors (lesson: sectors-and-gics) -----------------------------------------------
+{
+  const W = 760;
+  const H = 360;
+  const x0 = 190;
+  const k = 2.2; // px per category
+  const levels = [['Sectors', 11, true], ['Industry groups', 25], ['Industries', 74], ['Sub-industries', 163]];
+  const sectors = ['Energy', 'Materials', 'Industrials', 'Consumer Discretionary', 'Consumer Staples', 'Health Care', 'Financials', 'Information Technology', 'Communication Services', 'Utilities', 'Real Estate'];
+  let b = T(40, 36, 'GICS: four levels, with 11 sectors at the top', { size: 16, weight: 700 });
+  levels.forEach(([name, n, red], i) => {
+    const y = 56 + i * 30;
+    b += T(24, y + 17, name, { size: 13, weight: 700, fill: red ? C.redText : C.text });
+    b += R(x0, y, n * k, 22, red ? C.red : C.teal, { rx: 3 }) + T(x0 + n * k + 8, y + 16, String(n), { size: 13, weight: 700, fill: red ? C.redText : C.text });
+  });
+  sectors.forEach((s, i) => {
+    const x = 24 + (i % 3) * 244;
+    const y = 184 + Math.floor(i / 3) * 36;
+    b += R(x, y, 232, 28, C.pale, { rx: 14, stroke: C.light }) + T(x + 116, y + 19, s, { anchor: 'middle', size: 11.5, weight: 700, fill: C.navy });
+  });
+  b += T(24, 346, 'Counts as of the lesson’s last review; GICS is revised from time to time.', { size: 11.5, fill: C.muted });
+  write('C', 'gics-levels.svg', doc(W, H, b, 'GICS has four levels: 11 sectors, 25 industry groups, 74 industries and 163 sub-industries; the 11 sectors are Energy, Materials, Industrials, Consumer Discretionary, Consumer Staples, Health Care, Financials, Information Technology, Communication Services, Utilities and Real Estate'));
+}
+
+// ---- H: how many companies an index holds (lesson: major-indexes) ---------------------------------------
+{
+  const W = 760;
+  const H = 336;
+  const x0 = 200;
+  const k = 0.105; // px per company
+  const rows = [['ATX (Austria)', 20, 'about 20'], ['Dow Jones (USA)', 30, '30'], ['DAX (Germany)', 40, '40'], ['Nikkei 225 (Japan)', 225, '225'], ['S&P 500 (USA)', 500, '500'], ['MSCI World', 1249, '1,249'], ['FTSE All-World', 4200, 'about 4,200', true]];
+  let b = T(40, 36, 'How many companies are in an index?', { size: 16, weight: 700 });
+  rows.forEach(([name, n, label, red], i) => {
+    const y = 56 + i * 34;
+    b += T(24, y + 17, name, { size: 13, weight: 700, fill: red ? C.redText : C.text });
+    b += R(x0, y, Math.max(3, n * k), 24, red ? C.red : C.teal, { rx: 3 }) + T(x0 + Math.max(3, n * k) + 8, y + 17, label, { size: 13, weight: 700, fill: red ? C.redText : C.text });
+  });
+  b += R(24, 302, 712, 26, C.pale, { rx: 8 });
+  b += T(40, 320, 'MSCI World: developed markets only (30 September 2026). FTSE All-World: developed and emerging.', { size: 12, fill: C.muted });
+  write('H', 'index-member-counts.svg', doc(W, H, b, 'Number of companies in major indexes: the ATX about 20, the Dow Jones 30, the DAX 40, the Nikkei 225, the S&P 500 500, the MSCI World 1,249 (30 September 2026) and the FTSE All-World about 4,200'));
+}
+
+// ---- L: the ECB deposit rate since 2014 (lesson: central-banks) -------------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const x = (m) => 70 + m * (640 / 144); // months since January 2014
+  const y = (r) => 196 - r * 28;
+  const dot = (cx, cy, fill) => `<circle cx="${r1(cx)}" cy="${r1(cy)}" r="5" fill="${fill}"/>`;
+  let b = T(40, 36, 'The ECB’s deposit rate since 2014: key dates', { size: 16, weight: 700 });
+  b += L(70, y(0), 710, y(0), { stroke: C.slate, w: 1, dash: '4 4' }) + T(64, y(0) + 4, '0%', { anchor: 'end', size: 11.5, fill: C.muted });
+  b += T(64, y(4) + 4, '4%', { anchor: 'end', size: 11.5, fill: C.muted }) + T(64, y(2) + 4, '2%', { anchor: 'end', size: 11.5, fill: C.muted });
+  b += P(`M${x(0)} ${y(0)} L${x(5)} ${y(0)} L${x(5)} ${y(-0.1)}`, { stroke: C.navy, w: 2.5 });
+  b += P(`M${x(5)} ${y(-0.1)} L${x(68)} ${y(-0.5)}`, { stroke: C.navy, w: 2.5, dash: '5 4' });
+  b += P(`M${x(68)} ${y(-0.5)} L${x(102)} ${y(-0.5)}`, { stroke: C.navy, w: 2.5 });
+  b += P(`M${x(102)} ${y(-0.5)} L${x(116)} ${y(4)}`, { stroke: C.red, w: 3 });
+  b += P(`M${x(116)} ${y(4)} L${x(125)} ${y(4)} L${x(137)} ${y(2)}`, { stroke: C.navy, w: 2.5 });
+  b += dot(x(5), y(-0.1), C.navy) + T(x(5) + 6, y(-0.1) + 20, 'June 2014: −0.10%', { size: 12, weight: 700 });
+  b += dot(x(68), y(-0.5), C.navy) + T(x(68), y(-0.5) + 20, 'Sep 2019: −0.50%', { anchor: 'middle', size: 12, weight: 700 });
+  b += dot(x(116), y(4), C.red) + T(x(116) - 8, y(4) - 10, 'Sep 2023: 4.00%', { anchor: 'end', size: 12, weight: 700, fill: C.redText });
+  b += T(x(109) - 10, y(1.8), 'ten increases', { anchor: 'end', size: 12, weight: 700, fill: C.redText });
+  b += dot(x(137), y(2), C.navy) + T(x(137) - 8, y(2) + 22, 'June 2025', { anchor: 'end', size: 12, weight: 700 }) + T(x(137) - 8, y(2) + 38, '2.00%', { anchor: 'end', size: 12, weight: 700 });
+  [2014, 2016, 2018, 2020, 2022, 2024].forEach((yr) => (b += L(x((yr - 2014) * 12), 236, x((yr - 2014) * 12), 242, { stroke: C.navy, w: 1.2 }) + T(x((yr - 2014) * 12), 256, String(yr), { anchor: 'middle', size: 12, fill: C.muted })));
+  b += L(70, 236, 710, 236, { stroke: C.navy, w: 1.2 });
+  b += T(24, 286, 'Key dates from the lesson joined by lines; the steps in between are not shown.', { size: 11.5, fill: C.muted });
+  write('L', 'ecb-deposit-rate.svg', doc(W, H, b, 'ECB deposit facility rate: below zero for the first time in June 2014 (−0.10%), −0.50% from September 2019, then ten increases from July 2022 to 4.00% in September 2023, and cuts from June 2024 back to 2.00% in June 2025'));
+}
+
+// ---- B: GmbH and AG (lesson: from-idea-to-company) -------------------------------------------------------
+{
+  const W = 760;
+  const H = 280;
+  const k = 0.006; // px per euro
+  let b = T(40, 36, 'Two common company forms in Austria', { size: 16, weight: 700 });
+  b += T(24, 76, 'GmbH', { size: 15, weight: 700 }) + T(24, 96, 'limited company', { size: 12, fill: C.muted });
+  b += R(170, 62, 10000 * k, 30, C.teal, { rx: 3 }) + T(170 + 10000 * k + 10, 82, 'minimum share capital €10,000', { size: 13, weight: 700 });
+  b += T(170, 114, 'half paid in cash at founding, in principle; stakes not traded on an exchange', { size: 12, fill: C.muted });
+  b += T(24, 156, 'AG', { size: 15, weight: 700, fill: C.redText }) + T(24, 176, 'stock corporation', { size: 12, fill: C.muted });
+  b += R(170, 142, 70000 * k, 30, C.red, { rx: 3 }) + T(170 + 70000 * k + 10, 162, '€70,000', { size: 13, weight: 700, fill: C.redText });
+  b += T(170, 194, 'capital divided into shares (Aktien): the form that can be listed', { size: 12, fill: C.muted });
+  b += R(24, 214, 712, 50, C.pale, { rx: 10 });
+  b += T(40, 235, 'In Austria a GmbH would first have to become an AG to list its shares.', { size: 12.5, fill: C.muted });
+  b += T(40, 253, 'Minimum amounts change (the GmbH minimum fell to €10,000 in 2024): check the official source.', { size: 12, fill: C.muted });
+  write('B', 'gmbh-vs-ag.svg', doc(W, H, b, 'In Austria a GmbH needs at least €10,000 of share capital and its stakes are not traded on an exchange; an AG needs at least €70,000, divided into shares, and is the form that can be listed'));
+}
+
+// ---- E: Easter 2027 in Vienna and New York (lesson: holidays-and-half-days) -------------------------------
+{
+  const W = 760;
+  const H = 262;
+  const days = [['Thu', 25, 'oo'], ['Fri', 26, 'cc', 'Good Friday'], ['Sat', 27, 'ww'], ['Sun', 28, 'ww'], ['Mon', 29, 'co', 'Easter Monday'], ['Tue', 30, 'oo']];
+  const cell = (x, y, st, red) => {
+    const fill = st === 'o' ? C.teal : st === 'c' ? C.slate : C.pale;
+    const label = st === 'o' ? 'open' : st === 'c' ? 'closed' : 'weekend';
+    return R(x, y, 88, 36, fill, { rx: 6, stroke: red ? C.red : undefined, sw: 3 }) + T(x + 44, y + 23, label, { anchor: 'middle', size: 12.5, weight: 700, fill: st === 'w' ? C.muted : C.white });
+  };
+  let b = T(40, 36, 'Easter 2027: the Vienna Stock Exchange and the NYSE', { size: 16, weight: 700 });
+  b += T(24, 130, 'Vienna', { size: 13.5, weight: 700 }) + T(24, 176, 'New York', { size: 13.5, weight: 700 });
+  days.forEach(([d, n, st, name], i) => {
+    const x = 150 + i * 96;
+    b += T(x + 44, 66, `${d} ${n} March`, { anchor: 'middle', size: 12, weight: 700 }) + (name ? T(x + 44, 84, name, { anchor: 'middle', size: 11, fill: C.muted }) : '');
+    b += cell(x, 106, st[0], i === 4) + cell(x, 152, st[1], i === 4);
+  });
+  b += T(150 + 4 * 96 + 44, 210, 'only Vienna closed', { anchor: 'middle', size: 12, weight: 700, fill: C.redText });
+  b += R(24, 222, 712, 28, C.pale, { rx: 8 });
+  b += T(40, 241, 'Vienna 2027 also closes on 1 January, 26 October, 24 and 31 December.', { size: 12, fill: C.muted });
+  write('E', 'easter-2027.svg', doc(W, H, b, 'Easter 2027: on Good Friday, 26 March, both the Vienna Stock Exchange and the NYSE are closed; on Easter Monday, 29 March, Vienna is closed but New York is open'));
+}
+
+// ---- U: three routes into property (lesson: property) -----------------------------------------------------
+{
+  const W = 760;
+  const H = 262;
+  const card = (x, head, sub, l1, l2, red) =>
+    R(x, 56, 228, 132, C.white, { rx: 12, stroke: red ? C.red : C.light, sw: red ? 2 : 1.5 }) + T(x + 16, 82, head, { size: 13.5, weight: 700 }) + T(x + 16, 100, sub, { size: 12, fill: C.muted }) +
+    T(x + 16, 134, 'Getting out:', { size: 12, weight: 700, fill: red ? C.redText : C.slate }) + T(x + 16, 154, l1, { size: 12.5, fill: red ? C.redText : C.text, weight: red ? 700 : 500 }) + T(x + 16, 172, l2, { size: 12.5, fill: red ? C.redText : C.text, weight: red ? 700 : 500 });
+  let b = T(40, 36, 'Three routes into property, and how you get out again', { size: 16, weight: 700 });
+  b += card(24, 'A flat of your own', 'owned directly', 'months to sell,', 'high costs');
+  b += card(266, 'Open-ended property fund', 'Austria (ImmoInvFG)', 'held at least 12 months,', 'then 12 months’ notice', true);
+  b += card(508, 'Listed REIT', 'or property company', 'sell on any trading day,', 'at a price that moves daily');
+  b += R(24, 204, 712, 44, C.pale, { rx: 10 });
+  b += T(40, 224, 'US real estate 1928–2025: 4.2% a year, worst year −12.0% in 2008 (broad price series, no debt).', { size: 12, fill: C.muted });
+  b += T(40, 240, 'Borrowing to buy a flat magnifies both gains and losses on your own money.', { size: 12, fill: C.muted });
+  write('U', 'property-routes.svg', doc(W, H, b, 'Three routes into property and how you get out: a flat takes months to sell and costs a lot; an Austrian open-ended property fund requires units to be held for at least 12 months and a 12-month notice period; a listed REIT can be sold on any trading day'));
+}
+
+// ---- U: a 60% fall needs a 150% rise (lesson: crypto-assets) ------------------------------------------------
+{
+  const W = 760;
+  const H = 270;
+  const base = 206;
+  const k = 0.13; // px per euro
+  let b = T(40, 36, 'After a 60% fall, the way back is 150% (made-up numbers)', { size: 16, weight: 700 });
+  b += L(40, base - 1000 * k, 470, base - 1000 * k, { stroke: C.slate, w: 1.2, dash: '4 4' });
+  b += L(40, base, 470, base, { stroke: C.navy, w: 1.2 });
+  b += R(90, base - 1000 * k, 110, 1000 * k, C.teal, { rx: 4 }) + T(145, base - 1000 * k + 24, '€1,000', { anchor: 'middle', size: 14, weight: 700, fill: C.white });
+  b += R(310, base - 400 * k, 110, 400 * k, C.slate, { rx: 4 }) + T(365, base - 400 * k + 24, '€400', { anchor: 'middle', size: 14, weight: 700, fill: C.white });
+  b += T(145, 226, 'You buy', { anchor: 'middle', size: 12.5, weight: 700 }) + T(365, 226, 'The price falls 60%', { anchor: 'middle', size: 12.5, weight: 700 });
+  b += R(500, 66, 236, 128, C.white, { rx: 12, stroke: C.red, sw: 2 });
+  b += T(618, 94, 'Back to €1,000', { anchor: 'middle', size: 13, weight: 700 });
+  b += T(618, 126, '+150% needed', { anchor: 'middle', size: 20, weight: 700, fill: C.redText });
+  b += T(618, 152, '€400 × 2.5 = €1,000,', { anchor: 'middle', size: 12, fill: C.muted }) + T(618, 170, 'not +60%', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(24, 256, 'EU supervisors (EBA, ESMA, EIOPA, 2022): many crypto-assets are highly risky and speculative.', { size: 11.5, fill: C.muted });
+  write('U', 'crypto-fall-recovery.svg', doc(W, H, b, '€1,000 of a crypto-asset that falls 60% is worth €400; to get back to €1,000 the price has to rise 150%, not 60% (made-up numbers)'));
+}
+
+// ---- A: five shareholder rights (lesson: shareholder-rights) ----------------------------------------------
+{
+  const W = 760;
+  const H = 290;
+  const rows = [
+    ['1. Vote', 'one vote per share: 100 of 10 million shares means 100 of 10 million votes', true],
+    ['2. Dividends', 'a share of the profit when one is declared: 200 × €1.50 = €300'],
+    ['3. Information', 'annual and half-yearly reports, and price-relevant news without delay'],
+    ['4. What is left', 'after everyone else is paid; in a bankruptcy, shareholders come last'],
+    ['5. Limited liability', 'you can lose what you paid for your shares, but not more'],
+  ];
+  let b = T(40, 36, 'What owning a share gives you: five rights', { size: 16, weight: 700 });
+  rows.forEach(([head, text, red], i) => {
+    const y = 56 + i * 42;
+    b += R(24, y, 712, 34, red ? C.white : C.pale, { rx: 8, stroke: red ? C.red : undefined, sw: 2 });
+    b += T(40, y + 22, head, { size: 13, weight: 700, fill: red ? C.redText : C.text }) + T(230, y + 22, text, { size: 12.5, fill: C.muted });
+  });
+  b += T(24, 280, 'A small shareholder has a small vote; the real power is to vote, ask questions, or sell.', { size: 12, fill: C.muted });
+  write('A', 'shareholder-rights.svg', doc(W, H, b, 'Five rights of a shareholder: to vote (one vote per share), to dividends when declared (200 shares × €1.50 = €300), to information, to what is left after everyone else is paid, and limited liability: you cannot lose more than you paid'));
+}
+
+// ---- P: the checklist against an offer (lesson: risk-checklist) ------------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const qs = [
+    ['Do I understand', 'how it works?', 1], ['Is the seller', 'authorised?', 1], ['Worst realistic', 'loss?', 1], ['Risk indicator', '1 to 7?'],
+    ['Is there', 'leverage?'], ['Who else', 'must pay me?'], ['Can I sell it', 'quickly?'], ['Which', 'currency?'],
+    ['What does it', 'cost in total?'], ['How big is', 'the position?', 1], ['When do I need', 'the money?'], ['Why buy', 'it now?', 1],
+  ];
+  let b = T(40, 36, 'Twelve questions against one offer: “8% a month, guaranteed”', { size: 16, weight: 700 });
+  qs.forEach(([q1, q2, no], i) => {
+    const x = 24 + (i % 6) * 120;
+    const y = 58 + Math.floor(i / 6) * 74;
+    b += R(x, y, 112, 64, no ? C.slate : C.white, { rx: 10, stroke: no ? undefined : C.light });
+    b += T(x + 10, y + 20, `${i + 1}.`, { size: 12, weight: 700, fill: no ? C.white : C.slate });
+    b += T(x + 10, y + 38, q1, { size: 11, fill: no ? C.white : C.muted }) + T(x + 10, y + 53, q2, { size: 11, fill: no ? C.white : C.muted });
+    if (no) b += T(x + 102, y + 20, 'no', { anchor: 'end', size: 12, weight: 700, fill: C.white });
+  });
+  b += R(24, 212, 712, 72, C.pale, { rx: 10 });
+  b += T(40, 236, 'One clear “no” is enough to stop. Here there are five.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(40, 256, '8% a month would be more than 150% a year (1.08¹² ≈ 2.5): a classic fraud signal.', { size: 12.5, fill: C.muted });
+  b += T(40, 274, 'Example offer: “Pay in €2,000 and earn 8% a month with our AI trading bot.”', { size: 12, fill: C.muted });
+  write('P', 'checklist-scam-offer.svg', doc(W, H, b, 'The offer “Pay in €2,000 and earn 8% a month, guaranteed” against the 12-question checklist: five questions get a clear no (do I understand it, is the seller authorised, the worst loss, position size and why now), and one no is enough to stop'));
+}
+
+// ---- A: four kinds of investment (lesson: stocks-bonds-cash-property) -----------------------------------
+{
+  const W = 760;
+  const H = 318;
+  const cards = [
+    ['Stocks', 'part of a company', 'dividends (not guaranteed)', 'large ups and downs', 'usually easy to sell'],
+    ['Bonds', 'a loan to a company or government', 'interest', 'usually smaller swings', 'usually easy to sell'],
+    ['Cash and deposits', 'money in an account', 'interest, often low', 'very small swings', 'very easy to get at'],
+    ['Property', 'a building or land', 'rent', 'slower price changes, can fall', 'slow and expensive to sell'],
+  ];
+  let b = T(40, 36, 'Four kinds of investment at a glance', { size: 16, weight: 700 });
+  cards.forEach(([head, a, c, d, e], i) => {
+    const x = 24 + (i % 2) * 364;
+    const y = 54 + Math.floor(i / 2) * 120;
+    b += R(x, y, 348, 110, C.white, { rx: 12, stroke: C.light });
+    b += T(x + 16, y + 26, head, { size: 14, weight: 700 });
+    [['you own', a], ['income', c], ['ups and downs', d], ['selling', e]].forEach(([lab, val], j) => {
+      b += T(x + 16, y + 48 + j * 17, lab, { size: 11.5, fill: C.muted }) + T(x + 120, y + 48 + j * 17, val, { size: 12, weight: 600 });
+    });
+  });
+  b += T(24, 308, 'Cash at 1% while prices rise 3%: the balance grows, but what it buys shrinks.', { size: 12, fill: C.muted });
+  write('A', 'four-assets.svg', doc(W, H, b, 'Four kinds of investment at a glance: stocks (part of a company, dividends not guaranteed, large ups and downs, usually easy to sell), bonds (a loan, interest, usually smaller swings), cash (money in an account, low interest, very small swings) and property (a building or land, rent, slow and expensive to sell)'));
+}
+
+// ---- V: three kinds of corporate action (lesson: what-are-corporate-actions) ----------------------------
+{
+  const W = 760;
+  const H = 262;
+  const card = (x, head, ex1, ex2, role1, role2, red) =>
+    R(x, 56, 228, 140, C.white, { rx: 12, stroke: red ? C.red : C.light, sw: red ? 2 : 1.5 }) + T(x + 16, 82, head, { size: 14, weight: 700, fill: red ? C.redText : C.text }) +
+    T(x + 16, 104, ex1, { size: 12, fill: C.muted }) + T(x + 16, 121, ex2, { size: 12, fill: C.muted }) +
+    T(x + 16, 152, 'Your role:', { size: 12, weight: 700, fill: C.slate }) + T(x + 16, 170, role1, { size: 12.5, weight: 600 }) + T(x + 16, 187, role2, { size: 12.5, weight: 600 });
+  let b = T(40, 36, 'Three kinds of corporate action', { size: 16, weight: 700 });
+  b += card(24, 'Automatic', 'dividend, split, reverse split,', 'bonus shares', 'nothing to do; check', 'your account');
+  b += card(266, 'With a choice', 'rights issue: subscribe, sell', 'the rights, or let them lapse', 'decide by the deadline,', 'or a default applies', true);
+  b += card(508, 'Voluntary', 'takeover offer, the company', 'buying back its own shares', 'accept, or keep', 'your shares');
+  b += R(24, 210, 712, 38, C.pale, { rx: 8 });
+  b += T(40, 234, 'Subscription rights: at least two weeks to decide (§ 153 AktG); if you do nothing, they can expire.', { size: 12, fill: C.muted });
+  write('V', 'corporate-action-kinds.svg', doc(W, H, b, 'Three kinds of corporate action: automatic ones such as dividends and splits (nothing to do), ones with a choice such as a rights issue (decide by a deadline, or a default applies) and voluntary ones such as a takeover offer (accept or keep your shares)'));
+}
+
+// ---- M: an investment plan on one page (lesson: investment-plan) -----------------------------------------
+{
+  const W = 760;
+  const H = 278;
+  const parts = [
+    ['Goals', 'amount and date'], ['Safety first', 'emergency fund first'], ['Risk tolerance', 'the fall I can sit out'], ['Target mix', 'shares / bonds / cash'],
+    ['How I invest', 'products and costs'], ['Rebalancing rule', 'when I bring it back'], ['In a crash', 'keep going, do not sell'], ['Review', 'once a year'],
+  ];
+  let b = T(40, 36, 'An investment plan on one page: eight parts', { size: 16, weight: 700 });
+  parts.forEach(([head, sub], i) => {
+    const x = 24 + (i % 4) * 180;
+    const y = 56 + Math.floor(i / 4) * 82;
+    const red = i === 6;
+    b += R(x, y, 172, 72, C.white, { rx: 12, stroke: red ? C.red : C.light, sw: red ? 2 : 1.5 });
+    b += T(x + 14, y + 24, `${i + 1}. ${head}`, { size: 13, weight: 700, fill: red ? C.redText : C.text }) + T(x + 14, y + 48, sub, { size: 11.5, fill: C.muted });
+  });
+  b += R(24, 228, 712, 36, C.pale, { rx: 8 });
+  b += T(40, 251, 'Written down before a crash, part 7 is what keeps you from deciding in a panic.', { size: 12.5, fill: C.muted });
+  write('M', 'plan-on-one-page.svg', doc(W, H, b, 'An investment plan on one page in eight parts: goals, safety first, risk tolerance, target mix, how I invest, a rebalancing rule, what I do in a crash and when I review the plan'));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

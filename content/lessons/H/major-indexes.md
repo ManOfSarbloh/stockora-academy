@@ -43,6 +43,8 @@ When the news says "markets rose today", it usually refers to one of these index
 | **MSCI World** | Large and mid-sized companies in **developed markets** only, about 85% of each country's free-float market value | 1,249 (30 September 2026) |
 | **FTSE All-World** | Large and mid-sized companies in **developed and emerging markets**, more than 45 countries | about 4,200 |
 
+![Number of companies in major indexes: the ATX about 20, the Dow Jones 30, the DAX 40, the Nikkei 225, the S&P 500 500, the MSCI World 1,249 (30 September 2026) and the FTSE All-World about 4,200](./img/index-member-counts.svg)
+
 ## MSCI World, FTSE All-World and S&P 500 compared
 
 These three are among the most popular indexes behind ETFs, but they are quite different:

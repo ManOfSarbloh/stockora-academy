@@ -14,6 +14,8 @@ Eine **Kapitalmaßnahme** (Corporate Action) ist jedes von einem Unternehmen bes
 | **Mit Wahlmöglichkeit** | Du kannst zwischen Optionen wählen | Kapitalerhöhung mit Bezugsrecht (beziehen, Bezugsrechte verkaufen oder verfallen lassen) | Bis zu einer Frist entscheiden, sonst gilt eine Standardregel |
 | **Freiwillig** | Du entscheidest, ob du mitmachst | Übernahmeangebot, Rückkaufangebot des Emittenten (das Unternehmen bietet an, eigene Aktien zurückzukaufen) | Annehmen oder deine Aktien behalten |
 
+![Drei Arten von Kapitalmaßnahmen: automatische wie Dividenden und Splits (nichts zu tun), solche mit Wahlmöglichkeit wie eine Bezugsrechtsemission (bis zur Frist entscheiden, sonst gilt eine Vorgabe) und freiwillige wie ein Übernahmeangebot (annehmen oder Aktien behalten)](../../../../lessons/V/img/corporate-action-kinds.svg)
+
 ## Wie du davon erfährst
 
 - Unternehmen veröffentlichen Kapitalmaßnahmen in offiziellen Mitteilungen (Kategorie R).

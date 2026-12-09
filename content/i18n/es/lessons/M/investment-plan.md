@@ -36,6 +36,8 @@ Los inversores profesionales suelen trabajar con una **declaración de política
 > **8. Cuándo reviso el plan**
 > - Una vez al año, y tras los grandes acontecimientos vitales.
 
+![Un plan de inversión en una página en ocho partes: objetivos, primero la seguridad, tolerancia al riesgo, combinación objetivo, cómo invierto, una regla para reequilibrar, qué hago en un crac y cuándo reviso el plan](../../../../lessons/M/img/plan-on-one-page.svg)
+
 ## Reglas para comprobar cualquier inversión nueva
 
 Las **cinco preguntas que hacerse antes de invertir** de la SEC son una buena sección permanente de cualquier plan:
