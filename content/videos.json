@@ -1931,5 +1931,23 @@
     "lessons": [
       "brokers-accounts-orders/opening-an-account"
     ]
+  },
+  {
+    "id": "c4thxwUnqbo",
+    "title": "EU Passporting - Eine Lizenz, viele Möglichkeiten",
+    "channel": "Reden wir über Geld",
+    "categories": [
+      "F",
+      "R",
+      "AT"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.5,
+    "language": "de",
+    "whyGood": "A 90-second FMA explainer on EU passporting: how a bank or broker licensed in one EU country may also offer its services in Austria (in German).",
+    "lastChecked": "2026-12-09",
+    "lessons": [
+      "brokers-accounts-orders/choosing-a-broker"
+    ]
   }
 ]
