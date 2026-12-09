@@ -36,6 +36,8 @@ A popular share is often not traded in just one place. Its trading is spread ove
 
 Because dark pools do not show orders before trading, they do not contribute to public price discovery until trades are executed and reported. In the US, many dark pools are operated as **alternative trading systems (ATSs)**: SEC-regulated electronic systems that match orders but are not registered as national exchanges.
 
+![A pension fund wants to sell 2 million shares of a company that normally trades 500,000 shares a day, four days of normal volume; in a lit order book everyone would see the order and the price could fall before the sale is done, so it may look for a buyer in a dark pool](./img/big-order-dark-pool.svg)
+
 ## Systematic internalisers and OTC
 
 - A **systematic internaliser** (EU term) is an investment firm that trades against its clients' orders on its own account, outside a trading venue, on a regular and substantial basis.

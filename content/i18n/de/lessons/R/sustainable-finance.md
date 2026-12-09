@@ -18,6 +18,8 @@ Diese Informationen müssen auf Websites, in vorvertraglichen Unterlagen und in 
 > [!NOTE] Was die SFDR nicht macht
 > Die Kommission stellt fest, dass die SFDR Marktteilnehmer **nicht zwingt**, beim Anlegen grüne Kriterien zu berücksichtigen. Sie legt Regeln fest, nach denen sie **ihre Nachhaltigkeitsaussagen begründen** müssen. Eine Überarbeitung der SFDR läuft, Einzelheiten können sich also ändern.
 
+![Die SFDR verlangt von Finanzmarktteilnehmern zu erklären, wie Nachhaltigkeitsrisiken den Wert von Anlagen beeinflussen können („outside-in“), und welche nachteiligen Auswirkungen ihre Anlagen auf Umwelt und Gesellschaft haben („inside-out“); sie zwingt sie nicht, grün anzulegen](../../../../lessons/R/img/sfdr-two-directions.svg)
+
 ## Greenwashing
 
 **Greenwashing** heißt, ein Produkt oder Unternehmen nachhaltiger darzustellen, als es ist. Die ESMA hat „Transparenz fördern und Greenwashing bekämpfen“ zur Priorität gemacht und im Oktober 2022 EU-weite Aufsichtsmaßnahmen zu ESG-Angaben gestartet.

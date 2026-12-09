@@ -33,6 +33,8 @@ El precio de la acción de un REIT cotizado se mueve cada día de negociación, 
 > [!EXAMPLE]
 > Quieres exposición inmobiliaria con **2.000 €**. Comprar un piso es imposible con esa cantidad, pero podrías comprar acciones de un REIT cotizado que posee cientos de edificios. Consigues diversificación entre muchos inmuebles, puedes vender cualquier día de negociación y recibes una parte de las rentas en forma de dividendos, pero también aceptas oscilaciones diarias del precio.
 
+![Con 2000 € puedes comprar acciones de un REIT cotizado, una empresa que posee y gestiona cientos de edificios; las rentas te llegan como dividendos y puedes vender cualquier día hábil, pero el precio se mueve cada día](../../../../lessons/C/img/reit-flow.svg)
+
 > [!MISTAKE] «Los REIT son tan seguros como tener una vivienda»
 > Un REIT es una empresa con acciones: su precio puede caer mucho, sobre todo cuando suben los tipos de interés o cuando un tipo de inmueble deja de estar de moda (por ejemplo, oficinas o centros comerciales).
 

@@ -33,6 +33,8 @@ sources:
 | Low total income | **Optional:** apply for the normal tax rate on all capital income (lesson 2). |
 | KESt calculated with flat acquisition costs | **Optional or required**, depending on the case (lesson 3). |
 
+![Do you need to file? With everything at Austrian banks and KESt withheld, generally not; with a foreign broker that withholds no Austrian tax, yes, in form E 1kv; with losses at one bank and gains at another, optionally, to get KESt back; with a low total income, optionally, for the normal tax rate](./img/do-you-need-to-file.svg)
+
 ## Where it goes: form E 1kv
 
 Capital income is declared in the supplementary form **E 1kv** to the income tax return (form E 1), usually filed electronically via **FinanzOnline**. The BMF's explanations refer to key figures (*Kennzahlen*) on this form; for example, gains from selling securities since 2016 (Kennzahl 981), losses (891) and KESt withheld (899).

@@ -33,6 +33,8 @@ Investor.gov décrit les **day traders** comme des personnes qui achètent, vend
 >
 > Le trader doit gagner plus de 11 000 € par an grâce aux variations de cours rien que pour atteindre l'équilibre, plus du double des 5 000 € utilisés.
 
+![Un trader qui achète et revend 5 000 € d’actions 10 fois par jour, avec des coûts de 0,1 % par aller-retour, paie 5 € par aller-retour, 50 € par jour et 11 000 € sur 220 jours de Bourse : plus du double des 5 000 € engagés](../../../../lessons/N/img/day-trading-costs.svg)
+
 > [!AUSTRIA] Les impôts sur le trading fréquent
 > Pour les investisseurs privés en Autriche, les plus-values réalisées sur les actions sont en général soumises au taux spécial d'impôt sur le revenu de 27,5 % (§ 27a EStG). Trader souvent signifie de nombreux événements imposables, et les pertes ne peuvent être imputées que dans les limites prévues par la loi. La catégorie Q explique les règles ; vérifiez-les auprès de sources officielles.
 

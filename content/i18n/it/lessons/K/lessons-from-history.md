@@ -26,6 +26,8 @@ Più lungo il periodo di detenzione, meno probabile è stata una perdita. Ma gua
 > [!EXAMPLE] La capitalizzazione composta in quasi un secolo
 > Nella tabella di Damodaran, 100 $ investiti nell'S&P 500 all'inizio del 1928, con tutti i dividendi reinvestiti, erano diventati circa **1,16 milioni di dollari** alla fine del 2025. Sono dollari nominali, al lordo di inflazione, costi e imposte, e nessuno investe davvero per 98 anni, ma mostra la potenza della capitalizzazione composta (categoria G).
 
+![S&P 500 con dividendi, dal 1928 al 2025: 72 periodi di un anno su 98 si sono chiusi in guadagno (73%), 83 di cinque anni su 94 (88%), 84 di dieci anni su 89 (94%) e tutti i 79 periodi di vent'anni; il peggior periodo di vent'anni ha reso comunque solo il +2,4% all'anno](../../../../lessons/K/img/holding-periods-sp500.svg)
+
 ## 3. I tempi di ripresa variano enormemente
 
 Usando i valori di fine anno dividendi compresi:

@@ -42,6 +42,8 @@ The longer the holding period, the less likely a loss was. But note the last col
 > [!EXAMPLE] Compounding over almost a century
 > In Damodaran's table, $100 invested in the S&P 500 at the start of 1928, with all dividends reinvested, grew to about **$1.16 million** by the end of 2025. This is in nominal dollars, before inflation, costs and taxes, and nobody actually invests for 98 years, but it shows the power of compounding (Category G).
 
+![S&P 500 with dividends, 1928 to 2025: 72 of 98 one-year periods ended with a gain (73%), 83 of 94 five-year periods (88%), 84 of 89 ten-year periods (94%) and all 79 twenty-year periods; the worst twenty-year period still averaged only +2.4% a year](./img/holding-periods-sp500.svg)
+
 ## 3. Recovery times vary enormously
 
 Using year-end values including dividends:

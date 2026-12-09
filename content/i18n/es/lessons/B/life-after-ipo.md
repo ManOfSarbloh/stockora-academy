@@ -26,6 +26,8 @@ Todas estas son operaciones corporativas, explicadas con números en la categor�
 4. **Salida de bolsa a manos privadas (going private):** unos inversores (a menudo de capital privado) compran todas las acciones y sacan a la empresa de la bolsa.
 5. **Quiebra:** la empresa fracasa. Se venden sus activos, los acreedores cobran primero y los accionistas ordinarios a menudo no reciben nada. En una reestructuración, los accionistas existentes suelen ser sustituidos por nuevos dueños.
 
+![Cinco formas en que una acción puede dejar de cotizar: opa o fusión (pago en efectivo, en acciones o ambos), exclusión forzosa (desde el 90 % el accionista principal puede comprar el resto en efectivo), exclusión de cotización (las acciones siguen existiendo pero son difíciles de vender), salida de bolsa a manos privadas y quiebra (primero los acreedores, los accionistas a menudo nada)](../../../../lessons/B/img/how-listings-end.svg)
+
 > [!AUSTRIA]
 > Según la Gesellschafter-Ausschlussgesetz austriaca, un accionista que posee al menos **nueve décimas partes (90 %)** del capital de una sociedad puede hacer que la junta general acuerde transferirle las acciones restantes, a cambio de una **compensación en efectivo adecuada** para los accionistas minoritarios.
 

@@ -26,6 +26,8 @@ Plus la durée de détention était longue, moins une perte était probable. Mai
 > [!EXAMPLE] La capitalisation sur près d'un siècle
 > Dans le tableau de Damodaran, 100 $ investis dans le S&P 500 début 1928, avec tous les dividendes réinvestis, étaient devenus environ **1,16 million de dollars** fin 2025. C'est en dollars nominaux, avant inflation, frais et impôts, et personne n'investit réellement pendant 98 ans, mais cela montre la puissance des intérêts composés (catégorie G).
 
+![S&P 500 dividendes compris, de 1928 à 2025 : 72 périodes d’un an sur 98 se sont terminées en gain (73 %), 83 périodes de cinq ans sur 94 (88 %), 84 de dix ans sur 89 (94 %) et les 79 périodes de vingt ans ; la pire période de vingt ans n’a pourtant rapporté que +2,4 % par an en moyenne](../../../../lessons/K/img/holding-periods-sp500.svg)
+
 ## 3. Les durées de reprise varient énormément
 
 En valeurs de fin d'année dividendes compris :

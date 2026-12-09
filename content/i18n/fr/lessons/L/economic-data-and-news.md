@@ -39,6 +39,8 @@ Beaucoup de chiffres sont d'abord publiés sous forme d'estimations rapides, pui
 
 Certains diagnostics n'arrivent qu'avec de longs délais : le NBER date les récessions américaines des mois après leur début ou leur fin (catégorie K).
 
+![Les analystes attendent une inflation de 2,5 % dans la zone euro et le chiffre ressort à 2,9 % : la surprise de 0,4 point fait anticiper des taux plus élevés plus longtemps, donc les rendements obligataires montent et les actions baissent ; à 2,5 %, les cours auraient à peine bougé](../../../../lessons/L/img/expectation-surprise.svg)
+
 ## L'actualité des entreprises
 
 Pour une action donnée, l'actualité de l'entreprise compte généralement plus que les données macroéconomiques : résultats, avertissements sur résultats, rachats, changements de direction. Les informations importantes d'une entreprise, comme un avertissement sur résultats, sont publiées sous forme de **communication ad hoc** aux investisseurs (lexique de la Wiener Börse) ; la catégorie R présente les règles juridiques. C'est pourquoi les cours bondissent parfois à l'instant même où une communication paraît.

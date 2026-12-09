@@ -17,6 +17,8 @@ translatedFrom: 2026-10-12
 | Niedriges Gesamteinkommen | **Freiwillig:** den normalen Tarif für alle Kapitalerträge beantragen (Lektion 2). |
 | KESt mit pauschalen Anschaffungskosten berechnet | **Freiwillig oder verpflichtend**, je nach Fall (Lektion 3). |
 
+![Musst du eine Erklärung abgeben? Mit allem bei österreichischen Banken und einbehaltener KESt grundsätzlich nicht; mit einem ausländischen Broker ohne österreichischen Steuerabzug ja, in der Beilage E 1kv; mit Verlusten bei einer Bank und Gewinnen bei einer anderen freiwillig, um KESt zurückzubekommen; mit niedrigem Gesamteinkommen freiwillig, für den Normaltarif](../../../../lessons/Q/img/do-you-need-to-file.svg)
+
 ## Wohin es gehört: Formular E 1kv
 
 Kapitalerträge werden in der Beilage **E 1kv** zur Einkommensteuererklärung (Formular E 1) angegeben, meist elektronisch über **FinanzOnline**. Die Erläuterungen des BMF verweisen auf Kennzahlen in diesem Formular, zum Beispiel Gewinne aus der Veräußerung von Wertpapieren seit 2016 (Kennzahl 981), Verluste (891) und einbehaltene KESt (899).

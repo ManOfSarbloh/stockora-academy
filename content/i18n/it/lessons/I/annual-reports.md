@@ -50,6 +50,8 @@ Negli Stati Uniti, l'equivalente della relazione annuale depositata presso l'aut
 > - **Relazione finanziaria semestrale gennaio–giugno 2027:** entro il **30 settembre 2027** (entro tre mesi).
 > - **Relazioni del primo e del terzo trimestre:** nessun obbligo di legge generale; secondo le regole del prime market l'azienda può scegliere se pubblicarle e in quale forma.
 
+![Un emittente austriaco con azioni su un mercato regolamentato deve pubblicare la relazione finanziaria annuale 2026 entro il 30 aprile 2027 (entro quattro mesi) e la relazione semestrale da gennaio a giugno 2027 entro il 30 settembre 2027 (entro tre mesi)](../../../../lessons/I/img/reporting-deadlines.svg)
+
 ## Quali principi contabili si applicano
 
 I numeri di un rendiconto dipendono dai principi contabili usati:

@@ -33,6 +33,8 @@ Der Aktienkurs eines börsennotierten REIT bewegt sich an jedem Handelstag, ande
 > [!EXAMPLE]
 > Du willst mit **2.000 €** in Immobilien investieren. Eine Wohnung ist mit diesem Betrag unmöglich, aber du könntest Aktien eines börsennotierten REIT kaufen, der Hunderte Gebäude besitzt. Du bekommst Streuung über viele Immobilien, kannst an jedem Handelstag verkaufen und erhältst einen Teil der Mieterträge als Dividende, nimmst aber auch tägliche Kursschwankungen in Kauf.
 
+![Mit € 2.000 kannst du Aktien eines börsennotierten REIT kaufen, eines Unternehmens, das Hunderte Gebäude besitzt und betreibt; die Mieten kommen als Dividenden zu dir zurück, und du kannst an jedem Handelstag verkaufen, aber der Kurs bewegt sich täglich](../../../../lessons/C/img/reit-flow.svg)
+
 > [!MISTAKE] „REITs sind so sicher wie ein Eigenheim“
 > Ein REIT ist ein Unternehmen mit Aktien: Sein Kurs kann stark fallen, vor allem wenn die Zinsen steigen oder eine Immobilienart aus der Mode kommt (etwa Büros oder Einkaufszentren).
 

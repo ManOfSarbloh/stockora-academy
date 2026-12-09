@@ -19,6 +19,8 @@ Eine österreichische Aktiengesellschaft (AG) hat zwei getrennte Organe:
 > [!NOTE] Interessen über die Aktionäre hinaus
 > § 70 AktG verlangt vom Vorstand, Aktionäre, Arbeitnehmer und das öffentliche Interesse zu berücksichtigen. Der Aktienkurs ist damit nicht das einzige Ziel.
 
+![In einer österreichischen AG wählt die Hauptversammlung der Aktionäre den Aufsichtsrat, der Aufsichtsrat überwacht den Vorstand, und der Vorstand leitet das Unternehmen unter eigener Verantwortung und berücksichtigt dabei Aktionäre, Arbeitnehmer und öffentliches Interesse (§ 70 AktG)](../../../../lessons/R/img/two-tier-board.svg)
+
 ## Der Österreichische Corporate Governance Kodex
 
 Zusätzlich zum Gesetz legt der **Österreichische Corporate Governance Kodex**, erstmals am 1. Oktober 2002 vorgestellt, freiwillige Standards für verantwortungsvolle Unternehmensführung und -kontrolle fest (Kategorie I). Börsennotierte Gesellschaften müssen einen **Corporate-Governance-Bericht** veröffentlichen, der den befolgten Kodex nennt (§ 243c UGB), und Unternehmen im prime market der Wiener Börse müssen sich zu einem Kodex bekennen.

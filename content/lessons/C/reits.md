@@ -45,6 +45,8 @@ A listed REIT's share price moves every trading day, unlike the value of a build
 > [!EXAMPLE]
 > You want exposure to property with **€2,000**. Buying a flat is impossible with that amount, but you could buy shares of a listed REIT that owns hundreds of buildings. You get diversification across many properties, can sell any trading day, and receive a share of the rent income as dividends, but you also accept daily price swings.
 
+![With €2,000 you can buy shares of a listed REIT, a company that owns and runs hundreds of buildings; the rent comes back to you as dividends, and you can sell any trading day, but the price moves every day](./img/reit-flow.svg)
+
 > [!MISTAKE] "REITs are as safe as owning a home"
 > A REIT is a company with shares: its price can fall sharply, especially when interest rates rise or a property type falls out of favour (for example offices or shopping malls).
 

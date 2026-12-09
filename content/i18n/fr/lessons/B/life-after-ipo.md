@@ -26,6 +26,8 @@ Ce sont toutes des opérations sur titres, expliquées avec des chiffres dans la
 4. **Retrait de la Bourse (going private) :** des investisseurs (souvent du capital-investissement) achètent toutes les actions et retirent la société de la Bourse.
 5. **Faillite :** la société fait faillite. Ses actifs sont vendus, les créanciers sont payés d'abord, et les actionnaires ordinaires ne reçoivent souvent rien. Lors d'une restructuration, les actionnaires existants sont souvent remplacés par de nouveaux propriétaires.
 
+![Cinq façons dont une action peut cesser de coter : rachat ou fusion (payé en espèces, en actions ou les deux), retrait obligatoire (à partir de 90 %, l’actionnaire principal peut racheter le reste en espèces), radiation de la cote (les actions existent toujours mais sont difficiles à vendre), retrait de la Bourse et faillite (les créanciers d’abord, souvent rien pour les actionnaires)](../../../../lessons/B/img/how-listings-end.svg)
+
 > [!AUSTRIA]
 > Selon la loi autrichienne sur l'exclusion des associés (Gesellschafter-Ausschlussgesetz), un actionnaire qui détient au moins **neuf dixièmes (90 %)** du capital d'une société peut faire décider par l'assemblée générale le transfert des actions restantes à son profit, contre une **indemnité en espèces appropriée** pour les actionnaires minoritaires.
 

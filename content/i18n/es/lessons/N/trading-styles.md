@@ -33,6 +33,8 @@ Investor.gov describe a los **day traders** como personas que compran, venden y 
 >
 > El operador tiene que ganar más de 11.000 € al año con los movimientos del precio solo para quedar en tablas, más del doble de los 5.000 € que usa.
 
+![Un trader que compra y vende 5000 € en acciones 10 veces al día con costes del 0,1 % por operación de ida y vuelta paga 5 € por operación, 50 € al día y 11.000 € en 220 días hábiles: más del doble de los 5000 € utilizados](../../../../lessons/N/img/day-trading-costs.svg)
+
 > [!AUSTRIA] Los impuestos del trading frecuente
 > Para los inversores particulares en Austria, las ganancias realizadas con acciones tributan en general al tipo especial del 27,5 % (§ 27a EStG). Operar con frecuencia supone muchos hechos imponibles, y las pérdidas solo pueden compensarse dentro de los límites de la ley. La categoría Q explica las normas; compruébalas con fuentes oficiales.
 

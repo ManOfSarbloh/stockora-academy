@@ -26,6 +26,8 @@ Cuanto más largo el periodo, menos probable fue una pérdida. Pero fíjate en l
 > [!EXAMPLE] El efecto compuesto durante casi un siglo
 > En la tabla de Damodaran, 100 $ invertidos en el S&P 500 a principios de 1928, con todos los dividendos reinvertidos, se convirtieron en alrededor de **1,16 millones de dólares** a finales de 2025. Son dólares nominales, antes de inflación, costes e impuestos, y nadie invierte de verdad durante 98 años, pero muestra la fuerza del efecto compuesto (categoría G).
 
+![S&P 500 con dividendos, de 1928 a 2025: 72 de 98 periodos de un año terminaron con ganancia (73 %), 83 de 94 periodos de cinco años (88 %), 84 de 89 de diez años (94 %) y los 79 de veinte años; aun así, el peor periodo de veinte años solo promedió un +2,4 % al año](../../../../lessons/K/img/holding-periods-sp500.svg)
+
 ## 3. Los tiempos de recuperación varían enormemente
 
 Con los valores de final de año, dividendos incluidos:

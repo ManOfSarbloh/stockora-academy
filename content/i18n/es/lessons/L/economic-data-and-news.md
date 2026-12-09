@@ -39,6 +39,8 @@ Muchas cifras se publican primero como estimaciones rápidas y se revisan despu�
 
 Algunos juicios llegan con mucho retraso: el NBER fecha las recesiones de EE. UU. meses después de que empiecen o terminen (categoría K).
 
+![Los analistas esperan una inflación de la eurozona del 2,5 % y el dato sale en el 2,9 %: la sorpresa de 0,4 puntos hace que los inversores esperen tipos altos durante más tiempo, así que suben las rentabilidades de los bonos y caen las acciones; con un 2,5 %, los precios apenas se habrían movido](../../../../lessons/L/img/expectation-surprise.svg)
+
 ## Las noticias sobre las empresas
 
 En las acciones individuales, las noticias de la empresa suelen importar más que los datos macroeconómicos: resultados, avisos de beneficios, adquisiciones, cambios en la dirección. Las noticias importantes de una empresa, como un aviso de beneficios, se publican como **información privilegiada ad hoc** para los inversores (léxico de la Wiener Börse); la categoría R trata las normas legales. Por eso los precios a veces saltan en el momento en que aparece un anuncio.

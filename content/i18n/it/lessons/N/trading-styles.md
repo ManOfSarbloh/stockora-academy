@@ -33,6 +33,8 @@ Investor.gov descrive i **day trader** come persone che comprano, vendono e vend
 >
 > Il trader deve guadagnare più di 11.000 € all'anno dai movimenti di prezzo solo per andare in pari, più del doppio dei 5.000 € usati.
 
+![Un trader che compra e vende 5000 € di azioni 10 volte al giorno con costi dello 0,1% per ogni andata e ritorno paga 5 € a operazione, 50 € al giorno e 11.000 € in 220 giorni di borsa: più del doppio dei 5000 € usati](../../../../lessons/N/img/day-trading-costs.svg)
+
 > [!AUSTRIA] Le imposte sul trading frequente
 > Per i piccoli investitori in Austria, le plusvalenze realizzate sulle azioni sono in genere soggette all'aliquota speciale del 27,5% (§ 27a EStG). Operare spesso significa molti eventi imponibili, e le perdite possono essere compensate solo nei limiti di legge. La categoria Q spiega le regole; verificale con fonti ufficiali.
 

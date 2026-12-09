@@ -74,6 +74,8 @@ In the US, the equivalent of an annual report filed with the regulator is the **
 > - **Half-yearly financial report for January–June 2027:** by **30 September 2027** (within three months).
 > - **First- and third-quarter reports:** no general legal obligation; under the prime market rules the company may choose whether, and in what form, to publish them.
 
+![An Austrian issuer with shares on a regulated market must publish its annual financial report for 2026 by 30 April 2027 (within four months) and its half-yearly report for January to June 2027 by 30 September 2027 (within three months)](./img/reporting-deadlines.svg)
+
 ## Which accounting rules apply
 
 The numbers in a report depend on the accounting rules used:

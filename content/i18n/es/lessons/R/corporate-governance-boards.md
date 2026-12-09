@@ -19,6 +19,8 @@ Una sociedad anónima austriaca (*Aktiengesellschaft*, AG) tiene dos órganos se
 > [!NOTE] Intereses más allá de los accionistas
 > El § 70 AktG pide al consejo de administración que tenga en cuenta a los accionistas, a los empleados y el interés público. No convierte el precio de la acción en el único objetivo.
 
+![En una AG austriaca, la junta general de accionistas elige al consejo de supervisión, el consejo de supervisión vigila al consejo de administración, y este dirige la empresa bajo su propia responsabilidad, teniendo en cuenta a los accionistas, los empleados y el interés público (§ 70 AktG)](../../../../lessons/R/img/two-tier-board.svg)
+
 ## El Código Austriaco de Gobierno Corporativo
 
 Además de la ley, el **Código Austriaco de Gobierno Corporativo**, presentado por primera vez el 1 de octubre de 2002, fija estándares voluntarios para una gestión y una supervisión responsables (categoría I). Las empresas cotizadas deben publicar un **informe de gobierno corporativo** que indique el código que siguen (§ 243c UGB), y las empresas del prime market de la Bolsa de Viena deben cumplir un código.

@@ -18,6 +18,8 @@ Esta información debe figurar en las webs, en los documentos precontractuales y
 > [!NOTE] Lo que no hace el SFDR
 > La Comisión indica que el SFDR **no obliga** a los participantes en el mercado a tener en cuenta criterios ecológicos al invertir. Fija normas que les obligan a **justificar las afirmaciones de sostenibilidad** que hacen. Hay una revisión del SFDR en marcha, así que los detalles pueden cambiar.
 
+![El SFDR exige a los participantes en los mercados financieros explicar cómo los riesgos de sostenibilidad pueden afectar al valor de las inversiones (de fuera hacia dentro) y las incidencias adversas de sus inversiones sobre el medio ambiente y la sociedad (de dentro hacia fuera); no les obliga a invertir de forma ecológica](../../../../lessons/R/img/sfdr-two-directions.svg)
+
 ## El greenwashing
 
 El **greenwashing** (ecoblanqueo) consiste en presentar un producto o una empresa como más sostenible de lo que es. La ESMA ha convertido «fomentar la transparencia y combatir el greenwashing» en una prioridad y lanzó en octubre de 2022 una acción supervisora sobre la información ESG en toda la UE.

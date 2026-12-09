@@ -22,6 +22,8 @@ I **dark pool** sono sistemi di negoziazione in cui i partecipanti inseriscono o
 
 Poiché i dark pool non mostrano gli ordini prima della negoziazione, non contribuiscono alla formazione pubblica del prezzo finché gli scambi non vengono eseguiti e comunicati. Negli Stati Uniti, molti dark pool operano come **sistemi di negoziazione alternativi** (ATS): sistemi elettronici regolamentati dalla SEC che abbinano ordini ma non sono registrati come Borse nazionali.
 
+![Un fondo pensione vuole vendere 2 milioni di azioni di una società che di solito scambia 500.000 azioni al giorno, quattro giorni di volume normale; in un book trasparente tutti vedrebbero l'ordine e il prezzo potrebbe scendere prima della fine della vendita, quindi può cercare un acquirente in un dark pool](../../../../lessons/D/img/big-order-dark-pool.svg)
+
 ## Internalizzatori sistematici e fuori Borsa
 
 - Un **internalizzatore sistematico** (termine dell'UE) è un'impresa di investimento che negozia in conto proprio contro gli ordini dei clienti, al di fuori di una sede di negoziazione, in modo regolare e sostanziale.

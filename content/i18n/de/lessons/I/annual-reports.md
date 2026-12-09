@@ -50,6 +50,8 @@ In den USA entspricht dem bei der Aufsicht eingereichten Geschäftsbericht das *
 > - **Halbjahresfinanzbericht Jänner–Juni 2027:** bis **30. September 2027** (innerhalb von drei Monaten).
 > - **Berichte zum ersten und dritten Quartal:** keine allgemeine gesetzliche Pflicht; nach den Regeln des prime market kann das Unternehmen wählen, ob und in welcher Form es sie veröffentlicht.
 
+![Ein österreichischer Emittent mit Aktien an einem geregelten Markt muss seinen Jahresfinanzbericht für 2026 bis 30. April 2027 veröffentlichen (binnen vier Monaten) und seinen Halbjahresfinanzbericht für Jänner bis Juni 2027 bis 30. September 2027 (binnen drei Monaten)](../../../../lessons/I/img/reporting-deadlines.svg)
+
 ## Welche Rechnungslegungsregeln gelten
 
 Die Zahlen in einem Bericht hängen von den angewendeten Rechnungslegungsregeln ab:

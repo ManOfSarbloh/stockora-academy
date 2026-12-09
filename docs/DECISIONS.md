@@ -728,6 +728,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Red | Red marks the moment that clicks (the rise needed to recover, the half-and-half mix, "they belong to you", Draghi's words), never a loss. Three pictures from the previous set were corrected: the after-hours card no longer shows −5% in red (the open is red instead), the CFD line now reads as a statement about leverage, and the 2007–2009 label no longer puts −57% in red |
 | Translations | About 125 new strings in the lessons' terms (Einlagensicherung, Anlegerentschädigung, Preissetzungsmacht, Directors' Dealings in German; garantía de depósitos, poder de fijación de precios in Spanish; garantie des dépôts, pouvoir de fixation des prix, FESF and MES in French; indennizzo degli investitori, potere di prezzo in Italian). Checked in all four languages; labels that ran past a box were shortened, and two bar charts were rescaled |
 
+## Pictures for a fifth set of 12 intermediate lessons (2026-12-09)
+
+| Topic | Decision |
+|---|---|
+| Lessons | lessons-from-history (how often 1-, 5-, 10- and 20-year periods gained), economic-data-and-news (expected 2.5%, actual 2.9%), corporate-governance-boards (general meeting, supervisory board, management board), sustainable-finance (the SFDR's two directions), factor-sector-thematic-etfs (a world ETF and a technology ETF overlap), trading-styles (€5 a round trip becomes €11,000 a year), annual-reports (30 April and 30 September deadlines), where-shares-trade (2 million shares against 500,000 a day), reits (how a listed REIT works), bubbles-and-manias (five ingredients), filing-and-records (do you need to file?) and life-after-ipo (five ways a share stops trading), in all five languages |
+| Numbers | From each lesson's own tables and examples. Diagrams without numbers (the boards, the SFDR, the ETF overlap, the REIT, the bubble ingredients) only restate what the lesson says; the ETF overlap is drawn as a schematic, not to scale |
+| German board names | In German the boxes already carry the German names (Hauptversammlung, Aufsichtsrat, Vorstand), so the bracketed German terms used in the other languages are left out there |
+| Translations | About 150 new strings in the lessons' terms (Junta general and Consejo de supervisión, Directoire and Conseil de surveillance, Consiglio di gestione; exclusión forzosa, retrait obligatoire; the SFDR directions as each lesson words them, shortened to arrows where they did not fit). Checked in all four languages |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

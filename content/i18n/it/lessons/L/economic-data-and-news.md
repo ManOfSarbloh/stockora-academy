@@ -39,6 +39,8 @@ Molti dati vengono pubblicati prima come stime rapide e rivisti più tardi, quan
 
 Alcuni giudizi arrivano solo con lunghi ritardi: l'NBER data le recessioni statunitensi mesi dopo il loro inizio o la loro fine (categoria K).
 
+![Gli analisti si aspettano un'inflazione dell'area euro del 2,5% e il dato esce al 2,9%: la sorpresa di 0,4 punti fa prevedere tassi alti più a lungo, quindi i rendimenti dei titoli salgono e le azioni scendono; con un 2,5% i prezzi si sarebbero mossi appena](../../../../lessons/L/img/expectation-surprise.svg)
+
 ## Notizie sulle società
 
 Per le singole azioni, le notizie sulle società contano di solito più dei dati macroeconomici: risultati, profit warning, acquisizioni, cambi al vertice. Le notizie importanti di una società, come un profit warning, vengono pubblicate come **comunicazione ad hoc** agli investitori (lessico della Wiener Börse); la categoria R tratta le regole di legge. Ecco perché i prezzi a volte saltano nel momento stesso in cui compare un annuncio.

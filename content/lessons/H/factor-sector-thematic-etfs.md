@@ -44,6 +44,8 @@ Thematic ETFs follow a story: artificial intelligence, clean energy, robotics, c
 > [!EXAMPLE]
 > You own a world-index ETF and add a technology thematic ETF. Many of the largest companies in the thematic ETF are also among the largest in the world index. Your portfolio is now more concentrated in the same few companies than you may realise.
 
+![A world-index ETF holds many companies across all sectors and a technology thematic ETF often only a few dozen; many of the largest companies in the thematic ETF are also among the largest in the world index, so owning both concentrates the portfolio in the same names](./img/etf-overlap.svg)
+
 > [!MISTAKE] "I believe in this trend, so the ETF must do well"
 > A good story does not guarantee good returns. If everyone already expects the trend, the high expectations may already be in the price.
 

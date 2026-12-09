@@ -25,6 +25,8 @@ Blasen sind im Nachhinein leicht und in der Zeit selbst schwer zu erkennen. Es g
 > - **Japan, Ende der 1980er-Jahre:** eine starke Wirtschaft und die Zuversicht, dass „jeder Bereich der Wirtschaft vom starken Yen profitiert“ (Nikkei Indexes). Der Nikkei 225 beendete 1989 auf einem Rekord, und viele erwarteten 50.000 Yen.
 > - **US-Immobilien, 2000er-Jahre:** leichte Hypotheken und steigende Hauspreise nährten Erwartungen weiterer Gewinne (Lektion 8).
 
+![Fünf Zutaten, die in Blasen oft zusammenkommen: eine mitreißende Geschichte, billiges Geld und Kredite (in den 1920er-Jahren zahlten Käufer oft nur 10 % bar), neue Anleger, extreme Bewertungen (ein KGV von rund 126 bei großen US-Technologiefirmen im März 2000) und die Behauptung, diesmal sei alles anders](../../../../lessons/K/img/bubble-signs.svg)
+
 ## Wie Blasen platzen
 
 Der Auslöser ist oft klein: höhere Zinsen, eine enttäuschende Nachricht oder einfach, dass keine neuen Käufer mehr kommen. Sobald die Kurse nicht mehr steigen, haben Käufer, die nur wegen der steigenden Kurse gekauft haben, keinen Grund mehr zu bleiben. Kreditnehmer werden zum Verkauf gezwungen. Verkäufe drücken die Kurse weiter.

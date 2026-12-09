@@ -25,6 +25,8 @@ Le bolle sono facili da riconoscere dopo e difficili da riconoscere mentre si fo
 > - **Giappone, fine anni Ottanta:** un'economia forte e la fiducia che «ogni aspetto dell'economia stia beneficiando dello yen forte» (Nikkei Indexes). Il Nikkei 225 chiuse il 1989 a un record e molti si aspettavano 50.000 yen.
 > - **Immobili negli Stati Uniti, anni Duemila:** mutui facili e prezzi delle case in salita alimentavano l'attesa di ulteriori guadagni (lezione 8).
 
+![Cinque ingredienti che spesso si trovano insieme nelle bolle: una storia avvincente, denaro facile e debito (negli anni Venti gli acquirenti spesso pagavano in contanti solo il 10%), nuovi investitori, valutazioni estreme (un P/E di circa 126 per le grandi società tecnologiche USA a marzo 2000) e l'idea che questa volta sia diverso](../../../../lessons/K/img/bubble-signs.svg)
+
 ## Come scoppiano le bolle
 
 L'innesco è spesso piccolo: tassi d'interesse più alti, una notizia deludente o semplicemente la fine dei nuovi compratori. Quando i prezzi smettono di salire, chi comprava solo perché i prezzi salivano non ha più motivo di restare. Chi si è indebitato è costretto a vendere. Le vendite spingono i prezzi ancora più giù.

@@ -26,6 +26,8 @@ Je länger die Haltedauer, desto unwahrscheinlicher war ein Verlust. Beachte abe
 > [!EXAMPLE] Zinseszins über fast ein Jahrhundert
 > In Damodarans Tabelle wuchsen 100 $, Anfang 1928 in den S&P 500 investiert, mit allen Dividenden reinvestiert, bis Ende 2025 auf etwa **1,16 Millionen $**. Das ist in nominalen Dollar, vor Inflation, Kosten und Steuern, und niemand investiert tatsächlich 98 Jahre, aber es zeigt die Kraft des Zinseszinses (Kategorie G).
 
+![S&P 500 mit Dividenden, 1928 bis 2025: 72 von 98 Einjahreszeiträumen endeten mit Gewinn (73 %), 83 von 94 Fünfjahreszeiträumen (88 %), 84 von 89 Zehnjahreszeiträumen (94 %) und alle 79 Zwanzigjahreszeiträume; der schlechteste Zwanzigjahreszeitraum brachte trotzdem nur +2,4 % pro Jahr](../../../../lessons/K/img/holding-periods-sp500.svg)
+
 ## 3. Die Erholungszeiten sind sehr unterschiedlich
 
 Gemessen an Jahresendwerten einschließlich Dividenden:

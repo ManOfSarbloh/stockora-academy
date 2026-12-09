@@ -25,6 +25,8 @@ Las burbujas son fáciles de reconocer a posteriori y difíciles de reconocer en
 > - **Japón, finales de los años ochenta:** una economía fuerte y la confianza en que «todos los aspectos de la economía se benefician del yen fuerte» (Nikkei Indexes). El Nikkei 225 cerró 1989 en máximos históricos y muchos esperaban los 50.000 yenes.
 > - **La vivienda en EE. UU., años 2000:** las hipotecas fáciles y la subida de los precios de la vivienda alimentaron la expectativa de nuevas ganancias (lección 8).
 
+![Cinco ingredientes que suelen coincidir en las burbujas: una historia atractiva, dinero fácil y endeudamiento (en los años veinte los compradores a menudo pagaban solo un 10 % en efectivo), nuevos inversores, valoraciones extremas (un PER de unas 126 veces en las grandes tecnológicas de EE. UU. en marzo de 2000) y la idea de que esta vez es diferente](../../../../lessons/K/img/bubble-signs.svg)
+
 ## Cómo estallan las burbujas
 
 El detonante suele ser pequeño: una subida de los tipos de interés, una noticia decepcionante o, simplemente, que se acaban los compradores nuevos. Cuando los precios dejan de subir, quienes solo compraban porque los precios subían no tienen motivo para quedarse. Los que se endeudaron se ven obligados a vender. Las ventas empujan los precios aún más abajo.

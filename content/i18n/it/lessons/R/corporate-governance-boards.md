@@ -19,6 +19,8 @@ Una società per azioni austriaca (*Aktiengesellschaft*, AG) ha due organi separ
 > [!NOTE] Interessi oltre a quelli degli azionisti
 > Il § 70 AktG chiede al consiglio di gestione di considerare azionisti, dipendenti e interesse pubblico. Non fa del prezzo dell'azione l'unico obiettivo.
 
+![In una AG austriaca l'assemblea degli azionisti elegge il consiglio di sorveglianza, il consiglio di sorveglianza vigila sul consiglio di gestione, e questo dirige la società sotto la propria responsabilità, tenendo conto di azionisti, dipendenti e interesse pubblico (§ 70 AktG)](../../../../lessons/R/img/two-tier-board.svg)
+
 ## Il Codice austriaco di corporate governance
 
 Oltre alla legge, il **Codice austriaco di corporate governance**, presentato per la prima volta il 1° ottobre 2002, fissa standard volontari per una gestione e una vigilanza responsabili (categoria I). Le società quotate devono pubblicare una **relazione sul governo societario** che indichi il codice seguito (§ 243c UGB), e le società del prime market della Borsa di Vienna devono rispettare un codice.

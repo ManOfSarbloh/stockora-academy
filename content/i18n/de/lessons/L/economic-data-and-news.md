@@ -39,6 +39,8 @@ Viele Zahlen erscheinen zuerst als schnelle Schätzungen und werden später revi
 
 Manche Urteile kommen erst mit großer Verzögerung: Das NBER datiert US-Rezessionen Monate nach ihrem Beginn oder Ende (Kategorie K).
 
+![Analysten erwarten eine Inflation im Euroraum von 2,5 %, gemeldet werden 2,9 %: Die Überraschung von 0,4 Punkten lässt Anleger erwarten, dass die EZB die Zinsen länger hoch hält, also steigen die Anleiherenditen und die Aktienkurse fallen; bei 2,5 % hätten sich die Kurse kaum bewegt](../../../../lessons/L/img/expectation-surprise.svg)
+
 ## Nachrichten über Unternehmen
 
 Für einzelne Aktien zählen Unternehmensnachrichten meist mehr als Konjunkturdaten: Ergebnisse, Gewinnwarnungen, Übernahmen, Wechsel im Management. Wichtige Unternehmensnachrichten wie eine Gewinnwarnung werden als **Ad-hoc-Meldung** an die Anleger veröffentlicht (Börsenlexikon der Wiener Börse); Kategorie R behandelt die rechtlichen Regeln. Deshalb springen Kurse manchmal in dem Moment, in dem eine Meldung erscheint.

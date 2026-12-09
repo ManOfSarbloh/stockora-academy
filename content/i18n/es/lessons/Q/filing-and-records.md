@@ -17,6 +17,8 @@ translatedFrom: 2026-10-12
 | Ingresos totales bajos | **Opcional:** solicita el tipo normal para todos los rendimientos del capital (lección 2). |
 | KESt calculado con costes de adquisición a tanto alzado | **Opcional u obligatorio**, según el caso (lección 3). |
 
+![¿Tienes que declarar? Con todo en bancos austriacos y la KESt retenida, en general no; con un bróker extranjero que no retiene impuesto austriaco, sí, en el formulario E 1kv; con pérdidas en un banco y ganancias en otro, de forma opcional, para recuperar KESt; con ingresos totales bajos, de forma opcional, para el tipo normal](../../../../lessons/Q/img/do-you-need-to-file.svg)
+
 ## Dónde va: el formulario E 1kv
 
 Los rendimientos del capital se declaran en el formulario complementario **E 1kv** de la declaración del impuesto sobre la renta (formulario E 1), que normalmente se presenta por vía electrónica a través de **FinanzOnline**. Las explicaciones del BMF remiten a las claves (*Kennzahlen*) de este formulario; por ejemplo, las ganancias por la venta de valores desde 2016 (clave 981), las pérdidas (891) y el KESt retenido (899).

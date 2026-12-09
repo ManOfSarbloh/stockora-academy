@@ -33,6 +33,8 @@ Investor.gov beschreibt **Daytrader** als Menschen, die den ganzen Tag über ras
 >
 > Der Trader muss mit Kursbewegungen mehr als 11.000 € im Jahr verdienen, nur um auf null zu kommen, mehr als das Doppelte der eingesetzten 5.000 €.
 
+![Wer 10-mal am Tag Aktien um € 5.000 kauft und verkauft, bei Kosten von 0,1 % pro Hin- und Rückweg, zahlt € 5 pro Runde, € 50 pro Tag und € 11.000 in 220 Handelstagen: mehr als das Doppelte der eingesetzten € 5.000](../../../../lessons/N/img/day-trading-costs.svg)
+
 > [!AUSTRIA] Steuern bei häufigem Handel
 > Für Privatanleger in Österreich unterliegen realisierte Gewinne aus Aktien grundsätzlich dem besonderen Einkommensteuersatz von 27,5 % (§ 27a EStG). Häufiges Traden bedeutet viele steuerpflichtige Vorgänge, und Verluste lassen sich nur innerhalb der gesetzlichen Grenzen ausgleichen. Kategorie Q erklärt die Regeln; prüfe sie bei offiziellen Quellen.
 

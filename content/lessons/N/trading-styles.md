@@ -45,6 +45,8 @@ Investor.gov describes **day traders** as people who rapidly buy, sell and short
 >
 > The trader must earn more than €11,000 a year from price moves just to break even, more than twice the €5,000 used.
 
+![A trader who buys and sells €5,000 of shares 10 times a day with costs of 0.1% per round trip pays €5 a trip, €50 a day and €11,000 over 220 trading days: more than twice the €5,000 used](./img/day-trading-costs.svg)
+
 > [!AUSTRIA] Taxes on frequent trading
 > For private investors in Austria, realised gains on shares are generally subject to the special income tax rate of 27.5% (§ 27a EStG). Frequent trading means many taxable events, and losses can only be offset within the limits of the law. Category Q explains the rules; check them with official sources.
 

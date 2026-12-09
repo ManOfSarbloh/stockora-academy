@@ -2676,4 +2676,255 @@ function write(topic, name, svg) {
   write('F', 'margin-both-ways.svg', doc(W, H, b, '€5,000 of your own money plus €5,000 borrowed buys €10,000 of shares; if they rise 20% to €12,000 you keep about €7,000 (+40%), and if they fall 20% to €8,000 you are left with about €3,000 (−40%), before interest'));
 }
 
+// ---- K: how often holding periods gained (lesson: lessons-from-history) -----------------------------------
+{
+  const W = 760;
+  const H = 316;
+  const base = 222;
+  const k = 1.5; // px per percentage point
+  const bars = [
+    [130, 73, '1 year', '72 of 98', 'worst: −43.8%'],
+    [300, 88, '5 years', '83 of 94', 'worst: −12.7% a year'],
+    [470, 94, '10 years', '84 of 89', 'worst: −1.7% a year'],
+    [640, 100, '20 years', '79 of 79', 'worst: +2.4% a year', true],
+  ];
+  let b = T(40, 36, 'S&P 500, 1928 to 2025: how often a holding period ended with a gain', { size: 16, weight: 700 });
+  b += L(40, base, 720, base, { stroke: C.navy, w: 1.2 });
+  for (const [cx, v, a, s, w, red] of bars) {
+    b += R(cx - 50, base - v * k, 100, v * k, red ? C.red : C.teal, { rx: 4 });
+    b += T(cx, base - v * k + 22, `${v}%`, { anchor: 'middle', size: 14, weight: 700, fill: C.white });
+    b += T(cx, 242, a, { anchor: 'middle', size: 13, weight: 700, fill: red ? C.redText : C.text });
+    b += T(cx, 260, `${s} periods`, { anchor: 'middle', size: 12, fill: C.muted }) + T(cx, 278, w, { anchor: 'middle', size: 12, fill: C.muted });
+  }
+  b += T(24, 304, 'Damodaran’s US data with dividends, before costs, taxes and inflation: a market that prospered.', { size: 11.5, fill: C.muted });
+  write('K', 'holding-periods-sp500.svg', doc(W, H, b, 'S&P 500 with dividends, 1928 to 2025: 72 of 98 one-year periods ended with a gain (73%), 83 of 94 five-year periods (88%), 84 of 89 ten-year periods (94%) and all 79 twenty-year periods; the worst twenty-year period still averaged only +2.4% a year'));
+}
+
+// ---- L: expected and actual (lesson: economic-data-and-news) -----------------------------------------------
+{
+  const W = 760;
+  const H = 304;
+  const x0 = 170;
+  const k = 60; // px per percentage point
+  let b = T(40, 36, 'Markets move on the surprise, not on the number (example)', { size: 16, weight: 700 });
+  b += T(40, 58, 'Euro area inflation', { size: 12.5, fill: C.muted });
+  b += T(24, 92, 'Expected', { size: 13, weight: 700 }) + T(24, 109, 'analysts’ average', { size: 12, fill: C.muted });
+  b += R(x0, 76, 2.5 * k, 32, C.light, { rx: 4 }) + T(x0 + 2.5 * k + 8, 97, '2.5%', { size: 13, weight: 700 });
+  b += T(24, 144, 'Actual', { size: 13, weight: 700 }) + T(24, 161, 'published figure', { size: 12, fill: C.muted });
+  b += R(x0, 128, 2.5 * k, 32, C.teal, { rx: 4 }) + R(x0 + 2.5 * k + 2, 128, 0.4 * k - 2, 32, C.red, { rx: 4 });
+  b += T(x0 + 2.9 * k + 8, 149, '2.9%', { size: 13, weight: 700 });
+  b += T(x0, 184, 'A surprise of 0.4 points', { size: 13, weight: 700, fill: C.redText });
+  b += R(466, 70, 270, 100, C.white, { rx: 12, stroke: C.light });
+  b += T(480, 94, 'What follows', { size: 13, weight: 700 });
+  b += T(480, 116, 'Investors expect the ECB to keep', { size: 12, fill: C.muted }) + T(480, 134, 'rates higher for longer: bond', { size: 12, fill: C.muted }) + T(480, 152, 'yields rise, share prices fall.', { size: 12, fill: C.muted });
+  b += R(24, 204, 712, 84, C.pale, { rx: 10 });
+  b += T(40, 227, 'Had it come in at 2.5%, as expected, prices might barely have moved.', { size: 12.5, fill: C.muted });
+  b += T(40, 252, 'First figures get revised: Statistik Austria’s flash estimate for July 2026 was 2.7%,', { size: 12.5, fill: C.muted });
+  b += T(40, 270, 'the final figure 2.8%.', { size: 12.5, fill: C.muted });
+  write('L', 'expectation-surprise.svg', doc(W, H, b, 'Analysts expect euro area inflation of 2.5% and the figure comes in at 2.9%: the 0.4-point surprise makes investors expect the ECB to keep rates higher for longer, so bond yields rise and share prices fall; had it been 2.5%, prices might barely have moved'));
+}
+
+// ---- R: the two-tier board (lesson: corporate-governance-boards) ------------------------------------------
+{
+  const W = 760;
+  const H = 262;
+  const defs = arrowDef('tb', C.slate);
+  const boxes = [
+    [24, 'General meeting', '(Hauptversammlung)', 'the shareholders'],
+    [285, 'Supervisory board', '(Aufsichtsrat)', 'monitors management'],
+    [546, 'Management board', '(Vorstand)', 'runs the company'],
+  ];
+  let b = T(40, 36, 'An Austrian AG: who does what', { size: 16, weight: 700 });
+  for (const [x, a, g, s] of boxes) {
+    b += R(x, 60, 190, 92, C.white, { rx: 12, stroke: C.light });
+    b += T(x + 95, 90, a, { anchor: 'middle', size: 13.5, weight: 700 }) + T(x + 95, 110, g, { anchor: 'middle', size: 12, fill: C.muted }) + T(x + 95, 130, s, { anchor: 'middle', size: 12, fill: C.muted });
+  }
+  b += L(218, 112, 279, 112, { stroke: C.slate, w: 2, arrow: 'tb' }) + T(249, 102, 'elects', { anchor: 'middle', size: 12, weight: 700, fill: C.slate });
+  b += L(479, 112, 540, 112, { stroke: C.slate, w: 2, arrow: 'tb' }) + T(510, 102, 'monitors', { anchor: 'middle', size: 12, weight: 700, fill: C.slate });
+  b += R(24, 172, 712, 72, C.pale, { rx: 10 });
+  b += T(40, 196, 'The management board must weigh shareholders, employees and the public interest (§ 70 AktG).', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 218, 'Listed companies also report on the Austrian Code of Corporate Governance (§ 243c UGB).', { size: 12.5, fill: C.muted });
+  write('R', 'two-tier-board.svg', doc(W, H, b, 'In an Austrian AG the general meeting of shareholders elects the supervisory board, the supervisory board monitors the management board, and the management board runs the company on its own responsibility, weighing shareholders, employees and the public interest (§ 70 AktG)', defs));
+}
+
+// ---- R: the SFDR's two directions (lesson: sustainable-finance) ------------------------------------------
+{
+  const W = 760;
+  const H = 290;
+  const defs = arrowDef('sf', C.slate);
+  let b = T(40, 36, 'The SFDR asks for disclosure in two directions', { size: 16, weight: 700 });
+  b += R(24, 64, 180, 136, C.white, { rx: 12, stroke: C.light });
+  b += T(114, 126, 'Environment', { anchor: 'middle', size: 14, weight: 700 }) + T(114, 146, 'and society', { anchor: 'middle', size: 14, weight: 700 });
+  b += R(556, 64, 180, 136, C.white, { rx: 12, stroke: C.light });
+  b += T(646, 126, 'The value of', { anchor: 'middle', size: 14, weight: 700 }) + T(646, 146, 'the investment', { anchor: 'middle', size: 14, weight: 700 });
+  b += L(212, 112, 548, 112, { stroke: C.slate, w: 2, arrow: 'sf' });
+  b += T(380, 98, 'Sustainability risks (outside-in)', { anchor: 'middle', size: 12.5, weight: 700 });
+  b += L(548, 160, 212, 160, { stroke: C.slate, w: 2, arrow: 'sf' });
+  b += T(380, 182, 'Adverse impacts (inside-out)', { anchor: 'middle', size: 12.5, weight: 700 });
+  b += R(24, 216, 712, 58, C.pale, { rx: 10 });
+  b += T(40, 239, 'The SFDR does not force anyone to invest green: it makes them justify their claims.', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 259, 'Fund documents must explain both directions; read them before trusting an ESG label.', { size: 12.5, fill: C.muted });
+  write('R', 'sfdr-two-directions.svg', doc(W, H, b, 'The SFDR requires financial market participants to explain how sustainability risks can affect the value of investments (outside-in) and the adverse impacts their investments have on the environment and society (inside-out); it does not force them to invest green', defs));
+}
+
+// ---- H: two ETFs, the same names (lesson: factor-sector-thematic-etfs) ------------------------------------
+{
+  const W = 760;
+  const H = 336;
+  const circ = (cx, cy, r, fill, op) => `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}" fill-opacity="${op}" stroke="${C.slate}" stroke-width="1.5"/>`;
+  let b = T(40, 36, 'A world ETF plus a technology ETF: the same big names twice', { size: 16, weight: 700 });
+  b += circ(300, 154, 110, C.light, 0.55) + circ(460, 154, 110, C.teal, 0.25);
+  b += T(270, 146, 'World index ETF', { anchor: 'middle', size: 13, weight: 700 }) + T(270, 164, 'many companies,', { anchor: 'middle', size: 12, fill: C.muted }) + T(270, 180, 'all sectors', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(490, 146, 'Technology ETF', { anchor: 'middle', size: 13, weight: 700 }) + T(490, 164, 'often a few', { anchor: 'middle', size: 12, fill: C.muted }) + T(490, 180, 'dozen companies', { anchor: 'middle', size: 12, fill: C.muted });
+  b += `<circle cx="380" cy="154" r="6" fill="${C.red}"/>` + L(380, 160, 380, 270, { stroke: C.red, w: 2 });
+  b += T(380, 288, 'in both: the same largest companies', { anchor: 'middle', size: 13, weight: 700, fill: C.redText });
+  b += R(24, 300, 712, 26, C.pale, { rx: 8 });
+  b += T(40, 318, 'Your portfolio is more concentrated in the same few companies than you may realise.', { size: 12.5, fill: C.muted });
+  write('H', 'etf-overlap.svg', doc(W, H, b, 'A world-index ETF holds many companies across all sectors and a technology thematic ETF often only a few dozen; many of the largest companies in the thematic ETF are also among the largest in the world index, so owning both concentrates the portfolio in the same names'));
+}
+
+// ---- N: what day-trading costs add up to (lesson: trading-styles) ----------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const defs = arrowDef('dt', C.slate);
+  const card = (x, head, value, sub) =>
+    R(x, 56, 216, 92, C.white, { rx: 12, stroke: C.light }) + T(x + 16, 80, head, { size: 13, weight: 700 }) + T(x + 16, 110, value, { size: 20, weight: 700 }) + T(x + 16, 134, sub, { size: 12, fill: C.muted });
+  let b = T(40, 36, 'Day trading €5,000: what the costs add up to in a year', { size: 16, weight: 700 });
+  b += card(24, 'One round trip', '€5', '0.1% of €5,000');
+  b += card(272, '10 round trips a day', '€50', 'spread plus fees');
+  b += card(520, '220 trading days', '€11,000', 'in one year');
+  b += L(244, 102, 266, 102, { stroke: C.slate, w: 2, arrow: 'dt' }) + L(492, 102, 514, 102, { stroke: C.slate, w: 2, arrow: 'dt' });
+  const x0 = 190;
+  const k = 0.04; // px per euro
+  b += T(24, 186, 'Money used', { size: 13, weight: 700 }) + R(x0, 168, 5000 * k, 28, C.teal, { rx: 3 }) + T(x0 + 5000 * k + 8, 187, '€5,000', { size: 13, weight: 700 });
+  b += T(24, 226, 'Costs in a year', { size: 13, weight: 700 }) + R(x0, 208, 11000 * k, 28, C.slate, { rx: 3 }) + T(x0 + 11000 * k + 8, 227, '€11,000', { size: 13, weight: 700 });
+  b += R(24, 252, 712, 34, C.pale, { rx: 8 });
+  b += T(40, 274, 'Just to break even, the trader must earn more than twice the money used.', { size: 13, weight: 700, fill: C.redText });
+  write('N', 'day-trading-costs.svg', doc(W, H, b, 'A trader who buys and sells €5,000 of shares 10 times a day with costs of 0.1% per round trip pays €5 a trip, €50 a day and €11,000 over 220 trading days: more than twice the €5,000 used', defs));
+}
+
+// ---- I: reporting deadlines (lesson: annual-reports) --------------------------------------------------------
+{
+  const W = 760;
+  const H = 286;
+  const x = (m) => 60 + m * (640 / 24); // months since 1 January 2026
+  let b = T(40, 36, 'An Austrian issuer’s reporting deadlines', { size: 16, weight: 700 });
+  b += R(x(0), 118, x(12) - x(0) - 2, 26, C.light, { rx: 4 }) + T((x(0) + x(12)) / 2, 136, 'Financial year 2026', { anchor: 'middle', size: 12.5, weight: 700, fill: C.navy });
+  b += R(x(12), 118, x(18) - x(12), 26, C.pale, { rx: 4, stroke: C.light }) + T((x(12) + x(18)) / 2, 136, 'January–June 2027', { anchor: 'middle', size: 12, weight: 700, fill: C.navy });
+  b += L(60, 152, 700, 152, { stroke: C.navy, w: 1.2 });
+  for (let i = 0; i <= 2; i++) b += L(x(i * 12), 146, x(i * 12), 158, { stroke: C.navy, w: 1.2 });
+  b += T(x(6), 172, '2026', { anchor: 'middle', size: 12.5, fill: C.muted }) + T(x(18), 172, '2027', { anchor: 'middle', size: 12.5, fill: C.muted });
+  b += L(x(16), 88, x(16), 152, { stroke: C.red, w: 2.5 });
+  b += T(x(16), 64, '30 April 2027: annual financial report', { anchor: 'middle', size: 12.5, weight: 700, fill: C.redText }) + T(x(16), 81, 'within four months', { anchor: 'middle', size: 12, fill: C.muted });
+  b += L(x(21), 152, x(21), 186, { stroke: C.slate, w: 2 });
+  b += T(732, 202, '30 September 2027: half-yearly report', { anchor: 'end', size: 12.5, weight: 700 }) + T(732, 219, 'within three months', { anchor: 'end', size: 12, fill: C.muted });
+  b += R(24, 236, 712, 36, C.pale, { rx: 8 });
+  b += T(40, 259, 'Annual financial reports must stay publicly available for at least ten years (§ 124 BörseG 2018).', { size: 12.5, fill: C.muted });
+  write('I', 'reporting-deadlines.svg', doc(W, H, b, 'An Austrian issuer with shares on a regulated market must publish its annual financial report for 2026 by 30 April 2027 (within four months) and its half-yearly report for January to June 2027 by 30 September 2027 (within three months)'));
+}
+
+// ---- D: a big order and a dark pool (lesson: where-shares-trade) -------------------------------------------
+{
+  const W = 760;
+  const H = 276;
+  const x0 = 220;
+  const k = 0.00016; // px per share
+  let b = T(40, 36, 'Selling 2 million shares of a company that trades 500,000 a day', { size: 16, weight: 700 });
+  b += T(24, 82, 'A normal day', { size: 13, weight: 700 }) + R(x0, 64, 500000 * k, 28, C.teal, { rx: 3 }) + T(x0 + 500000 * k + 8, 83, '500,000 shares', { size: 13, weight: 700 });
+  b += T(24, 122, 'The fund’s order', { size: 13, weight: 700 }) + R(x0, 104, 2000000 * k, 28, C.slate, { rx: 3 });
+  for (let i = 1; i < 4; i++) b += L(x0 + i * 500000 * k, 104, x0 + i * 500000 * k, 132, { stroke: C.white, w: 2 });
+  b += T(x0 + 2000000 * k + 8, 123, 'four days of normal trading', { size: 13, weight: 700, fill: C.redText });
+  b += R(24, 152, 348, 104, C.white, { rx: 12, stroke: C.light });
+  b += T(40, 178, 'Lit order book', { size: 13.5, weight: 700 }) + T(40, 200, 'Everyone sees the order: the price', { size: 12.5, fill: C.muted }) + T(40, 218, 'can drop before the fund has', { size: 12.5, fill: C.muted }) + T(40, 236, 'finished selling.', { size: 12.5, fill: C.muted });
+  b += R(388, 152, 348, 104, C.white, { rx: 12, stroke: C.light });
+  b += T(404, 178, 'Dark pool', { size: 13.5, weight: 700 }) + T(404, 200, 'The fund looks for a buyer', { size: 12.5, fill: C.muted }) + T(404, 218, 'without showing the order', { size: 12.5, fill: C.muted }) + T(404, 236, 'in advance.', { size: 12.5, fill: C.muted });
+  write('D', 'big-order-dark-pool.svg', doc(W, H, b, 'A pension fund wants to sell 2 million shares of a company that normally trades 500,000 shares a day, four days of normal volume; in a lit order book everyone would see the order and the price could fall before the sale is done, so it may look for a buyer in a dark pool'));
+}
+
+// ---- C: how a listed REIT works (lesson: reits) ------------------------------------------------------------
+{
+  const W = 760;
+  const H = 264;
+  const defs = arrowDef('re', C.slate);
+  let b = T(40, 36, 'A listed REIT: a slice of many buildings, bought as shares', { size: 16, weight: 700 });
+  b += R(24, 62, 180, 104, C.white, { rx: 12, stroke: C.light }) + T(114, 104, 'You', { anchor: 'middle', size: 14, weight: 700 }) + T(114, 130, '€2,000', { anchor: 'middle', size: 18, weight: 700 });
+  b += R(290, 62, 180, 104, C.white, { rx: 12, stroke: C.light }) + T(380, 104, 'Listed REIT', { anchor: 'middle', size: 14, weight: 700 }) + T(380, 126, 'a company', { anchor: 'middle', size: 12, fill: C.muted }) + T(380, 142, 'with shares', { anchor: 'middle', size: 12, fill: C.muted });
+  b += R(556, 62, 180, 104, C.white, { rx: 12, stroke: C.light }) + T(646, 98, 'Hundreds', { anchor: 'middle', size: 14, weight: 700 }) + T(646, 116, 'of buildings', { anchor: 'middle', size: 14, weight: 700 }) + T(646, 138, 'offices, flats, warehouses', { anchor: 'middle', size: 11.5, fill: C.muted });
+  b += L(210, 96, 284, 96, { stroke: C.slate, w: 2, arrow: 're' }) + T(247, 88, 'shares', { anchor: 'middle', size: 12, weight: 700, fill: C.slate });
+  b += L(284, 134, 210, 134, { stroke: C.slate, w: 2, arrow: 're' }) + T(247, 152, 'dividends', { anchor: 'middle', size: 12, weight: 700, fill: C.slate });
+  b += L(476, 96, 550, 96, { stroke: C.slate, w: 2, arrow: 're' }) + T(513, 88, 'owns', { anchor: 'middle', size: 12, weight: 700, fill: C.slate });
+  b += L(550, 134, 476, 134, { stroke: C.slate, w: 2, arrow: 're' }) + T(513, 152, 'rent', { anchor: 'middle', size: 12, weight: 700, fill: C.slate });
+  b += R(24, 184, 712, 64, C.pale, { rx: 10 });
+  b += T(40, 208, 'You can sell on any trading day, but the price also moves every day.', { size: 13, weight: 700, fill: C.redText });
+  b += T(40, 229, 'Non-traded REITs have no market price, high upfront fees, and may take years to get out of (SEC).', { size: 12.5, fill: C.muted });
+  write('C', 'reit-flow.svg', doc(W, H, b, 'With €2,000 you can buy shares of a listed REIT, a company that owns and runs hundreds of buildings; the rent comes back to you as dividends, and you can sell any trading day, but the price moves every day', defs));
+}
+
+// ---- K: five signs of a bubble (lesson: bubbles-and-manias) ------------------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const steps = [
+    ['A compelling', 'story', 'railways, radio,', 'the internet'],
+    ['Easy money', 'and borrowing', '1920s: often only', '10% paid in cash'],
+    ['New', 'investors', 'first-time buyers', 'join the rush'],
+    ['Extreme', 'valuations', 'tech P/E of about', '126 in March 2000'],
+    ['“This time', 'is different”', 'experts say the old', 'rules no longer apply'],
+  ];
+  let b = T(40, 36, 'Five ingredients that often come together in a bubble', { size: 16, weight: 700 });
+  steps.forEach(([h1, h2, a, c], i) => {
+    const x = 24 + i * 143;
+    const y = 150 - i * 22;
+    const red = i === 4;
+    b += R(x, y, 137, 118, C.white, { rx: 10, stroke: red ? C.red : C.light, sw: red ? 2 : 1.5 });
+    b += T(x + 10, y + 22, `${i + 1}.`, { size: 13, weight: 700, fill: red ? C.redText : C.slate });
+    b += T(x + 10, y + 42, h1, { size: 12.5, weight: 700, fill: red ? C.redText : C.text }) + T(x + 10, y + 58, h2, { size: 12.5, weight: 700, fill: red ? C.redText : C.text });
+    b += T(x + 10, y + 82, a, { size: 11.5, fill: C.muted }) + T(x + 10, y + 99, c, { size: 11.5, fill: C.muted });
+  });
+  b += T(24, 290, 'The story is often true in the long run; the mistake is the price paid for it.', { size: 12.5, fill: C.muted });
+  write('K', 'bubble-signs.svg', doc(W, H, b, 'Five ingredients that often come together in bubbles: a compelling story, easy money and borrowing (in the 1920s buyers often paid only 10% in cash), new investors, extreme valuations (a P/E of about 126 for large US technology companies in March 2000) and the claim that this time is different'));
+}
+
+// ---- Q: do you need to file? (lesson: filing-and-records) -------------------------------------------------
+{
+  const W = 760;
+  const H = 272;
+  const rows = [
+    ['Everything at Austrian banks, KESt withheld', 'Generally no', C.teal],
+    ['A foreign broker that withholds no Austrian tax', 'Yes: form E 1kv', C.red],
+    ['Losses at one bank, gains at another', 'Optional: KESt back', C.light],
+    ['A low total income', 'Optional: normal rate', C.light],
+  ];
+  let b = T(40, 36, 'Capital income in Austria: do you need to file a tax return?', { size: 16, weight: 700 });
+  rows.forEach(([sit, ans, fill], i) => {
+    const y = 58 + i * 44;
+    b += R(24, y, 480, 36, C.white, { rx: 8, stroke: C.light }) + T(40, y + 23, sit, { size: 13, weight: 500 });
+    b += R(516, y, 220, 36, fill, { rx: 18 }) + T(626, y + 23, ans, { anchor: 'middle', size: 12.5, weight: 700, fill: fill === C.light ? C.navy : C.white });
+  });
+  b += T(24, 258, 'Simplified, and rules change: check the BMF and FinanzOnline, or ask a tax adviser.', { size: 12, fill: C.muted });
+  write('Q', 'do-you-need-to-file.svg', doc(W, H, b, 'Do you need to file? With everything at Austrian banks and KESt withheld, generally not; with a foreign broker that withholds no Austrian tax, yes, in form E 1kv; with losses at one bank and gains at another, optionally, to get KESt back; with a low total income, optionally, for the normal tax rate'));
+}
+
+// ---- B: how a listing can end (lesson: life-after-ipo) ----------------------------------------------------
+{
+  const W = 760;
+  const H = 292;
+  const rows = [
+    ['Takeover or merger', 'paid in cash, in the buyer’s shares or both; the old shares stop trading'],
+    ['Squeeze-out', 'from 90% the main shareholder can buy out the rest for cash', true],
+    ['Delisting', 'the shares still exist, but they are much harder to sell'],
+    ['Going private', 'investors buy all the shares and take the company off the exchange'],
+    ['Bankruptcy', 'creditors are paid first; shareholders often receive nothing'],
+  ];
+  let b = T(40, 36, 'Five ways a share can stop trading, and what you get', { size: 16, weight: 700 });
+  rows.forEach(([head, text, red], i) => {
+    const y = 56 + i * 42;
+    b += R(24, y, 712, 34, red ? C.white : C.pale, { rx: 8, stroke: red ? C.red : undefined, sw: 2 });
+    b += T(40, y + 22, head, { size: 13, weight: 700, fill: red ? C.redText : C.text }) + T(220, y + 22, text, { size: 12.5, fill: C.muted });
+  });
+  b += T(24, 280, 'In a squeeze-out you cannot refuse, but an independent expert checks the cash compensation.', { size: 12, fill: C.muted });
+  write('B', 'how-listings-end.svg', doc(W, H, b, 'Five ways a share can stop trading: a takeover or merger (paid in cash, shares or both), a squeeze-out (from 90% the main shareholder can buy out the rest for cash), a delisting (the shares still exist but are hard to sell), going private, and bankruptcy (creditors first, shareholders often nothing)'));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

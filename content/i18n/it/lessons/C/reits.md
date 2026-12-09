@@ -33,6 +33,8 @@ Il prezzo delle azioni di un REIT quotato si muove ogni giorno di Borsa, a diffe
 > [!EXAMPLE]
 > Vuoi investire nel mattone con **2.000 €**. Comprare un appartamento con questa somma è impossibile, ma potresti comprare azioni di un REIT quotato che possiede centinaia di edifici. Ottieni una diversificazione su molti immobili, puoi vendere in qualsiasi giorno di Borsa e ricevi una parte degli affitti sotto forma di dividendi, ma accetti anche le oscillazioni di prezzo quotidiane.
 
+![Con 2000 € puoi comprare azioni di un REIT quotato, una società che possiede e gestisce centinaia di edifici; gli affitti tornano a te come dividendi e puoi vendere in qualsiasi giorno di borsa, ma il prezzo si muove ogni giorno](../../../../lessons/C/img/reit-flow.svg)
+
 > [!MISTAKE] «I REIT sono sicuri come possedere una casa»
 > Un REIT è una società con azioni: il suo prezzo può scendere molto, soprattutto quando salgono i tassi di interesse o quando un tipo di immobile passa di moda (per esempio uffici o centri commerciali).
 

@@ -35,6 +35,8 @@ An Austrian stock corporation (*Aktiengesellschaft*, AG) has two separate boards
 > [!NOTE] Interests beyond shareholders
 > § 70 AktG asks the management board to consider shareholders, employees and the public interest. It does not make the share price the only goal.
 
+![In an Austrian AG the general meeting of shareholders elects the supervisory board, the supervisory board monitors the management board, and the management board runs the company on its own responsibility, weighing shareholders, employees and the public interest (§ 70 AktG)](./img/two-tier-board.svg)
+
 ## The Austrian Corporate Governance Code
 
 On top of the law, the **Austrian Code of Corporate Governance**, first presented on 1 October 2002, sets out voluntary standards for responsible management and oversight (Category I). Listed companies must publish a **corporate governance report** naming the code they follow (§ 243c UGB), and prime market companies on the Vienna Stock Exchange must comply with a code.

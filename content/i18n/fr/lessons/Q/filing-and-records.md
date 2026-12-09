@@ -17,6 +17,8 @@ translatedFrom: 2026-10-12
 | Revenu total faible | **Facultatif :** demandez l'option pour le barème normal sur l'ensemble des revenus de capitaux (leçon 2). |
 | KESt calculée avec des coûts d'acquisition forfaitaires | **Facultatif ou obligatoire**, selon le cas (leçon 3). |
 
+![Faut-il déclarer ? Avec tout auprès de banques autrichiennes et la KESt retenue, en général non ; avec un courtier étranger qui ne retient pas d’impôt autrichien, oui, dans le formulaire E 1kv ; avec des pertes dans une banque et des gains dans une autre, en option, pour récupérer de la KESt ; avec un faible revenu total, en option, pour le barème normal](../../../../lessons/Q/img/do-you-need-to-file.svg)
+
 ## Où les déclarer : le formulaire E 1kv
 
 Les revenus de capitaux se déclarent dans le formulaire complémentaire **E 1kv** de la déclaration d'impôt sur le revenu (formulaire E 1), généralement déposé par voie électronique via **FinanzOnline**. Les explications du BMF renvoient aux codes (*Kennzahlen*) de ce formulaire ; par exemple, les plus-values de cession de titres depuis 2016 (code 981), les pertes (891) et la KESt retenue (899).

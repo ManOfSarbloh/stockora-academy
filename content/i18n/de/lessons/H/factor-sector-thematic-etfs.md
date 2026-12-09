@@ -34,6 +34,8 @@ Themen-ETFs folgen einer Geschichte: künstliche Intelligenz, saubere Energie, R
 > [!EXAMPLE]
 > Du besitzt einen Welt-ETF und nimmst einen Technologie-Themen-ETF dazu. Viele der größten Unternehmen im Themen-ETF gehören auch zu den größten im Weltindex. Dein Portfolio ist jetzt stärker auf dieselben wenigen Unternehmen konzentriert, als dir vielleicht bewusst ist.
 
+![Ein Welt-Index-ETF hält viele Unternehmen aus allen Branchen, ein Technologie-Themen-ETF oft nur einige Dutzend; viele der größten Unternehmen im Themen-ETF gehören auch zu den größten im Welt-Index, wer beide hält, konzentriert das Portfolio also auf dieselben Namen](../../../../lessons/H/img/etf-overlap.svg)
+
 > [!MISTAKE] „Ich glaube an diesen Trend, also muss sich der ETF gut entwickeln“
 > Eine gute Geschichte garantiert keine guten Renditen. Erwartet jeder den Trend schon, stecken die hohen Erwartungen vielleicht schon im Preis.
 

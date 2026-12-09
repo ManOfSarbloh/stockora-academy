@@ -26,6 +26,8 @@ Sono tutte operazioni sul capitale, spiegate con esempi numerici nella categoria
 4. **Uscita dalla Borsa a opera di investitori privati:** degli investitori (spesso di private equity) comprano tutte le azioni e ritirano la società dalla Borsa.
 5. **Fallimento:** la società fallisce. I suoi beni vengono venduti, i creditori vengono pagati per primi e gli azionisti ordinari spesso non ricevono nulla. In una ristrutturazione, gli azionisti esistenti vengono spesso sostituiti da nuovi proprietari.
 
+![Cinque modi in cui un'azione può smettere di essere negoziata: acquisizione o fusione (pagamento in contanti, in azioni o entrambi), squeeze-out (dal 90% l'azionista principale può rilevare il resto in contanti), delisting (le azioni esistono ancora ma sono difficili da vendere), uscita dalla Borsa e fallimento (prima i creditori, spesso nulla agli azionisti)](../../../../lessons/B/img/how-listings-end.svg)
+
 > [!AUSTRIA]
 > In base al Gesellschafter-Ausschlussgesetz austriaco, un azionista che possiede almeno **nove decimi (90%)** del capitale di una società può far deliberare dall'assemblea il trasferimento a sé delle azioni restanti, contro un **adeguato indennizzo in denaro** per gli azionisti di minoranza.
 

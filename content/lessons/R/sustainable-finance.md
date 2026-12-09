@@ -32,6 +32,8 @@ This information must appear on websites, in pre-contractual documents and in an
 > [!NOTE] What the SFDR does not do
 > The Commission states that the SFDR **does not force** market participants to consider green criteria when investing. It sets rules that require them to **justify the sustainability claims** they make. A revision of the SFDR is under way, so details may change.
 
+![The SFDR requires financial market participants to explain how sustainability risks can affect the value of investments (outside-in) and the adverse impacts their investments have on the environment and society (inside-out); it does not force them to invest green](./img/sfdr-two-directions.svg)
+
 ## Greenwashing
 
 **Greenwashing** means presenting a product or company as more sustainable than it is. ESMA has made "promoting transparency and tackling greenwashing" a priority and launched supervisory action on ESG disclosures across the EU in October 2022.

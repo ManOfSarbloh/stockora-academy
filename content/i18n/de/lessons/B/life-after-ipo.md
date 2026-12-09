@@ -26,6 +26,8 @@ All das sind Kapitalmaßnahmen, die Kategorie V mit Zahlen erklärt.
 4. **Going Private:** Investoren (oft Private Equity) kaufen alle Aktien und nehmen das Unternehmen von der Börse.
 5. **Konkurs:** Das Unternehmen scheitert. Sein Vermögen wird verkauft, zuerst werden die Gläubiger bezahlt, und Stammaktionäre bekommen oft nichts. Bei einer Sanierung werden die bisherigen Aktionäre häufig durch neue Eigentümer ersetzt.
 
+![Fünf Wege, auf denen eine Aktie aus dem Handel verschwinden kann: Übernahme oder Fusion (bezahlt in bar, in Aktien oder beidem), Squeeze-out (ab 90 % kann der Hauptaktionär den Rest gegen Barabfindung übernehmen), Delisting (die Aktien bestehen weiter, sind aber schwer zu verkaufen), Going Private und Konkurs (Gläubiger zuerst, Aktionäre oft nichts)](../../../../lessons/B/img/how-listings-end.svg)
+
 > [!AUSTRIA]
 > Nach dem österreichischen Gesellschafter-Ausschlussgesetz kann ein Aktionär, dem mindestens **neun Zehntel (90 %)** des Kapitals einer Gesellschaft gehören, von der Hauptversammlung beschließen lassen, dass die übrigen Aktien auf ihn übergehen, gegen eine **angemessene Barabfindung** für die Minderheitsaktionäre.
 

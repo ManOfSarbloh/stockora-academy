@@ -50,6 +50,8 @@ Aux États-Unis, l'équivalent d'un rapport annuel déposé auprès de l'autorit
 > - **Rapport financier semestriel de janvier à juin 2027 :** d'ici au **30 septembre 2027** (dans les trois mois).
 > - **Rapports des premier et troisième trimestres :** pas d'obligation légale générale ; selon les règles du prime market, l'entreprise peut choisir de les publier ou non, et sous quelle forme.
 
+![Un émetteur autrichien dont les actions sont admises sur un marché réglementé doit publier son rapport financier annuel 2026 au plus tard le 30 avril 2027 (dans les quatre mois) et son rapport semestriel de janvier à juin 2027 au plus tard le 30 septembre 2027 (dans les trois mois)](../../../../lessons/I/img/reporting-deadlines.svg)
+
 ## Quelles règles comptables s'appliquent
 
 Les chiffres d'un rapport dépendent des règles comptables utilisées :

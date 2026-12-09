@@ -22,6 +22,8 @@ Eine gefragte Aktie wird oft nicht nur an einem Ort gehandelt. Ihr Handel vertei
 
 Weil Dark Pools Orders vor dem Handel nicht zeigen, tragen sie erst zur öffentlichen Preisfindung bei, wenn Geschäfte ausgeführt und gemeldet sind. In den USA werden viele Dark Pools als **alternative Handelssysteme (ATS)** betrieben: von der SEC beaufsichtigte elektronische Systeme, die Orders zusammenführen, aber nicht als nationale Börsen registriert sind.
 
+![Ein Pensionsfonds will 2 Millionen Aktien eines Unternehmens verkaufen, von dem normalerweise 500.000 Aktien am Tag gehandelt werden, vier Tage normales Volumen; in einem transparenten Orderbuch würden alle die Order sehen und der Kurs könnte fallen, bevor der Verkauf abgeschlossen ist, daher sucht er vielleicht in einem Dark Pool einen Käufer](../../../../lessons/D/img/big-order-dark-pool.svg)
+
 ## Systematische Internalisierer und OTC
 
 - Ein **systematischer Internalisierer** (EU-Begriff) ist eine Wertpapierfirma, die regelmäßig und in erheblichem Umfang auf eigene Rechnung gegen die Orders ihrer Kunden handelt, außerhalb eines Handelsplatzes.

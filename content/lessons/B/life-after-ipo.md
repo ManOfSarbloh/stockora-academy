@@ -42,6 +42,8 @@ All of these are corporate actions, explained with numbers in Category V.
 4. **Going private:** investors (often private equity) buy all the shares and take the company off the exchange.
 5. **Bankruptcy:** the company fails. Its assets are sold, creditors are paid first, and ordinary shareholders often receive nothing. In a reorganisation, existing shareholders are frequently replaced by new owners.
 
+![Five ways a share can stop trading: a takeover or merger (paid in cash, shares or both), a squeeze-out (from 90% the main shareholder can buy out the rest for cash), a delisting (the shares still exist but are hard to sell), going private, and bankruptcy (creditors first, shareholders often nothing)](./img/how-listings-end.svg)
+
 > [!AUSTRIA]
 > Under the Austrian Gesellschafter-Ausschlussgesetz, a shareholder who owns at least **nine tenths (90%)** of a company's capital can have the general meeting decide to transfer the remaining shares to them, against an **appropriate cash compensation** for the minority shareholders.
 

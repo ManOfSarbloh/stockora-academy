@@ -19,6 +19,8 @@ Une société anonyme autrichienne (*Aktiengesellschaft*, AG) a deux organes dis
 > [!NOTE] Des intérêts au-delà des actionnaires
 > Le § 70 AktG demande au directoire de tenir compte des actionnaires, des salariés et de l'intérêt public. Il ne fait pas du cours de l'action le seul objectif.
 
+![Dans une AG autrichienne, l’assemblée générale des actionnaires élit le conseil de surveillance, le conseil de surveillance contrôle le directoire, et le directoire dirige la société sous sa propre responsabilité, en tenant compte des actionnaires, des salariés et de l’intérêt public (§ 70 AktG)](../../../../lessons/R/img/two-tier-board.svg)
+
 ## Le code autrichien de gouvernance d'entreprise
 
 En plus de la loi, le **code autrichien de gouvernance d'entreprise**, présenté pour la première fois le 1er octobre 2002, fixe des normes volontaires de direction et de surveillance responsables (catégorie I). Les sociétés cotées doivent publier un **rapport sur le gouvernement d'entreprise** indiquant le code qu'elles suivent (§ 243c UGB), et les sociétés du prime market de la Bourse de Vienne doivent se conformer à un code.

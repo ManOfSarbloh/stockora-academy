@@ -34,6 +34,8 @@ Los ETF temáticos siguen una historia: inteligencia artificial, energía limpia
 > [!EXAMPLE]
 > Tienes un ETF sobre un índice mundial y añades un ETF temático de tecnología. Muchas de las mayores empresas del ETF temático están también entre las mayores del índice mundial. Tu cartera está ahora más concentrada en las mismas pocas empresas de lo que quizá crees.
 
+![Un ETF de índice mundial tiene muchas empresas de todos los sectores y un ETF temático tecnológico a menudo solo unas decenas; muchas de las mayores empresas del ETF temático están también entre las mayores del índice mundial, así que tener ambos concentra la cartera en los mismos nombres](../../../../lessons/H/img/etf-overlap.svg)
+
 > [!MISTAKE] «Creo en esta tendencia, así que al ETF le tiene que ir bien»
 > Una buena historia no garantiza una buena rentabilidad. Si todo el mundo ya espera la tendencia, las altas expectativas puede que ya estén en el precio.
 

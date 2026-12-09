@@ -25,6 +25,8 @@ Les bulles sont faciles à reconnaître après coup et difficiles à reconnaîtr
 > - **Le Japon, fin des années 1980 :** une économie forte et la conviction que « tous les secteurs de l'économie profitent du yen fort » (Nikkei Indexes). Le Nikkei 225 a terminé 1989 à un record, et beaucoup s'attendaient à 50 000 yens.
 > - **L'immobilier américain, années 2000 :** des prêts immobiliers faciles et la hausse des prix des logements ont nourri l'attente de nouvelles hausses (leçon 8).
 
+![Cinq ingrédients qui se retrouvent souvent dans les bulles : une histoire séduisante, l’argent facile et l’endettement (dans les années 1920, les acheteurs ne payaient souvent que 10 % comptant), de nouveaux investisseurs, des valorisations extrêmes (un PER d’environ 126 pour les grandes sociétés technologiques américaines en mars 2000) et l’idée que cette fois, c’est différent](../../../../lessons/K/img/bubble-signs.svg)
+
 ## Comment les bulles éclatent
 
 Le déclencheur est souvent minime : une hausse des taux d'intérêt, une nouvelle décevante, ou simplement l'épuisement des nouveaux acheteurs. Dès que les prix cessent de monter, ceux qui n'achetaient que parce que les prix montaient n'ont plus de raison de rester. Les emprunteurs sont obligés de vendre. Les ventes font encore baisser les prix.

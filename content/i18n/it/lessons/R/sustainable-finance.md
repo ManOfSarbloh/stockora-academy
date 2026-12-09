@@ -18,6 +18,8 @@ Queste informazioni devono comparire sui siti web, nei documenti precontrattuali
 > [!NOTE] Che cosa non fa l'SFDR
 > La Commissione afferma che l'SFDR **non obbliga** i partecipanti al mercato a considerare criteri verdi quando investono. Fissa regole che li obbligano a **giustificare le affermazioni sulla sostenibilità** che fanno. È in corso una revisione dell'SFDR, quindi i dettagli potrebbero cambiare.
 
+![L'SFDR obbliga i partecipanti ai mercati finanziari a spiegare come i rischi di sostenibilità possono incidere sul valore degli investimenti (dall'esterno verso l'interno) e gli effetti negativi dei loro investimenti sull'ambiente e sulla società (dall'interno verso l'esterno); non li obbliga a investire in modo verde](../../../../lessons/R/img/sfdr-two-directions.svg)
+
 ## Il greenwashing
 
 Il **greenwashing** consiste nel presentare un prodotto o una società come più sostenibili di quanto siano. L'ESMA ha fatto della «promozione della trasparenza e lotta al greenwashing» una priorità e nell'ottobre 2022 ha avviato un'azione di vigilanza sull'informativa ESG in tutta l'UE.

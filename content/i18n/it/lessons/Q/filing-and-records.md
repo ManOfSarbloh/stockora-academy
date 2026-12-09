@@ -17,6 +17,8 @@ translatedFrom: 2026-10-12
 | Reddito complessivo basso | **Facoltativo:** chiedi l'aliquota ordinaria su tutti i redditi da capitale (lezione 2). |
 | KESt calcolata con costi di acquisto forfettari | **Facoltativo od obbligatorio**, a seconda del caso (lezione 3). |
 
+![Devi presentare la dichiarazione? Con tutto presso banche austriache e la KESt trattenuta, in genere no; con un broker estero che non trattiene imposte austriache, sì, nel modulo E 1kv; con perdite in una banca e guadagni in un'altra, facoltativamente, per recuperare KESt; con un reddito totale basso, facoltativamente, per l'aliquota normale](../../../../lessons/Q/img/do-you-need-to-file.svg)
+
 ## Dove vanno: il modulo E 1kv
 
 I redditi da capitale si dichiarano nel modulo integrativo **E 1kv** della dichiarazione dei redditi (modulo E 1), di solito presentata per via elettronica tramite **FinanzOnline**. Le spiegazioni del BMF fanno riferimento ai codici (*Kennzahlen*) di questo modulo; per esempio, le plusvalenze dalla vendita di titoli dal 2016 (Kennzahl 981), le perdite (891) e la KESt trattenuta (899).

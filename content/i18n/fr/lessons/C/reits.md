@@ -33,6 +33,8 @@ Le cours d'un REIT coté bouge chaque jour de Bourse, contrairement à la valeur
 > [!EXAMPLE]
 > Vous voulez une exposition à l'immobilier avec **2 000 €**. Acheter un appartement est impossible avec cette somme, mais vous pourriez acheter des actions d'un REIT coté qui possède des centaines d'immeubles. Vous obtenez une diversification sur de nombreux biens, pouvez vendre chaque jour de Bourse et recevez une part des loyers sous forme de dividendes, mais vous acceptez aussi des variations de cours quotidiennes.
 
+![Avec 2 000 €, vous pouvez acheter des actions d’un REIT coté, une société qui possède et gère des centaines d’immeubles ; les loyers vous reviennent sous forme de dividendes, et vous pouvez vendre chaque jour de Bourse, mais le cours bouge tous les jours](../../../../lessons/C/img/reit-flow.svg)
+
 > [!MISTAKE] « Les REIT sont aussi sûrs que posséder sa maison »
 > Un REIT est une société avec des actions : son cours peut chuter fortement, surtout quand les taux d'intérêt montent ou qu'un type de bien n'a plus la cote (par exemple les bureaux ou les centres commerciaux).
 

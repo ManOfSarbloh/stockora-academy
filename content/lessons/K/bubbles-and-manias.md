@@ -41,6 +41,8 @@ Bubbles are easy to recognise afterwards and hard to recognise at the time. Ther
 > - **Japan, late 1980s:** a strong economy and confidence that "every aspect of the economy is benefiting from the strong yen" (Nikkei Indexes). The Nikkei 225 ended 1989 at a record and many expected 50,000 yen.
 > - **US housing, 2000s:** easy mortgages and rising house prices fed expectations of further gains (lesson 8).
 
+![Five ingredients that often come together in bubbles: a compelling story, easy money and borrowing (in the 1920s buyers often paid only 10% in cash), new investors, extreme valuations (a P/E of about 126 for large US technology companies in March 2000) and the claim that this time is different](./img/bubble-signs.svg)
+
 ## How bubbles burst
 
 The trigger is often small: higher interest rates, a disappointing piece of news, or simply running out of new buyers. Once prices stop rising, buyers who only bought because prices were rising have no reason to stay. Borrowers are forced to sell. Selling pushes prices down further.

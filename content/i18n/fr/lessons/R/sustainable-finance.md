@@ -18,6 +18,8 @@ Ces informations doivent figurer sur les sites internet, dans les documents pré
 > [!NOTE] Ce que le SFDR ne fait pas
 > La Commission précise que le SFDR **n'oblige pas** les acteurs du marché à tenir compte de critères écologiques lorsqu'ils investissent. Il fixe des règles qui les obligent à **justifier les affirmations de durabilité** qu'ils font. Une révision du SFDR est en cours ; les détails peuvent donc changer.
 
+![Le SFDR impose aux acteurs des marchés financiers d’expliquer comment les risques en matière de durabilité peuvent affecter la valeur des placements (de l’extérieur vers l’intérieur) et les incidences négatives de leurs placements sur l’environnement et la société (de l’intérieur vers l’extérieur) ; il ne les oblige pas à investir vert](../../../../lessons/R/img/sfdr-two-directions.svg)
+
 ## L'écoblanchiment
 
 L'**écoblanchiment** (greenwashing) consiste à présenter un produit ou une entreprise comme plus durable qu'il ne l'est. L'ESMA a fait de « promouvoir la transparence et lutter contre l'écoblanchiment » une priorité et a lancé en octobre 2022 une action de surveillance sur les informations ESG dans toute l'UE.

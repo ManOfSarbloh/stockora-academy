@@ -50,6 +50,8 @@ En EE. UU., el equivalente del informe anual que se presenta al supervisor es el
 > - **Informe financiero semestral de enero a junio de 2027:** antes del **30 de septiembre de 2027** (en tres meses).
 > - **Informes del primer y tercer trimestre:** no hay obligación legal general; según las normas del prime market, la empresa puede elegir si los publica y en qué forma.
 
+![Un emisor austriaco con acciones en un mercado regulado debe publicar su informe financiero anual de 2026 a más tardar el 30 de abril de 2027 (en cuatro meses) y su informe semestral de enero a junio de 2027 a más tardar el 30 de septiembre de 2027 (en tres meses)](../../../../lessons/I/img/reporting-deadlines.svg)
+
 ## Qué normas contables se aplican
 
 Las cifras de un informe dependen de las normas contables utilizadas:

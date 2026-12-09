@@ -22,6 +22,8 @@ Les **dark pools** (plateformes opaques) sont des systèmes de négociation où 
 
 Comme les dark pools ne montrent pas les ordres avant la négociation, ils ne contribuent pas à la formation publique des prix tant que les transactions ne sont pas exécutées et déclarées. Aux États-Unis, beaucoup de dark pools sont exploités comme des **systèmes de négociation alternatifs (ATS)** : des systèmes électroniques réglementés par la SEC qui rapprochent des ordres, mais ne sont pas enregistrés comme Bourses nationales.
 
+![Un fonds de pension veut vendre 2 millions d’actions d’une société dont il s’échange normalement 500 000 actions par jour, soit quatre jours de volume normal ; dans un carnet d’ordres transparent, tout le monde verrait l’ordre et le cours pourrait baisser avant la fin de la vente, il peut donc chercher un acheteur dans un dark pool](../../../../lessons/D/img/big-order-dark-pool.svg)
+
 ## Les internalisateurs systématiques et le gré à gré
 
 - Un **internalisateur systématique** (terme européen) est une entreprise d'investissement qui négocie pour son propre compte face aux ordres de ses clients, en dehors d'une plateforme de négociation, de façon régulière et substantielle.

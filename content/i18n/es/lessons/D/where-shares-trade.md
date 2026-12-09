@@ -22,6 +22,8 @@ Los **dark pools** son sistemas de negociación donde los participantes dan órd
 
 Como los dark pools no muestran las órdenes antes de negociar, no contribuyen a la formación pública de precios hasta que las operaciones se ejecutan y se comunican. En EE. UU., muchos dark pools funcionan como **sistemas alternativos de negociación (ATS)**: sistemas electrónicos regulados por la SEC que casan órdenes pero no están registrados como bolsas nacionales.
 
+![Un fondo de pensiones quiere vender 2 millones de acciones de una empresa que normalmente negocia 500.000 acciones al día, cuatro días de volumen normal; en un libro de órdenes visible todos verían la orden y el precio podría caer antes de terminar la venta, así que puede buscar un comprador en un dark pool](../../../../lessons/D/img/big-order-dark-pool.svg)
+
 ## Internalizadores sistemáticos y OTC
 
 - Un **internalizador sistemático** (término de la UE) es una empresa de inversión que negocia por cuenta propia contra las órdenes de sus clientes, fuera de un centro de negociación, de forma organizada, frecuente y sustancial.

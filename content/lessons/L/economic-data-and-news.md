@@ -57,6 +57,8 @@ Many figures are first published as quick estimates and revised later as more da
 
 Some judgements come only with long delays: the NBER dates US recessions months after they start or end (Category K).
 
+![Analysts expect euro area inflation of 2.5% and the figure comes in at 2.9%: the 0.4-point surprise makes investors expect the ECB to keep rates higher for longer, so bond yields rise and share prices fall; had it been 2.5%, prices might barely have moved](./img/expectation-surprise.svg)
+
 ## News about companies
 
 For individual shares, company news usually matters more than macro data: results, profit warnings, takeovers, management changes. Important company news, such as a profit warning, is published as an **ad hoc announcement** to investors (Wiener Börse lexicon); Category R covers the legal rules. This is why prices sometimes jump the moment an announcement appears.
