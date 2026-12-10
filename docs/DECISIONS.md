@@ -779,6 +779,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Psychology | The AMF's 77-second clip on investing without letting emotions decide (in French) in loss-aversion; the AMF article it links lists loss aversion first among the common biases. Videos from banks, fund houses and trading channels were not used |
 | Total | 125 videos; 136 of 196 lessons suggest one |
 
+## AMF clips for three more lessons (2026-12-10)
+
+| Topic | Decision |
+|---|---|
+| Source | The AMF's "Info Placements" series with the French consumer institute INC: official, about 80 seconds each, in French and embeddable |
+| Links | "Publicités financières : attention aux fausses promesses" in news-opinion-advertising; "Êtes-vous plutôt investisseur ou spéculateur ?" in trading-styles; "Zéro frais pour mes placements : le bon plan ?" in pfof-and-investor-protection, which discusses zero commissions paid for by order flow |
+| Not linked | The clip on the tax side of investing is about French rules, so it stays out of the Austrian tax lessons |
+| Total | 128 videos; 138 of 196 lessons suggest one |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

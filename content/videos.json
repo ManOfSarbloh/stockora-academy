@@ -2092,5 +2092,59 @@
     "lessons": [
       "psychology/loss-aversion"
     ]
+  },
+  {
+    "id": "J4QrbGmd0gA",
+    "title": "Publicités financières : attention aux fausses promesses | Info placements",
+    "channel": "Autorité des marchés financiers",
+    "categories": [
+      "W",
+      "T",
+      "FR"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.3,
+    "language": "fr",
+    "whyGood": "France's market regulator AMF and its national consumer institute on the rules for financial advertising and how to spot false promises in it (in French).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "tools-resources-news/news-opinion-advertising"
+    ]
+  },
+  {
+    "id": "-9BMWr-ZeMs",
+    "title": "Êtes-vous plutôt investisseur ou spéculateur ? | Info Placements",
+    "channel": "Autorité des marchés financiers",
+    "categories": [
+      "N",
+      "O",
+      "FR"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.3,
+    "language": "fr",
+    "whyGood": "France's market regulator AMF and its national consumer institute on how investors and speculators differ, though both hope to grow their savings on the markets (in French).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "trading-leverage-derivatives/trading-styles"
+    ]
+  },
+  {
+    "id": "B8a72IYwiqM",
+    "title": "Zéro frais pour mes placements : le bon plan ? | Info Placements",
+    "channel": "Autorité des marchés financiers",
+    "categories": [
+      "F",
+      "G",
+      "FR"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.3,
+    "language": "fr",
+    "whyGood": "France's market regulator AMF and its national consumer institute on brokers that offer share trading without fees, and what lies behind the promise of \"free\" (in French).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "brokers-accounts-orders/pfof-and-investor-protection"
+    ]
   }
 ]
