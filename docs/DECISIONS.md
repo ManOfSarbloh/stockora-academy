@@ -764,7 +764,7 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Translations | About 150 new strings in the lessons' terms (Depotbank and Zentralverwahrer, Optionsschein, Altvermögen and Neuvermögen, Bankenschlichtung kept as the name in every language). Checked in all four languages; long labels were shortened |
 | Still without pictures | 14 intermediate lessons (mostly behaviour and Chart School routines), 1 advanced (high-frequency trading) and 15 beginner lessons, where a drawing would add little to the text |
 
-## Twelve more lessons suggest a video (2026-12-09)
+## Fourteen more lessons suggest a video (2026-12-09)
 
 | Topic | Decision |
 |---|---|
@@ -774,7 +774,9 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | New video | The FMA's one-minute "Mittelherkunft" clip on why banks ask where your money comes from (in German) in opening-an-account, which explains the anti-money-laundering checks and the question about the source of your money |
 | New video | The FMA's 90-second Short on EU passporting (in German) in choosing-a-broker, which says a broker must be authorised by the FMA or, with a passport, by another EU regulator. Its "Sparen ist riskant" Short would have suited the cash lesson but cannot be embedded, so it was left out |
 | Wiener Börse | Its English explainer on the ATX and the ATX TR (3 minutes) in reading-market-news, which quotes the Wiener Börse on comparing a price index only with a price index, and in total-return. Three 25–37-second clips from its BETEILIG DICH! campaign, in German: spreading risk (diversification), fees (break-even-and-small-trades) and a long horizon (trading-styles). Its seminar trailers, company interviews and "best trading venue" videos were left out as advertising |
-| Total | 121 videos; 133 of 196 lessons suggest one |
+| OeKB | Its English "OeKB CSD in brief" (2:38) in how-a-share-exists, which names OeKB CSD as Austria's central securities depository, next to the DTCC video already there |
+| Regulators | ESMA's 2018 video on its CFD and binary-option measures in cfds, which explains those measures; the AMF's 85-second "Trading : quels sont les risques ?" (in French) in protecting-yourself. Search results from brokers and "scam recovery" channels were ignored |
+| Total | 124 videos; 135 of 196 lessons suggest one |
 
 ## Pictures readable on phones (2026-12-01)
 

@@ -2022,5 +2022,58 @@
     "lessons": [
       "trading-leverage-derivatives/trading-styles"
     ]
+  },
+  {
+    "id": "lhvb8B2kGLo",
+    "title": "OeKB CSD in brief",
+    "channel": "OeKB Gruppe",
+    "categories": [
+      "B",
+      "D",
+      "AT"
+    ],
+    "level": "beginner",
+    "durationMinutes": 2.6,
+    "language": "en",
+    "whyGood": "Austria's central securities depository explains in under three minutes what it does between issuers, investors, banks and the stock exchange.",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "how-stocks-are-made/how-a-share-exists"
+    ]
+  },
+  {
+    "id": "01btfeB1vJ0",
+    "title": "ESMA adopts final product intervention measures on CFDs and binary options",
+    "channel": "European Securities and Markets Authority (ESMA)",
+    "categories": [
+      "N",
+      "R"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 3.7,
+    "language": "en",
+    "whyGood": "ESMA's own video from 2018 on the measures it adopted for selling CFDs and binary options to retail investors, which applied to CFDs from 1 August 2018.",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "trading-leverage-derivatives/cfds"
+    ]
+  },
+  {
+    "id": "6OmV6JueWyY",
+    "title": "Trading : quels sont les risques ? | Info Placements",
+    "channel": "Autorité des marchés financiers",
+    "categories": [
+      "N",
+      "T",
+      "FR"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.4,
+    "language": "fr",
+    "whyGood": "France's market regulator AMF and its national consumer institute on what to keep in mind before trying the trading offers found online and on social media (in French).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "trading-leverage-derivatives/protecting-yourself"
+    ]
   }
 ]
