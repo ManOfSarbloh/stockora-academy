@@ -2146,5 +2146,59 @@
     "lessons": [
       "brokers-accounts-orders/pfof-and-investor-protection"
     ]
+  },
+  {
+    "id": "ynKAmv4iPak",
+    "title": "OPA : bien s'informer pour comprendre les enjeux",
+    "channel": "Autorité des marchés financiers",
+    "categories": [
+      "V",
+      "R",
+      "FR"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 3.3,
+    "language": "fr",
+    "whyGood": "The AMF explains a takeover bid from the target's shareholders' side: they can tender their shares to the offer or keep them, and what to look at before deciding (in French).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "corporate-actions/takeover-offers-and-mergers",
+      "regulation-law-ethics/takeovers"
+    ]
+  },
+  {
+    "id": "KDOiHvuwsnI",
+    "title": "Comment m’informer sur une société cotée en bourse ? | Info Placements",
+    "channel": "Autorité des marchés financiers",
+    "categories": [
+      "R",
+      "W",
+      "FR"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.4,
+    "language": "fr",
+    "whyGood": "The AMF and France's national consumer institute on the main documents listed companies publish, and on the information channels to treat with more caution (in French).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "regulation-law-ethics/disclosure-duties"
+    ]
+  },
+  {
+    "id": "nWLUBjf2uAw",
+    "title": "La surveillance des marchés - Présentation par Alexandra Givry",
+    "channel": "Autorité des marchés financiers",
+    "categories": [
+      "R",
+      "FR"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 2.2,
+    "language": "fr",
+    "whyGood": "The AMF's director of market surveillance explains in two minutes how the regulator watches the markets to detect possible market abuse (in French).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "regulation-law-ethics/market-manipulation"
+    ]
   }
 ]
