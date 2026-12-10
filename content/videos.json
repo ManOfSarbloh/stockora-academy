@@ -2075,5 +2075,22 @@
     "lessons": [
       "trading-leverage-derivatives/protecting-yourself"
     ]
+  },
+  {
+    "id": "okIOU1Grk0E",
+    "title": "Comment investir sans se laisser guider par ses émotions ? | La minute info",
+    "channel": "Autorité des marchés financiers",
+    "categories": [
+      "O",
+      "FR"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.3,
+    "language": "fr",
+    "whyGood": "France's market regulator AMF and its national consumer institute on investing without letting emotions decide, and on a few very common behavioural biases (in French).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "psychology/loss-aversion"
+    ]
   }
 ]
