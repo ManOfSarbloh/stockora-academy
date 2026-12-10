@@ -1949,5 +1949,78 @@
     "lessons": [
       "brokers-accounts-orders/choosing-a-broker"
     ]
+  },
+  {
+    "id": "QuI77lZDe2c",
+    "title": "Vienna Stock Exchange: ATX or ATX TR - the dividend makes the difference",
+    "channel": "Wiener Börse",
+    "categories": [
+      "H",
+      "G",
+      "AT"
+    ],
+    "level": "beginner",
+    "durationMinutes": 3.0,
+    "language": "en",
+    "whyGood": "The Wiener Börse's own three-minute explainer on the ATX and the ATX TR, which adds dividends back, and why that makes the ATX hard to compare with Germany's DAX.",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "tools-resources-news/reading-market-news",
+      "returns-and-costs/total-return"
+    ]
+  },
+  {
+    "id": "JGKhzvDX0a0",
+    "title": "So reduzierst du dein Risiko beim Investieren - BETEILIG DICH!",
+    "channel": "Wiener Börse",
+    "categories": [
+      "M",
+      "P",
+      "AT"
+    ],
+    "level": "beginner",
+    "durationMinutes": 0.4,
+    "language": "de",
+    "whyGood": "A 25-second clip from the Wiener Börse's BETEILIG DICH! campaign on why spreading risk makes sense and how diversification works (in German).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "investing-strategies/diversification"
+    ]
+  },
+  {
+    "id": "IBE9tMil6mI",
+    "title": "Diese Kosten solltest du beim Investieren nicht übersehen - BETEILIG DICH!",
+    "channel": "Wiener Börse",
+    "categories": [
+      "G",
+      "F",
+      "AT"
+    ],
+    "level": "beginner",
+    "durationMinutes": 0.6,
+    "language": "de",
+    "whyGood": "A 35-second clip from the Wiener Börse's BETEILIG DICH! campaign on how fees eat into returns and why it pays to compare offers before you start (in German).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "returns-and-costs/break-even-and-small-trades"
+    ]
+  },
+  {
+    "id": "6xLne96ozrg",
+    "title": "Wie lange behalte ich meine Aktien? - BETEILIG DICH!",
+    "channel": "Wiener Börse",
+    "categories": [
+      "M",
+      "N",
+      "AT"
+    ],
+    "level": "beginner",
+    "durationMinutes": 0.6,
+    "language": "de",
+    "whyGood": "A 37-second clip from the Wiener Börse's BETEILIG DICH! campaign on why a long investment horizon matters when building wealth: it gives price swings time to even out (in German).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "trading-leverage-derivatives/trading-styles"
+    ]
   }
 ]
