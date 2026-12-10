@@ -1,7 +1,7 @@
 ---
 title: "Verso la negoziazione 24 ore su 24"
 summary: "Dal dicembre 2026 il Nasdaq negozia azioni quasi senza interruzione nei giorni feriali. Orari più lunghi portano comodità, ma anche mercati poco liquidi di notte."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-06
 ---
 
 I mercati azionari hanno avuto a lungo orari fissi, ma in un'economia globale sempre attiva c'è pressione per negoziare più a lungo. Negli Stati Uniti è già realtà: dal **6 dicembre 2026** il Nasdaq Stock Market negozia **23 ore al giorno, cinque giorni alla settimana** («23/5»).

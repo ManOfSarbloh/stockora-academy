@@ -1,7 +1,7 @@
 ---
 title: "Vers une négociation 24 heures sur 24"
 summary: "Depuis décembre 2026, Nasdaq négocie des actions presque en continu en semaine. Des horaires plus longs sont pratiques, mais les marchés sont peu actifs la nuit."
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-06
 ---
 
 Les marchés d'actions ont longtemps eu des horaires fixes, mais dans une économie mondiale toujours connectée, la pression est forte pour négocier plus longtemps. Aux États-Unis, c'est chose faite : depuis le **6 décembre 2026**, le Nasdaq Stock Market négocie **23 heures par jour, cinq jours par semaine** (« 23/5 »).

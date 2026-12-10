@@ -1,7 +1,7 @@
 ---
 title: Hacia la negociación las 24 horas
 summary: Desde diciembre de 2026, Nasdaq negocia acciones casi sin parar los días laborables. Más horas aportan comodidad, pero también mercados poco profundos de noche.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-06
 ---
 
 Los mercados bursátiles han tenido siempre horarios fijos, pero en una economía global que nunca se apaga hay presión para negociar más tiempo. En Estados Unidos ya ha empezado: desde el **6 de diciembre de 2026**, el Nasdaq Stock Market negocia **23 horas al día, cinco días a la semana** («23/5»).

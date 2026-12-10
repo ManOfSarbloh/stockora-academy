@@ -1,7 +1,7 @@
 ---
 title: Auf dem Weg zum 24-Stunden-Handel
 summary: Seit Dezember 2026 handelt die Nasdaq Aktien an Werktagen fast rund um die Uhr. Längere Zeiten bringen Bequemlichkeit, aber auch dünne Märkte in der Nacht.
-translatedFrom: 2026-10-11
+translatedFrom: 2026-12-06
 ---
 
 Aktienmärkte haben seit Langem feste Handelszeiten, aber in einer immer verfügbaren, globalen Wirtschaft wächst der Druck, länger zu handeln. In den USA hat das begonnen: Seit dem **6. Dezember 2026** handelt der Nasdaq Stock Market **23 Stunden am Tag, fünf Tage die Woche** („23/5“).
