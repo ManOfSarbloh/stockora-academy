@@ -788,13 +788,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Not linked | The clip on the tax side of investing is about French rules, so it stays out of the Austrian tax lessons |
 | Total | 128 videos; 138 of 196 lessons suggest one |
 
-## AMF videos for four more lessons (2026-12-10)
+## AMF videos for five more lessons (2026-12-10)
 
 | Topic | Decision |
 |---|---|
 | Links | "OPA : bien s'informer pour comprendre les enjeux" (3:18), on a takeover bid from the target's shareholders' side, in takeover-offers-and-mergers and takeovers; "Comment m'informer sur une société cotée en bourse ?" (1:26) on the documents listed companies publish, in disclosure-duties; the AMF's director of market surveillance on how it detects market abuse (2:11), in market-manipulation. All in French |
+| Capital increases | "Comprendre les augmentations de capital" (1:45), from the AMF and the consumer institute INC, in capital-increases-and-rights-issues |
 | Not linked | The AMF's series on general-meeting resolutions: part 1 is about the AMF in general and the later parts are 15–20-minute talks |
-| Total | 131 videos; 142 of 196 lessons suggest one |
+| Total | 132 videos; 143 of 196 lessons suggest one |
 
 ## Pictures readable on phones (2026-12-01)
 

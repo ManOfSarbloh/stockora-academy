@@ -2200,5 +2200,22 @@
     "lessons": [
       "regulation-law-ethics/market-manipulation"
     ]
+  },
+  {
+    "id": "yoBtettu1Rs",
+    "title": "Comprendre les augmentations de capital | Les tutos de la conso",
+    "channel": "Autorité des marchés financiers",
+    "categories": [
+      "V",
+      "FR"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 1.8,
+    "language": "fr",
+    "whyGood": "The AMF and France's national consumer institute on what to know when a listed company raises new money through a capital increase (in French).",
+    "lastChecked": "2026-12-10",
+    "lessons": [
+      "corporate-actions/capital-increases-and-rights-issues"
+    ]
   }
 ]
