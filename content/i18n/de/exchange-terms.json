@@ -129,7 +129,10 @@
     "Sukkoth Eve": "Vorabend von Sukkot",
     "Sukkoth interim day (shortened hours)": "Sukkot-Zwischenfeiertag (verkürzte Handelszeit)",
     "Simchat Torah Eve": "Vorabend von Simchat Tora",
-    "Knesset Election Day": "Knesset-Wahltag"
+    "Knesset Election Day": "Knesset-Wahltag",
+    "Hari Raya Puasa": "Hari Raya Puasa (Fest des Fastenbrechens)",
+    "Vesak Day": "Vesak",
+    "Deepavali": "Deepavali (Diwali)"
   },
   "sessions": {
     "Closing session": "Schlusssession",

@@ -129,7 +129,10 @@
     "Sukkoth Eve": "Vigilia di Sukkot",
     "Sukkoth interim day (shortened hours)": "Giorno intermedio di Sukkot (orario ridotto)",
     "Simchat Torah Eve": "Vigilia di Simchat Torah",
-    "Knesset Election Day": "Giorno delle elezioni della Knesset"
+    "Knesset Election Day": "Giorno delle elezioni della Knesset",
+    "Hari Raya Puasa": "Hari Raya Puasa (fine del Ramadan)",
+    "Vesak Day": "Vesak",
+    "Deepavali": "Deepavali (Diwali)"
   },
   "sessions": {
     "Closing session": "Sessione di chiusura",
