@@ -145,8 +145,15 @@ describe('weekends, holidays and status', () => {
   it('flags years without an official holiday list', () => {
     expect(daySchedule(ex('euronext-paris'), '2028-03-01').holidaysUnknown).toBe(true);
     expect(daySchedule(ex('euronext-paris'), '2026-03-02').holidaysUnknown).toBe(false);
-    expect(daySchedule(ex('sgx'), '2027-03-01').holidaysUnknown).toBe(true);
+    expect(daySchedule(ex('sgx'), '2028-03-01').holidaysUnknown).toBe(true);
+    expect(daySchedule(ex('sgx'), '2027-03-01').holidaysUnknown).toBe(false);
     expect(daySchedule(ex('sgx'), '2026-10-13').holidaysUnknown).toBe(false);
+  });
+  it('uses the 2027 Singapore list: a holiday and a half day', () => {
+    expect(daySchedule(ex('sgx'), '2027-03-10').kind).toBe('holiday'); // Hari Raya Puasa
+    const eve = daySchedule(ex('sgx'), '2027-02-05'); // eve of Chinese New Year
+    expect(eve.kind).toBe('trading');
+    expect(eve.holiday?.earlyClose).toBe('12:00');
   });
   it('stops at the end of confirmed hours', () => {
     expect(daySchedule(ex('b3'), '2027-03-15').kind).toBe('hours-unconfirmed');
