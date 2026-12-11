@@ -21,6 +21,8 @@ Todas las advertencias de la FMA terminan con el mismo recordatorio: quien ofrec
 
 La FMA publica **advertencias** sobre los proveedores que no están autorizados a ofrecer sus servicios en Austria. Cada advertencia da el nombre del proveedor y la dirección web y los datos de contacto que usa, e indica qué actividades reguladas **no** puede ejercer. Cada semana aparecen advertencias nuevas. Una advertencia significa: no hagas negocios con ese proveedor.
 
+![La base de datos de empresas de la FMA muestra quién está autorizado y para qué servicios; la lista de advertencias nombra a los proveedores sobre los que la FMA ha advertido. Un proveedor que no figura en ninguna lista tampoco está autorizado, solo que aún no hay advertencia, porque cada semana aparecen advertencias nuevas](../../../../lessons/T/img/fma-two-lists.svg)
+
 > [!TIP] La app de la FMA
 > La FMA ofrece una app gratuita con acceso a su base de datos de empresas y aviso inmediato de las nuevas advertencias.
 

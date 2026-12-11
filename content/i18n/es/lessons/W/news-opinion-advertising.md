@@ -15,6 +15,8 @@ translatedFrom: 2026-10-14
 
 Los cuatro pueden ser útiles, pero deberías saber cuál estás leyendo.
 
+![Tres textos ficticios sobre la misma acción: una noticia con hechos y una fuente, un comentario con una opinión y una previsión, y un contenido pagado con la etiqueta Werbung y una llamada a actuar. Las comunicaciones publicitarias vienen del propio proveedor y deben ser claramente identificables](../../../../lessons/W/img/three-texts-same-share.svg)
+
 ## Lo que exige la ley austriaca
 
 > [!AUSTRIA] Identificar el contenido pagado

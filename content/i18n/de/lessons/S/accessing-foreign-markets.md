@@ -6,6 +6,8 @@ translatedFrom: 2026-10-12
 
 Österreichische Anleger können Aktien aus fast allen Ländern kaufen. Die Frage ist, **wie**, denn der Weg wirkt sich auf Kosten, Währung, Handelszeiten und Steuern aus.
 
+![Vier Wege von Anlegern in Euro zu Aktien im Ausland: direkt an der ausländischen Börse, mit deren Zeiten, Währung und Gebühren; in Wien oder anderswo in Europa, in Euro und zu europäischen Zeiten, aber mit möglicherweise breiteren Spreads; Hinterlegungsscheine wie ADRs und GDRs, oft in US-Dollar; und Fonds oder ETFs mit vielen ausländischen Aktien in einem Produkt](../../../../lessons/S/img/four-routes-abroad.svg)
+
 ## 1. Direkt an der ausländischen Börse
 
 Viele Broker können deinen Auftrag an Börsen wie New York, London oder Tokio weiterleiten.

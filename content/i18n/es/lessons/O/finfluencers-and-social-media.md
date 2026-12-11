@@ -25,6 +25,8 @@ En su información de enero de 2025 sobre los finfluencers, la FMA aconseja comp
 >
 > Tres preguntas sin respuesta son motivo suficiente para esperar. Antes de darte de alta en ningún sitio, comprueba el proveedor en la base de datos de empresas de la FMA (categoría T).
 
+![Una publicación inventada dice: convertí 1000 € en 10.000 € con esta app, usa mi enlace y llévate una acción gratis. Las tres preguntas de la FMA: quién está detrás (no menciona formación ni experiencia), si hay un interés económico (el enlace da una comisión por registro) y si es creíble (multiplicar por diez no dice nada del riesgo). Tres preguntas abiertas bastan para esperar](../../../../lessons/O/img/finfluencer-three-questions.svg)
+
 ## Por qué las redes sociales amplifican los sesgos
 
 Las redes sociales combinan varios sesgos de esta categoría:

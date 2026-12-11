@@ -16,6 +16,8 @@ sources:
 
 Opening a securities account involves more paperwork than opening a social media account, and for good reasons.
 
+![Opening a broker account in three steps: proving who you are with an ID document, address and tax residence, sometimes your job and where your money comes from; questions about you, a suitability assessment when you get advice or an appropriateness assessment without advice, which leads to a warning if a product does not fit; then agreements such as terms, price list, order execution information and key information documents. Answer honestly: your answers decide which warnings you see](./img/account-opening-steps.svg)
+
 ## Step 1: proving who you are (KYC)
 
 Brokers must **"know their customer" (KYC)**: verify your identity, usually with an ID document and sometimes a video call or a bank transfer from an account in your name. This is required by anti-money-laundering rules and helps prevent fraud and identity theft. In the US, for example, FINRA's know-your-customer rule requires firms to use reasonable diligence to know the essential facts about every customer when opening and maintaining an account.

@@ -15,6 +15,8 @@ translatedFrom: 2026-10-14
 
 Tutti e quattro possono essere utili, ma dovresti sapere quale stai leggendo.
 
+![Tre testi inventati sulla stessa azione: una notizia con fatti e una fonte, un commento con un'opinione e una previsione e un contenuto a pagamento con l'etichetta Werbung e un invito ad agire. Le comunicazioni di marketing vengono dal fornitore stesso e devono essere chiaramente riconoscibili](../../../../lessons/W/img/three-texts-same-share.svg)
+
 ## Che cosa richiede la legge austriaca
 
 > [!AUSTRIA] Contrassegnare i contenuti a pagamento

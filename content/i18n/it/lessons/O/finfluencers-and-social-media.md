@@ -25,6 +25,8 @@ Nelle sue informazioni sui finfluencer del gennaio 2025, la FMA consiglia di ver
 >
 > Tre domande senza risposta sono un motivo sufficiente per aspettare. Prima di iscriverti da qualche parte, controlla il fornitore nella banca dati delle imprese della FMA (categoria T).
 
+![Un post inventato dice: ho trasformato 1000 € in 10.000 € con questa app, usa il mio link e ricevi un'azione gratis. Le tre domande della FMA: chi c'è dietro (nessuna formazione o esperienza indicata), c'è un interesse economico (il link frutta una commissione per iscrizione) e quanto è credibile (un guadagno di dieci volte non dice nulla sul rischio). Tre domande aperte bastano per aspettare](../../../../lessons/O/img/finfluencer-three-questions.svg)
+
 ## Perché i social media amplificano i bias
 
 I social media combinano diversi bias di questa categoria:

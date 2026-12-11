@@ -27,6 +27,8 @@ sources:
 
 All four can be useful, but you should know which one you're reading.
 
+![Three fictional texts about the same share: a news report with facts and a source, a commentary with an opinion and a forecast, and paid content labelled Werbung with a call to action. Marketing communications come from the provider itself and must be clearly identifiable](./img/three-texts-same-share.svg)
+
 ## What Austrian law requires
 
 > [!AUSTRIA] Labelling paid content

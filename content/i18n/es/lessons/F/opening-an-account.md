@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Abrir una cuenta de valores lleva más papeleo que abrir una cuenta en una red social, y por buenas razones.
 
+![Abrir una cuenta en un bróker en tres pasos: demostrar quién eres con un documento de identidad, domicilio y residencia fiscal, a veces tu profesión y el origen de tu dinero; preguntas sobre ti, una evaluación de idoneidad si recibes asesoramiento o de conveniencia sin asesoramiento, que lleva a una advertencia si un producto no encaja; después, contratos como condiciones generales, lista de precios, información sobre la ejecución de órdenes y documentos de datos fundamentales. Responde con sinceridad: tus respuestas deciden qué advertencias ves](../../../../lessons/F/img/account-opening-steps.svg)
+
 ## Paso 1: demostrar quién eres (KYC)
 
 Los brókeres deben **«conocer a su cliente» (KYC, know your customer)**: verificar tu identidad, normalmente con un documento de identidad y a veces con una videollamada o una transferencia desde una cuenta a tu nombre. Lo exigen las normas contra el blanqueo de capitales y ayuda a prevenir el fraude y la suplantación de identidad. En EE. UU., por ejemplo, la norma de FINRA sobre conocer al cliente exige a las empresas una diligencia razonable para conocer los datos esenciales de cada cliente al abrir y mantener una cuenta.

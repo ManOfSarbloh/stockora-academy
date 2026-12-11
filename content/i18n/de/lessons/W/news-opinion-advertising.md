@@ -15,6 +15,8 @@ translatedFrom: 2026-10-14
 
 Alle vier können nützlich sein, aber du solltest wissen, welche du gerade liest.
 
+![Drei erfundene Texte über dieselbe Aktie: eine Nachricht mit Fakten und Quelle, ein Kommentar mit Meinung und Prognose und ein bezahlter Inhalt mit der Kennzeichnung Werbung und einem Aufruf zum Handeln. Marketingmitteilungen kommen vom Anbieter selbst und müssen klar erkennbar sein](../../../../lessons/W/img/three-texts-same-share.svg)
+
 ## Was das österreichische Recht verlangt
 
 > [!AUSTRIA] Kennzeichnung bezahlter Inhalte

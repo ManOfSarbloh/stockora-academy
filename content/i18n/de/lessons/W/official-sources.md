@@ -27,6 +27,8 @@ Das meiste, was du über ein Unternehmen oder die Wirtschaft liest, ist aus zwei
 >
 > In der Meldung steht vielleicht „schlägt vor“, wo die Schlagzeile „erhöht“ sagt.
 
+![Eine erfundene Schlagzeile prüfen: Eine Nachrichtenseite schreibt, Alpenrad erhöhe die Dividende um 50 %, die eigene Mitteilung des Unternehmens sagt, es schlage die Erhöhung vor, und die Hauptversammlung entscheidet. Die Originalinformation liegt bei den Unternehmen (Investor-Relations-Seite, OAM der OeKB, SEC EDGAR), bei der FMA (Unternehmensdatenbank und Warnliste), bei Statistikämtern und Zentralbanken (Statistik Austria, Eurostat, EZB) und in den Rechtsdatenbanken RIS und EUR-Lex](../../../../lessons/W/img/headline-to-original.svg)
+
 ## Einen Anbieter prüfen
 
 - Die **Unternehmensdatenbank der FMA** zeigt, welche Unternehmen eine österreichische Konzession haben und was sie dürfen.

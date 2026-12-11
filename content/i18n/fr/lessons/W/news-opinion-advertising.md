@@ -15,6 +15,8 @@ translatedFrom: 2026-10-14
 
 Les quatre peuvent être utiles, mais vous devez savoir lequel vous lisez.
 
+![Trois textes fictifs sur la même action : une information avec des faits et une source, un commentaire avec une opinion et une prévision, et un contenu payé portant la mention Werbung et un appel à agir. Les communications publicitaires viennent du prestataire lui-même et doivent être clairement identifiables](../../../../lessons/W/img/three-texts-same-share.svg)
+
 ## Ce qu'exige le droit autrichien
 
 > [!AUSTRIA] Signaler les contenus payés

@@ -37,6 +37,8 @@ In its January 2025 information on finfluencers, the FMA advises checking, befor
 >
 > Three open questions are reason enough to wait. Before signing up anywhere, check the provider in the FMA's company database (Category T).
 
+![A made-up post says: I turned €1,000 into €10,000 with this app, use my link and get a free share. The FMA’s three questions: who is behind it (no training or experience mentioned), is there a financial interest (the link earns a commission per sign-up) and how credible is it (a tenfold gain says nothing about the risk). Three open questions are reason enough to wait](./img/finfluencer-three-questions.svg)
+
 ## Why social media amplifies biases
 
 Social media combines several biases from this category:

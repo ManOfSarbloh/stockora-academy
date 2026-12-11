@@ -18,6 +18,8 @@ sources:
 
 Austrian investors can buy shares from almost anywhere. The question is **how**, because the route affects costs, currency, trading hours and taxes.
 
+![Four routes from an investor in euros to shares abroad: directly on the foreign exchange, with its hours, currency and fees; in Vienna or elsewhere in Europe, in euros and European hours but with possibly wider spreads; depositary receipts such as ADRs and GDRs, often in US dollars; and funds or ETFs holding many foreign shares in one product](./img/four-routes-abroad.svg)
+
 ## 1. Directly on the foreign exchange
 
 Many brokers can route your order to exchanges such as New York, London or Tokyo.

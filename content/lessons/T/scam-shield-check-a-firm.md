@@ -39,6 +39,8 @@ Every FMA warning ends with the same reminder: anyone who offers banking, financ
 
 The FMA publishes **warnings** about providers that are not authorised to offer their services in Austria. Each warning names the provider and the web address and contact details it uses, and states which regulated activities it is **not** allowed to carry out. New warnings appear every week. A warning means: do not do business with that provider.
 
+![The FMA company database shows who is authorised and for which services; the warning list names providers the FMA has warned about. A provider in neither list is not authorised either, just not warned about yet, because new warnings appear every week](./img/fma-two-lists.svg)
+
 > [!TIP] The FMA app
 > The FMA offers a free app with access to its company database and immediate notification of new warnings.
 

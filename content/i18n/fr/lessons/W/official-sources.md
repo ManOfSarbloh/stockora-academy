@@ -27,6 +27,8 @@ La plupart de ce que vous lisez sur une entreprise ou sur l'économie est de sec
 >
 > Le communiqué dit peut-être « propose » là où le titre dit « augmente ».
 
+![Vérifier un titre fictif : un site d’information écrit qu’Alpenrad relève son dividende de 50 %, le communiqué de la société dit qu’elle propose la hausse, et l’assemblée générale décide. L’information d’origine se trouve chez les sociétés (site investisseurs, OAM de l’OeKB, SEC EDGAR), à la FMA (base de données et mises en garde), chez les instituts statistiques et les banques centrales (Statistik Austria, Eurostat, BCE) et dans les bases juridiques RIS et EUR-Lex](../../../../lessons/W/img/headline-to-original.svg)
+
 ## Vérifier un prestataire
 
 - La **base de données des entreprises de la FMA** indique quelles entreprises détiennent un agrément autrichien et ce qu'elles ont le droit de faire.

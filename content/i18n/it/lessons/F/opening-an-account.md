@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Aprire un conto titoli richiede più pratiche burocratiche che aprire un profilo su un social network, e per buoni motivi.
 
+![Aprire un conto presso un broker in tre passi: dimostrare chi sei con un documento d'identità, indirizzo e residenza fiscale, a volte il lavoro e la provenienza del denaro; domande su di te, una valutazione di adeguatezza con consulenza o di appropriatezza senza consulenza, che porta a un avviso se un prodotto non è adatto; poi contratti come condizioni generali, listino prezzi, informazioni sull'esecuzione degli ordini e documenti contenenti le informazioni chiave. Rispondi con sincerità: le tue risposte decidono quali avvisi vedi](../../../../lessons/F/img/account-opening-steps.svg)
+
 ## Passo 1: dimostrare chi sei (KYC)
 
 I broker devono «conoscere il cliente» (**adeguata verifica della clientela**, KYC): verificare la tua identità, di solito con un documento e a volte con una videochiamata o un bonifico da un conto intestato a te. Lo impongono le norme antiriciclaggio, e aiuta a prevenire frodi e furti d'identità. Negli Stati Uniti, per esempio, la regola know-your-customer della FINRA impone alle imprese di usare una ragionevole diligenza per conoscere i fatti essenziali di ogni cliente all'apertura e durante la tenuta del conto.

@@ -25,6 +25,8 @@ In ihrer Information zu Finfluencern vom Jänner 2025 rät die FMA, vor dem Befo
 >
 > Drei offene Fragen sind Grund genug zu warten. Prüfe vor jeder Anmeldung den Anbieter in der Unternehmensdatenbank der FMA (Kategorie T).
 
+![Ein erfundener Beitrag sagt: Ich habe aus € 1.000 mit dieser App € 10.000 gemacht, nutze meinen Link und hol dir eine Gratis-Aktie. Die drei Fragen der FMA: Wer steckt dahinter (keine Ausbildung oder Erfahrung genannt), gibt es ein finanzielles Interesse (der Link bringt eine Provision pro Anmeldung) und wie glaubwürdig ist das (ein Verzehnfachen sagt nichts über das Risiko). Drei offene Fragen sind Grund genug, abzuwarten](../../../../lessons/O/img/finfluencer-three-questions.svg)
+
 ## Warum soziale Medien Verzerrungen verstärken
 
 Soziale Medien verbinden mehrere Verzerrungen aus dieser Kategorie:

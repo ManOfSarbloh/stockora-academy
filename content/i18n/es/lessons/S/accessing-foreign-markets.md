@@ -6,6 +6,8 @@ translatedFrom: 2026-10-12
 
 Los inversores austriacos pueden comprar acciones de casi cualquier lugar. La cuestión es **cómo**, porque la vía afecta a los costes, la divisa, el horario de negociación y los impuestos.
 
+![Cuatro vías de un inversor en euros hacia acciones extranjeras: directamente en la bolsa extranjera, con su horario, su divisa y sus comisiones; en Viena u otro lugar de Europa, en euros y en horario europeo pero quizá con diferenciales mayores; certificados de depósito como ADR y GDR, a menudo en dólares; y fondos o ETF con muchas acciones extranjeras en un solo producto](../../../../lessons/S/img/four-routes-abroad.svg)
+
 ## 1. Directamente en la bolsa extranjera
 
 Muchos brókeres pueden enviar tu orden a bolsas como las de Nueva York, Londres o Tokio.

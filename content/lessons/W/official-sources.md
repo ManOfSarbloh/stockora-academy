@@ -45,6 +45,8 @@ Most of what you read about a company or the economy is second-hand. A journalis
 >
 > The announcement may well say "proposes" where the headline says "raises".
 
+![Checking a fictional headline: a news site writes that Alpenrad raises its dividend by 50%, the company’s own announcement says it proposes the increase, and the general meeting decides. The original information lives with companies (investor relations site, the OeKB’s OAM, SEC EDGAR), the FMA (company database and warning list), statistics offices and central banks (Statistik Austria, Eurostat, ECB) and the law databases RIS and EUR-Lex](./img/headline-to-original.svg)
+
 ## Checking a provider
 
 - The **FMA company database** shows which companies hold an Austrian licence and what they may do.

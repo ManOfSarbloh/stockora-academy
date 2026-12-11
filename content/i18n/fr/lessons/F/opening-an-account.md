@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Ouvrir un compte-titres demande plus de formalités qu'ouvrir un compte sur un réseau social, et pour de bonnes raisons.
 
+![Ouvrir un compte chez un courtier en trois étapes : prouver qui vous êtes avec une pièce d’identité, votre adresse et votre résidence fiscale, parfois votre métier et l’origine de votre argent ; des questions sur vous, une évaluation de l’adéquation avec conseil ou du caractère approprié sans conseil, qui mène à un avertissement si un produit ne convient pas ; puis des contrats comme les conditions générales, la grille tarifaire, l’exécution des ordres et les documents d’informations clés. Répondez honnêtement : vos réponses décident des avertissements que vous voyez](../../../../lessons/F/img/account-opening-steps.svg)
+
 ## Étape 1 : prouver qui vous êtes (KYC)
 
 Les courtiers doivent « connaître leur client » (**connaissance du client, KYC**) : vérifier votre identité, généralement avec une pièce d'identité, et parfois par un appel vidéo ou un virement depuis un compte à votre nom. C'est exigé par les règles de lutte contre le blanchiment et aide à prévenir la fraude et l'usurpation d'identité. Aux États-Unis, par exemple, la règle « know your customer » de la FINRA impose aux sociétés de faire preuve d'une diligence raisonnable pour connaître les faits essentiels concernant chaque client, à l'ouverture et pendant la tenue du compte.

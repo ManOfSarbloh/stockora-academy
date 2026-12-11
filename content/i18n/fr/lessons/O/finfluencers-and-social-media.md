@@ -25,6 +25,8 @@ Dans ses informations de janvier 2025 sur les finfluenceurs, la FMA conseille de
 >
 > Trois questions sans réponse suffisent pour attendre. Avant de vous inscrire où que ce soit, vérifiez le prestataire dans la base de données des entreprises de la FMA (catégorie T).
 
+![Une publication inventée dit : j’ai transformé 1 000 € en 10 000 € avec cette appli, utilisez mon lien et recevez une action gratuite. Les trois questions de la FMA : qui est derrière (aucune formation ni expérience mentionnée), y a-t-il un intérêt financier (le lien rapporte une commission par inscription) et est-ce crédible (un gain multiplié par dix ne dit rien du risque). Trois questions sans réponse suffisent pour attendre](../../../../lessons/O/img/finfluencer-three-questions.svg)
+
 ## Pourquoi les réseaux sociaux amplifient les biais
 
 Les réseaux sociaux combinent plusieurs biais de cette catégorie :

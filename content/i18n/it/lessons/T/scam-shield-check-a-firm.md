@@ -21,6 +21,8 @@ Ogni avviso della FMA si chiude con lo stesso promemoria: chiunque offra in Aust
 
 La FMA pubblica **avvisi** sui fornitori che non sono autorizzati a offrire i propri servizi in Austria. Ogni avviso indica il fornitore e l'indirizzo web e i recapiti che usa, e precisa quali attività regolamentate **non** è autorizzato a svolgere. Nuovi avvisi compaiono ogni settimana. Un avviso significa: non fare affari con quel fornitore.
 
+![La banca dati delle imprese della FMA mostra chi è autorizzato e per quali servizi; l'elenco degli avvisi indica i fornitori su cui la FMA ha emesso un avviso. Un fornitore assente da entrambe le liste non è autorizzato nemmeno lui, solo non ancora segnalato, perché ogni settimana arrivano nuovi avvisi](../../../../lessons/T/img/fma-two-lists.svg)
+
 > [!TIP] L'app della FMA
 > La FMA offre un'app gratuita con accesso alla banca dati delle imprese e notifica immediata dei nuovi avvisi.
 

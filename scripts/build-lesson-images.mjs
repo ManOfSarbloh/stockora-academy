@@ -3719,4 +3719,152 @@ function write(topic, name, svg) {
   write('F', 'savings-plan-fees.svg', doc(W, H, b, 'A €1.50 fee per savings-plan purchase is 6% of a €25 monthly amount, 3% of €50, 1.5% of €100 and 0.3% of €500'));
 }
 
+// ---- T: the FMA's two lists (lesson: scam-shield-check-a-firm) ------------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const cards = [
+    ['Authorised firm', 'listed', 'not listed', ['Check which services', 'it is authorised for'], false],
+    ['Warned-about provider', 'not listed', 'listed', ['Stop: do not do', 'business with it'], false],
+    ['Unknown provider', 'not listed', 'not listed', ['Stop as well: not authorised,', 'just not warned about yet'], true],
+  ];
+  let b = T(40, 36, 'The FMA’s two lists answer different questions', { size: 16, weight: 700 });
+  cards.forEach(([h, db, wl, res, red], i) => {
+    const x = 24 + i * 242;
+    const y = 56;
+    b += R(x, y, 228, 196, C.white, { rx: 12, stroke: red ? C.red : C.light, sw: red ? 2 : 1.5 });
+    b += T(x + 16, y + 28, h, { size: 14, weight: 700, fill: red ? C.redText : C.text });
+    b += T(x + 16, y + 56, 'Company database', { size: 12, fill: C.muted }) + T(x + 16, y + 74, db, { size: 13, weight: 700 });
+    b += T(x + 16, y + 100, 'Warning list', { size: 12, fill: C.muted }) + T(x + 16, y + 118, wl, { size: 13, weight: 700 });
+    b += L(x + 16, y + 136, x + 212, y + 136, { stroke: C.grid, w: 1.5 });
+    res.forEach((s, j) => (b += T(x + 16, y + 160 + j * 18, s, { size: 12.5, weight: 700, fill: red ? C.redText : C.slate })));
+  });
+  b += T(24, 282, 'New warnings appear every week. Only the company database shows who is allowed to offer services.', { size: 12, fill: C.muted });
+  write('T', 'fma-two-lists.svg', doc(W, H, b, 'The FMA company database shows who is authorised and for which services; the warning list names providers the FMA has warned about. A provider in neither list is not authorised either, just not warned about yet, because new warnings appear every week'));
+}
+
+// ---- F: opening an account in three steps (lesson: opening-an-account) -----------------------------------
+{
+  const W = 760;
+  const H = 280;
+  const defs = arrowDef('oa', C.slate);
+  let b = T(40, 36, 'Opening a broker account in three steps', { size: 16, weight: 700 });
+  const side = (x, h, lines, w = 196) => {
+    let s = R(x, 56, w, 176, C.white, { rx: 12, stroke: C.light });
+    s += T(x + 14, 84, h, { size: 13, weight: 700 });
+    lines.forEach((l, j) => (s += T(x + 14, 110 + j * 20, l, { size: 12, fill: C.muted })));
+    return s;
+  };
+  b += side(24, '1. Who you are (KYC)', ['ID document', 'address and tax residence', 'sometimes: your job and', 'where your money comes from'], 202);
+  b += L(228, 144, 237, 144, { stroke: C.slate, w: 2, arrow: 'oa' });
+  b += R(240, 56, 280, 176, C.white, { rx: 12, stroke: C.light });
+  b += T(254, 84, '2. Questions about you', { size: 13, weight: 700 });
+  const sub = (y, h, a, c) => R(252, y, 256, 60, C.pale, { rx: 8 }) + T(264, y + 19, h, { size: 12.5, weight: 700 }) + T(264, y + 37, a, { size: 12, fill: C.muted }) + T(264, y + 53, c, { size: 12, fill: C.muted });
+  b += sub(98, 'With advice: suitability', 'knowledge, finances and goals', 'only suitable recommendations');
+  b += sub(164, 'Without advice: appropriateness', 'knowledge and experience', 'a warning if a product does not fit');
+  b += L(522, 144, 536, 144, { stroke: C.slate, w: 2, arrow: 'oa' });
+  b += side(540, '3. Agreements', ['terms and conditions', 'price list', 'how orders are executed', 'key information documents']);
+  b += T(24, 262, 'Answer honestly: your answers decide which warnings you see.', { size: 13, weight: 700, fill: C.redText });
+  write('F', 'account-opening-steps.svg', doc(W, H, b, 'Opening a broker account in three steps: proving who you are with an ID document, address and tax residence, sometimes your job and where your money comes from; questions about you, a suitability assessment when you get advice or an appropriateness assessment without advice, which leads to a warning if a product does not fit; then agreements such as terms, price list, order execution information and key information documents. Answer honestly: your answers decide which warnings you see', defs));
+}
+
+// ---- W: three texts about the same share (lesson: news-opinion-advertising) ------------------------------
+{
+  const W = 760;
+  const H = 304;
+  const cards = [
+    ['News report', ['“Alpenrad AG reported a 4%', 'rise in sales for the first', 'half, according to its', 'half-year report.”'], 'facts and a source', false],
+    ['Commentary', ['“In our view, Alpenrad is', 'undervalued and could', 'rise 30%.”'], 'an opinion and a forecast', false],
+    ['Paid content', ['“Discover Alpenrad’s growth', 'story: open a trading', 'account now and get', 'a bonus!”'], 'a label and a call to action', true],
+  ];
+  let b = T(40, 36, 'Three texts about the same share (fictional)', { size: 16, weight: 700 });
+  cards.forEach(([h, lines, sign, red], i) => {
+    const x = 24 + i * 242;
+    b += R(x, 56, 228, 192, C.white, { rx: 12, stroke: red ? C.red : C.light, sw: red ? 2 : 1.5 });
+    b += T(x + 16, 82, h, { size: 13.5, weight: 700, fill: red ? C.redText : C.text });
+    if (red) b += R(x + 16, 93, 70, 20, C.red, { rx: 10 }) + T(x + 51, 107, 'Werbung', { anchor: 'middle', size: 11.5, weight: 700, fill: C.white });
+    lines.forEach((l, j) => (b += T(x + 16, 132 + j * 19, l, { size: 12.5, italic: true })));
+    b += L(x + 16, 206, x + 212, 206, { stroke: C.grid, w: 1.5 });
+    b += T(x + 16, 230, sign, { size: 12, weight: 700, fill: red ? C.redText : C.slate });
+  });
+  b += T(24, 274, 'A fourth kind, marketing communication, comes from the provider itself.', { size: 12, fill: C.muted });
+  b += T(24, 292, 'Investment firms must make it clearly identifiable (§ 49 WAG 2018).', { size: 12, fill: C.muted });
+  write('W', 'three-texts-same-share.svg', doc(W, H, b, 'Three fictional texts about the same share: a news report with facts and a source, a commentary with an opinion and a forecast, and paid content labelled Werbung with a call to action. Marketing communications come from the provider itself and must be clearly identifiable'));
+}
+
+// ---- W: checking a headline against the original (lesson: official-sources) ------------------------------
+{
+  const W = 760;
+  const H = 330;
+  const defs = arrowDef('os', C.slate);
+  let b = T(40, 36, 'Checking a headline against the original (fictional)', { size: 16, weight: 700 });
+  b += box(24, 56, 224, 80, ['The headline', '“Alpenrad raises its', 'dividend by 50%”'], { fill: C.white });
+  b += L(250, 96, 264, 96, { stroke: C.slate, w: 2, arrow: 'os' });
+  b += box(268, 56, 224, 80, ['The company’s announcement', 'on its investor relations site:', '“proposes”'], { fill: C.white, stroke: C.red, titleFill: C.redText });
+  b += L(494, 96, 508, 96, { stroke: C.slate, w: 2, arrow: 'os' });
+  b += box(512, 56, 224, 80, ['The general meeting', 'decides whether the', 'dividend is paid'], { fill: C.white });
+  b += T(40, 170, 'Where the original information lives', { size: 14, weight: 700 });
+  const cols = [
+    ['Companies', ['investor relations site', 'OeKB (OAM) for Austrian', 'listed issuers', 'SEC EDGAR (US)']],
+    ['Providers', ['FMA company database', 'FMA warning list']],
+    ['Economic data', ['Statistik Austria', 'Eurostat', 'ECB']],
+    ['Laws', ['RIS (Austrian law)', 'EUR-Lex (EU law)']],
+  ];
+  const cw = [180, 200, 156, 164];
+  cols.forEach(([h, lines], i) => {
+    const x = 24 + cw.slice(0, i).reduce((a, v) => a + v + 4, 0);
+    b += R(x, 184, cw[i], 130, C.pale, { rx: 10 });
+    b += T(x + 14, 208, h, { size: 13, weight: 700 });
+    lines.forEach((l, j) => (b += T(x + 14, 232 + j * 19, l, { size: 12, fill: C.muted })));
+  });
+  write('W', 'headline-to-original.svg', doc(W, H, b, 'Checking a fictional headline: a news site writes that Alpenrad raises its dividend by 50%, the company’s own announcement says it proposes the increase, and the general meeting decides. The original information lives with companies (investor relations site, the OeKB’s OAM, SEC EDGAR), the FMA (company database and warning list), statistics offices and central banks (Statistik Austria, Eurostat, ECB) and the law databases RIS and EUR-Lex', defs));
+}
+
+// ---- S: four routes to a foreign share (lesson: accessing-foreign-markets) -------------------------------
+{
+  const W = 760;
+  const H = 336;
+  const defs = arrowDef('fr', C.slate);
+  const routes = [
+    ['1. Directly on the foreign exchange', 'the main market; its hours, currency and fees apply'],
+    ['2. In Vienna or elsewhere in Europe', 'in euros and European hours; spreads can be wider'],
+    ['3. Depositary receipts (ADRs, GDRs)', 'certificates for foreign shares, often in US dollars'],
+    ['4. Funds and ETFs', 'many foreign shares in one product'],
+  ];
+  let b = T(40, 36, 'Four routes to shares abroad', { size: 16, weight: 700 });
+  b += R(24, 146, 160, 76, C.white, { rx: 12, stroke: C.red, sw: 2 });
+  b += T(104, 178, 'You', { anchor: 'middle', size: 15, weight: 700, fill: C.redText }) + T(104, 198, 'investing in euros', { anchor: 'middle', size: 12, fill: C.muted });
+  routes.forEach(([h, s], i) => {
+    const y = 56 + i * 64;
+    b += R(240, y, 496, 54, C.pale, { rx: 10 });
+    b += T(256, y + 22, h, { size: 13, weight: 700 }) + T(256, y + 41, s, { size: 12, fill: C.muted });
+    b += P(`M186 184 C 212 184, 212 ${y + 27}, 236 ${y + 27}`, { stroke: C.slate, w: 1.8, arrow: 'fr' });
+  });
+  b += T(24, 324, 'Every route: other hours, costs, taxes and investor protection rules to check.', { size: 12, fill: C.muted });
+  write('S', 'four-routes-abroad.svg', doc(W, H, b, 'Four routes from an investor in euros to shares abroad: directly on the foreign exchange, with its hours, currency and fees; in Vienna or elsewhere in Europe, in euros and European hours but with possibly wider spreads; depositary receipts such as ADRs and GDRs, often in US dollars; and funds or ETFs holding many foreign shares in one product', defs));
+}
+
+// ---- O: the FMA's three questions on a finfluencer post (lesson: finfluencers-and-social-media) ---------
+{
+  const W = 760;
+  const H = 300;
+  let b = T(40, 36, 'The FMA’s three questions, applied to a post (made-up)', { size: 16, weight: 700 });
+  b += R(24, 56, 268, 208, C.white, { rx: 16, stroke: C.light });
+  b += `<circle cx="50" cy="84" r="14" fill="${C.light}"/>` + T(72, 89, '@creator', { size: 13, weight: 700 });
+  ['“I turned €1,000 into', '€10,000 with this app.'].forEach((l, j) => (b += T(40, 130 + j * 22, l, { size: 14, weight: 600 })));
+  ['Use my link and get', 'a free share!”'].forEach((l, j) => (b += T(40, 184 + j * 22, l, { size: 14, weight: 700, fill: C.redText })));
+  const qs = [
+    ['1. Who is behind it?', 'no training or experience mentioned', false],
+    ['2. A financial interest?', '“use my link”: a commission per sign-up', true],
+    ['3. How credible?', 'a tenfold gain says nothing about the risk', false],
+  ];
+  qs.forEach(([h, s, red], i) => {
+    const y = 56 + i * 72;
+    b += R(320, y, 416, 62, red ? C.white : C.pale, { rx: 10, stroke: red ? C.red : undefined, sw: 2 });
+    b += T(336, y + 25, h, { size: 13, weight: 700, fill: red ? C.redText : C.text }) + T(336, y + 45, s, { size: 12, fill: C.muted });
+  });
+  b += T(24, 288, 'Three open questions are reason enough to wait.', { size: 12.5, weight: 700, fill: C.slate });
+  write('O', 'finfluencer-three-questions.svg', doc(W, H, b, 'A made-up post says: I turned €1,000 into €10,000 with this app, use my link and get a free share. The FMA’s three questions: who is behind it (no training or experience mentioned), is there a financial interest (the link earns a commission per sign-up) and how credible is it (a tenfold gain says nothing about the risk). Three open questions are reason enough to wait'));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

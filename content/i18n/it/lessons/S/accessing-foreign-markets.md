@@ -6,6 +6,8 @@ translatedFrom: 2026-10-12
 
 Chi investe dall'Austria può comprare azioni di quasi ogni parte del mondo. La domanda è **come**, perché la strada scelta incide su costi, valuta, orari di negoziazione e imposte.
 
+![Quattro strade per chi investe in euro verso le azioni estere: direttamente sulla borsa estera, con i suoi orari, la valuta e le commissioni; a Vienna o altrove in Europa, in euro e in orari europei ma con spread forse più ampi; certificati di deposito come ADR e GDR, spesso in dollari; e fondi o ETF con molte azioni estere in un unico prodotto](../../../../lessons/S/img/four-routes-abroad.svg)
+
 ## 1. Direttamente sulla Borsa estera
 
 Molti broker possono inviare il tuo ordine a Borse come New York, Londra o Tokyo.

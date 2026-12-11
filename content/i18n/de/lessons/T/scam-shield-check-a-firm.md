@@ -21,6 +21,8 @@ Jede Warnung der FMA endet mit demselben Hinweis: Wer in Österreich Bank-, Fina
 
 Die FMA veröffentlicht **Warnungen** über Anbieter, die ihre Dienstleistungen in Österreich nicht anbieten dürfen. Jede Warnung nennt den Anbieter und die verwendete Webadresse und Kontaktdaten und gibt an, welche konzessionspflichtigen Tätigkeiten er **nicht** ausüben darf. Jede Woche kommen neue Warnungen dazu. Eine Warnung heißt: Mach keine Geschäfte mit diesem Anbieter.
 
+![Die Unternehmensdatenbank der FMA zeigt, wer zugelassen ist und für welche Dienste; die Warnliste nennt Anbieter, vor denen die FMA gewarnt hat. Ein Anbieter, der in keiner Liste steht, ist ebenfalls nicht zugelassen, nur noch nicht gewarnt, denn jede Woche kommen neue Warnungen dazu](../../../../lessons/T/img/fma-two-lists.svg)
+
 > [!TIP] Die FMA-App
 > Die FMA bietet eine kostenlose App mit Zugriff auf ihre Unternehmensdatenbank und sofortiger Benachrichtigung bei neuen Warnungen.
 

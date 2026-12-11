@@ -764,6 +764,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Translations | About 150 new strings in the lessons' terms (Depotbank and Zentralverwahrer, Optionsschein, Altvermögen and Neuvermögen, Bankenschlichtung kept as the name in every language). Checked in all four languages; long labels were shortened |
 | Still without pictures | 14 intermediate lessons (mostly behaviour and Chart School routines), 1 advanced (high-frequency trading) and 15 beginner lessons, where a drawing would add little to the text |
 
+## Pictures for 6 more beginner lessons (2026-12-12)
+
+| Topic | Decision |
+|---|---|
+| Lessons | scam-shield-check-a-firm (the FMA's two lists: a provider in neither list is not authorised either, just not warned about yet), opening-an-account (KYC, suitability or appropriateness questions, agreements), news-opinion-advertising (the lesson's three fictional Alpenrad texts, with the "Werbung" label), official-sources (checking the "raises" headline against "proposes" in the company's announcement, and where the originals live), accessing-foreign-markets (four routes), finfluencers-and-social-media (the FMA's three questions on the lesson's made-up post) |
+| Content | Only what each lesson says; no warned firm is named. Red marks the click: the provider in neither list, honest answers, the paid label, "proposes", you as the investor, the affiliate link |
+| Translations | 110 new strings. Terms follow the lessons: Italian uses "fornitore" for provider as its lessons do; the label "Werbung" stays German in every language because it is the Austrian legal label. Every text was checked against its card edges in all five languages |
+| Still without pictures | 24 lessons: 14 intermediate (behaviour, Chart School routines, insider dealing, market manipulation), 1 advanced (high-frequency trading) and 9 beginner |
+
 ## Fifteen more lessons suggest a video (2026-12-09)
 
 | Topic | Decision |

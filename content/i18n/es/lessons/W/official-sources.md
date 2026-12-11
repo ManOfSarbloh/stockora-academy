@@ -27,6 +27,8 @@ Casi todo lo que lees sobre una empresa o sobre la economía es de segunda mano.
 >
 > Es posible que el anuncio diga «propone» donde el titular dice «sube».
 
+![Comprobar un titular ficticio: una web de noticias escribe que Alpenrad sube su dividendo un 50 %, el propio anuncio de la empresa dice que propone el aumento y la junta general decide. La información original está en las empresas (web para inversores, OAM de la OeKB, SEC EDGAR), en la FMA (base de empresas y lista de advertencias), en las oficinas de estadística y los bancos centrales (Statistik Austria, Eurostat, BCE) y en las bases legales RIS y EUR-Lex](../../../../lessons/W/img/headline-to-original.svg)
+
 ## Comprobar a un proveedor
 
 - La **base de datos de empresas de la FMA** muestra qué empresas tienen licencia austriaca y qué pueden hacer.

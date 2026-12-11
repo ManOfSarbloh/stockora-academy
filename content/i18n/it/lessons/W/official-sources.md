@@ -27,6 +27,8 @@ La maggior parte di ciò che leggi su una società o sull'economia è di seconda
 >
 > Il comunicato potrebbe dire «propone» dove il titolo dice «aumenta».
 
+![Verificare un titolo inventato: un sito di notizie scrive che Alpenrad alza il dividendo del 50%, il comunicato della società dice che propone l'aumento e l'assemblea decide. L'informazione originale si trova presso le società (sito per gli investitori, OAM dell'OeKB, SEC EDGAR), la FMA (banca dati delle imprese ed elenco degli avvisi), gli istituti di statistica e le banche centrali (Statistik Austria, Eurostat, BCE) e le banche dati giuridiche RIS ed EUR-Lex](../../../../lessons/W/img/headline-to-original.svg)
+
 ## Verificare un fornitore
 
 - La **banca dati delle imprese della FMA** mostra quali società hanno una licenza austriaca e che cosa possono fare.

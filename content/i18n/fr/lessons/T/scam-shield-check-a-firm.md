@@ -21,6 +21,8 @@ Chaque mise en garde de la FMA se termine par le même rappel : quiconque propos
 
 La FMA publie des **mises en garde** sur les prestataires qui ne sont pas autorisés à proposer leurs services en Autriche. Chaque mise en garde cite le prestataire ainsi que l'adresse web et les coordonnées qu'il utilise, et précise les activités réglementées qu'il n'a **pas** le droit d'exercer. De nouvelles mises en garde paraissent chaque semaine. Une mise en garde signifie : ne faites pas affaire avec ce prestataire.
 
+![La base de données des sociétés de la FMA montre qui est agréé et pour quels services ; la liste des mises en garde nomme les prestataires visés par une mise en garde de la FMA. Un prestataire absent des deux listes n’est pas agréé non plus, simplement pas encore signalé, car de nouvelles mises en garde paraissent chaque semaine](../../../../lessons/T/img/fma-two-lists.svg)
+
 > [!TIP] L'application de la FMA
 > La FMA propose une application gratuite donnant accès à sa base de données des entreprises et signalant immédiatement les nouvelles mises en garde.
 

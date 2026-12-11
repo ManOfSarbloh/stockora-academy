@@ -6,6 +6,8 @@ translatedFrom: 2026-10-12
 
 Les investisseurs autrichiens peuvent acheter des actions de presque partout. La question est de savoir **comment**, car la voie choisie influe sur les coûts, la devise, les horaires de négociation et les impôts.
 
+![Quatre voies pour un investisseur en euros vers les actions étrangères : directement sur la Bourse étrangère, avec ses horaires, sa devise et ses frais ; à Vienne ou ailleurs en Europe, en euros et aux heures européennes mais avec des écarts parfois plus larges ; les certificats de dépôt comme les ADR et GDR, souvent en dollars ; et les fonds ou ETF qui réunissent de nombreuses actions étrangères dans un seul produit](../../../../lessons/S/img/four-routes-abroad.svg)
+
 ## 1. Directement sur la bourse étrangère
 
 Beaucoup de courtiers peuvent acheminer votre ordre vers des bourses comme New York, Londres ou Tokyo.

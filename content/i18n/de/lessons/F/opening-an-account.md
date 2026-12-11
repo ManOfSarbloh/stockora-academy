@@ -6,6 +6,8 @@ translatedFrom: 2026-10-11
 
 Ein Depot zu eröffnen ist mit mehr Papierkram verbunden als ein Social-Media-Konto, und das aus gutem Grund.
 
+![Ein Depot beim Broker in drei Schritten eröffnen: nachweisen, wer du bist, mit Ausweis, Adresse und Steuerland, manchmal Beruf und Herkunft des Geldes; Fragen zu dir, eine Geeignetheitsprüfung bei Beratung oder eine Angemessenheitsprüfung ohne Beratung, die zu einer Warnung führt, wenn ein Produkt nicht passt; dann Verträge wie Geschäftsbedingungen, Preisliste, Informationen zur Orderausführung und Basisinformationsblätter. Antworte ehrlich: Deine Antworten entscheiden, welche Warnungen du siehst](../../../../lessons/F/img/account-opening-steps.svg)
+
 ## Schritt 1: zeigen, wer du bist (KYC)
 
 Broker müssen **„ihre Kunden kennen“ (Know Your Customer, KYC)**: deine Identität prüfen, meist mit einem Ausweis und manchmal mit einem Videoanruf oder einer Überweisung von einem Konto auf deinen Namen. Das verlangen die Regeln gegen Geldwäsche, und es hilft gegen Betrug und Identitätsdiebstahl. In den USA zum Beispiel verlangt die Know-Your-Customer-Regel der FINRA, dass Firmen mit angemessener Sorgfalt die wesentlichen Fakten über jeden Kunden kennen, wenn sie ein Konto eröffnen und führen.
