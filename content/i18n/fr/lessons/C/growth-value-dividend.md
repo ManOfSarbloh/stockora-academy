@@ -31,6 +31,8 @@ Une autre façon courante de classer les actions est de regarder à quel point l
 >
 > Le bénéfice d'un constructeur automobile peut donc chuter fortement (cyclique), tandis que celui d'un fabricant de dentifrice change à peine (défensif).
 
+![Une illustration sans chiffres réels : le bénéfice d’un constructeur automobile, une valeur cyclique, est élevé en période favorable et chute nettement en récession, car on peut repousser l’achat d’une voiture neuve ; le bénéfice d’un fabricant de dentifrice, une valeur défensive, change à peine, car on continue d’acheter du dentifrice](../../../../lessons/C/img/cyclical-defensive.svg)
+
 ## Les styles ne sont pas des notes
 
 > [!MISTAKE] « Les valeurs décotées sont de bonnes affaires et les valeurs de croissance sont trop chères » (ou l'inverse)

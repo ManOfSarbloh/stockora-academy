@@ -27,6 +27,8 @@ Dazu kommen Geschäfte **„over the counter“ (OTC)**, also außerbörslich: d
 >
 > In jedem Fall besitzt du am Ende dieselbe Aktie. Der Handelsplatz beeinflusst Dinge wie den Preis, den du bekommst, die Gebühren und die Handelszeiten.
 
+![Deine Order, über deinen Broker erteilt, kann an einer Börse (einem geregelten Markt wie der Wiener Börse) ausgeführt werden, an einer Börse im Ausland, an der die Aktie ebenfalls notiert ist, auf einem multilateralen Handelssystem (MTF) oder außerbörslich, direkt mit einer Bank oder Handelsfirma. In jedem Fall besitzt du am Ende dieselbe Aktie; der Handelsplatz beeinflusst den Preis, den du bekommst, die Gebühren und die Handelszeiten](../../../../lessons/A/img/market-network.svg)
+
 ## „Der Markt“ als Zahl
 
 Wenn es heißt „der Markt ist um 1 % gestiegen“, ist meist ein **Aktienindex** gemeint: eine Zahl, die die Kurse einer ausgewählten Gruppe von Aktien abbildet, etwa der österreichische ATX oder der US-amerikanische S&P 500. Ein Index ist eine Zusammenfassung, kein Markt. Kategorie H erklärt, wie Indizes gebaut werden.

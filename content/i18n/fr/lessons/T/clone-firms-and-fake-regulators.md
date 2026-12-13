@@ -29,6 +29,8 @@ En février 2022, la FMA a averti que des fraudeurs se faisaient passer pour des
 
 Investor.gov prévient que les fraudeurs usurpent aussi l'identité de **véritables professionnels et sociétés de l'investissement**, et recommande de ne contacter une société que par les numéros de téléphone ou les sites figurant dans les registres officiels. La SEC a publié une série d'alertes sur les usurpateurs de l'identité de la SEC elle-même, de courtiers et de conseillers, ainsi que sur la fraude assistée par l'IA.
 
+![Deux chemins. S’ils vous contactent : le nom et l’inscription au registre d’une vraie société, copiés dans des registres publics, s’accompagnent de fausses coordonnées, leur propre site, téléphone et e-mail, et vous tombez sur l’escroc, la vraie société n’en sait rien. Si vous cherchez vous-même la société dans le registre officiel ou sur son site officiel et utilisez ces coordonnées, vous joignez la vraie société et pouvez demander si l’offre vient vraiment d’elle. Les vraies adresses e-mail de la FMA se terminent uniquement par @fma.gv.at](../../../../lessons/T/img/clone-firm-contacts.svg)
+
 > [!TIP] La règle d'or
 > Ne vous fiez jamais aux coordonnées que vous donne la personne qui vous contacte. Recherchez vous-même la société ou l'autorité, dans un registre officiel ou sur le site officiel, et contactez-la par ces canaux.
 

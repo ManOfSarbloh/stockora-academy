@@ -35,6 +35,8 @@ Pendant des siècles, les Bourses ont été des lieux physiques où les traders 
 > [!EXAMPLE]
 > Quand vous passez un ordre dans l'application de votre courtier, vous ne parlez pas directement à la Bourse. Votre courtier, qui est membre de la Bourse (ou travaille avec un membre), envoie votre ordre dans le système de la Bourse. Là, il attend dans le carnet d'ordres jusqu'à pouvoir être exécuté, ou il est exécuté immédiatement s'il existe un ordre correspondant.
 
+![Le parcours d’un ordre : vous passez un ordre dans l’appli de votre courtier ; votre courtier, membre de la Bourse ou passant par un membre, le transmet ; il attend dans le carnet d’ordres ou est exécuté aussitôt si un ordre correspondant s’y trouve ; le moteur d’appariement conclut l’échange selon des règles fixes, d’abord le meilleur prix, puis l’heure. Acheteurs et vendeurs fixent les prix par leurs ordres ; la Bourse gère les règles et les ordinateurs, publie les prix et les volumes et assure un marché ordonné](../../../../lessons/D/img/order-path.svg)
+
 > [!MISTAKE] « C'est la Bourse qui décide ce que vaut une action »
 > La Bourse fait fonctionner les règles et les ordinateurs. Les cours viennent des ordres des acheteurs et des vendeurs. Le rôle de la Bourse est de veiller à ce que ce processus soit équitable, ordonné et transparent.
 

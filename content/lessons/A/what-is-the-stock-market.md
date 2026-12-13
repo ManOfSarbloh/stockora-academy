@@ -39,6 +39,8 @@ In addition, some trades happen **"over the counter" (OTC)**: directly between t
 >
 > In each case, you end up owning the same share. The venue affects things like the price you get, the fees and the trading hours.
 
+![Your order, placed through your broker, can be executed on a stock exchange (a regulated market such as the Wiener Börse), on an exchange abroad where the share is also listed, on a multilateral trading facility (MTF) or over the counter, directly with a bank or trading firm. In each case you end up owning the same share; the venue affects the price you get, the fees and the trading hours](./img/market-network.svg)
+
 ## "The market" as a number
 
 When people say "the market went up 1%", they usually mean a **stock index**: a number that tracks the prices of a selected group of shares, such as Austria's ATX or the US S&P 500. An index is a summary, not a market itself. Category H explains how indexes are built.

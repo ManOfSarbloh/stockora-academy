@@ -29,6 +29,8 @@ Il comportamento gregario funziona anche al ribasso. Federal Reserve History des
 - **Paura di distinguersi:** sbagliare da soli sembra peggio che sbagliare insieme.
 - **Cascate informative:** ogni compratore vede altri comprare e lo considera una prova, anche se nessuno ha informazioni nuove.
 
+![Una cascata informativa inventata: una persona sente una dritta e compra; la successiva vede un compratore e compra, la successiva vede due compratori e compra, la successiva vede una folla e compra, e alla fine tu vedi una folla e temi di restare fuori. Nessuno lungo la strada ha informazioni nuove. Lo comprano tutti non è un motivo: scrivi il motivo prima di comprare e aspetta 48 ore prima di agire su una dritta calda](../../../../lessons/O/img/information-cascade.svg)
+
 ## Come resistere
 
 La FMA suggerisce di chiedersi in modo critico **perché** si preferisce in questo momento un determinato investimento e perché altri sembrano poco interessanti. Prendere coscienza di queste influenze può portare a investire meglio. Passi pratici:

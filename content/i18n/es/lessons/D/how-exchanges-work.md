@@ -35,6 +35,8 @@ Durante siglos, las bolsas fueron lugares físicos donde los operadores se reun�
 > [!EXAMPLE]
 > Cuando das una orden en la app de tu bróker, no hablas directamente con la bolsa. Tu bróker, que es miembro de la bolsa (o trabaja con uno), envía tu orden al sistema de la bolsa. Allí espera en el libro de órdenes hasta que puede casarse, o se ejecuta al momento si hay una orden que case con ella.
 
+![El camino de una orden: das una orden en la app de tu bróker; tu bróker, miembro de la bolsa o conectado a través de uno, la envía; espera en el libro de órdenes o se ejecuta al instante si hay una orden que encaje; el motor de casamiento cierra la operación con reglas fijas, primero el mejor precio, luego el tiempo. Compradores y vendedores fijan los precios con sus órdenes; la bolsa gestiona las reglas y los ordenadores, publica precios y volúmenes y mantiene una negociación ordenada](../../../../lessons/D/img/order-path.svg)
+
 > [!MISTAKE] «La bolsa decide lo que vale una acción»
 > La bolsa gestiona las reglas y los ordenadores. Los precios salen de las órdenes de compradores y vendedores. El trabajo de la bolsa es asegurarse de que ese proceso sea justo, ordenado y transparente.
 

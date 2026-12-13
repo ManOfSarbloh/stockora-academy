@@ -47,6 +47,8 @@ For centuries, exchanges were physical places where traders met and shouted orde
 > [!EXAMPLE]
 > When you place an order in your broker's app, you are not talking to the exchange directly. Your broker, which is a member of the exchange (or works with one), sends your order into the exchange's system. There it waits in the order book until it can be matched, or is executed immediately if there is a matching order.
 
+![An order’s path: you place an order in your broker’s app; your broker, a member of the exchange or working through one, sends it on; it waits in the order book or is executed at once if a matching order is there; the matching engine makes the trade by fixed rules, best price first, then time. Buyers and sellers set the prices with their orders; the exchange runs the rules and the computers, publishes prices and volumes and keeps trading orderly](./img/order-path.svg)
+
 > [!MISTAKE] "The exchange decides what a share is worth"
 > The exchange runs the rules and the computers. Prices come from the orders of buyers and sellers. The exchange's job is to make sure that process is fair, orderly and transparent.
 

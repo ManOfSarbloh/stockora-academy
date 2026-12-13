@@ -3867,4 +3867,152 @@ function write(topic, name, svg) {
   write('O', 'finfluencer-three-questions.svg', doc(W, H, b, 'A made-up post says: I turned €1,000 into €10,000 with this app, use my link and get a free share. The FMA’s three questions: who is behind it (no training or experience mentioned), is there a financial interest (the link earns a commission per sign-up) and how credible is it (a tenfold gain says nothing about the risk). Three open questions are reason enough to wait'));
 }
 
+// ---- A: one share, several places to trade it (lesson: what-is-the-stock-market) -------------------------
+{
+  const W = 760;
+  const H = 334;
+  const defs = arrowDef('mn', C.slate);
+  const venues = [
+    ['Stock exchange (regulated market)', 'for example the Wiener Börse'],
+    ['An exchange abroad', 'where the share is also listed'],
+    ['Multilateral trading facility (MTF)', 'many buyers and sellers, fixed rules'],
+    ['Over the counter (OTC)', 'directly with a bank or trading firm'],
+  ];
+  let b = T(40, 36, '“The stock market” is a network, not one place', { size: 16, weight: 700 });
+  b += R(24, 146, 148, 76, C.white, { rx: 12, stroke: C.light, sw: 1.5 });
+  b += T(98, 178, 'Your order', { anchor: 'middle', size: 14, weight: 700 }) + T(98, 198, 'through your broker', { anchor: 'middle', size: 12, fill: C.muted });
+  venues.forEach(([h, s], i) => {
+    const y = 56 + i * 64;
+    b += R(214, y, 330, 54, C.pale, { rx: 10 });
+    b += T(230, y + 22, h, { size: 13, weight: 700 }) + T(230, y + 41, s, { size: 12, fill: C.muted });
+    b += P(`M174 184 C 192 184, 192 ${y + 27}, 210 ${y + 27}`, { stroke: C.slate, w: 1.8, arrow: 'mn' });
+    b += P(`M546 ${y + 27} C 566 ${y + 27}, 566 184, 584 184`, { stroke: C.slate, w: 1.8, arrow: 'mn' });
+  });
+  b += R(588, 146, 148, 76, C.white, { rx: 12, stroke: C.red, sw: 2 });
+  b += T(662, 178, 'The same share', { anchor: 'middle', size: 14, weight: 700, fill: C.redText }) + T(662, 198, 'in your account', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(24, 322, 'The venue affects the price you get, the fees and the trading hours.', { size: 12, fill: C.muted });
+  write('A', 'market-network.svg', doc(W, H, b, 'Your order, placed through your broker, can be executed on a stock exchange (a regulated market such as the Wiener Börse), on an exchange abroad where the share is also listed, on a multilateral trading facility (MTF) or over the counter, directly with a bank or trading firm. In each case you end up owning the same share; the venue affects the price you get, the fees and the trading hours', defs));
+}
+
+// ---- D: an order's path to a trade (lesson: how-exchanges-work) --------------------------------------------
+{
+  const W = 760;
+  const H = 300;
+  const steps = [
+    ['1. You place an order in your broker’s app', 'you do not talk to the exchange directly'],
+    ['2. Your broker sends it to the exchange', 'as a member of the exchange, or through one'],
+    ['3. It waits in the order book', 'or is executed at once if a matching order is there'],
+    ['4. The matching engine makes the trade', 'by fixed rules: best price first, then time'],
+  ];
+  let b = T(40, 36, 'From your app to a trade', { size: 16, weight: 700 });
+  steps.forEach(([h, s], i) => {
+    const y = 56 + i * 58;
+    b += R(24, y, 404, 50, C.pale, { rx: 10 });
+    b += T(40, y + 21, h, { size: 13, weight: 700 }) + T(40, y + 39, s, { size: 12, fill: C.muted });
+  });
+  b += T(448, 72, 'Who sets the price?', { size: 14, weight: 700 });
+  b += R(448, 86, 288, 64, C.white, { rx: 10, stroke: C.red, sw: 2 });
+  b += T(464, 110, 'Buyers and sellers', { size: 13, weight: 700, fill: C.redText }) + T(464, 132, 'with their orders', { size: 12, fill: C.muted });
+  b += R(448, 162, 288, 118, C.white, { rx: 10, stroke: C.light, sw: 1.5 });
+  b += T(464, 186, 'The exchange', { size: 13, weight: 700 });
+  ['runs the rules and the computers', 'publishes prices and volumes', 'keeps trading orderly'].forEach((l, j) => (b += T(464, 210 + j * 20, l, { size: 12, fill: C.muted })));
+  write('D', 'order-path.svg', doc(W, H, b, 'An order’s path: you place an order in your broker’s app; your broker, a member of the exchange or working through one, sends it on; it waits in the order book or is executed at once if a matching order is there; the matching engine makes the trade by fixed rules, best price first, then time. Buyers and sellers set the prices with their orders; the exchange runs the rules and the computers, publishes prices and volumes and keeps trading orderly'));
+}
+
+// ---- C: cyclical and defensive profits (lesson: growth-value-dividend) -------------------------------------
+{
+  const W = 760;
+  const H = 304;
+  const panels = [
+    ['Car maker', 'cyclical: profit swings with the economy', [110, 34]],
+    ['Toothpaste maker', 'defensive: profit stays steadier', [96, 88]],
+  ];
+  let b = T(40, 36, 'Profit in good times and in a recession (illustration)', { size: 16, weight: 700 });
+  panels.forEach(([h, s, hs], i) => {
+    const x = 24 + i * 364;
+    b += R(x, 56, 348, 210, C.white, { rx: 12, stroke: C.light, sw: 1.5 });
+    b += T(x + 16, 84, h, { size: 14, weight: 700 }) + T(x + 16, 104, s, { size: 12, fill: C.muted });
+    b += L(x + 40, 236, x + 308, 236, { stroke: C.grid, w: 1.5 });
+    hs.forEach((v, j) => {
+      const cx = x + 110 + j * 128;
+      b += R(cx - 36, 236 - v, 72, v, j === 0 ? C.teal : C.light, { rx: 4 });
+      b += T(cx, 254, j === 0 ? 'good times' : 'recession', { anchor: 'middle', size: 12, fill: C.muted });
+    });
+  });
+  b += T(24, 290, 'Not real figures. In a recession, people may put off buying a new car, but they still buy toothpaste.', { size: 12, fill: C.muted });
+  write('C', 'cyclical-defensive.svg', doc(W, H, b, 'An illustration without real figures: a car maker’s profit, a cyclical stock, is high in good times and falls sharply in a recession, because people can put off buying a new car; a toothpaste maker’s profit, a defensive stock, barely changes, because people still buy toothpaste'));
+}
+
+// ---- T: who gave you the contact details? (lesson: clone-firms-and-fake-regulators) ------------------------
+{
+  const W = 760;
+  const H = 316;
+  const defs = arrowDef('cf', C.slate);
+  const rows = [
+    ['If they contact you', [['A genuine firm’s name', 'and register entry, copied', 'from public registers'], ['Fake contact details', 'their own website,', 'phone and email'], ['You reach the fraudster', 'the real firm knows', 'nothing about it']], 1],
+    ['If you look the firm up yourself', [['The official register', 'or the firm’s', 'official website'], ['Those contact details', 'phone, website or email', 'from the official source'], ['You reach the real firm', 'and can ask whether', 'the offer is really theirs']], -1],
+  ];
+  let b = T(40, 36, 'Who gave you the contact details?', { size: 16, weight: 700 });
+  rows.forEach(([label, boxes, red], r) => {
+    const y = 80 + r * 120;
+    b += T(24, y - 10, label, { size: 13, weight: 700, fill: C.slate });
+    boxes.forEach((lines, i) => {
+      const x = 24 + i * 244;
+      const isRed = i === red;
+      b += box(x, y, 224, 76, lines, { fill: isRed ? C.white : C.pale, stroke: isRed ? C.red : undefined, titleFill: isRed ? C.redText : undefined });
+      if (i < 2) b += L(x + 226, y + 38, x + 240, y + 38, { stroke: C.slate, w: 2, arrow: 'cf' });
+    });
+  });
+  b += T(24, 304, 'Genuine FMA email addresses end only in @fma.gv.at.', { size: 12, fill: C.muted });
+  write('T', 'clone-firm-contacts.svg', doc(W, H, b, 'Two paths. If they contact you: a genuine firm’s name and register entry, copied from public registers, come with fake contact details, their own website, phone and email, so you reach the fraudster and the real firm knows nothing about it. If you look the firm up yourself in the official register or on its official website and use those contact details, you reach the real firm and can ask whether the offer is really theirs. Genuine FMA email addresses end only in @fma.gv.at', defs));
+}
+
+// ---- T: act now, then expect a second wave (lesson: recovery-scams-and-what-to-do) -------------------------
+{
+  const W = 760;
+  const H = 300;
+  let b = T(40, 36, 'After a fraud: act now, and expect a second wave', { size: 16, weight: 700 });
+  b += R(24, 56, 336, 220, C.white, { rx: 12, stroke: C.light, sw: 1.5 });
+  b += T(40, 82, 'Right away (FMA)', { size: 14, weight: 700 });
+  ['1. Contact your own bank', '2. Report it to the police', '3. Report the profiles to the platforms'].forEach((l, j) => {
+    b += R(40, 96 + j * 44, 304, 36, C.pale, { rx: 8 }) + T(54, 119 + j * 44, l, { size: 13, weight: 600 });
+  });
+  b += T(40, 248, 'Also: stop all contact, send no more money,', { size: 12, fill: C.muted });
+  b += T(40, 266, 'keep evidence and secure your accounts.', { size: 12, fill: C.muted });
+  b += R(380, 56, 356, 220, C.white, { rx: 12, stroke: C.light, sw: 1.5 });
+  b += T(396, 82, 'Then: a “recovery” offer (made-up)', { size: 14, weight: 700 });
+  b += R(396, 96, 324, 112, C.pale, { rx: 10 });
+  ['“We are an international asset recovery', 'agency working with the FMA. We have', 'located your €25,000. To release it,', 'please pay a processing fee of €2,500.”'].forEach((l, j) => (b += T(410, 120 + j * 21, l, { size: 12, italic: true })));
+  b += T(396, 236, 'Never pay to get your money back.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(396, 258, 'Regulators do not charge victims fees.', { size: 12, fill: C.muted });
+  write('T', 'recovery-second-wave.svg', doc(W, H, b, 'After investment fraud, the FMA advises acting right away: contact your own bank, report it to the police and report the fraudsters’ profiles to the platforms; also stop all contact, send no more money, keep evidence and secure your accounts. Then expect a second wave, such as this made-up message: we are an international asset recovery agency working with the FMA, we have located your €25,000, to release it please pay a processing fee of €2,500. Never pay to get your money back: regulators do not charge victims fees'));
+}
+
+// ---- O: an information cascade (lesson: herding-and-fomo) --------------------------------------------------
+{
+  const W = 760;
+  const H = 344;
+  const people = [
+    ['hears a tip', 'and buys'],
+    ['sees one buyer', 'and buys'],
+    ['sees two buyers', 'and buys'],
+    ['sees a crowd', 'and buys'],
+    ['You see a crowd', 'and fear missing out'],
+  ];
+  let b = T(40, 36, 'An information cascade (made-up)', { size: 16, weight: 700 });
+  people.forEach(([a, c], i) => {
+    const cx = 84 + i * 140;
+    const base = 196 - i * 16;
+    const you = i === 4;
+    b += R(cx - 62, base, 124, 214 - base, C.pale, { rx: 6 });
+    b += `<circle cx="${cx}" cy="${base - 46}" r="11" fill="${you ? C.teal : C.light}"/>`;
+    b += R(cx - 15, base - 32, 30, 32, you ? C.teal : C.light, { rx: 10 });
+    b += T(cx, 236, a, { anchor: 'middle', size: 12.5, weight: you ? 700 : 500 }) + T(cx, 254, c, { anchor: 'middle', size: 12, fill: C.muted });
+  });
+  b += T(24, 286, 'Nobody along the way has new information.', { size: 13, weight: 700, fill: C.slate });
+  b += T(24, 312, '“Everyone is buying” is not a reason.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 332, 'Write down your reason before you buy, and wait 48 hours before acting on a hot tip.', { size: 12, fill: C.muted });
+  write('O', 'information-cascade.svg', doc(W, H, b, 'A made-up information cascade: one person hears a tip and buys; the next sees one buyer and buys, the next sees two buyers and buys, the next sees a crowd and buys, and finally you see a crowd and fear missing out. Nobody along the way has new information. Everyone is buying is not a reason: write down your reason before you buy, and wait 48 hours before acting on a hot tip'));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

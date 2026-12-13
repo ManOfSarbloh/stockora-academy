@@ -31,6 +31,8 @@ Eine weitere übliche Einteilung ist, wie stark das Geschäft von der Wirtschaft
 >
 > Der Gewinn eines Autoherstellers kann also stark fallen (zyklisch), während sich der Gewinn eines Zahnpastaherstellers kaum ändert (defensiv).
 
+![Eine Illustration ohne echte Zahlen: Der Gewinn eines Autoherstellers, einer zyklischen Aktie, ist in guten Zeiten hoch und fällt in einer Rezession stark, weil Menschen den Kauf eines neuen Autos aufschieben können; der Gewinn eines Zahnpastaherstellers, einer defensiven Aktie, ändert sich kaum, weil Menschen weiter Zahnpasta kaufen](../../../../lessons/C/img/cyclical-defensive.svg)
+
 ## Stile sind keine Noten
 
 > [!MISTAKE] „Value-Aktien sind Schnäppchen und Wachstumsaktien überteuert“ (oder umgekehrt)

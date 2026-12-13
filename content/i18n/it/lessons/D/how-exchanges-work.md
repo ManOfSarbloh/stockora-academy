@@ -35,6 +35,8 @@ Per secoli le Borse sono state luoghi fisici in cui gli operatori si incontravan
 > [!EXAMPLE]
 > Quando inserisci un ordine nell'app del tuo broker, non stai parlando direttamente con la Borsa. Il tuo broker, che è membro della Borsa (o lavora con un membro), invia il tuo ordine nel sistema della Borsa. Lì attende nel book finché può essere abbinato, oppure viene eseguito subito se c'è un ordine corrispondente.
 
+![Il percorso di un ordine: inserisci un ordine nell'app del tuo broker; il broker, membro della Borsa o collegato tramite un membro, lo inoltra; l'ordine attende nel book di negoziazione o viene eseguito subito se c'è un ordine corrispondente; il motore di abbinamento conclude lo scambio secondo regole fisse, prima il prezzo migliore, poi il tempo. Compratori e venditori fanno i prezzi con i loro ordini; la Borsa gestisce le regole e i computer, pubblica prezzi e volumi e mantiene ordinate le negoziazioni](../../../../lessons/D/img/order-path.svg)
+
 > [!MISTAKE] «È la Borsa a decidere quanto vale un'azione»
 > La Borsa gestisce le regole e i computer. I prezzi nascono dagli ordini di compratori e venditori. Il compito della Borsa è garantire che questo processo sia equo, ordinato e trasparente.
 

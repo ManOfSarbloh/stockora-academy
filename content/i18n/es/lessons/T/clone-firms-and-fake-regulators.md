@@ -29,6 +29,8 @@ En febrero de 2022, la FMA advirtió de que había estafadores que se hacían pa
 
 Investor.gov advierte de que los estafadores también suplantan a **profesionales y empresas de inversión reales**, y recomienda contactar con una empresa solo a través de los teléfonos o las webs que figuran en los registros oficiales. La SEC ha publicado una serie de alertas sobre suplantadores de la propia SEC, de brókeres y asesores, y sobre el fraude asistido por IA.
 
+![Dos caminos. Si te contactan ellos: el nombre y la inscripción registral de una empresa real, copiados de registros públicos, vienen con datos de contacto falsos, su propia web, teléfono y correo, así que llegas al estafador y la empresa real no sabe nada. Si buscas tú mismo la empresa en el registro oficial o en su web oficial y usas esos datos de contacto, llegas a la empresa real y puedes preguntar si la oferta es de verdad suya. Las direcciones de correo auténticas de la FMA terminan solo en @fma.gv.at](../../../../lessons/T/img/clone-firm-contacts.svg)
+
 > [!TIP] La regla de oro
 > No te fíes nunca de los datos de contacto que te da la persona que contacta contigo. Busca tú mismo la empresa o la autoridad, en un registro oficial o en su web oficial, y contacta con ellas por esos canales.
 

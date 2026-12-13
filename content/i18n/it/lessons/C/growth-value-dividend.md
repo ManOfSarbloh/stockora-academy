@@ -31,6 +31,8 @@ Un altro modo diffuso di classificare le azioni è in base a quanto l'attività 
 >
 > Così l'utile di un costruttore di auto potrebbe crollare (ciclico), mentre quello di un produttore di dentifricio cambia appena (difensivo).
 
+![Un'illustrazione senza dati reali: l'utile di un produttore di auto, un titolo ciclico, è alto nei periodi buoni e cala molto in recessione, perché si può rimandare l'acquisto di un'auto nuova; l'utile di un produttore di dentifricio, un titolo difensivo, cambia appena, perché la gente continua a comprare dentifricio](../../../../lessons/C/img/cyclical-defensive.svg)
+
 ## Gli stili non sono voti
 
 > [!MISTAKE] «I titoli value sono affari e i titoli growth sono sopravvalutati» (o il contrario)

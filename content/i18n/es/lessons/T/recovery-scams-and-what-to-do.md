@@ -31,6 +31,8 @@ A menudo se vuelve a ir **a por** las víctimas. Investor.gov describe las **est
 > [!EXAMPLE] Una oferta de recuperación típica
 > «Somos una agencia internacional de recuperación de activos que trabaja con la FMA. Hemos localizado sus 25.000 €. Para liberarlos, pague una tasa de tramitación de 2.500 €». Es otra estafa: los supervisores no cobran comisiones a las víctimas por devolverles el dinero.
 
+![Tras un fraude de inversión, la FMA aconseja actuar de inmediato: contactar con tu propio banco, denunciarlo a la policía y denunciar los perfiles de los estafadores en las plataformas; además, cortar todo contacto, no enviar más dinero, guardar las pruebas y proteger tus cuentas. Después, cuenta con una segunda ola, como este mensaje inventado: somos una agencia internacional de recuperación de activos que trabaja con la FMA, hemos localizado sus 25.000 €, para liberarlos pague una tasa de tramitación de 2500 €. No pagues nunca por recuperar tu dinero: los supervisores no cobran comisiones a las víctimas](../../../../lessons/T/img/recovery-second-wave.svg)
+
 ## Habla de ello
 
 Contárselo a la familia o a los amigos puede costar, pero ayuda: pueden apoyarte, y avisar a otros hace más difícil el fraude. Los estafadores cuentan con el silencio.

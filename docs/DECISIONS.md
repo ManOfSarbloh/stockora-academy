@@ -764,6 +764,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Translations | About 150 new strings in the lessons' terms (Depotbank and Zentralverwahrer, Optionsschein, Altvermögen and Neuvermögen, Bankenschlichtung kept as the name in every language). Checked in all four languages; long labels were shortened |
 | Still without pictures | 14 intermediate lessons (mostly behaviour and Chart School routines), 1 advanced (high-frequency trading) and 15 beginner lessons, where a drawing would add little to the text |
 
+## Pictures for 6 more beginner lessons (2026-12-13)
+
+| Topic | Decision |
+|---|---|
+| Lessons | what-is-the-stock-market (one order, four kinds of venue, the same share in your account), how-exchanges-work (an order's path from the app through the broker and order book to the matching engine, and who sets the price), growth-value-dividend (the lesson's car maker and toothpaste maker in good times and a recession), clone-firms-and-fake-regulators (contact details from the caller lead to the fraudster; contact details you look up yourself lead to the real firm), recovery-scams-and-what-to-do (the FMA's three first steps, then the lesson's made-up "recovery" offer), herding-and-fomo (an information cascade in which nobody has new information) |
+| Content | Only what each lesson says. The cyclical and defensive bars are marked as an illustration with no real figures. Red marks the click: the same share, buyers and sellers setting the price, the fake contact details, never paying to get money back, "everyone is buying" is not a reason. A falling profit bar is light blue, not red |
+| Translations | 91 new strings. Terms follow the lessons (Orderbuch, Matching Engine, libro de órdenes, carnet d'ordres, book di negoziazione; empresa / société de négociation and impresa di trading for the trading firm), and the German recovery steps use the lesson's infinitives. Every text was checked against its card edges in all five languages |
+| Still without pictures | 18 lessons: 14 intermediate (behaviour, Chart School routines, insider dealing, market manipulation), 1 advanced (high-frequency trading) and 3 beginner (global indexes, major exchanges, good habits) |
+
 ## Pictures for 6 more beginner lessons (2026-12-12)
 
 | Topic | Decision |

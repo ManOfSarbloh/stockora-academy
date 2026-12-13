@@ -43,6 +43,8 @@ Herding works on the way down too. Federal Reserve History describes how, on Bla
 - **Fear of standing out:** being wrong alone feels worse than being wrong together.
 - **Information cascades:** each buyer sees others buying and treats that as evidence, even if nobody has new information.
 
+![A made-up information cascade: one person hears a tip and buys; the next sees one buyer and buys, the next sees two buyers and buys, the next sees a crowd and buys, and finally you see a crowd and fear missing out. Nobody along the way has new information. Everyone is buying is not a reason: write down your reason before you buy, and wait 48 hours before acting on a hot tip](./img/information-cascade.svg)
+
 ## How to resist
 
 The FMA suggests that you critically question **why** you currently prefer a particular investment and why others seem unattractive. Becoming aware of these influences can lead to better investing. Practical steps:

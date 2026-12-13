@@ -29,6 +29,8 @@ Herdenverhalten wirkt auch nach unten. Federal Reserve History beschreibt, wie a
 - **Angst aufzufallen:** Allein falschzuliegen fühlt sich schlimmer an als gemeinsam falschzuliegen.
 - **Informationskaskaden:** Jeder Käufer sieht andere kaufen und hält das für einen Beleg, auch wenn niemand neue Informationen hat.
 
+![Eine erfundene Informationskaskade: Eine Person hört einen Tipp und kauft; die nächste sieht einen Käufer und kauft, die nächste sieht zwei Käufer und kauft, die nächste sieht eine Menge und kauft, und schließlich siehst du eine Menge und willst nichts verpassen. Niemand auf dem Weg hat neue Informationen. Alle kaufen ist kein Grund: Schreib deinen Grund auf, bevor du kaufst, und warte 48 Stunden, bevor du auf einen heißen Tipp reagierst](../../../../lessons/O/img/information-cascade.svg)
+
 ## Wie man widersteht
 
 Die FMA empfiehlt, kritisch zu hinterfragen, **warum** du gerade eine bestimmte Anlage bevorzugst und warum andere unattraktiv wirken. Sich dieser Einflüsse bewusst zu werden, kann zu besserem Investieren führen. Praktische Schritte:

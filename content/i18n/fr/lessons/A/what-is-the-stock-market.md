@@ -27,6 +27,8 @@ En outre, certaines transactions se font **« de gré à gré » (OTC, over the 
 >
 > Dans tous les cas, vous finissez par détenir la même action. La plateforme influe sur des éléments comme le prix obtenu, les frais et les horaires de négociation.
 
+![Votre ordre, passé par votre courtier, peut être exécuté sur une Bourse (un marché réglementé comme la Wiener Börse), sur une Bourse étrangère où l’action est aussi cotée, sur un système multilatéral de négociation (SMN) ou de gré à gré, directement avec une banque ou une société de négociation. Dans tous les cas, vous détenez la même action ; la plateforme influe sur le prix obtenu, les frais et les horaires de négociation](../../../../lessons/A/img/market-network.svg)
+
 ## « Le marché » sous forme de chiffre
 
 Quand on dit « le marché a pris 1 % », on parle généralement d'un **indice boursier** : un chiffre qui suit les cours d'un groupe choisi d'actions, comme l'ATX autrichien ou le S&P 500 américain. Un indice est un résumé, pas un marché en soi. La catégorie H explique comment les indices sont construits.

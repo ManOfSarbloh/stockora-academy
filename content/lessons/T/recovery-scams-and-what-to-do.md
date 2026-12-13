@@ -47,6 +47,8 @@ Victims are often targeted **again**. Investor.gov describes **reload scams**: s
 > [!EXAMPLE] A typical recovery offer
 > "We are an international asset recovery agency working with the FMA. We have located your €25,000. To release it, please pay a processing fee of €2,500." This is another scam: regulators do not charge victims fees to return money.
 
+![After investment fraud, the FMA advises acting right away: contact your own bank, report it to the police and report the fraudsters’ profiles to the platforms; also stop all contact, send no more money, keep evidence and secure your accounts. Then expect a second wave, such as this made-up message: we are an international asset recovery agency working with the FMA, we have located your €25,000, to release it please pay a processing fee of €2,500. Never pay to get your money back: regulators do not charge victims fees](./img/recovery-second-wave.svg)
+
 ## Talk about it
 
 Telling family or friends can feel hard, but it helps: they can support you, and warning others makes fraud harder. Fraudsters rely on silence.

@@ -41,6 +41,8 @@ In February 2022, the FMA warned that fraudsters were posing as **FMA employees*
 
 Investor.gov warns that fraudsters also impersonate **real investment professionals and firms**, and recommends contacting a firm only through phone numbers or websites from official records. The SEC has issued a series of alerts about impersonators of the SEC itself, of brokers and advisers, and about AI-assisted fraud.
 
+![Two paths. If they contact you: a genuine firm’s name and register entry, copied from public registers, come with fake contact details, their own website, phone and email, so you reach the fraudster and the real firm knows nothing about it. If you look the firm up yourself in the official register or on its official website and use those contact details, you reach the real firm and can ask whether the offer is really theirs. Genuine FMA email addresses end only in @fma.gv.at](./img/clone-firm-contacts.svg)
+
 > [!TIP] The golden rule
 > Never trust contact details given to you by the person contacting you. Look up the firm or authority yourself, in an official register or on the official website, and contact them through those channels.
 

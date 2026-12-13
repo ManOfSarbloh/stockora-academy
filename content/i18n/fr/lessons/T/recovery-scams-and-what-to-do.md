@@ -31,6 +31,8 @@ Les victimes sont souvent **de nouveau** ciblées. Investor.gov décrit les **ar
 > [!EXAMPLE] Une offre de récupération typique
 > « Nous sommes une agence internationale de recouvrement d'actifs travaillant avec la FMA. Nous avons localisé vos 25 000 €. Pour les débloquer, veuillez payer des frais de dossier de 2 500 €. » C'est une nouvelle arnaque : les régulateurs ne facturent pas de frais aux victimes pour leur rendre de l'argent.
 
+![Après une fraude à l’investissement, la FMA conseille d’agir tout de suite : contacter votre propre banque, porter plainte auprès de la police et signaler les profils des escrocs aux plateformes ; aussi, couper tout contact, ne plus envoyer d’argent, garder les preuves et sécuriser vos comptes. Attendez-vous ensuite à une deuxième vague, comme ce message inventé : nous sommes une agence internationale de recouvrement d’actifs travaillant avec la FMA, nous avons localisé vos 25 000 €, pour les débloquer veuillez payer des frais de dossier de 2 500 €. Ne payez jamais pour récupérer votre argent : les régulateurs ne facturent pas de frais aux victimes](../../../../lessons/T/img/recovery-second-wave.svg)
+
 ## Parlez-en
 
 En parler à sa famille ou à ses amis peut sembler difficile, mais cela aide : ils peuvent vous soutenir, et prévenir les autres rend la fraude plus difficile. Les fraudeurs comptent sur le silence.

@@ -31,6 +31,8 @@ Opfer werden oft **noch einmal** ins Visier genommen. Investor.gov beschreibt so
 > [!EXAMPLE] Ein typisches Rückhol-Angebot
 > „Wir sind eine internationale Agentur für Vermögensrückführung und arbeiten mit der FMA zusammen. Wir haben Ihre 25.000 € gefunden. Damit wir sie freigeben können, zahlen Sie bitte eine Bearbeitungsgebühr von 2.500 €.“ Das ist der nächste Betrug: Aufsichtsbehörden verlangen von Opfern keine Gebühren, um Geld zurückzugeben.
 
+![Nach einem Anlagebetrug rät die FMA, sofort zu handeln: die eigene Bank kontaktieren, Anzeige bei der Polizei erstatten und die Profile der Betrüger bei den Plattformen melden; außerdem jeden Kontakt abbrechen, kein Geld mehr überweisen, Beweise aufbewahren und die eigenen Konten sichern. Danach ist mit einer zweiten Welle zu rechnen, etwa dieser erfundenen Nachricht: Wir sind eine internationale Agentur für Vermögensrückführung und arbeiten mit der FMA zusammen, wir haben Ihre € 25.000 gefunden, zur Freigabe zahlen Sie bitte eine Bearbeitungsgebühr von € 2.500. Zahle nie, um dein Geld zurückzubekommen: Aufsichtsbehörden verlangen von Opfern keine Gebühren](../../../../lessons/T/img/recovery-second-wave.svg)
+
 ## Darüber reden
 
 Familie oder Freunden davon zu erzählen kann schwerfallen, aber es hilft: Sie können dich unterstützen, und wer andere warnt, macht Betrug schwerer. Betrüger setzen auf Schweigen.

@@ -39,6 +39,8 @@ Another common way to sort stocks is by how much their business depends on the s
 >
 > So a car maker's profit might fall sharply (cyclical), while a toothpaste maker's profit barely changes (defensive).
 
+![An illustration without real figures: a car maker’s profit, a cyclical stock, is high in good times and falls sharply in a recession, because people can put off buying a new car; a toothpaste maker’s profit, a defensive stock, barely changes, because people still buy toothpaste](./img/cyclical-defensive.svg)
+
 ## Styles are not grades
 
 > [!MISTAKE] "Value stocks are bargains and growth stocks are overpriced" (or the other way round)

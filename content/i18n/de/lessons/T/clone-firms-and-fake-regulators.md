@@ -29,6 +29,8 @@ Im Februar 2022 warnte die FMA, dass Betrüger sich als **Mitarbeiter der FMA** 
 
 Investor.gov warnt, dass Betrüger sich auch als **echte Anlageprofis und Firmen** ausgeben, und empfiehlt, eine Firma nur über Telefonnummern oder Websites aus offiziellen Verzeichnissen zu kontaktieren. Die SEC hat eine Reihe von Warnungen zu Betrügern veröffentlicht, die sich als SEC selbst, als Broker oder als Berater ausgeben, und zu KI-gestütztem Betrug.
 
+![Zwei Wege. Wenn sie dich kontaktieren: Name und Registereintrag einer echten Firma, aus öffentlichen Registern kopiert, kommen mit falschen Kontaktdaten, eigener Website, Telefonnummer und E-Mail, also landest du beim Betrüger, und die echte Firma weiß nichts davon. Wenn du die Firma selbst im offiziellen Register oder auf ihrer offiziellen Website suchst und diese Kontaktdaten nutzt, erreichst du die echte Firma und kannst fragen, ob das Angebot wirklich von ihr stammt. Echte E-Mail-Adressen der FMA enden nur auf @fma.gv.at](../../../../lessons/T/img/clone-firm-contacts.svg)
+
 > [!TIP] Die goldene Regel
 > Vertrau nie Kontaktdaten, die dir die Person gibt, die dich kontaktiert. Such die Firma oder Behörde selbst heraus, in einem offiziellen Register oder auf der offiziellen Website, und kontaktiere sie über diese Wege.
 

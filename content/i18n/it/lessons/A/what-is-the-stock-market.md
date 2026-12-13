@@ -27,6 +27,8 @@ Inoltre, alcune operazioni avvengono **«fuori Borsa» (OTC)**: direttamente tra
 >
 > In ogni caso finisci per possedere la stessa azione. La sede incide su aspetti come il prezzo che ottieni, le commissioni e gli orari di negoziazione.
 
+![Il tuo ordine, dato tramite il broker, può essere eseguito in una Borsa valori (un mercato regolamentato come la Wiener Börse), in una Borsa estera dove l'azione è anch'essa quotata, su un sistema multilaterale di negoziazione (MTF) o fuori Borsa, direttamente con una banca o un'impresa di trading. In ogni caso finisci per possedere la stessa azione; la sede di negoziazione influisce sul prezzo che ottieni, sulle commissioni e sugli orari di negoziazione](../../../../lessons/A/img/market-network.svg)
+
 ## «Il mercato» come numero
 
 Quando si dice «il mercato è salito dell'1%», di solito si intende un **indice azionario**: un numero che segue i prezzi di un gruppo selezionato di azioni, come l'ATX austriaco o l'S&P 500 statunitense. Un indice è una sintesi, non un mercato in sé. La categoria H spiega come si costruiscono gli indici.

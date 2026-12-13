@@ -35,6 +35,8 @@ Jahrhundertelang waren Börsen physische Orte, an denen sich Händler trafen und
 > [!EXAMPLE]
 > Wenn du in der App deines Brokers eine Order aufgibst, sprichst du nicht direkt mit der Börse. Dein Broker, der Mitglied der Börse ist (oder mit einem Mitglied zusammenarbeitet), schickt deine Order in das System der Börse. Dort wartet sie im Orderbuch, bis sie zusammengeführt werden kann, oder wird sofort ausgeführt, wenn es eine passende Gegenorder gibt.
 
+![Der Weg einer Order: Du gibst in der App deines Brokers eine Order auf; dein Broker, Mitglied der Börse oder über ein Mitglied angebunden, leitet sie weiter; sie wartet im Orderbuch oder wird sofort ausgeführt, wenn eine passende Order da ist; die Matching Engine führt den Abschluss nach festen Regeln aus, zuerst der beste Preis, dann die Zeit. Käufer und Verkäufer bestimmen die Preise mit ihren Orders; die Börse betreibt die Regeln und die Computer, veröffentlicht Preise und Umsätze und sorgt für geordneten Handel](../../../../lessons/D/img/order-path.svg)
+
 > [!MISTAKE] „Die Börse entscheidet, was eine Aktie wert ist“
 > Die Börse betreibt die Regeln und die Computer. Die Kurse kommen aus den Orders von Käufern und Verkäufern. Aufgabe der Börse ist es, dafür zu sorgen, dass dieser Vorgang fair, geordnet und transparent abläuft.
 

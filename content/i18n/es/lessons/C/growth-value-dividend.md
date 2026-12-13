@@ -31,6 +31,8 @@ Otra forma habitual de clasificar las acciones es según cuánto depende su nego
 >
 > Así que el beneficio de un fabricante de coches puede caer mucho (cíclica), mientras que el de un fabricante de pasta de dientes apenas cambia (defensiva).
 
+![Una ilustración sin cifras reales: el beneficio de un fabricante de coches, una acción cíclica, es alto en los buenos tiempos y cae con fuerza en una recesión, porque la gente puede aplazar la compra de un coche nuevo; el beneficio de un fabricante de pasta de dientes, una acción defensiva, apenas cambia, porque la gente sigue comprando pasta de dientes](../../../../lessons/C/img/cyclical-defensive.svg)
+
 ## Los estilos no son notas
 
 > [!MISTAKE] «Las acciones de valor son gangas y las de crecimiento están sobrevaloradas» (o al revés)

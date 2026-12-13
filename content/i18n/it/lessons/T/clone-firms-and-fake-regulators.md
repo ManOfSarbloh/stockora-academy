@@ -29,6 +29,8 @@ Nel febbraio 2022 la FMA ha avvertito che dei truffatori si spacciavano per **di
 
 Investor.gov avverte che i truffatori si spacciano anche per **veri professionisti e imprese d'investimento**, e raccomanda di contattare un'impresa solo tramite numeri di telefono o siti web tratti da registri ufficiali. La SEC ha pubblicato una serie di avvisi su chi si spaccia per la SEC stessa, per broker e consulenti, e sulle frodi assistite dall'intelligenza artificiale.
 
+![Due strade. Se ti contattano loro: il nome e l'iscrizione al registro di un'impresa vera, copiati da registri pubblici, arrivano con recapiti falsi, sito, telefono ed e-mail propri, così arrivi al truffatore e l'impresa vera non ne sa nulla. Se cerchi tu stesso l'impresa nel registro ufficiale o sul suo sito ufficiale e usi quei recapiti, raggiungi l'impresa vera e puoi chiedere se l'offerta è davvero sua. Gli indirizzi e-mail autentici della FMA finiscono solo con @fma.gv.at](../../../../lessons/T/img/clone-firm-contacts.svg)
+
 > [!TIP] La regola d'oro
 > Non fidarti mai dei recapiti che ti fornisce la persona che ti contatta. Cerca tu stesso l'impresa o l'autorità, in un registro ufficiale o sul sito ufficiale, e contattala attraverso quei canali.
 

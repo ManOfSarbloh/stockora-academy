@@ -29,6 +29,8 @@ El comportamiento gregario también actúa a la baja. Federal Reserve History de
 - **Miedo a destacar:** equivocarse solo se siente peor que equivocarse en grupo.
 - **Cascadas de información:** cada comprador ve que otros compran y lo toma como prueba, aunque nadie tenga información nueva.
 
+![Una cascada de información inventada: una persona oye un chivatazo y compra; la siguiente ve a un comprador y compra, la siguiente ve a dos compradores y compra, la siguiente ve a una multitud y compra, y al final tú ves una multitud y temes quedarte fuera. Nadie en el camino tiene información nueva. Que todo el mundo esté comprando no es un motivo: apunta tu motivo antes de comprar y espera 48 horas antes de actuar por un chivatazo](../../../../lessons/O/img/information-cascade.svg)
+
 ## Cómo resistir
 
 La FMA sugiere que te preguntes de forma crítica **por qué** prefieres ahora una inversión concreta y por qué otras te parecen poco atractivas. Ser consciente de estas influencias puede llevar a invertir mejor. Pasos prácticos:

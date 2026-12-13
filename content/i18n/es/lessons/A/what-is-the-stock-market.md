@@ -27,6 +27,8 @@ Además, algunas operaciones se hacen **«over the counter» (OTC)**, es decir, 
 >
 > En todos los casos acabas teniendo la misma acción. El centro influye en cosas como el precio que obtienes, las comisiones y el horario de negociación.
 
+![Tu orden, dada a través de tu bróker, puede ejecutarse en una bolsa de valores (un mercado regulado como la Wiener Börse), en una bolsa extranjera donde la acción también cotiza, en un sistema multilateral de negociación (SMN) o fuera de mercado, directamente con un banco o una empresa de negociación. En todos los casos acabas teniendo la misma acción; el centro de negociación influye en el precio que obtienes, las comisiones y el horario de negociación](../../../../lessons/A/img/market-network.svg)
+
 ## «El mercado» como número
 
 Cuando alguien dice «el mercado ha subido un 1 %», normalmente se refiere a un **índice bursátil**: un número que sigue los precios de un grupo seleccionado de acciones, como el ATX austriaco o el S&P 500 estadounidense. Un índice es un resumen, no un mercado en sí. La categoría H explica cómo se construyen los índices.

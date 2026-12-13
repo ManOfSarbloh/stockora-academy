@@ -29,6 +29,8 @@ Le comportement grégaire joue aussi à la baisse. Federal Reserve History décr
 - **La peur de se démarquer :** avoir tort seul paraît pire qu'avoir tort ensemble.
 - **Les cascades d'information :** chaque acheteur voit les autres acheter et le prend pour une preuve, même si personne n'a d'information nouvelle.
 
+![Une cascade d’informations inventée : une personne entend un tuyau et achète ; la suivante voit un acheteur et achète, la suivante voit deux acheteurs et achète, la suivante voit une foule et achète, et enfin vous voyez une foule et avez peur de rater quelque chose. Personne en chemin n’a d’information nouvelle. Tout le monde achète n’est pas une raison : notez votre raison avant d’acheter et attendez 48 heures avant d’agir sur un tuyau brûlant](../../../../lessons/O/img/information-cascade.svg)
+
 ## Comment résister
 
 La FMA suggère de vous demander de manière critique **pourquoi** vous préférez actuellement un placement donné et pourquoi d'autres vous semblent peu attrayants. Prendre conscience de ces influences peut conduire à mieux investir. Étapes pratiques :
