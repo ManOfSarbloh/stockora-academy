@@ -33,7 +33,7 @@ Gestionar el riesgo no exige modelos complejos. La mayor parte del daño viene d
 >
 > Un «no» claro basta para parar; aquí hay cinco. Y un 8 % al mes supondría más de un 150 % al año (1,08¹² ≈ 2,5), una promesa que la categoría T describe como señal clásica de fraude.
 
-![La oferta «Ingresa 2000 € y gana un 8 % al mes, garantizado» frente a la lista de 12 preguntas: cinco reciben un no claro (lo entiendo, está autorizado el vendedor, la peor pérdida, el tamaño de la posición y por qué ahora), y un solo no basta para parar](../../../../lessons/P/img/checklist-scam-offer.svg)
+![La oferta «Ingresa 2.000 € y gana un 8 % al mes, garantizado» frente a la lista de 12 preguntas: cinco reciben un no claro (lo entiendo, está autorizado el vendedor, la peor pérdida, el tamaño de la posición y por qué ahora), y un solo no basta para parar](../../../../lessons/P/img/checklist-scam-offer.svg)
 
 ## Una vez al año: la revisión de la cartera
 

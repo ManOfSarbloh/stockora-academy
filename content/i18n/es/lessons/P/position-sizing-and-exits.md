@@ -32,7 +32,7 @@ Los inversores activos fijan a veces el tamaño de sus posiciones según cuánto
 
 El porcentaje es una elección personal, no una norma de ningún supervisor. Lo importante es que la pérdida máxima se decide **antes** de comprar, con calma.
 
-![Arriesgar el 1 % de una cuenta de 20.000 € son 200 € por idea; comprar a 50 € con una salida prevista a 45 € arriesga 5 € por acción, así que la posición es de 200 € ÷ 5 € = 40 acciones, por valor de 2000 €](../../../../lessons/P/img/position-size-by-risk.svg)
+![Arriesgar el 1 % de una cuenta de 20.000 € son 200 € por idea; comprar a 50 € con una salida prevista a 45 € arriesga 5 € por acción, así que la posición es de 200 € ÷ 5 € = 40 acciones, por valor de 2.000 €](../../../../lessons/P/img/position-size-by-risk.svg)
 
 ## Las reglas de salida y sus límites
 

@@ -23,7 +23,7 @@ Cuando las noticias dicen que «hoy han subido los mercados», suelen referirse 
 | **MSCI World** | Empresas grandes y medianas solo de **mercados desarrollados**, alrededor del 85 % del valor de mercado (free float) de cada país | 1.249 (30 de septiembre de 2026) |
 | **FTSE All-World** | Empresas grandes y medianas de **mercados desarrollados y emergentes**, más de 45 países | unos 4.200 |
 
-![Número de empresas en los principales índices: el ATX unas 20, el Dow Jones 30, el DAX 40, el Nikkei 225, el S&P 500 500, el MSCI World 1249 (30 de septiembre de 2026) y el FTSE All-World unas 4200](../../../../lessons/H/img/index-member-counts.svg)
+![Número de empresas en los principales índices: el ATX unas 20, el Dow Jones 30, el DAX 40, el Nikkei 225, el S&P 500 500, el MSCI World 1.249 (30 de septiembre de 2026) y el FTSE All-World unas 4.200](../../../../lessons/H/img/index-member-counts.svg)
 
 ## MSCI World, FTSE All-World y S&P 500 comparados
 

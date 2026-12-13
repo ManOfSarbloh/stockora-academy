@@ -11,7 +11,7 @@ Algunas acciones cuestan cientos o incluso miles de euros cada una. **Invertir e
 >
 > Con fracciones de acciones, compras 100 € ÷ 1.000 € = **0,1 acciones**. Si la acción sube un 5 % hasta 1.050 €, tus 0,1 acciones valen **105 €**.
 
-![Una acción cuesta 1000 € e inviertes 100 €, así que compras 0,1 acciones. Si la acción sube un 5 % hasta 1050 €, tus 0,1 acciones valen 105 €](../../../../lessons/C/img/fractional-share.svg)
+![Una acción cuesta 1.000 € e inviertes 100 €, así que compras 0,1 acciones. Si la acción sube un 5 % hasta 1.050 €, tus 0,1 acciones valen 105 €](../../../../lessons/C/img/fractional-share.svg)
 
 ## Cómo suele funcionar
 

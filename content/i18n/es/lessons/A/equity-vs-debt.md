@@ -34,7 +34,7 @@ Como accionista, nadie te promete nada. No recibes intereses fijos ni tienes fec
 >
 > **Si la empresa quiebra:** Lena está en la cola antes que Max y puede recuperar parte o todo su dinero. Max, como accionista ordinario, solo recibe lo que quede después de pagar a todos los prestamistas, que a menudo es nada.
 
-![Lena presta 10.000 € mediante un bono al 5 % anual durante 5 años; Max compra acciones por 10.000 €. Si a la empresa le va bien, Lena recibe 2500 € de intereses y recupera su dinero, mientras que las acciones de Max podrían duplicarse; tras unos años malos, Lena sigue cobrando, mientras que las acciones de Max pueden valer menos; en una quiebra, Lena cobra antes que Max, que a menudo no recibe nada](../../../../lessons/A/img/lend-or-own.svg)
+![Lena presta 10.000 € mediante un bono al 5 % anual durante 5 años; Max compra acciones por 10.000 €. Si a la empresa le va bien, Lena recibe 2.500 € de intereses y recupera su dinero, mientras que las acciones de Max podrían duplicarse; tras unos años malos, Lena sigue cobrando, mientras que las acciones de Max pueden valer menos; en una quiebra, Lena cobra antes que Max, que a menudo no recibe nada](../../../../lessons/A/img/lend-or-own.svg)
 
 ## ¿Quién cobra primero?
 

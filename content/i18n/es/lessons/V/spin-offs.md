@@ -24,7 +24,7 @@ Entre los motivos habituales que dan las empresas están centrar cada negocio en
 >
 > El valor se repartió, no se creó. A partir de ahora, las dos acciones se mueven por separado.
 
-![Escisión ficticia: 100 acciones de Alpenrad a 30 € valen 3000 €; con 1 acción de Voltrad por cada 4 de Alpenrad, tras la escisión 100 acciones de Alpenrad a 24 € y 25 de Voltrad a 24 € siguen valiendo 3000 €](../../../../lessons/V/img/spin-off-value.svg)
+![Escisión ficticia: 100 acciones de Alpenrad a 30 € valen 3.000 €; con 1 acción de Voltrad por cada 4 de Alpenrad, tras la escisión 100 acciones de Alpenrad a 24 € y 25 de Voltrad a 24 € siguen valiendo 3.000 €](../../../../lessons/V/img/spin-off-value.svg)
 
 ## Cuestiones prácticas
 

@@ -24,7 +24,7 @@ La AMF concluyó que el estudio confirmaba el riesgo extremadamente alto de esta
 >
 > Las cifras de la AMF tienen la misma forma: una pérdida mediana de 1.843 €, pero una pérdida media de 10.887 €. Una diferencia así significa que algunos clientes perdieron sumas muy grandes.
 
-![Cinco clientes inventados pierden 300 €, 900 €, 1800 €, 4000 € y 48.000 €: la pérdida mediana es de 1800 €, pero la media es de 11.000 €, elevada por una pérdida muy grande; las cifras reales de la AMF tienen la misma forma (mediana 1843 €, media 10.887 €)](../../../../lessons/N/img/median-vs-average-loss.svg)
+![Cinco clientes inventados pierden 300 €, 900 €, 1.800 €, 4.000 € y 48.000 €: la pérdida mediana es de 1.800 €, pero la media es de 11.000 €, elevada por una pérdida muy grande; las cifras reales de la AMF tienen la misma forma (mediana 1.843 €, media 10.887 €)](../../../../lessons/N/img/median-vs-average-loss.svg)
 
 ## La UE: pierden entre el 74 % y el 89 % de las cuentas (ESMA, 2018)
 

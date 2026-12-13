@@ -26,11 +26,13 @@ export function templatize(s) {
 
 export function formatNum(n, loc) {
   const intl = INTL[loc];
-  const opts = { minimumFractionDigits: n.decimals, maximumFractionDigits: n.decimals };
+  // Always group thousands: Intl leaves 4-digit numbers ungrouped in es-ES and it-IT (2500 €, 1500), but the Spanish
+  // and Italian texts write 2.500 € and 1.500, like the other languages.
+  const opts = { minimumFractionDigits: n.decimals, maximumFractionDigits: n.decimals, useGrouping: true };
   let s;
   if (n.cur) s = new Intl.NumberFormat(intl, { ...opts, style: 'currency', currency: n.cur === '$' ? 'USD' : 'EUR', currencyDisplay: 'symbol' }).format(n.value);
   else if (n.pct) s = new Intl.NumberFormat(intl, { ...opts, style: 'percent' }).format(n.value / 100);
-  else s = new Intl.NumberFormat(PLAIN[loc], { ...opts, useGrouping: n.value >= 10000 || (n.value >= 1000 && loc !== 'es') }).format(n.value);
+  else s = new Intl.NumberFormat(PLAIN[loc], opts).format(n.value);
   if (n.cur === '$') s = s.replace(/US\$|\$\s?US|USD/, '$');
   const sign = n.sign === '-' || n.sign === '−' ? '−' : n.sign;
   return sign + s;

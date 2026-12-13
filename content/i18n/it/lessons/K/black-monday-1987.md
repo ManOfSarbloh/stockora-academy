@@ -42,7 +42,7 @@ Autorità di vigilanza ed economisti individuarono diverse cause probabili (Fede
 >
 > (Solo calcolo, seguendo i movimenti del Dow.)
 
-![10.000 € in azioni scese come il Dow il 19 ottobre 1987 (−22,6%) valevano circa 7740 € quella sera e circa 9030 € due sedute dopo, recuperato il 57% della perdita; tornare a 10.000 € richiedeva un rialzo di circa il 29%](../../../../lessons/K/img/black-monday-10000.svg)
+![10.000 € in azioni scese come il Dow il 19 ottobre 1987 (−22,6%) valevano circa 7.740 € quella sera e circa 9.030 € due sedute dopo, recuperato il 57% della perdita; tornare a 10.000 € richiedeva un rialzo di circa il 29%](../../../../lessons/K/img/black-monday-10000.svg)
 
 ## Le riforme: i circuit breaker
 

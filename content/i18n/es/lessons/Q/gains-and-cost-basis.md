@@ -36,7 +36,7 @@ Si compras el mismo valor (el mismo código de identificación) varias veces y l
 
 Esto importa en los planes de ahorro (categoría M), en los que compras el mismo fondo cada mes.
 
-![Comprar 10 participaciones a 100 €, 10 a 80 € y 20 a 110 € cuesta 4000 € por 40 participaciones, un precio medio móvil de 100 €; vender 15 participaciones a 120 € da una ganancia tributable de 15 × (120 € − 100 €) = 300 €](../../../../lessons/Q/img/moving-average-price.svg)
+![Comprar 10 participaciones a 100 €, 10 a 80 € y 20 a 110 € cuesta 4.000 € por 40 participaciones, un precio medio móvil de 100 €; vender 15 participaciones a 120 € da una ganancia tributable de 15 × (120 € − 100 €) = 300 €](../../../../lessons/Q/img/moving-average-price.svg)
 
 ## Posiciones antiguas y posiciones nuevas
 

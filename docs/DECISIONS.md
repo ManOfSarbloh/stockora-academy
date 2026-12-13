@@ -764,6 +764,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Translations | About 150 new strings in the lessons' terms (Depotbank and Zentralverwahrer, Optionsschein, Altvermögen and Neuvermögen, Bankenschlichtung kept as the name in every language). Checked in all four languages; long labels were shortened |
 | Still without pictures | 14 intermediate lessons (mostly behaviour and Chart School routines), 1 advanced (high-frequency trading) and 15 beginner lessons, where a drawing would add little to the text |
 
+## Thousands in Spanish and Italian figures (2026-12-13)
+
+| Topic | Decision |
+|---|---|
+| Problem | Intl (es-ES, it-IT) leaves 4-digit numbers ungrouped, so Spanish and Italian pictures said "2500 €" and Spanish ones "1500 acciones", while the hand-written Spanish and Italian lessons write "2.500 €" and "1.500" everywhere, as their style rules say (1.000 €). The only ungrouped amounts in the lessons were alt texts copied from the pictures |
+| Decision | Numbers in translated figures always group thousands (scripts/lib/figure-text.mjs). 93 Spanish and Italian figures and animations were rebuilt; the only change in them is the thousands dot. German and French were already grouped and did not change. 70 lesson alt texts that differed from their picture only by that dot were updated; a test covers the rule |
+| Not changed | The calculators and other tools still format with Intl, so a 4-digit amount there reads "2500 €" in Spanish and Italian. That is a separate choice for the site's number formatting (src/lib/format.ts) |
+
 ## Pictures for 6 more beginner lessons (2026-12-13)
 
 | Topic | Decision |

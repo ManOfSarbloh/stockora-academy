@@ -28,7 +28,7 @@ Per evitare di tassare due volte lo stesso reddito, i redditi considerati distri
 >
 > (Semplificato: ignora commissioni, effetti di cambio e anni successivi.)
 
-![Compri quote di un ETF ad accumulazione per 10.000 €; 200 € di redditi considerati distribuiti sono tassati al 27,5% (55 €) anche se non ricevi denaro, e il tuo costo di acquisto sale a 10.200 €, quindi vendere poi a 12.000 € dà una plusvalenza tassabile di 1800 €, non di 2000 €](../../../../lessons/H/img/deemed-income-etf.svg)
+![Compri quote di un ETF ad accumulazione per 10.000 €; 200 € di redditi considerati distribuiti sono tassati al 27,5% (55 €) anche se non ricevi denaro, e il tuo costo di acquisto sale a 10.200 €, quindi vendere poi a 12.000 € dà una plusvalenza tassabile di 1.800 €, non di 2.000 €](../../../../lessons/H/img/deemed-income-etf.svg)
 
 ## I fondi con obbligo di comunicazione e la OeKB
 

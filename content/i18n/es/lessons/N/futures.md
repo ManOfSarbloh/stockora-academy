@@ -29,7 +29,7 @@ Para operar con futuros depositas un **margen inicial** (*Einschuss*) como garan
 >
 > Tras dos días malos has perdido alrededor del **74 %** del dinero que depositaste, aunque el índice solo cayó alrededor de un 6 %. Como las dos partes están obligadas, las pérdidas pueden **superar** el depósito.
 
-![Compras un futuro sobre índice de 100.000 € con un margen inicial de 8000 €: una caída del 3 % se lleva 3000 € de la cuenta de margen, otra del 3 % otros 2910 €, quedan unos 2090 €, así que la cámara de compensación pide más dinero o cierra la posición; las pérdidas pueden superar el depósito](../../../../lessons/N/img/futures-daily-margin.svg)
+![Compras un futuro sobre índice de 100.000 € con un margen inicial de 8.000 €: una caída del 3 % se lleva 3.000 € de la cuenta de margen, otra del 3 % otros 2.910 €, quedan unos 2.090 €, así que la cámara de compensación pide más dinero o cierra la posición; las pérdidas pueden superar el depósito](../../../../lessons/N/img/futures-daily-margin.svg)
 
 ## Por qué existen los futuros
 

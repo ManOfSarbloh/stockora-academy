@@ -26,7 +26,7 @@ Alla fine degli anni Novanta internet stava trasformando le imprese e la vita qu
 >
 > (Solo calcolo; effetti valutari non considerati.)
 
-![10.000 € che hanno seguito il Nasdaq Composite, ricco di tecnologia, dal massimo di marzo 2000 valevano circa 5530 € a fine 2000 (−44,7%); 10.000 € che hanno seguito l'S&P 500, più ampio, hanno perso circa il 15%, scendendo a circa 8500 €](../../../../lessons/K/img/dot-com-concentration.svg)
+![10.000 € che hanno seguito il Nasdaq Composite, ricco di tecnologia, dal massimo di marzo 2000 valevano circa 5.530 € a fine 2000 (−44,7%); 10.000 € che hanno seguito l'S&P 500, più ampio, hanno perso circa il 15%, scendendo a circa 8.500 €](../../../../lessons/K/img/dot-com-concentration.svg)
 
 ## L'economia
 

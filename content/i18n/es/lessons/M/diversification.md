@@ -26,7 +26,7 @@ La guía de la SEC dice que una cartera de solo cuatro o cinco acciones individu
 
 Las empresas individuales pueden fracasar por completo de verdad. Wirecard, miembro del índice alemán DAX 30, se declaró insolvente en 2020 tras anunciar que 1.900 millones de euros de su efectivo declarado no existían (ESMA; categoría I). En 1873 desaparecieron cerca de la mitad de las empresas que cotizaban en Viena (Wiener Börse; categoría K).
 
-![Dos carteras de 20.000 €: la cartera A tiene 5 acciones de 4000 €, la cartera B un fondo con 500 empresas de 40 € cada una. Una empresa quiebra: A pierde 4000 € (20 %), B pierde 40 € (0,2 %), una pérdida 100 veces menor](../../../../lessons/M/img/diversification-one-failure.svg)
+![Dos carteras de 20.000 €: la cartera A tiene 5 acciones de 4.000 €, la cartera B un fondo con 500 empresas de 40 € cada una. Una empresa quiebra: A pierde 4.000 € (20 %), B pierde 40 € (0,2 %), una pérdida 100 veces menor](../../../../lessons/M/img/diversification-one-failure.svg)
 
 ## Diversificar entre países
 

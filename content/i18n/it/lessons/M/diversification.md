@@ -26,7 +26,7 @@ La guida della SEC afferma che un portafoglio di sole quattro o cinque azioni **
 
 Le singole società possono davvero fallire completamente. Wirecard, membro dell'indice tedesco DAX 30, ha presentato istanza di insolvenza nel 2020 dopo aver annunciato che 1,9 miliardi di euro della liquidità dichiarata non esistevano (ESMA; categoria I). Nel 1873 circa metà delle società quotate a Vienna scomparve (Wiener Börse; categoria K).
 
-![Due portafogli da 20.000 €: il portafoglio A ha 5 azioni da 4000 €, il portafoglio B un fondo con 500 imprese da 40 € ciascuna. Un'impresa fallisce: A perde 4000 € (20%), B perde 40 € (0,2%), una perdita 100 volte più piccola](../../../../lessons/M/img/diversification-one-failure.svg)
+![Due portafogli da 20.000 €: il portafoglio A ha 5 azioni da 4.000 €, il portafoglio B un fondo con 500 imprese da 40 € ciascuna. Un'impresa fallisce: A perde 4.000 € (20%), B perde 40 € (0,2%), una perdita 100 volte più piccola](../../../../lessons/M/img/diversification-one-failure.svg)
 
 ## Diversificare tra Paesi
 

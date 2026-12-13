@@ -32,7 +32,7 @@ Gli investitori attivi a volte dimensionano le posizioni in base a quanto sono d
 
 La percentuale è una scelta personale, non una regola di un'autorità di vigilanza. Il punto è che la perdita massima viene decisa **prima** di comprare, a mente fredda.
 
-![Rischiare l'1% di un conto da 20.000 € significa 200 € per idea; comprare a 50 € con un'uscita prevista a 45 € rischia 5 € per azione, quindi la posizione è di 200 € ÷ 5 € = 40 azioni, per un valore di 2000 €](../../../../lessons/P/img/position-size-by-risk.svg)
+![Rischiare l'1% di un conto da 20.000 € significa 200 € per idea; comprare a 50 € con un'uscita prevista a 45 € rischia 5 € per azione, quindi la posizione è di 200 € ÷ 5 € = 40 azioni, per un valore di 2.000 €](../../../../lessons/P/img/position-size-by-risk.svg)
 
 ## Le regole di uscita e i loro limiti
 

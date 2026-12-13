@@ -44,7 +44,7 @@ Para todo lo que va más allá de la compensación automática, sobre todo **ent
 > Banco 1: ganancia de 2.000 €, 550 € de KESt retenidos. Banco 2: pérdida de 2.000 €.
 > Ningún banco ve al otro. En tu declaración, con la opción de compensación de pérdidas, el resultado neto es de 0 €, y pueden devolverte los **550 €** de KESt.
 
-![En un mismo banco austriaco, una ganancia de 1000 € y una pérdida de 600 € se compensan automáticamente: la KESt sobre 400 € es de 110 € en lugar de 275 €. Con una ganancia de 2000 € en un banco y una pérdida de 2000 € en otro, la opción de compensación de pérdidas en la declaración deja el resultado en 0 € y se pueden devolver los 550 € de KESt retenidos](../../../../lessons/Q/img/loss-offset-banks.svg)
+![En un mismo banco austriaco, una ganancia de 1.000 € y una pérdida de 600 € se compensan automáticamente: la KESt sobre 400 € es de 110 € en lugar de 275 €. Con una ganancia de 2.000 € en un banco y una pérdida de 2.000 € en otro, la opción de compensación de pérdidas en la declaración deja el resultado en 0 € y se pueden devolver los 550 € de KESt retenidos](../../../../lessons/Q/img/loss-offset-banks.svg)
 
 ## El informe fiscal
 

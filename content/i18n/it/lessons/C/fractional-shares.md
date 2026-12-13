@@ -11,7 +11,7 @@ Alcune azioni costano centinaia o perfino migliaia di euro ciascuna. Investire i
 >
 > Con le frazioni di azioni compri 100 € ÷ 1.000 € = **0,1 azioni**. Se l'azione sale del 5% a 1.050 €, le tue 0,1 azioni valgono **105 €**.
 
-![Un'azione costa 1000 € e investi 100 €, quindi compri 0,1 azioni. Se l'azione sale del 5% a 1050 €, le tue 0,1 azioni valgono 105 €](../../../../lessons/C/img/fractional-share.svg)
+![Un'azione costa 1.000 € e investi 100 €, quindi compri 0,1 azioni. Se l'azione sale del 5% a 1.050 €, le tue 0,1 azioni valgono 105 €](../../../../lessons/C/img/fractional-share.svg)
 
 ## Come funziona di solito
 
