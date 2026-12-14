@@ -48,6 +48,8 @@ Le célèbre cadre de Michael Porter (Harvard Business Review) explique que la r
 > - **Les nouveaux entrants :** des marques en ligne peuvent démarrer sans réseau de revendeurs. Moyenne.
 > - **Les substituts :** la voiture, les transports publics, les trottinettes électriques. Moyenne.
 
+![Les cinq forces pour la société fictive Alpenrad AG : rivalité élevée, avec de nombreuses marques de vélos en Europe ; clients, moyenne, car les revendeurs peuvent choisir entre les marques ; fournisseurs, un pouvoir parfois élevé, avec quelques grands fabricants de composants ; nouveaux entrants, moyenne, car des marques en ligne peuvent démarrer sans réseau de revendeurs ; substituts, moyenne : voiture, transports publics, trottinettes électriques. Des clients puissants, une entrée facile et de nombreux substituts rendent les rendements élevés difficiles, quelle que soit la qualité de la direction](../../../../lessons/I/img/five-forces-alpenrad.svg)
+
 ## 4. La direction et l'allocation du capital
 
 Regardez ce que fait la direction de l'argent, pas seulement ce qu'elle dit :

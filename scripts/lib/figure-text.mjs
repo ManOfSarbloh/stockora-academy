@@ -5,7 +5,8 @@
  */
 export const LOCALES = ['de', 'es', 'fr', 'it'];
 export const INTL = { de: 'de-AT', es: 'es-ES', fr: 'fr-FR', it: 'it-IT' };
-// Plain numbers in German use a dot for thousands (1.000), like the lesson texts; money keeps de-AT (€ 1.250).
+// Plain numbers and percentages in German use a dot for thousands (1.000, 1.600 %), like the lesson texts;
+// money keeps de-AT (€ 1.250).
 const PLAIN = { ...INTL, de: 'de-DE' };
 
 // A number with optional sign, currency, thousands separators, decimals and % or "m" suffix.
@@ -31,7 +32,7 @@ export function formatNum(n, loc) {
   const opts = { minimumFractionDigits: n.decimals, maximumFractionDigits: n.decimals, useGrouping: true };
   let s;
   if (n.cur) s = new Intl.NumberFormat(intl, { ...opts, style: 'currency', currency: n.cur === '$' ? 'USD' : 'EUR', currencyDisplay: 'symbol' }).format(n.value);
-  else if (n.pct) s = new Intl.NumberFormat(intl, { ...opts, style: 'percent' }).format(n.value / 100);
+  else if (n.pct) s = new Intl.NumberFormat(PLAIN[loc], { ...opts, style: 'percent' }).format(n.value / 100);
   else s = new Intl.NumberFormat(PLAIN[loc], opts).format(n.value);
   if (n.cur === '$') s = s.replace(/US\$|\$\s?US|USD/, '$');
   const sign = n.sign === '-' || n.sign === '−' ? '−' : n.sign;

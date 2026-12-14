@@ -16,6 +16,8 @@ Mira el mismo mercado en varios marcos temporales, empezando por el más largo:
 
 El marco temporal más largo da el contexto; el más corto muestra el detalle. Una señal de compra en el gráfico de 5 minutos en contra de una clara tendencia bajista semanal es una situación muy distinta de una a favor de la tendencia semanal.
 
+![Leer un gráfico de arriba abajo, como ilustración: el gráfico semanal da el contexto, la tendencia a largo plazo y los grandes máximos y mínimos; el diario muestra la estructura, las zonas de soporte y resistencia más cercanas; el horario muestra el detalle en torno a un nivel, solo si tu plan lo necesita. Empieza por el marco temporal más largo: da el contexto. Una señal de compra en un gráfico de 5 minutos contra una clara tendencia bajista semanal es una situación muy distinta](../../../../lessons/J/img/top-down-timeframes.svg)
+
 ## Una lista para principiantes
 
 > [!TIP] Nueve pasos para leer un gráfico

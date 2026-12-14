@@ -16,6 +16,8 @@ Regardez le même marché sur plusieurs unités de temps, en commençant par la 
 
 L'unité de temps la plus longue donne le contexte ; la plus courte montre les détails. Un signal d'achat sur le graphique en 5 minutes à contre-courant d'une nette tendance baissière hebdomadaire est une situation très différente d'un signal dans le sens de la tendance hebdomadaire.
 
+![Lire un graphique du haut vers le bas, à titre d’illustration : l’hebdomadaire donne le contexte, la tendance de long terme et les grands plus hauts et plus bas ; le journalier montre la structure, les zones de support et de résistance les plus proches ; l’horaire montre les détails autour d’un niveau, seulement si votre plan l’exige. Commencez par l’unité de temps la plus longue : elle donne le contexte. Un signal d’achat sur un graphique en 5 minutes contre une nette tendance baissière hebdomadaire est une situation très différente](../../../../lessons/J/img/top-down-timeframes.svg)
+
 ## Une liste de vérification pour débutants
 
 > [!TIP] Neuf étapes pour lire un graphique

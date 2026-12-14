@@ -30,6 +30,8 @@ In seconds, thousands of shares become a short list. That's the strength of a sc
 > [!EXAMPLE] Why a "cheap" share is cheap (fictional)
 > A screen for P/E below 8 and dividend yield above 7% returns a company. Reading its reports shows that last year's profit included a one-off gain from selling a division, and the dividend was paid from that. Next year, both figures are likely to fall. The screen found a number, not a bargain (Category I, red flags).
 
+![A screener turns thousands of shares into a short list in seconds, with filters such as a P/E ratio below 15, a dividend yield above 3%, a listing in Europe and a certain sector. Passing a filter is a starting point for research, not a conclusion. Before you rely on a number, check its source, date, definition, currency and units, and compare it with the company’s annual report](./img/screener-short-list.svg)
+
 ## Where data goes wrong
 
 | Problem | What happens | How to check |

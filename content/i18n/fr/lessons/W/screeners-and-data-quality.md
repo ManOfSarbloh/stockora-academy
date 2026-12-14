@@ -18,6 +18,8 @@ En quelques secondes, des milliers d'actions se réduisent à une courte liste. 
 > [!EXAMPLE] Pourquoi une action « bon marché » est bon marché (fictif)
 > Un filtre sur un PER inférieur à 8 et un rendement du dividende supérieur à 7 % fait ressortir une entreprise. La lecture de ses rapports montre que le bénéfice de l'an dernier comprenait un gain exceptionnel tiré de la vente d'une division, et que le dividende a été payé grâce à lui. L'an prochain, les deux chiffres vont probablement baisser. Le filtre a trouvé un chiffre, pas une bonne affaire (catégorie I, signaux d'alerte).
 
+![Un filtre d’actions transforme des milliers d’actions en une courte liste en quelques secondes, avec des critères comme un PER inférieur à 15, un rendement du dividende supérieur à 3 %, une cotation en Europe et un secteur donné. Passer un filtre est un point de départ pour la recherche, pas une conclusion. Avant de vous fier à un chiffre, vérifiez sa source, sa date, sa définition, la devise et l’unité, et comparez-le avec le rapport annuel de l’entreprise](../../../../lessons/W/img/screener-short-list.svg)
+
 ## Où les données se trompent
 
 | Problème | Ce qui se passe | Comment vérifier |

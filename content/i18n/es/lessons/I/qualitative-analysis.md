@@ -48,6 +48,8 @@ El conocido marco de Michael Porter (Harvard Business Review) dice que la rentab
 > - **Nuevos competidores:** las marcas online pueden empezar sin red de distribuidores. Media.
 > - **Sustitutos:** coche, transporte público, patinetes eléctricos. Media.
 
+![Las cinco fuerzas de la inventada Alpenrad AG: rivalidad alta, con muchas marcas de bicicletas en Europa; clientes, media, porque los distribuidores pueden elegir entre marcas; proveedores, con un poder que puede ser alto, unos pocos grandes fabricantes de componentes; nuevos competidores, media, porque las marcas online pueden empezar sin red de distribuidores; sustitutos, media: coche, transporte público, patinetes eléctricos. Clientes poderosos, entrada fácil y muchos sustitutos dificultan las rentabilidades altas, por bueno que sea el equipo directivo](../../../../lessons/I/img/five-forces-alpenrad.svg)
+
 ## 4. La dirección y la asignación del capital
 
 Fíjate en lo que hace la dirección con el efectivo, no solo en lo que dice:

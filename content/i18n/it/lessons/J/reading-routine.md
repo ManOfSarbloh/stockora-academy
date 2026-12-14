@@ -16,6 +16,8 @@ Guarda lo stesso mercato su più timeframe, partendo da quello più lungo:
 
 Il timeframe più lungo dà il contesto; quello più breve mostra il dettaglio. Un segnale di acquisto sul grafico a 5 minuti contro una chiara tendenza ribassista settimanale è una situazione molto diversa da uno nella direzione della tendenza settimanale.
 
+![Leggere un grafico dall'alto verso il basso, come illustrazione: il settimanale dà il contesto, la tendenza di lungo periodo e i principali massimi e minimi; il giornaliero mostra la struttura, le zone di supporto e resistenza più vicine; l'orario mostra i dettagli intorno a un livello, solo se il tuo piano lo richiede. Parti dal timeframe più lungo: dà il contesto. Un segnale di acquisto su un grafico a 5 minuti contro una chiara tendenza ribassista settimanale è una situazione molto diversa](../../../../lessons/J/img/top-down-timeframes.svg)
+
 ## Una lista di controllo per principianti
 
 > [!TIP] Nove passi per leggere un grafico

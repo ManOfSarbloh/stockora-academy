@@ -16,6 +16,8 @@ Il diritto dell'UE (MiFID II) definisce una tecnica di negoziazione algoritmica 
 
 Secondo una testimonianza della SEC del 2009, le strategie HFT comportano di solito un gran numero di ordini e anche un gran numero di cancellazioni, spesso in frazioni di secondo.
 
+![Che cosa rende il trading ad alta frequenza secondo la MiFID II: bassa latenza, tramite co-location, proximity hosting o accesso elettronico diretto veloce; nessun intervento umano, perché i sistemi decidono ogni ordine senza intervento umano; e volumi di messaggi molto elevati, con ordini, quotazioni e cancellazioni tutto il giorno. Insieme formano la negoziazione algoritmica ad alta frequenza. Non puoi battere in velocità le macchine accanto ai server della Borsa, quindi non provarci: gli investitori di lungo periodo risentono poco dei microsecondi; contano costi, diversificazione e tempo](../../../../lessons/D/img/hft-definition.svg)
+
 ## Che cosa fanno le imprese HFT
 
 Le strategie tipiche comprendono:

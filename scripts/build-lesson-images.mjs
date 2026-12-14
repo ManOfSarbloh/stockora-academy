@@ -4305,4 +4305,157 @@ function write(topic, name, svg) {
   write('O', 'mental-accounts.svg', doc(W, H, b, 'Separate mental accounts, one portfolio: play money, a bonus spent on risky bets; safe savings, kept in a low-interest account; free money, a dividend, although it lowers the share’s value; not a loss yet, a losing share you refuse to sell. What counts is the whole picture: the overall risk, cost and return of everything you own. Separate pots for separate goals can help planning, as long as you still see the whole'));
 }
 
+// ---- N: GameStop in January and February 2021 (lesson: gamestop-2021) -------------------------------------
+{
+  const W = 760;
+  const H = 412;
+  const xs = (d) => 80 + d * 19; // days after 22 January 2021
+  const ys = (p) => 310 - p * 0.46;
+  let b = T(40, 36, 'GameStop, January–February 2021: the prices the SEC staff named', { size: 16, weight: 700 });
+  [100, 200, 300, 400, 500].forEach((p) => {
+    b += L(80, ys(p), 700, ys(p), { stroke: C.grid, w: 1 });
+    b += T(70, ys(p) + 4, `$${p}`, { anchor: 'end', size: 11.5, fill: C.muted });
+  });
+  b += L(80, ys(0), 700, ys(0), { stroke: C.slate, w: 1.2 });
+  [[0, '22 Jan'], [7, '29 Jan'], [14, '5 Feb'], [21, '12 Feb'], [28, '19 Feb']].forEach(([d, s]) => (b += T(xs(d), 328, s, { anchor: 'middle', size: 11.5, fill: C.muted })));
+  const pts = [[0, 72], [5, 347.51], [6, 483], [28, 40.59]];
+  b += P(`M${pts.map(([d, p]) => `${xs(d)} ${r1(ys(p))}`).join(' L')}`, { stroke: C.slate, w: 1.5, dash: '5 4' });
+  b += L(xs(0), ys(43), xs(0), ys(72), { stroke: C.teal, w: 3 });
+  for (const [d, p] of [[0, 43], ...pts]) b += `<circle cx="${xs(d)}" cy="${r1(ys(p))}" r="5" fill="${C.teal}"/>`;
+  b += T(92, 300, '22 Jan: $43 → $72 in about three hours', { size: 12, fill: C.text });
+  b += L(177, 157, 186, 184, { stroke: C.muted, w: 1 });
+  b += T(186, 198, 'close, 27 Jan: $347.51', { size: 12, weight: 700 });
+  b += T(214, 78, 'intraday high, 28 Jan: $483', { size: 12, weight: 700 });
+  b += T(236, 94, 'the day several brokers restricted trading', { size: 12, fill: C.muted });
+  b += T(xs(28) + 10, ys(40.59) + 4, '19 Feb: $40.59', { size: 12, weight: 700 });
+  b += T(24, 358, '$1,000 bought at the 27 January close was worth about $117 on 19 February, about 88% less.', { size: 12, fill: C.muted });
+  b += T(24, 380, 'Nothing in GameStop’s business changed by 1,600% in two weeks.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 400, 'Prices as stated in the SEC staff report (2021); the dashed line only joins them.', { size: 11.5, fill: C.muted });
+  write('N', 'gamestop-2021-prices.svg', doc(W, H, b, 'GameStop in January and February 2021, with the prices named in the SEC staff report: on 22 January the price rose from $43 to $72 in about three hours; it closed at $347.51 on 27 January and reached an intraday high of $483 on 28 January, the day several brokers restricted trading; on 19 February it fell as low as $40.59. $1,000 bought at the 27 January close was worth about $117 on 19 February, about 88% less. Nothing in GameStop’s business changed by 1,600% in two weeks'));
+}
+
+// ---- W: from thousands of shares to a short list (lesson: screeners-and-data-quality) ----------------------
+{
+  const W = 760;
+  const H = 352;
+  const defs = arrowDef('sc', C.slate);
+  let b = T(40, 36, 'A screener turns thousands of shares into a short list', { size: 16, weight: 700 });
+  b += box(24, 62, 172, 140, ['Thousands', 'of shares'], { fill: C.white });
+  b += R(232, 62, 296, 140, C.pale, { rx: 10, stroke: C.light });
+  b += T(248, 88, 'Your filters (example)', { size: 13.5, weight: 700 });
+  ['P/E ratio below 15', 'dividend yield above 3%', 'listed in Europe', 'in a certain sector'].forEach((s, i) => {
+    b += `<circle cx="${254}" cy="${r1(111 + i * 22)}" r="3" fill="${C.teal}"/>`;
+    b += T(264, 115 + i * 22, s, { size: 12.5 });
+  });
+  b += box(564, 62, 172, 140, ['A short list', 'in seconds'], { fill: C.white });
+  b += L(198, 132, 226, 132, { stroke: C.slate, w: 2, arrow: 'sc' });
+  b += L(530, 132, 558, 132, { stroke: C.slate, w: 2, arrow: 'sc' });
+  b += T(24, 238, 'Passing a filter is a starting point for research, not a conclusion.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 274, 'Before you rely on a number, check:', { size: 12.5, weight: 700, fill: C.slate });
+  ['Source', 'Date', 'Definition', 'Currency and units', 'Annual report'].forEach((s, i) => {
+    const x = 24 + i * 145;
+    b += R(x, 288, 132, 40, C.white, { rx: 20, stroke: C.light, sw: 1.5 });
+    b += T(x + 66, 312.5, s, { anchor: 'middle', size: 12.5, weight: 600 });
+  });
+  write('W', 'screener-short-list.svg', doc(W, H, b, 'A screener turns thousands of shares into a short list in seconds, with filters such as a P/E ratio below 15, a dividend yield above 3%, a listing in Europe and a certain sector. Passing a filter is a starting point for research, not a conclusion. Before you rely on a number, check its source, date, definition, currency and units, and compare it with the company’s annual report', defs));
+}
+
+// ---- D: what makes trading high-frequency (lesson: high-frequency-trading) ---------------------------------
+{
+  const W = 760;
+  const H = 300;
+  let b = T(40, 36, 'What makes trading “high-frequency” (MiFID II)', { size: 16, weight: 700 });
+  const parts = [
+    ['Low latency', 'co-location, proximity hosting', 'or fast direct electronic access'],
+    ['No human in the loop', 'systems decide on each order', 'without human intervention'],
+    ['Very high message rates', 'orders, quotes and', 'cancellations all day'],
+  ];
+  parts.forEach((lines, i) => {
+    const x = 24 + i * 248;
+    b += box(x, 58, 216, 88, lines, { fill: C.pale });
+    if (i < 2) b += T(x + 232, 109, '+', { anchor: 'middle', size: 22, weight: 700, fill: C.slate });
+  });
+  b += T(380, 170, '=', { anchor: 'middle', size: 22, weight: 700, fill: C.slate });
+  b += R(24, 180, 712, 48, C.teal, { rx: 10 }) + T(380, 210, 'High-frequency algorithmic trading', { anchor: 'middle', size: 14, weight: 700, fill: C.white });
+  b += T(24, 260, 'You cannot beat machines next to the exchange’s servers on speed, so don’t try.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 282, 'Long-term investors are mostly unaffected by microseconds; costs, diversification and time matter.', { size: 12, fill: C.muted });
+  write('D', 'hft-definition.svg', doc(W, H, b, 'What makes trading high-frequency under MiFID II: low latency, through co-location, proximity hosting or fast direct electronic access; no human in the loop, as systems decide on each order without human intervention; and very high message rates, with orders, quotes and cancellations all day. Together they make high-frequency algorithmic trading. You cannot beat machines next to the exchange’s servers on speed, so don’t try: long-term investors are mostly unaffected by microseconds; costs, diversification and time matter'));
+}
+
+// ---- I: five forces for Alpenrad (lesson: qualitative-analysis) --------------------------------------------
+{
+  const W = 760;
+  const H = 392;
+  const defs = arrowDef('ff', C.slate);
+  let b = T(40, 36, 'Five forces for the made-up Alpenrad AG', { size: 16, weight: 700 });
+  b += box(270, 52, 220, 76, ['New entrants: medium', 'online brands can start', 'without a dealer network'], { fill: C.white });
+  b += box(24, 144, 226, 84, ['Suppliers: can be high', 'a few large', 'component makers'], { fill: C.white });
+  b += box(270, 144, 220, 84, ['Rivalry: high', 'many bicycle brands', 'in Europe'], { fill: C.pale });
+  b += box(510, 144, 226, 84, ['Customers: medium', 'dealers can choose', 'between brands'], { fill: C.white });
+  b += box(270, 244, 220, 76, ['Substitutes: medium', 'cars, public transport,', 'e-scooters'], { fill: C.white });
+  b += L(380, 130, 380, 138, { stroke: C.slate, w: 2, arrow: 'ff' });
+  b += L(380, 242, 380, 234, { stroke: C.slate, w: 2, arrow: 'ff' });
+  b += L(252, 186, 264, 186, { stroke: C.slate, w: 2, arrow: 'ff' });
+  b += L(508, 186, 496, 186, { stroke: C.slate, w: 2, arrow: 'ff' });
+  b += T(24, 346, 'Powerful customers, easy entry and many substitutes make high returns hard,', { size: 13, weight: 700, fill: C.redText });
+  b += T(24, 364, 'however good the management.', { size: 13, weight: 700, fill: C.redText });
+  b += T(24, 382, 'Michael Porter’s five forces; the ratings are the lesson’s example.', { size: 11.5, fill: C.muted });
+  write('I', 'five-forces-alpenrad.svg', doc(W, H, b, 'Five forces for the made-up Alpenrad AG: rivalry high, with many bicycle brands in Europe; customers medium, as dealers can choose between brands; suppliers can be high, with a few large component makers; new entrants medium, as online brands can start without a dealer network; substitutes medium: cars, public transport, e-scooters. Powerful customers, easy entry and many substitutes make high returns hard, however good the management', defs));
+}
+
+// ---- J: what 95 studies found (lesson: limits-of-patterns) -------------------------------------------------
+{
+  const W = 760;
+  const H = 316;
+  const parts = [[56, 'positive', C.teal, C.white], [20, 'negative', C.slate, C.white], [19, 'mixed', C.light, C.text]];
+  let b = T(40, 36, '95 modern studies of technical trading (Park and Irwin, 2007)', { size: 16, weight: 700 });
+  let x = 24;
+  parts.forEach(([n, s, fill, text]) => {
+    const w = (n / 95) * 712;
+    b += R(x, 60, w - 3, 52, fill, { rx: 6 });
+    b += T(x + (w - 3) / 2, 91, `${n} ${s}`, { anchor: 'middle', size: 13.5, weight: 700, fill: text });
+    x += w;
+  });
+  b += R(24, 132, 712, 92, C.white, { rx: 10, stroke: C.light, sw: 1.5 });
+  b += T(40, 158, 'But most studies had problems in their testing:', { size: 13.5, weight: 700 });
+  ['data snooping: searching many rules until one fits the past', 'rules chosen after seeing the results', 'risk and trading costs hard to estimate'].forEach((s, i) => {
+    b += `<circle cx="46" cy="${r1(176 + i * 18)}" r="3" fill="${C.light}"/>`;
+    b += T(56, 180 + i * 18, s, { size: 12, fill: C.muted });
+  });
+  b += T(24, 258, 'Nobody has shown that patterns reliably predict prices.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 280, 'Candlestick strategies on Dow Jones stocks, 1992–2002: no evidence of beating the market (Marshall, 2005).', { size: 12, fill: C.muted });
+  write('J', 'technical-studies-95.svg', doc(W, H, b, 'Park and Irwin (2007) reviewed 95 modern studies of technical trading: 56 found positive results, 20 negative and 19 mixed. But most studies had problems in their testing: data snooping, searching many rules until one fits the past; rules chosen after seeing the results; risk and trading costs hard to estimate. Nobody has shown that patterns reliably predict prices; a study of candlestick strategies on Dow Jones stocks from 1992 to 2002 found no evidence of beating the market (Marshall, 2005)'));
+}
+
+// ---- J: reading a chart top-down (lesson: reading-routine) -------------------------------------------------
+{
+  const W = 760;
+  const H = 344;
+  const defs = arrowDef('td', C.slate);
+  const panels = [
+    ['Weekly', 'context: the long-term trend,', 'major highs and lows', [[0, 0.15], [0.1, 0.32], [0.2, 0.26], [0.3, 0.48], [0.4, 0.4], [0.5, 0.6], [0.6, 0.52], [0.7, 0.74], [0.8, 0.66], [0.9, 0.86], [1, 0.8]], null],
+    ['Daily', 'structure: the nearest support', 'and resistance zones', [[0, 0.72], [0.1, 0.55], [0.2, 0.64], [0.3, 0.42], [0.4, 0.52], [0.5, 0.38], [0.6, 0.56], [0.7, 0.46], [0.8, 0.62], [0.9, 0.4], [1, 0.5]], 0.38],
+    ['Hourly', 'detail around a level,', 'only if your plan needs it', [[0, 0.76], [0.15, 0.6], [0.3, 0.68], [0.45, 0.44], [0.6, 0.38], [0.75, 0.52], [0.9, 0.41], [1, 0.56]], 0.38],
+  ];
+  let b = T(40, 36, 'Reading a chart top-down (illustration)', { size: 16, weight: 700 });
+  panels.forEach(([h, a, c, pts, level], i) => {
+    const x = 24 + i * 248;
+    b += R(x, 56, 216, 222, C.white, { rx: 12, stroke: C.light, sw: 1.5 });
+    b += T(x + 16, 82, h, { size: 14, weight: 700 });
+    const cx = (u) => x + 16 + u * 184;
+    const cy = (v) => 194 - v * 90;
+    b += R(x + 12, 96, 192, 106, C.pale, { rx: 6 });
+    if (level !== null) b += L(x + 16, cy(level), x + 200, cy(level), { stroke: C.slate, w: 1.2, dash: '4 3' });
+    b += P(`M${pts.map(([u, v]) => `${r1(cx(u))} ${r1(cy(v))}`).join(' L')}`, { stroke: C.teal, w: 2.2 });
+    if (i < 2) {
+      b += R(cx(0.78), 100, cx(1) - cx(0.78) + 4, 98, 'none', { rx: 4, stroke: C.slate, sw: 1.2, dash: '3 3' });
+      b += L(x + 218, 150, x + 244, 150, { stroke: C.slate, w: 2, arrow: 'td' });
+    }
+    b += T(x + 16, 236, a, { size: 12, fill: C.muted }) + T(x + 16, 254, c, { size: 12, fill: C.muted });
+  });
+  b += T(24, 308, 'Start with the longest timeframe: it gives the context.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 330, 'A buy signal on a 5-minute chart against a clear weekly downtrend is a very different situation.', { size: 12, fill: C.muted });
+  write('J', 'top-down-timeframes.svg', doc(W, H, b, 'Reading a chart top-down, as an illustration: the weekly chart gives the context, the long-term trend and the major highs and lows; the daily chart shows the structure, the nearest support and resistance zones; the hourly chart shows detail around a level, only if your plan needs it. Start with the longest timeframe: it gives the context. A buy signal on a 5-minute chart against a clear weekly downtrend is a very different situation', defs));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

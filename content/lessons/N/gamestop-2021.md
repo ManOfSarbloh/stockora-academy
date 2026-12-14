@@ -30,6 +30,8 @@ According to the SEC staff report:
 
 The SEC's press release lists the features GameStop combined: large price moves, large volume changes, large short interest, frequent mentions on Reddit and significant coverage in mainstream media.
 
+![GameStop in January and February 2021, with the prices named in the SEC staff report: on 22 January the price rose from $43 to $72 in about three hours; it closed at $347.51 on 27 January and reached an intraday high of $483 on 28 January, the day several brokers restricted trading; on 19 February it fell as low as $40.59. $1,000 bought at the 27 January close was worth about $117 on 19 February, about 88% less. Nothing in GameStop’s business changed by 1,600% in two weeks](./img/gamestop-2021-prices.svg)
+
 ## Was it a short squeeze?
 
 Many people described the rise as a short squeeze (lesson 4). The SEC staff found that the run-up coincided with buying by short sellers covering their positions, but that this buying was a small fraction of overall buying. It concluded that **positive sentiment, not buying-to-cover, sustained the weeks-long price rise**, whether that sentiment came from a wish to squeeze short sellers or from belief in the company's fundamentals.

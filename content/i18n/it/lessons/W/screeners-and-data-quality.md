@@ -18,6 +18,8 @@ In pochi secondi migliaia di azioni diventano una breve lista. È il punto di fo
 > [!EXAMPLE] Perché un'azione «a buon mercato» costa poco (immaginario)
 > Uno screening per P/E sotto 8 e rendimento da dividendo sopra il 7% restituisce una società. Leggendo i suoi rendiconti si scopre che l'utile dell'anno scorso comprendeva una plusvalenza una tantum dalla vendita di una divisione, e il dividendo è stato pagato con quella. L'anno prossimo entrambi i dati probabilmente scenderanno. Lo screening ha trovato un numero, non un affare (categoria I, segnali d'allarme).
 
+![Uno screener trasforma migliaia di azioni in una breve lista in pochi secondi, con filtri come un rapporto P/E sotto 15, un rendimento da dividendo sopra il 3%, la quotazione in Europa e un determinato settore. Superare un filtro è un punto di partenza per la ricerca, non una conclusione. Prima di fidarti di un numero, controllane fonte, data, definizione, valuta e unità, e confrontalo con la relazione annuale della società](../../../../lessons/W/img/screener-short-list.svg)
+
 ## Dove i dati sbagliano
 
 | Problema | Che cosa succede | Come verificare |

@@ -16,6 +16,8 @@ Das EU-Recht (MiFID II) definiert eine hochfrequente algorithmische Handelstechn
 
 Laut einer Aussage der SEC aus dem Jahr 2009 umfassen HFT-Strategien typischerweise sehr viele Orders und ebenso viele Stornierungen, oft innerhalb von Sekundenbruchteilen.
 
+![Was Handel nach MiFID II zum Hochfrequenzhandel macht: geringe Latenz, durch Co-Location, Proximity Hosting oder schnellen elektronischen Direktzugang; kein Mensch dazwischen, weil Systeme ohne menschliches Eingreifen über jede Order entscheiden; und sehr hohe Mitteilungsraten, mit Orders, Kursangeboten und Stornierungen den ganzen Tag. Zusammen ergeben sie algorithmischen Hochfrequenzhandel. Beim Tempo schlägst du keine Maschinen neben den Servern der Börse, also versuch es nicht: Langfristige Anleger betreffen Mikrosekunden kaum; für sie zählen Kosten, Streuung und Zeit](../../../../lessons/D/img/hft-definition.svg)
+
 ## Was HFT-Firmen tun
 
 Typische Strategien sind:

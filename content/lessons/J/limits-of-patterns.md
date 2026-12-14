@@ -44,6 +44,8 @@ Thomas Bulkowski's large tests (shown in lessons 3 and 4) point the same way: se
 
 **Fair summary:** the evidence is mixed. Some studies find that charts contain some information; others find no edge, especially for candlestick patterns and after trading costs. Nobody has shown that patterns reliably predict prices.
 
+![Park and Irwin (2007) reviewed 95 modern studies of technical trading: 56 found positive results, 20 negative and 19 mixed. But most studies had problems in their testing: data snooping, searching many rules until one fits the past; rules chosen after seeing the results; risk and trading costs hard to estimate. Nobody has shown that patterns reliably predict prices; a study of candlestick strategies on Dow Jones stocks from 1992 to 2002 found no evidence of beating the market (Marshall, 2005)](./img/technical-studies-95.svg)
+
 ## The efficient market debate
 
 The 2013 Prize in Economic Sciences went to Eugene Fama, Lars Peter Hansen and Robert Shiller, whose work looks at this question from different angles. As the Nobel committee summarised it, researchers agree that **past prices are of very little use in predicting returns over the immediate future**, yet the broad course of prices over longer periods (such as three to five years) can be predicted to some extent. The idea that prices quickly reflect available information is called the **efficient market hypothesis**. Technical analysts argue that markets are not perfectly efficient and that crowd psychology leaves traces in charts; critics reply that any reliable pattern would be traded away once many people use it.

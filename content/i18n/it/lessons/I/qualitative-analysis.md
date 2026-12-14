@@ -48,6 +48,8 @@ Il noto schema di Michael Porter (Harvard Business Review) afferma che la reddit
 > - **Nuovi entranti:** i marchi online possono partire senza una rete di rivenditori. Media.
 > - **Sostituti:** automobili, trasporto pubblico, monopattini elettrici. Media.
 
+![Le cinque forze per l'inventata Alpenrad AG: rivalità alta, con molti marchi di biciclette in Europa; clienti, media, perché i rivenditori possono scegliere tra i marchi; fornitori, con un potere che può essere alto, pochi grandi produttori di componenti; nuovi entranti, media, perché i marchi online possono partire senza rivenditori; sostituti, media: automobili, trasporto pubblico, monopattini elettrici. Clienti potenti, ingresso facile e molti sostituti rendono difficili rendimenti elevati, per quanto bravo sia il management](../../../../lessons/I/img/five-forces-alpenrad.svg)
+
 ## 4. Management e allocazione del capitale
 
 Guarda che cosa fa il management con la liquidità, non solo che cosa dice:

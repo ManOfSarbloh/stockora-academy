@@ -48,6 +48,8 @@ Das bekannte Modell von Michael Porter (Harvard Business Review) sagt, dass die 
 > - **Neue Anbieter:** Online-Marken können ohne Händlernetz starten. Mittel.
 > - **Ersatzprodukte:** Autos, öffentlicher Verkehr, E-Scooter. Mittel.
 
+![Fünf Kräfte für die erfundene Alpenrad AG: Rivalität hoch, mit vielen Fahrradmarken in Europa; Kunden mittel, weil Händler zwischen Marken wählen können; Lieferanten können mächtig sein, mit wenigen großen Komponentenherstellern; neue Anbieter mittel, weil Online-Marken ohne Händlernetz starten können; Ersatzprodukte mittel: Autos, öffentlicher Verkehr, E-Scooter. Mächtige Kunden, leichter Einstieg und viele Ersatzprodukte machen hohe Renditen schwer, egal wie gut das Management ist](../../../../lessons/I/img/five-forces-alpenrad.svg)
+
 ## 4. Management und Kapitalallokation
 
 Schau, was das Management mit dem Geld macht, nicht nur, was es sagt:

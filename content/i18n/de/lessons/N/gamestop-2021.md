@@ -20,6 +20,8 @@ Laut dem Bericht der SEC-Mitarbeiter:
 
 Die Pressemitteilung der SEC nennt die Merkmale, die GameStop vereinte: große Kursbewegungen, große Volumensveränderungen, eine hohe Leerverkaufsquote, häufige Erwähnungen auf Reddit und viel Berichterstattung in den großen Medien.
 
+![GameStop im Jänner und Februar 2021, mit den Kursen aus dem Bericht der SEC-Mitarbeiter: Am 22. Jänner stieg der Kurs in rund drei Stunden von $ 43 auf $ 72; am 27. Jänner schloss er bei $ 347,51 und erreichte am 28. Jänner ein Intraday-Hoch von $ 483, an dem Tag, an dem mehrere Broker den Handel einschränkten; am 19. Februar fiel er bis auf $ 40,59. $ 1.000, gekauft zum Schlusskurs vom 27. Jänner, waren am 19. Februar nur noch rund $ 117 wert, rund 88 % weniger. Nichts am Geschäft von GameStop hat sich in zwei Wochen um 1.600 % verändert](../../../../lessons/N/img/gamestop-2021-prices.svg)
+
 ## War es ein Short Squeeze?
 
 Viele beschrieben den Anstieg als Short Squeeze (Lektion 4). Die SEC-Mitarbeiter stellten fest, dass der Anstieg mit Käufen von Leerverkäufern zusammenfiel, die ihre Positionen deckten, diese Käufe aber nur einen kleinen Teil aller Käufe ausmachten. Sie schlossen, dass **positive Stimmung, nicht Deckungskäufe, den wochenlangen Kursanstieg getragen hat**, ob diese Stimmung aus dem Wunsch kam, Leerverkäufer in die Enge zu treiben, oder aus dem Glauben an die Fundamentaldaten des Unternehmens.

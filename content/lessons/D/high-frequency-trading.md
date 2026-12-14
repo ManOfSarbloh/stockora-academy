@@ -26,6 +26,8 @@ EU law (MiFID II) defines a high-frequency algorithmic trading technique as algo
 
 According to SEC testimony from 2009, HFT strategies typically involve a large number of orders and also a large number of cancellations, often within fractions of a second.
 
+![What makes trading high-frequency under MiFID II: low latency, through co-location, proximity hosting or fast direct electronic access; no human in the loop, as systems decide on each order without human intervention; and very high message rates, with orders, quotes and cancellations all day. Together they make high-frequency algorithmic trading. You cannot beat machines next to the exchange’s servers on speed, so don’t try: long-term investors are mostly unaffected by microseconds; costs, diversification and time matter](./img/hft-definition.svg)
+
 ## What HFT firms do
 
 Typical strategies include:

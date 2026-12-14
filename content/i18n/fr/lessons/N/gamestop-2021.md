@@ -20,6 +20,8 @@ Selon le rapport du personnel de la SEC :
 
 Le communiqué de presse de la SEC énumère les caractéristiques que GameStop réunissait : de fortes variations de cours, de fortes variations de volume, d'importantes positions vendeuses à découvert, de fréquentes mentions sur Reddit et une large couverture dans les grands médias.
 
+![GameStop en janvier et février 2021, avec les cours cités dans le rapport du personnel de la SEC : le 22 janvier, le cours est passé de 43 $ à 72 $ en trois heures environ ; il a clôturé à 347,51 $ le 27 janvier et atteint un plus haut en séance de 483 $ le 28 janvier, jour où plusieurs courtiers ont restreint la négociation ; le 19 février, il est tombé jusqu’à 40,59 $. 1 000 $ achetés à la clôture du 27 janvier ne valaient plus qu’environ 117 $ le 19 février, environ 88 % de moins. Rien dans l’activité de GameStop n’a changé de 1 600 % en deux semaines](../../../../lessons/N/img/gamestop-2021-prices.svg)
+
 ## Était-ce un short squeeze ?
 
 Beaucoup ont décrit la hausse comme un short squeeze (leçon 4). Le personnel de la SEC a constaté que la hausse a coïncidé avec des achats de vendeurs à découvert qui fermaient leurs positions, mais que ces achats ne représentaient qu'une petite fraction des achats totaux. Il a conclu que **c'est un sentiment positif, et non les rachats des vendeurs à découvert, qui a soutenu la hausse pendant des semaines**, que ce sentiment vienne d'une volonté de piéger les vendeurs à découvert ou d'une confiance dans les fondamentaux de l'entreprise.

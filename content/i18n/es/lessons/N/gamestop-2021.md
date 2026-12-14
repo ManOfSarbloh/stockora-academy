@@ -20,6 +20,8 @@ Según el informe del personal de la SEC:
 
 La nota de prensa de la SEC enumera las características que reunía GameStop: grandes movimientos del precio, grandes cambios de volumen, muchas posiciones cortas, menciones frecuentes en Reddit y una cobertura significativa en los medios generalistas.
 
+![GameStop en enero y febrero de 2021, con los precios que cita el informe del personal de la SEC: el 22 de enero el precio subió de 43 $ a 72 $ en unas tres horas; cerró a 347,51 $ el 27 de enero y alcanzó un máximo intradía de 483 $ el 28 de enero, el día en que varios brókeres restringieron la negociación; el 19 de febrero cayó hasta 40,59 $. 1.000 $ comprados al cierre del 27 de enero valían unos 117 $ el 19 de febrero, alrededor de un 88 % menos. Nada en el negocio de GameStop cambió un 1.600 % en dos semanas](../../../../lessons/N/img/gamestop-2021-prices.svg)
+
 ## ¿Fue un short squeeze?
 
 Mucha gente describió la subida como un short squeeze (lección 4). El personal de la SEC halló que la escalada coincidió con compras de vendedores en corto que cerraban sus posiciones, pero que esas compras fueron una pequeña parte del total. Concluyó que **fue el ánimo positivo, y no las compras para cerrar cortos, lo que sostuvo la subida durante semanas**, tanto si ese ánimo venía del deseo de estrangular a los vendedores en corto como de la confianza en los fundamentales de la empresa.

@@ -16,6 +16,8 @@ La normativa de la UE (MiFID II) define una técnica de negociación algorítmic
 
 Según un testimonio de la SEC de 2009, las estrategias de HFT suelen implicar un gran número de órdenes y también un gran número de cancelaciones, a menudo en fracciones de segundo.
 
+![Qué convierte el trading en de alta frecuencia según MiFID II: baja latencia, mediante coubicación, alojamiento de proximidad o acceso electrónico directo rápido; sin intervención humana, porque los sistemas deciden cada orden sin que intervenga una persona; y tasas de mensajes muy altas, con órdenes, cotizaciones y cancelaciones todo el día. Juntos forman la negociación algorítmica de alta frecuencia. No puedes ganar en velocidad a máquinas situadas junto a los servidores de la bolsa, así que no lo intentes: a los inversores a largo plazo apenas les afectan los microsegundos; importan los costes, la diversificación y el tiempo](../../../../lessons/D/img/hft-definition.svg)
+
 ## Qué hacen las empresas de HFT
 
 Estrategias típicas:

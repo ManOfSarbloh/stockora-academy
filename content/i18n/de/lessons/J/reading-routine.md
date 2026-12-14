@@ -16,6 +16,8 @@ Schau dir denselben Markt in mehreren Zeiteinheiten an, beginnend mit der längs
 
 Die längere Zeiteinheit gibt den Zusammenhang; die kürzere zeigt die Details. Ein Kaufsignal im 5-Minuten-Chart gegen einen klaren Abwärtstrend im Wochenchart ist eine ganz andere Lage als eines in Richtung des Wochentrends.
 
+![Einen Chart von oben nach unten lesen, als Illustration: Der Wochenchart gibt den Kontext, den langfristigen Trend und die wichtigen Hochs und Tiefs; der Tageschart zeigt die Struktur, die nächsten Unterstützungs- und Widerstandszonen; der Stundenchart zeigt Details rund um eine Marke, nur wenn dein Plan es braucht. Beginne mit der längsten Zeiteinheit: Sie gibt den Kontext. Ein Kaufsignal im 5-Minuten-Chart gegen einen klaren Abwärtstrend im Wochenchart ist eine ganz andere Lage](../../../../lessons/J/img/top-down-timeframes.svg)
+
 ## Eine Checkliste für Einsteiger
 
 > [!TIP] Neun Schritte, um einen Chart zu lesen

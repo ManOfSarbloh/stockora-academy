@@ -68,6 +68,8 @@ Michael Porter's well-known framework (Harvard Business Review) says that profit
 > - **New entrants:** online brands can start without a dealer network. Medium.
 > - **Substitutes:** cars, public transport, e-scooters. Medium.
 
+![Five forces for the made-up Alpenrad AG: rivalry high, with many bicycle brands in Europe; customers medium, as dealers can choose between brands; suppliers can be high, with a few large component makers; new entrants medium, as online brands can start without a dealer network; substitutes medium: cars, public transport, e-scooters. Powerful customers, easy entry and many substitutes make high returns hard, however good the management](./img/five-forces-alpenrad.svg)
+
 ## 4. Management and capital allocation
 
 Look at what management does with the cash, not just what it says:

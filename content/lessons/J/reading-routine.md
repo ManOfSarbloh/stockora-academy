@@ -28,6 +28,8 @@ Look at the same market on several timeframes, starting with the longest:
 
 The longer timeframe gives the context; the shorter one shows the detail. A buy signal on the 5-minute chart against a clear weekly downtrend is a very different situation from one in the direction of the weekly trend.
 
+![Reading a chart top-down, as an illustration: the weekly chart gives the context, the long-term trend and the major highs and lows; the daily chart shows the structure, the nearest support and resistance zones; the hourly chart shows detail around a level, only if your plan needs it. Start with the longest timeframe: it gives the context. A buy signal on a 5-minute chart against a clear weekly downtrend is a very different situation](./img/top-down-timeframes.svg)
+
 ## A beginner's checklist
 
 > [!TIP] Nine steps for reading a chart

@@ -772,6 +772,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Decision | Numbers in translated figures always group thousands (scripts/lib/figure-text.mjs). 93 Spanish and Italian figures and animations were rebuilt; the only change in them is the thousands dot. German and French were already grouped and did not change. 70 lesson alt texts that differed from their picture only by that dot were updated; a test covers the rule |
 | Not changed | The calculators and other tools still format with Intl, so a 4-digit amount there reads "2500 €" in Spanish and Italian. That is a separate choice for the site's number formatting (src/lib/format.ts) |
 
+## Pictures for the last 6 lessons (2026-12-14)
+
+| Topic | Decision |
+|---|---|
+| Lessons | gamestop-2021 (only the prices named in the SEC staff report, as points joined by a dashed line that is marked as not the real path), screeners-and-data-quality (from thousands of shares to a short list, then five checks before relying on a number), high-frequency-trading (the three parts of the MiFID II definition), qualitative-analysis (five forces for the made-up Alpenrad AG, with the lesson's ratings), limits-of-patterns (Park and Irwin's 95 studies: 56 positive, 20 negative, 19 mixed, and their testing problems), reading-routine (weekly, daily and hourly charts as an illustration of reading top-down) |
+| Content | Only what each lesson says. The screener shows the lesson's P/E, dividend, Europe and sector filters; the €1 billion filter is left out because its number cannot be written naturally in every language from one template. Red marks the click: nothing in GameStop's business changed by 1,600%, passing a filter is a start, not a conclusion, not competing on speed, tough industries, no proof that patterns predict prices, starting with the longest timeframe |
+| German percentages | Figure percentages of 1,000 or more now use a dot in German (1.600 %), like the lessons; before, the Austrian locale gave "1 600 %". No existing figure had such a percentage, so only the new GameStop picture is affected. A test covers it |
+| Translations | 86 new strings. Terms follow the lessons (Zeiteinheit, marco temporal, unité de temps, timeframe; Muster, patrones, figures, figure; KGV, PER; filtre d'actions in French, screener elsewhere; "Jänner" in German dates). Every text was checked against its card edges in all five languages |
+| Coverage | Every lesson now has a picture, an animation or a tool |
+
 ## Pictures for 6 more intermediate lessons (2026-12-14)
 
 | Topic | Decision |

@@ -18,6 +18,8 @@ En segundos, miles de acciones se convierten en una lista corta. Ese es el punto
 > [!EXAMPLE] Por qué una acción «barata» es barata (empresa inventada)
 > Un filtro de PER inferior a 8 y rentabilidad por dividendo superior al 7 % devuelve una empresa. Al leer sus informes se ve que el beneficio del año pasado incluía una ganancia puntual por la venta de una división, y que el dividendo se pagó con ella. El año que viene, es probable que bajen las dos cifras. El filtro encontró una cifra, no una ganga (categoría I, señales de alarma).
 
+![Un screener convierte miles de acciones en una lista corta en segundos, con filtros como un PER inferior a 15, una rentabilidad por dividendo de más del 3 %, que cotice en Europa y un sector concreto. Pasar un filtro es un punto de partida para investigar, no una conclusión. Antes de fiarte de una cifra, comprueba su fuente, fecha, definición, moneda y unidades, y compárala con el informe anual de la empresa](../../../../lessons/W/img/screener-short-list.svg)
+
 ## Dónde fallan los datos
 
 | Problema | Qué pasa | Cómo comprobarlo |

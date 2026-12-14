@@ -16,6 +16,8 @@ Le droit européen (MiFID II) définit une technique de trading algorithmique à
 
 Selon un témoignage de la SEC de 2009, les stratégies de THF impliquent généralement un grand nombre d'ordres et aussi un grand nombre d'annulations, souvent en une fraction de seconde.
 
+![Ce qui rend le trading à haute fréquence selon MiFID II : une faible latence, grâce à la colocation, l’hébergement de proximité ou un accès électronique direct rapide ; des décisions sans humain, car les systèmes décident de chaque ordre sans intervention humaine ; et des volumes de messages très élevés, avec ordres, cotations et annulations toute la journée. Ensemble, ils font le trading algorithmique à haute fréquence. Inutile de lutter en vitesse contre des machines placées près des serveurs de la Bourse : les microsecondes touchent peu les investisseurs de long terme ; comptent les coûts, la diversification et le temps](../../../../lessons/D/img/hft-definition.svg)
+
 ## Ce que font les sociétés de THF
 
 Les stratégies typiques sont notamment :

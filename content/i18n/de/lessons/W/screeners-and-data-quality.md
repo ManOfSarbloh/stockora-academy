@@ -18,6 +18,8 @@ In Sekunden werden aus Tausenden Aktien eine kurze Liste. Das ist die Stärke ei
 > [!EXAMPLE] Warum eine „billige“ Aktie billig ist (erfunden)
 > Ein Filter auf KGV unter 8 und Dividendenrendite über 7 % liefert ein Unternehmen. Die Berichte zeigen, dass der Gewinn des letzten Jahres einen einmaligen Ertrag aus dem Verkauf einer Sparte enthielt und die Dividende daraus bezahlt wurde. Im nächsten Jahr dürften beide Zahlen sinken. Der Filter hat eine Zahl gefunden, kein Schnäppchen (Kategorie I, Warnsignale).
 
+![Ein Screener macht aus Tausenden Aktien in Sekunden eine kurze Liste, mit Filtern wie einem KGV unter 15, einer Dividendenrendite über 3 %, einer Notierung in Europa und einer bestimmten Branche. Einen Filter zu bestehen ist ein Ausgangspunkt für die Recherche, kein Ergebnis. Bevor du dich auf eine Zahl verlässt, prüf Quelle, Datum, Definition, Währung und Einheit und vergleiche sie mit dem Jahresbericht des Unternehmens](../../../../lessons/W/img/screener-short-list.svg)
+
 ## Wo Daten schiefgehen
 
 | Problem | Was passiert | Wie du es prüfst |

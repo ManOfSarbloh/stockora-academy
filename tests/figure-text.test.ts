@@ -21,4 +21,10 @@ describe('numbers in translated figures', () => {
     expect(formatNum(fee, 'de')).toBe('€ 2.500');
     expect(formatNum(shares, 'de')).toBe('1.500');
   });
+
+  it('groups percentages of 1,000 or more with a dot in German, like the lessons (1.600 %)', () => {
+    const [pct] = templatize('changed by 1,600% in two weeks').nums;
+    expect(formatNum(pct, 'de')).toBe('1.600\u00a0%');
+    expect(formatNum(pct, 'fr')).toBe('1\u202f600\u00a0%');
+  });
 });
