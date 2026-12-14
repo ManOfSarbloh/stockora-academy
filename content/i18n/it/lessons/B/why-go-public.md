@@ -37,6 +37,8 @@ translatedFrom: 2026-10-11
 > [!AUSTRIA]
 > La Borsa di Vienna offre segmenti diversi per società diverse: il **prime market** e lo **standard market** per le azioni ammesse al mercato ufficiale, e il **direct market plus** e il **direct market** sul Vienna MTF, pensati per imprese più piccole e più giovani.
 
+![In un'IPO gli investitori pagano un prezzo fissato tramite le banche collocatrici. Per le azioni nuove, create dall'impresa, il denaro va all'impresa come nuovo capitale, per esempio per finanziare la crescita. Per le azioni esistenti, vendute dai proprietari, il denaro va ai venditori, fondatori e primi investitori. Un'IPO non è un marchio di qualità: i venditori conoscono l'impresa meglio dei compratori](../../../../lessons/B/img/ipo-who-gets-the-money.svg)
+
 > [!MISTAKE] «Se un'impresa si quota, deve andare benissimo»
 > Quotarsi è una decisione aziendale che giova anche ai venditori: fondatori e primi investitori vendono spesso parte delle loro azioni nell'IPO. Un'IPO ti dice che l'impresa vuole denaro pubblico e crede che gli investitori pagheranno il suo prezzo, non che sia un buon investimento.
 

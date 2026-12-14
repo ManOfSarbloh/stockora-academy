@@ -35,6 +35,8 @@ Du kannst dich selbst anstupsen.
 > - Ich mache kein Geschäft außerhalb des Plans, ohne 48 Stunden zu warten und den Grund aufzuschreiben.
 > - Wenn die Märkte um 20 % fallen, lese ich diese Seite statt meines Newsfeeds.
 
+![Eine Regel gegen Handeln aus dem Impuls: Eine Handelsidee, etwa ein Tipp, eine Schlagzeile oder eine plötzliche Kursbewegung, wird mit deinem schriftlichen Plan verglichen, den du in ruhigen Zeiten entschieden hast. Steht sie im Plan, folg dem Plan, zum Beispiel dem monatlichen Sparplan. Wenn nicht, warte 48 Stunden, schreib dann den Grund in dein Entscheidungstagebuch und entscheide. Das Warten gibt der planenden Seite in dir Zeit, die handelnde einzuholen](../../../../lessons/O/img/wait-48-hours.svg)
+
 ## Wenn etwas schiefgeht
 
 Jeder macht Fehler. Ziel ist nicht, perfekt zu sein, sondern Fehler **klein und selten** zu halten: streuen (Kategorie M), Hebel meiden (Kategorie N) und nie Geld, das du bald brauchst, in Aktien stecken.

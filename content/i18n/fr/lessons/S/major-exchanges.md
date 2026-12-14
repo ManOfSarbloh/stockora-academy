@@ -24,6 +24,8 @@ Il existe des bourses sur tous les continents. Cette leçon en est une courte ca
 - La **National Stock Exchange of India (NSE)**, la **Korea Exchange (KRX)**, la **Singapore Exchange (SGX)** et l'**Australian Securities Exchange (ASX)**.
 - La **Bourse de Tel-Aviv (TASE)**, qui négocie du lundi au vendredi, avec des séances plus courtes le vendredi. Jusqu'en janvier 2026, sa semaine de négociation allait du dimanche au jeudi.
 
+![Les grandes Bourses par région. Amériques : NYSE (États-Unis), TSX (Canada), B3 (Brésil). Europe : Bourse de Vienne (Autriche), Xetra (Allemagne), London Stock Exchange, Euronext Paris, SIX Swiss Exchange. Asie-Pacifique et Moyen-Orient : Bourse de Tokyo (Japon), Shanghai et Shenzhen (Chine), HKEX (Hong Kong), NSE (Inde), Korea Exchange (KRX), SGX (Singapour), ASX (Australie), TASE (Israël). Elles ouvrent à des moments très différents de votre journée, et seules certaines séances se chevauchent ; l’outil Horaires montre leurs horaires, pauses de midi et jours fériés dans votre fuseau horaire](../../../../lessons/S/img/exchanges-by-region.svg)
+
 > [!TIP] Les fuseaux horaires comptent
 > Les bourses d'Asie, d'Europe et des Amériques ouvrent à des moments très différents de votre journée, et seules certaines de leurs séances se chevauchent. L'outil Horaires montre ces chevauchements (catégorie E).
 

@@ -35,6 +35,8 @@ Vous pouvez vous donner vous-même un coup de pouce.
 > - Je ne fais aucune opération hors du plan sans attendre 48 heures et noter la raison.
 > - Quand les marchés baissent de 20 %, je relis cette page au lieu de mon fil d'actualité.
 
+![Une règle contre les décisions impulsives : une idée d’opération, comme un tuyau, un titre ou un brusque mouvement de cours, est confrontée à votre plan écrit, décidé à tête reposée. Si elle figure dans le plan, suivez le plan, par exemple le plan d’épargne mensuel. Sinon, attendez 48 heures, notez la raison dans votre journal de décisions, puis décidez. L’attente laisse au planificateur en vous le temps de rattraper l’exécutant](../../../../lessons/O/img/wait-48-hours.svg)
+
 ## Quand les choses tournent mal
 
 Tout le monde fait des erreurs. Le but n'est pas d'être parfait mais de garder les erreurs **petites et rares** : diversifiez (catégorie M), évitez l'effet de levier (catégorie N) et ne placez jamais en actions de l'argent dont vous aurez bientôt besoin.

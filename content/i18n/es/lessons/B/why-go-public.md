@@ -37,6 +37,8 @@ translatedFrom: 2026-10-11
 > [!AUSTRIA]
 > La Bolsa de Viena ofrece distintos segmentos para distintas empresas: el **prime market** y el **standard market** para acciones admitidas en el mercado oficial, y el **direct market plus** y el **direct market** en el Vienna MTF, pensados para empresas más pequeñas y jóvenes.
 
+![En una OPV, los inversores pagan un precio fijado a través de las entidades colocadoras. Por las acciones nuevas, creadas por la empresa, el dinero va a la empresa como capital nuevo, por ejemplo para financiar su crecimiento. Por las acciones existentes, vendidas por sus dueños, el dinero va a los vendedores, fundadores y primeros inversores. Una OPV no es un sello de calidad: los vendedores conocen la empresa mejor que los compradores](../../../../lessons/B/img/ipo-who-gets-the-money.svg)
+
 > [!MISTAKE] «Si una empresa sale a bolsa, es que le va de maravilla»
 > Salir a bolsa es una decisión empresarial que también beneficia a los vendedores: los fundadores y los primeros inversores suelen vender parte de sus acciones en la OPV. Una OPV te dice que la empresa quiere dinero del público y cree que los inversores pagarán su precio, no que sea una buena inversión.
 

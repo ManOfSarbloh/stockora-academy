@@ -37,6 +37,8 @@ translatedFrom: 2026-10-11
 > [!AUSTRIA]
 > La Bourse de Vienne propose différents segments selon les entreprises : le **prime market** et le **standard market** pour les actions admises au marché officiel (Amtlicher Handel), et le **direct market plus** et le **direct market** sur le Vienna MTF, destinés aux entreprises plus petites et plus jeunes.
 
+![Lors d’une introduction en Bourse, les investisseurs paient un prix fixé via les banques chargées du placement. Pour les actions nouvelles, créées par l’entreprise, l’argent va à l’entreprise comme capital nouveau, par exemple pour financer la croissance. Pour les actions existantes, vendues par les propriétaires, l’argent va aux vendeurs, fondateurs et premiers investisseurs. Une introduction n’est pas un label de qualité : les vendeurs connaissent l’entreprise mieux que les acheteurs](../../../../lessons/B/img/ipo-who-gets-the-money.svg)
+
 > [!MISTAKE] « Si une entreprise entre en Bourse, c'est qu'elle va très bien »
 > Entrer en Bourse est une décision d'affaires qui profite aussi aux vendeurs : les fondateurs et les premiers investisseurs vendent souvent une partie de leurs actions lors de l'introduction. Une introduction vous dit que l'entreprise veut de l'argent public et pense que les investisseurs paieront son prix, pas qu'elle est un bon placement.
 

@@ -15,6 +15,8 @@ Diese Lektion sagt dir nicht, welchen ETF du kaufen sollst; das tut die Stockora
 
 All das veröffentlicht der Fondsanbieter. Werbeseiten und soziale Medien sind kein Ersatz.
 
+![Wo du die Fakten zu einem ETF findest: Die offiziellen Unterlagen des Fondsanbieters sind das BIB, das Basisinformationsblatt mit Zielen, Risiken und Kosten; der Prospekt, die vollständige rechtliche Beschreibung des Fonds; das monatliche Factsheet mit Beständen, Gewichten und Wertentwicklung; und der Jahresbericht mit den geprüften Zahlen. Werbeseiten und soziale Medien sind kein Ersatz. Zwei Fonds, die beide World heißen, können verschiedene Märkte abdecken: Das Factsheet zeigt, welchen Index ein Fonds abbildet, der Name allein nicht](../../../../lessons/H/img/etf-documents.svg)
+
 ## Die Checkliste
 
 | Frage | Warum sie wichtig ist |

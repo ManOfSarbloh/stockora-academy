@@ -37,6 +37,8 @@ translatedFrom: 2026-10-11
 > [!AUSTRIA]
 > Die Wiener Börse bietet verschiedene Segmente für verschiedene Unternehmen: den **prime market** und den **standard market** für Aktien, die zum Amtlichen Handel zugelassen sind, und den **direct market plus** und **direct market** im Vienna MTF, die sich an kleinere und jüngere Unternehmen richten.
 
+![Bei einem IPO zahlen Anleger über die Konsortialbanken einen festgelegten Preis. Bei neuen Aktien, die das Unternehmen schafft, geht das Geld als neues Kapital an das Unternehmen, zum Beispiel für Wachstum. Bei bestehenden Aktien, die die bisherigen Eigentümer verkaufen, geht das Geld an die Verkäufer, Gründer und frühe Investoren. Ein IPO ist kein Gütesiegel: Die Verkäufer kennen das Unternehmen besser als die Käufer](../../../../lessons/B/img/ipo-who-gets-the-money.svg)
+
 > [!MISTAKE] „Wenn ein Unternehmen an die Börse geht, muss es ihm großartig gehen“
 > Ein Börsengang ist eine Geschäftsentscheidung, von der auch die Verkäufer profitieren: Gründer und frühe Investoren verkaufen beim IPO oft einen Teil ihrer Aktien. Ein IPO sagt dir, dass das Unternehmen öffentliches Geld will und glaubt, dass Anleger seinen Preis zahlen, nicht, dass es eine gute Anlage ist.
 

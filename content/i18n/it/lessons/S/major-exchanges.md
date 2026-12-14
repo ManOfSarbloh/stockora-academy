@@ -24,6 +24,8 @@ Esistono Borse in ogni continente. Questa lezione è una breve mappa; lo [strume
 - Il **National Stock Exchange of India (NSE)**, la **Korea Exchange (KRX)**, la **Singapore Exchange (SGX)** e l'**Australian Securities Exchange (ASX)**.
 - La **Borsa di Tel Aviv (TASE)**, che negozia dal lunedì al venerdì, con sedute più brevi il venerdì. Fino a gennaio 2026 la sua settimana di negoziazione andava dalla domenica al giovedì.
 
+![Le principali Borse per regione. Americhe: NYSE (Stati Uniti), TSX (Canada), B3 (Brasile). Europa: Borsa di Vienna (Austria), Xetra (Germania), London Stock Exchange, Euronext Paris, SIX Swiss Exchange. Asia-Pacifico e Medio Oriente: Borsa di Tokyo (Giappone), Shanghai e Shenzhen (Cina), HKEX (Hong Kong), NSE (India), Korea Exchange (KRX), SGX (Singapore), ASX (Australia), TASE (Israele). Aprono in momenti molto diversi della tua giornata e solo alcune sedute si sovrappongono; lo strumento Orari mostra orari, pause di mezzogiorno e festività nel tuo fuso orario](../../../../lessons/S/img/exchanges-by-region.svg)
+
 > [!TIP] I fusi orari contano
 > Le Borse di Asia, Europa e Americhe aprono in momenti molto diversi della tua giornata, e solo alcune delle loro sedute si sovrappongono. Lo strumento Orari mostra le sovrapposizioni (categoria E).
 

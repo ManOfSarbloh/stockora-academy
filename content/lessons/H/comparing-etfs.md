@@ -27,6 +27,8 @@ This lesson does not tell you which ETF to buy; Stockora Academy never does. It 
 
 All of these are published by the fund provider. Marketing pages and social media are not a substitute.
 
+![Where to find the facts about an ETF: the official documents from the fund provider are the KID, the key information document with objectives, risks and costs; the prospectus, the full legal description of the fund; the monthly factsheet with holdings, weights and performance; and the annual report with the audited figures. Marketing pages and social media are not a substitute. Two funds both called World can cover different markets: the factsheet shows which index a fund tracks, the name alone does not](./img/etf-documents.svg)
+
 ## The checklist
 
 | Question | Why it matters |

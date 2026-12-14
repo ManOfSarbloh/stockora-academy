@@ -24,6 +24,8 @@ Börsen gibt es auf jedem Kontinent. Diese Lektion ist eine kurze Landkarte; das
 - Die **National Stock Exchange of India (NSE)**, die **Korea Exchange (KRX)**, die **Singapore Exchange (SGX)** und die **Australian Securities Exchange (ASX)**.
 - Die **Tel Aviv Stock Exchange (TASE)**, an der von Montag bis Freitag gehandelt wird, freitags mit kürzeren Sitzungen. Bis Jänner 2026 lief ihre Handelswoche von Sonntag bis Donnerstag.
 
+![Wichtige Börsen nach Region. Amerika: NYSE (USA), TSX (Kanada), B3 (Brasilien). Europa: Wiener Börse (Österreich), Xetra (Deutschland), London Stock Exchange, Euronext Paris, SIX Swiss Exchange. Asien-Pazifik und Naher Osten: Tokyo Stock Exchange (Japan), Shanghai und Shenzhen (China), HKEX (Hongkong), NSE (Indien), Korea Exchange (KRX), SGX (Singapur), ASX (Australien), TASE (Israel). Sie öffnen zu sehr unterschiedlichen Zeiten deines Tages, und nur manche Handelszeiten überschneiden sich; das Tool Handelszeiten zeigt ihre Öffnungszeiten, Mittagspausen und Feiertage in deiner Zeitzone](../../../../lessons/S/img/exchanges-by-region.svg)
+
 > [!TIP] Zeitzonen sind wichtig
 > Börsen in Asien, Europa und Amerika öffnen zu sehr unterschiedlichen Zeiten deines Tages, und nur manche ihrer Handelszeiten überschneiden sich. Das Tool Handelszeiten zeigt die Überschneidungen (Kategorie E).
 

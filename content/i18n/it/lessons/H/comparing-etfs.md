@@ -15,6 +15,8 @@ Questa lezione non ti dice quale ETF comprare; Stockora Academy non lo fa mai. T
 
 Tutti questi documenti sono pubblicati dalla società che gestisce il fondo. Pagine promozionali e social media non li sostituiscono.
 
+![Dove trovare i fatti su un ETF: i documenti ufficiali della società che gestisce il fondo sono il KID, il documento contenente le informazioni chiave con obiettivi, rischi e costi; il prospetto, la descrizione giuridica completa del fondo; la scheda prodotto mensile con posizioni, pesi e performance; e la relazione annuale con i dati certificati. Pagine promozionali e social media non li sostituiscono. Due fondi che si chiamano entrambi World possono coprire mercati diversi: la scheda prodotto mostra quale indice replica un fondo, il nome da solo no](../../../../lessons/H/img/etf-documents.svg)
+
 ## La lista di controllo
 
 | Domanda | Perché conta |

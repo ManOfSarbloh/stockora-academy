@@ -19,6 +19,8 @@ Beaucoup d'investisseurs et de fonds veulent négocier au **cours de clôture** 
 > [!EXAMPLE]
 > Un fonds indiciel doit acheter les actions d'une entreprise qui entre dans un indice « à la clôture » un jour donné. Il envoie un gros ordre dans l'enchère de clôture, comme beaucoup d'autres fonds qui font de même. L'enchère de clôture absorbe tous ces ordres à un prix unique, mais ce prix peut sensiblement différer du cours juste avant l'enchère.
 
+![Pourquoi l’ouverture et la clôture sont agitées. À l’ouverture, les nouvelles de la nuit sont intégrées dans les cours d’un coup : annonces d’entreprises, données économiques, événements dans d’autres pays et marchés asiatiques de la nuit ; l’enchère d’ouverture (Vienne : 08:55–09:00) recueille les ordres et trouve un prix unique. À la clôture, beaucoup veulent le cours de clôture : pour valoriser portefeuilles et fonds, pour calculer les indices, comme référence pour des contrats, et des fonds indiciels achètent à la clôture ; l’enchère de clôture (Vienne : 17:30–17:35) réunit de nombreux ordres en un seul cours de clôture. Même après l’enchère d’ouverture, les cours fluctuent souvent le plus en début de séance. Ce sont des tendances générales, pas des règles](../../../../lessons/E/img/open-and-close.svg)
+
 ## Le chevauchement Europe–États-Unis
 
 Normalement, la séance principale du NYSE (15:30–22:00, heure de Vienne) chevauche la négociation européenne pendant environ **deux heures**, de **15:30 à 17:30**, heure de Vienne, moment où s'arrête la négociation continue de la Bourse de Vienne. Pendant ces heures :

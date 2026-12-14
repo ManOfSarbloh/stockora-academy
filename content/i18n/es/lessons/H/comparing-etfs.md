@@ -15,6 +15,8 @@ Esta lección no te dice qué ETF comprar; Stockora Academy nunca lo hace. Te da
 
 Todos ellos los publica la gestora del fondo. Las páginas de marketing y las redes sociales no los sustituyen.
 
+![Dónde encontrar los datos de un ETF: los documentos oficiales de la gestora son el KID, el documento de datos fundamentales con los objetivos, los riesgos y los costes; el folleto, la descripción jurídica completa del fondo; la ficha mensual con las posiciones, los pesos y la rentabilidad; y el informe anual con las cifras auditadas. Las páginas de marketing y las redes sociales no los sustituyen. Dos fondos que se llaman World pueden cubrir mercados distintos: la ficha mensual muestra qué índice sigue un fondo; el nombre por sí solo, no](../../../../lessons/H/img/etf-documents.svg)
+
 ## La lista de comprobación
 
 | Pregunta | Por qué importa |

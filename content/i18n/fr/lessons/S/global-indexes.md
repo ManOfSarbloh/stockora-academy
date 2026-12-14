@@ -14,6 +14,8 @@ Les noms d'indices peuvent tromper. La catégorie H a présenté les principaux 
 
 Les pays développés, émergents ou frontières sont déterminés par la classification de chaque fournisseur (leçon 1), si bien qu'un même pays peut figurer dans des groupes différents chez MSCI et chez FTSE Russell.
 
+![Les marchés couverts par un indice : le MSCI World ne couvre que les marchés développés et n’inclut pas les marchés émergents ; le FTSE All-World couvre les marchés développés et émergents ; un indice des marchés émergents ne couvre que les marchés émergents, et un indice des marchés frontières que les marchés frontières. Chaque fournisseur décide quels pays sont classés développés, émergents ou frontières ; vérifiez les pondérations par pays dans la fiche descriptive avant d’acheter](../../../../lessons/S/img/index-coverage.svg)
+
 ## Les indices régionaux et nationaux
 
 - **Régionaux :** Europe, Asie-Pacifique, Amérique du Nord, Amérique latine, etc.

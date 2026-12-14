@@ -4015,4 +4015,153 @@ function write(topic, name, svg) {
   write('O', 'information-cascade.svg', doc(W, H, b, 'A made-up information cascade: one person hears a tip and buys; the next sees one buyer and buys, the next sees two buyers and buys, the next sees a crowd and buys, and finally you see a crowd and fear missing out. Nobody along the way has new information. Everyone is buying is not a reason: write down your reason before you buy, and wait 48 hours before acting on a hot tip'));
 }
 
+// ---- S: which markets does an index cover? (lesson: global-indexes) ----------------------------------------
+{
+  const W = 760;
+  const H = 372;
+  const cols = ['Developed markets', 'Emerging markets', 'Frontier markets'];
+  const rows = ['MSCI World', 'FTSE All-World', 'Emerging markets index', 'Frontier markets index'];
+  const covers = [[1, 0, 0], [1, 1, 0], [0, 1, 0], [0, 0, 1]];
+  const x0 = 244;
+  const cw = 158;
+  const gap = 8;
+  let b = T(40, 36, '“World” does not always mean the whole world', { size: 16, weight: 700 });
+  cols.forEach((c, i) => (b += T(x0 + i * (cw + gap) + cw / 2, 80, c, { anchor: 'middle', size: 13, weight: 700, fill: C.slate })));
+  rows.forEach((r, j) => {
+    const y = 94 + j * 54;
+    b += T(24, y + 27, r, { size: 13, weight: 700 });
+    cols.forEach((_, i) => {
+      const x = x0 + i * (cw + gap);
+      if (covers[j][i]) {
+        b += R(x, y, cw, 44, C.teal, { rx: 8 }) + T(x + cw / 2, y + 27, 'included', { anchor: 'middle', size: 12.5, weight: 700, fill: C.white });
+      } else if (j === 0 && i === 1) {
+        b += R(x, y, cw, 44, C.white, { rx: 8, stroke: C.red, sw: 2, dash: '5 4' }) + T(x + cw / 2, y + 27, 'not included', { anchor: 'middle', size: 12.5, weight: 700, fill: C.redText });
+      } else {
+        b += R(x, y, cw, 44, C.pale, { rx: 8 });
+      }
+    });
+  });
+  b += T(24, 334, 'Each provider decides which countries count as developed, emerging or frontier.', { size: 12, fill: C.muted });
+  b += T(24, 354, 'Check the country weights in the factsheet before you buy.', { size: 12, fill: C.muted });
+  write('S', 'index-coverage.svg', doc(W, H, b, 'Which markets an index covers: the MSCI World covers developed markets only and does not include emerging markets; the FTSE All-World covers developed and emerging markets; an emerging markets index covers emerging markets only and a frontier markets index frontier markets only. Each provider decides which countries count as developed, emerging or frontier; check the country weights in the factsheet before you buy'));
+}
+
+// ---- S: major exchanges by region (lesson: major-exchanges) ------------------------------------------------
+{
+  const W = 760;
+  const H = 360;
+  const regions = [
+    ['The Americas', 24, 196, ['NYSE (United States)', 'TSX (Canada)', 'B3 (Brazil)']],
+    ['Europe', 232, 232, ['Wiener Börse (Austria)', 'Xetra (Germany)', 'London Stock Exchange', 'Euronext Paris', 'SIX Swiss Exchange']],
+    ['Asia-Pacific and Middle East', 476, 260, ['Tokyo Stock Exchange (Japan)', 'Shanghai and Shenzhen (China)', 'HKEX (Hong Kong)', 'NSE (India)', 'Korea Exchange (KRX)', 'SGX (Singapore)', 'ASX (Australia)', 'TASE (Israel)']],
+  ];
+  let b = T(40, 36, 'Major stock exchanges by region', { size: 16, weight: 700 });
+  regions.forEach(([h, x, w, items]) => {
+    b += R(x, 56, w, 38, C.pale, { rx: 12 }) + R(x, 80, w, 14, C.pale, { rx: 0 });
+    b += R(x, 56, w, 236, 'none', { rx: 12, stroke: C.light, sw: 1.5 });
+    b += T(x + 16, 80, h, { size: 13.5, weight: 700 });
+    items.forEach((s, k) => {
+      const home = s.startsWith('Wiener');
+      b += `<circle cx="${x + 20}" cy="${116 + k * 22}" r="3.5" fill="${home ? C.teal : C.light}"/>`;
+      b += T(x + 32, 120.5 + k * 22, s, { size: 12.5, weight: home ? 700 : 500, fill: home ? C.teal : C.text });
+    });
+  });
+  b += T(24, 322, 'They open at very different times of your day, and only some sessions overlap.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 344, 'The Trading Times tool shows their hours, lunch breaks and holidays in your time zone.', { size: 12, fill: C.muted });
+  write('S', 'exchanges-by-region.svg', doc(W, H, b, 'Major stock exchanges by region. The Americas: NYSE (United States), TSX (Canada), B3 (Brazil). Europe: Wiener Börse (Austria), Xetra (Germany), London Stock Exchange, Euronext Paris, SIX Swiss Exchange. Asia-Pacific and Middle East: Tokyo Stock Exchange (Japan), Shanghai and Shenzhen (China), HKEX (Hong Kong), NSE (India), Korea Exchange (KRX), SGX (Singapore), ASX (Australia), TASE (Israel). They open at very different times of your day, and only some sessions overlap; the Trading Times tool shows their hours, lunch breaks and holidays in your time zone'));
+}
+
+// ---- O: a rule against acting on impulse (lesson: good-habits) ---------------------------------------------
+{
+  const W = 760;
+  const H = 316;
+  const defs = arrowDef('gh', C.slate);
+  let b = T(40, 36, 'A rule against acting on impulse', { size: 16, weight: 700 });
+  b += box(24, 64, 204, 80, ['An idea for a trade', 'a tip, a headline,', 'a sudden price move'], { fill: C.white });
+  b += box(278, 64, 204, 80, ['In my written plan?', 'decided in calm times'], { fill: C.pale });
+  b += box(532, 64, 204, 80, ['Follow the plan', 'for example the monthly', 'savings plan'], { fill: C.white });
+  b += L(230, 104, 272, 104, { stroke: C.slate, w: 2, arrow: 'gh' });
+  b += L(484, 104, 526, 104, { stroke: C.slate, w: 2, arrow: 'gh' });
+  b += T(505, 96, 'yes', { anchor: 'middle', size: 12, weight: 700, fill: C.slate });
+  b += L(380, 146, 380, 186, { stroke: C.slate, w: 2, arrow: 'gh' });
+  b += T(392, 171, 'no', { size: 12, weight: 700, fill: C.slate });
+  b += box(278, 192, 204, 80, ['Wait 48 hours', 'before any trade that', 'is not in your plan'], { fill: C.white, stroke: C.red, titleFill: C.redText });
+  b += box(532, 192, 204, 80, ['Write down the reason', 'in your decision diary,', 'then decide'], { fill: C.white });
+  b += L(484, 232, 526, 232, { stroke: C.slate, w: 2, arrow: 'gh' });
+  b += T(24, 300, 'The wait gives the planning side of you time to catch up with the doing side.', { size: 12, fill: C.muted });
+  write('O', 'wait-48-hours.svg', doc(W, H, b, 'A rule against acting on impulse: an idea for a trade, such as a tip, a headline or a sudden price move, is checked against your written plan, decided in calm times. If it is in the plan, follow the plan, for example the monthly savings plan. If not, wait 48 hours, then write down the reason in your decision diary and decide. The wait gives the planning side of you time to catch up with the doing side', defs));
+}
+
+// ---- E: why the open and the close are busy (lesson: open-close-and-overlaps) ------------------------------
+{
+  const W = 760;
+  const H = 372;
+  const defs = arrowDef('oc', C.slate);
+  const panels = [
+    ['The open', 'overnight news is priced in at once', ['company announcements', 'economic data', 'events in other countries', 'Asian markets overnight'], ['Opening auction', 'Vienna: 08:55–09:00', 'collects orders, finds one price']],
+    ['The close', 'many want the closing price', ['to value portfolios and funds', 'to calculate indexes', 'as a reference for contracts', 'index funds buying “at the close”'], ['Closing auction', 'Vienna: 17:30–17:35', 'many orders, one closing price']],
+  ];
+  let b = T(40, 36, 'Why the open and the close are busy', { size: 16, weight: 700 });
+  panels.forEach(([h, s, items, auction], i) => {
+    const x = 24 + i * 364;
+    b += R(x, 56, 348, 256, C.white, { rx: 12, stroke: C.light, sw: 1.5 });
+    b += T(x + 16, 84, h, { size: 14, weight: 700 }) + T(x + 16, 104, s, { size: 12, fill: C.muted });
+    items.forEach((t, k) => {
+      b += `<circle cx="${x + 22}" cy="${125 + k * 20}" r="3" fill="${C.light}"/>`;
+      b += T(x + 32, 129.5 + k * 20, t, { size: 12.5 });
+    });
+    b += L(x + 174, 196, x + 174, 212, { stroke: C.slate, w: 2, arrow: 'oc' });
+    b += box(x + 16, 218, 316, 80, auction, { fill: C.pale });
+  });
+  b += T(24, 338, 'Even after the opening auction, prices often swing most in the first part of the session.', { size: 13, weight: 700, fill: C.redText });
+  b += T(24, 358, 'General patterns, not rules: big moves can happen at any time.', { size: 12, fill: C.muted });
+  write('E', 'open-and-close.svg', doc(W, H, b, 'Why the open and the close are busy. At the open, overnight news is priced in at once: company announcements, economic data, events in other countries and Asian markets overnight; the opening auction (Vienna: 08:55–09:00) collects orders and finds one price. At the close, many want the closing price, to value portfolios and funds, to calculate indexes, as a reference for contracts, and index funds buying at the close; the closing auction (Vienna: 17:30–17:35) brings many orders to one closing price. Even after the opening auction, prices often swing most in the first part of the session. These are general patterns, not rules', defs));
+}
+
+// ---- B: who gets the money in an IPO? (lesson: why-go-public) ----------------------------------------------
+{
+  const W = 760;
+  const H = 316;
+  const defs = arrowDef('ip', C.slate);
+  let b = T(40, 36, 'In an IPO, who gets the money?', { size: 16, weight: 700 });
+  [['Who pays', 24], ['What they buy', 268], ['Who gets the money', 522]].forEach(([h, x]) => (b += T(x, 72, h, { size: 12.5, weight: 700, fill: C.slate })));
+  b += box(24, 136, 204, 84, ['Investors', 'at a set price, through', 'the underwriting banks'], { fill: C.white });
+  b += box(268, 86, 206, 76, ['New shares', 'created by the company'], { fill: C.pale });
+  b += box(268, 194, 206, 76, ['Existing shares', 'sold by current owners'], { fill: C.pale });
+  b += box(522, 86, 214, 76, ['The company', 'new capital, for', 'example to fund growth'], { fill: C.white });
+  b += box(522, 194, 214, 76, ['The sellers', 'founders and', 'early investors'], { fill: C.white, stroke: C.red, titleFill: C.redText });
+  b += P('M230 170 C 248 170, 248 124, 262 124', { stroke: C.slate, w: 2, arrow: 'ip' });
+  b += P('M230 186 C 248 186, 248 232, 262 232', { stroke: C.slate, w: 2, arrow: 'ip' });
+  b += L(476, 124, 516, 124, { stroke: C.slate, w: 2, arrow: 'ip' });
+  b += L(476, 232, 516, 232, { stroke: C.slate, w: 2, arrow: 'ip' });
+  b += T(24, 300, 'An IPO is not a quality seal: the sellers know the company better than the buyers.', { size: 12, fill: C.muted });
+  write('B', 'ipo-who-gets-the-money.svg', doc(W, H, b, 'In an IPO, investors pay a set price through the underwriting banks. For new shares, created by the company, the money goes to the company as new capital, for example to fund growth. For existing shares, sold by current owners, the money goes to the sellers, founders and early investors. An IPO is not a quality seal: the sellers know the company better than the buyers', defs));
+}
+
+// ---- H: where to find the facts about an ETF (lesson: comparing-etfs) --------------------------------------
+{
+  const W = 760;
+  const H = 336;
+  const docs = [
+    ['KID', 'key information document:', 'objectives, risks and costs'],
+    ['Prospectus', 'the full legal description', 'of the fund'],
+    ['Factsheet', 'monthly: holdings, weights', 'and performance'],
+    ['Annual report', 'the audited figures'],
+  ];
+  let b = T(40, 36, 'Where to find the facts about an ETF', { size: 16, weight: 700 });
+  b += T(24, 72, 'Official documents from the fund provider', { size: 13, weight: 700, fill: C.slate });
+  docs.forEach((lines, i) => {
+    const x = 24 + (i % 2) * 244;
+    const y = 86 + Math.floor(i / 2) * 92;
+    b += box(x, y, 232, 80, lines, { fill: C.pale });
+  });
+  b += T(524, 72, 'Not a substitute', { size: 13, weight: 700, fill: C.slate });
+  b += R(524, 86, 212, 172, C.white, { rx: 10, stroke: C.slate, dash: '5 4' });
+  b += T(630, 162, 'Marketing pages', { anchor: 'middle', size: 13.5, weight: 600, fill: C.muted });
+  b += T(630, 192, 'Social media', { anchor: 'middle', size: 13.5, weight: 600, fill: C.muted });
+  b += T(24, 296, 'Two funds both called “World” can cover different markets.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 318, 'The factsheet shows which index a fund tracks; the name alone does not.', { size: 12, fill: C.muted });
+  write('H', 'etf-documents.svg', doc(W, H, b, 'Where to find the facts about an ETF: the official documents from the fund provider are the KID, the key information document with objectives, risks and costs; the prospectus, the full legal description of the fund; the monthly factsheet with holdings, weights and performance; and the annual report with the audited figures. Marketing pages and social media are not a substitute. Two funds both called World can cover different markets: the factsheet shows which index a fund tracks, the name alone does not'));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

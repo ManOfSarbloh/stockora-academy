@@ -35,6 +35,8 @@ Puedes darte empujoncitos a ti mismo.
 > - No hago ninguna operación fuera del plan sin esperar 48 horas y apuntar el motivo.
 > - Cuando los mercados caen un 20 %, releo esta página en lugar de mis noticias.
 
+![Una regla contra los impulsos: una idea de operación, como un chivatazo, un titular o un cambio brusco de precio, se compara con tu plan por escrito, decidido en momentos de calma. Si está en el plan, sigue el plan, por ejemplo, el plan de ahorro mensual. Si no, espera 48 horas, apunta el motivo en tu diario de decisiones y luego decide. La espera da tiempo a tu parte planificadora para alcanzar a la parte hacedora](../../../../lessons/O/img/wait-48-hours.svg)
+
 ## Cuando las cosas salen mal
 
 Todo el mundo se equivoca. El objetivo no es ser perfecto, sino que los errores sean **pequeños y raros**: diversifica (categoría M), evita el apalancamiento (categoría N) y no pongas nunca en acciones el dinero que vas a necesitar pronto.

@@ -772,6 +772,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Decision | Numbers in translated figures always group thousands (scripts/lib/figure-text.mjs). 93 Spanish and Italian figures and animations were rebuilt; the only change in them is the thousands dot. German and French were already grouped and did not change. 70 lesson alt texts that differed from their picture only by that dot were updated; a test covers the rule |
 | Not changed | The calculators and other tools still format with Intl, so a 4-digit amount there reads "2500 €" in Spanish and Italian. That is a separate choice for the site's number formatting (src/lib/format.ts) |
 
+## Pictures for the last 3 beginner lessons and 3 intermediate lessons (2026-12-14)
+
+| Topic | Decision |
+|---|---|
+| Lessons | global-indexes (which index covers developed, emerging and frontier markets), major-exchanges (the lesson's exchanges by region, Vienna highlighted as home), good-habits (the rulebook's rule: a trade outside the written plan waits 48 hours and the reason goes into the decision diary), open-close-and-overlaps (why the open and the close are busy, with Vienna's auction times from the trading-hours lesson), why-go-public (in an IPO, money for new shares goes to the company, money for existing shares to the sellers), comparing-etfs (the four official fund documents; marketing pages and social media are not a substitute) |
+| Content | Only what each lesson says; the Europe–US overlap already has its timeline in regular-trading-hours, so the open-and-close picture does not repeat it. Red marks the click: emerging markets not in the MSCI World, the different opening times, waiting 48 hours, prices swinging most after the open, the sellers in an IPO, two "World" funds covering different markets |
+| Translations | 110 new strings. Terms follow the lessons (Konsortialbanken, entidades colocadoras, banche collocatrici; BIB, KID, DIC; the Trading Times tool as Handelszeiten, Horarios, Horaires, Orari); the existing Italian "L'impresa" for the company is kept and the IPO picture uses "impresa" throughout. Every text was checked against its card edges in all five languages |
+| Still without pictures | 12 lessons: 11 intermediate (qualitative analysis, Chart School routines, behaviour, insider dealing, market manipulation, protecting yourself, GameStop 2021, emerging-market risks, screeners) and 1 advanced (high-frequency trading). Every beginner lesson now has a picture, animation or tool |
+
 ## Pictures for 6 more beginner lessons (2026-12-13)
 
 | Topic | Decision |

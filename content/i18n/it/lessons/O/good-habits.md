@@ -35,6 +35,8 @@ Puoi darti dei nudge da solo.
 > - Non faccio operazioni fuori dal piano senza aspettare 48 ore e scriverne il motivo.
 > - Quando i mercati scendono del 20%, rileggo questa pagina invece del mio feed di notizie.
 
+![Una regola contro gli impulsi: un'idea di operazione, come una dritta, un titolo di giornale o un balzo improvviso del prezzo, viene confrontata con il tuo piano scritto, deciso nei momenti tranquilli. Se è nel piano, segui il piano, per esempio il piano di accumulo mensile. Se no, aspetta 48 ore, poi annota il motivo nel diario delle decisioni e decidi. L'attesa dà alla parte di te che pianifica il tempo di raggiungere quella che agisce](../../../../lessons/O/img/wait-48-hours.svg)
+
 ## Quando le cose vanno male
 
 Tutti sbagliano. Lo scopo non è essere perfetti ma mantenere gli errori **piccoli e rari**: diversifica (categoria M), evita la leva (categoria N) e non mettere mai in azioni il denaro che ti serve a breve.

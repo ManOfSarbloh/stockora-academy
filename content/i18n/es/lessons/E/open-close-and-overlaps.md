@@ -19,6 +19,8 @@ Muchos inversores y fondos quieren negociar al **precio de cierre**: se usa para
 > [!EXAMPLE]
 > Un fondo indexado debe comprar acciones de una empresa que entra en un índice «al cierre» de un día concreto. Envía una orden grande a la subasta de cierre, junto con muchos otros fondos que hacen lo mismo. La subasta de cierre absorbe todas esas órdenes a un único precio, pero ese precio puede ser bastante distinto del precio justo antes de la subasta.
 
+![Por qué la apertura y el cierre son movidos. En la apertura, las noticias de la noche se reflejan en el precio a la vez: anuncios de empresas, datos económicos, acontecimientos en otros países y los mercados asiáticos de la noche; la subasta de apertura (Viena: 08:55–09:00) reúne las órdenes y encuentra un único precio. Al cierre, muchos quieren el precio de cierre: para valorar carteras y fondos, para calcular índices, como referencia de contratos, y fondos indexados que compran al cierre; la subasta de cierre (Viena: 17:30–17:35) reúne muchas órdenes en un único precio de cierre. Incluso tras la subasta de apertura, los precios suelen oscilar más al inicio de la sesión. Son pautas generales, no reglas](../../../../lessons/E/img/open-and-close.svg)
+
 ## El solapamiento entre Europa y EE. UU.
 
 Normalmente, la sesión principal de la NYSE (15:30–22:00, hora de Viena) se solapa con la negociación europea unas **dos horas**, de las **15:30 a las 17:30** hora de Viena, cuando termina la negociación continua de la Bolsa de Viena. Durante esas horas:

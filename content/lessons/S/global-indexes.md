@@ -28,6 +28,8 @@ Index names can mislead. Category H introduced the main indexes; this lesson loo
 
 Which countries are developed, emerging or frontier is decided by each provider's classification (lesson 1), so the same country can sit in different groups at MSCI and FTSE Russell.
 
+![Which markets an index covers: the MSCI World covers developed markets only and does not include emerging markets; the FTSE All-World covers developed and emerging markets; an emerging markets index covers emerging markets only and a frontier markets index frontier markets only. Each provider decides which countries count as developed, emerging or frontier; check the country weights in the factsheet before you buy](./img/index-coverage.svg)
+
 ## Regional and single-country indexes
 
 - **Regional:** Europe, Asia-Pacific, North America, Latin America, and so on.

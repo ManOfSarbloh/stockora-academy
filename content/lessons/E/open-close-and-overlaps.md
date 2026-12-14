@@ -33,6 +33,8 @@ Many investors and funds want to trade at the **closing price**: it is used to v
 > [!EXAMPLE]
 > An index fund must buy shares of a company that joins an index "at the close" on a certain day. It sends a large order into the closing auction, together with many other funds doing the same. The closing auction absorbs all of these orders at one price, but that price can differ noticeably from the price just before the auction.
 
+![Why the open and the close are busy. At the open, overnight news is priced in at once: company announcements, economic data, events in other countries and Asian markets overnight; the opening auction (Vienna: 08:55–09:00) collects orders and finds one price. At the close, many want the closing price, to value portfolios and funds, to calculate indexes, as a reference for contracts, and index funds buying at the close; the closing auction (Vienna: 17:30–17:35) brings many orders to one closing price. Even after the opening auction, prices often swing most in the first part of the session. These are general patterns, not rules](./img/open-and-close.svg)
+
 ## The Europe–US overlap
 
 Normally, the NYSE core session (15:30–22:00 Vienna time) overlaps with European trading for about **two hours**, from **15:30 to 17:30** Vienna time, when the Vienna Stock Exchange's continuous trading ends. During these hours:

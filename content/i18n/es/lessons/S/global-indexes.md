@@ -14,6 +14,8 @@ Los nombres de los índices pueden engañar. La categoría H presentó los princ
 
 Qué países son desarrollados, emergentes o frontera lo decide la clasificación de cada proveedor (lección 1), así que un mismo país puede estar en grupos distintos en MSCI y en FTSE Russell.
 
+![Qué mercados cubre un índice: el MSCI World cubre solo mercados desarrollados y no incluye los mercados emergentes; el FTSE All-World cubre mercados desarrollados y emergentes; un índice de mercados emergentes cubre solo mercados emergentes, y un índice de mercados frontera, solo mercados frontera. Cada proveedor decide qué países cuentan como desarrollados, emergentes o frontera; antes de comprar, consulta los pesos por país en la ficha del fondo](../../../../lessons/S/img/index-coverage.svg)
+
 ## Índices regionales y de un solo país
 
 - **Regionales:** Europa, Asia-Pacífico, Norteamérica, América Latina y otras regiones.

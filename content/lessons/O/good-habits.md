@@ -49,6 +49,8 @@ You can nudge yourself.
 > - I make no trade outside the plan without waiting 48 hours and writing down the reason.
 > - When markets fall 20%, I re-read this page instead of my news feed.
 
+![A rule against acting on impulse: an idea for a trade, such as a tip, a headline or a sudden price move, is checked against your written plan, decided in calm times. If it is in the plan, follow the plan, for example the monthly savings plan. If not, wait 48 hours, then write down the reason in your decision diary and decide. The wait gives the planning side of you time to catch up with the doing side](./img/wait-48-hours.svg)
+
 ## When things go wrong
 
 Everyone makes mistakes. The aim is not to be perfect but to keep mistakes **small and rare**: diversify (Category M), avoid leverage (Category N), and never put money you need soon into shares.

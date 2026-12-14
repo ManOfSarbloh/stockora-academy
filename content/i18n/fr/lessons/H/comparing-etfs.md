@@ -15,6 +15,8 @@ Cette leçon ne vous dit pas quel ETF acheter ; Stockora Academy ne le fait jama
 
 Tous ces documents sont publiés par le fournisseur du fonds. Les pages marketing et les réseaux sociaux ne les remplacent pas.
 
+![Où trouver les faits sur un ETF : les documents officiels du fournisseur du fonds sont le DIC, le document d’informations clés avec les objectifs, les risques et les coûts ; le prospectus, la description juridique complète du fonds ; la fiche produit mensuelle avec les positions, les pondérations et la performance ; et le rapport annuel avec les chiffres audités. Les pages marketing et les réseaux sociaux ne les remplacent pas. Deux fonds appelés tous deux World peuvent couvrir des marchés différents : la fiche produit montre quel indice un fonds réplique, le nom seul ne le dit pas](../../../../lessons/H/img/etf-documents.svg)
+
 ## La liste de vérification
 
 | Question | Pourquoi c'est important |

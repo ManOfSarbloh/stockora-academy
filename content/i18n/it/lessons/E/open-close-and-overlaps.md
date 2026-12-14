@@ -19,6 +19,8 @@ Molti investitori e fondi vogliono negoziare al **prezzo di chiusura**: serve a 
 > [!EXAMPLE]
 > Un fondo indicizzato deve comprare «in chiusura», in un certo giorno, le azioni di una società che entra in un indice. Invia un grande ordine nell'asta di chiusura, insieme a molti altri fondi che fanno lo stesso. L'asta di chiusura assorbe tutti questi ordini a un unico prezzo, ma quel prezzo può differire sensibilmente dal prezzo appena prima dell'asta.
 
+![Perché apertura e chiusura sono movimentate. All'apertura le notizie della notte entrano nei prezzi tutte insieme: annunci delle società, dati economici, eventi in altri Paesi e mercati asiatici della notte; l'asta di apertura (Vienna: 08:55–09:00) raccoglie gli ordini e trova un unico prezzo. In chiusura molti vogliono il prezzo di chiusura: per valutare portafogli e fondi, per calcolare gli indici, come riferimento per contratti, e fondi indicizzati comprano in chiusura; l'asta di chiusura (Vienna: 17:30–17:35) riunisce molti ordini in un unico prezzo di chiusura. Anche dopo l'asta di apertura, i prezzi oscillano spesso di più all'inizio della seduta. Sono tendenze generali, non regole](../../../../lessons/E/img/open-and-close.svg)
+
 ## La sovrapposizione Europa–Stati Uniti
 
 Normalmente, la seduta principale del NYSE (15:30–22:00 ora di Vienna) si sovrappone alla negoziazione europea per circa **due ore**, dalle **15:30 alle 17:30** ora di Vienna, quando termina la negoziazione continua della Borsa di Vienna. In queste ore:

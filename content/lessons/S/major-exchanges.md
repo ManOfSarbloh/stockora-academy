@@ -38,6 +38,8 @@ Stock exchanges exist on every continent. This lesson is a short map; the academ
 - The **National Stock Exchange of India (NSE)**, the **Korea Exchange (KRX)**, the **Singapore Exchange (SGX)** and the **Australian Securities Exchange (ASX)**.
 - The **Tel Aviv Stock Exchange (TASE)**, which trades Monday to Friday, with shorter sessions on Fridays. Until January 2026 its trading week ran from Sunday to Thursday.
 
+![Major stock exchanges by region. The Americas: NYSE (United States), TSX (Canada), B3 (Brazil). Europe: Wiener Börse (Austria), Xetra (Germany), London Stock Exchange, Euronext Paris, SIX Swiss Exchange. Asia-Pacific and Middle East: Tokyo Stock Exchange (Japan), Shanghai and Shenzhen (China), HKEX (Hong Kong), NSE (India), Korea Exchange (KRX), SGX (Singapore), ASX (Australia), TASE (Israel). They open at very different times of your day, and only some sessions overlap; the Trading Times tool shows their hours, lunch breaks and holidays in your time zone](./img/exchanges-by-region.svg)
+
 > [!TIP] Time zones matter
 > Exchanges in Asia, Europe and the Americas open at very different times of your day, and only some of their sessions overlap. The Trading Times tool shows the overlaps (Category E).
 

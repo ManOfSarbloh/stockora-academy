@@ -14,6 +14,8 @@ Indexnamen können irreführen. Kategorie H hat die wichtigsten Indizes vorgeste
 
 Welche Länder entwickelt, Schwellen- oder Grenzmärkte sind, entscheidet die Klassifizierung jedes Anbieters (Lektion 1). Dasselbe Land kann daher bei MSCI und FTSE Russell in verschiedenen Gruppen stehen.
 
+![Welche Märkte ein Index abdeckt: Der MSCI World deckt nur entwickelte Märkte ab und enthält keine Schwellenländer; der FTSE All-World deckt entwickelte Märkte und Schwellenländer ab; ein Schwellenländerindex deckt nur Schwellenländer ab und ein Frontier-Index nur Grenzmärkte. Jeder Anbieter entscheidet, welche Länder als entwickelt, Schwellenland oder Grenzmarkt gelten; prüf vor dem Kauf die Ländergewichte im Factsheet](../../../../lessons/S/img/index-coverage.svg)
+
 ## Regionale Indizes und Länderindizes
 
 - **Regional:** Europa, Asien-Pazifik, Nordamerika, Lateinamerika und so weiter.

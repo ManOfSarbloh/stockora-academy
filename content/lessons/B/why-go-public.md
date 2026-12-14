@@ -53,6 +53,8 @@ sources:
 > [!AUSTRIA]
 > The Vienna Stock Exchange offers different segments for different companies: the **prime market** and **standard market** for shares admitted to the Official Market, and the **direct market plus** and **direct market** on the Vienna MTF, which are aimed at smaller and younger companies.
 
+![In an IPO, investors pay a set price through the underwriting banks. For new shares, created by the company, the money goes to the company as new capital, for example to fund growth. For existing shares, sold by current owners, the money goes to the sellers, founders and early investors. An IPO is not a quality seal: the sellers know the company better than the buyers](./img/ipo-who-gets-the-money.svg)
+
 > [!MISTAKE] "If a company goes public, it must be doing great"
 > Going public is a business decision that also benefits the sellers: founders and early investors often sell part of their shares in the IPO. An IPO tells you the company wants public money and believes investors will pay its price, not that it is a good investment.
 
