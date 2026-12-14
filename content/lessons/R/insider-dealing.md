@@ -34,6 +34,8 @@ Austrian law (§ 163 BörseG 2018), as explained by the FMA, distinguishes:
 - **Primary insiders:** people who have access to inside information as members of the management, executive or supervisory body of the issuer, through their profession (for example auditors or interpreters) or through their stake in the issuer's capital.
 - **Secondary insiders:** everyone else who has inside information, for example the partner of a board member or a cleaner.
 
+![A tip can make you an insider: a board member knows of a takeover not yet announced; the partner overhears it at home and tells a friend; if you, the friend, buy, you may be committing an offence yourself. Primary insiders have access through their role: board members, auditors, interpreters, major shareholders. Secondary insiders are everyone else with inside information, for example a board member’s partner or a cleaner. Inside information is precise, not public and likely to move the price significantly (MAR). In Austria, insider dealing can mean 6 months to 5 years in prison](./img/insider-tip-chain.svg)
+
 ## Penalties in Austria
 
 The FMA summarises the penalties:

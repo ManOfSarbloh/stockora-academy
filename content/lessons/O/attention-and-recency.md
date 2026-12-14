@@ -27,6 +27,8 @@ People also give **more weight to recent information** than to older information
 
 The FMA also warns that some advisers exploit this: they emphasise the **advantages** of an investment at the **beginning and end** of a conversation and mention the **risks in the middle**, so they are less noticed. Its advice: look at all available information objectively and side by side, and pay particular attention to risks the adviser does not emphasise.
 
+![Where some sales talks put the risks: the advantages at the beginning and at the end of the conversation, the risks in the middle, where they are noticed less, while the latest words stay in mind. Ask directly: what are the main risks, and what does it cost? Then look at all the information side by side, and check the KID](./img/risks-in-the-middle.svg)
+
 ## Attention-grabbing shares
 
 Brad Barber and Terrance Odean ("All That Glitters", 2008) tested how attention affects buying. They found that **individual investors are net buyers of attention-grabbing shares**: shares in the news, shares with unusually high trading volume, and shares with extreme one-day returns.

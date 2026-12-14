@@ -55,6 +55,8 @@ Many platforms offer **demo or paper trading** accounts (Category J). They canno
 >
 > Written down in advance, these numbers decide for you when emotions run high. In fast markets an exit can be filled at a worse price than planned, so the real loss can be larger.
 
+![Your trading rules in numbers, made-up: a trading budget of €2,000, money you can afford to lose; stop the experiment if it halves to €1,000. Risk per trade at most 1% of the budget, €20; exit if the price falls 5% below your buying price; so the largest trade is €20 ÷ 5% = €400. Written down in advance, these numbers decide for you when emotions run high; in fast markets an exit can be filled at a worse price, so the real loss can be larger](./img/trading-rules-numbers.svg)
+
 ## 6. Keep an honest record
 
 Write down every trade with costs. After a few months, compare your result with simply having bought a broad index fund. The AMF found that the clients who traded the most **lost the most**, and that there was **no learning effect over time**. An honest record protects you from remembering only the wins.

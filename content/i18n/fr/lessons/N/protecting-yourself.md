@@ -39,6 +39,8 @@ Beaucoup de plateformes proposent des comptes de **démonstration ou de trading 
 >
 > Écrits à l'avance, ces chiffres décident pour vous quand les émotions montent. Sur un marché rapide, une sortie peut être exécutée à un prix moins bon que prévu : la perte réelle peut donc être plus grande.
 
+![Vos règles de trading en chiffres, fictives : un budget de 2 000 €, de l’argent que vous pouvez vous permettre de perdre ; l’expérience s’arrête s’il tombe de moitié, à 1 000 €. Risque par opération au maximum 1 % du budget, soit 20 € ; sortie si le cours tombe 5 % sous votre prix d’achat ; la plus grosse opération est donc de 20 € ÷ 5 % = 400 €. Écrits à l’avance, ces chiffres décident pour vous quand les émotions montent ; sur un marché rapide, une sortie peut être exécutée à un prix moins bon, la perte réelle peut donc être plus grande](../../../../lessons/N/img/trading-rules-numbers.svg)
+
 ## 6. Tenez un relevé honnête
 
 Notez chaque opération avec ses coûts. Après quelques mois, comparez votre résultat avec le simple achat d'un fonds indiciel large. L'AMF a constaté que les clients qui tradaient le plus **perdaient le plus**, et qu'il n'y avait **aucun effet d'apprentissage avec le temps**. Un relevé honnête vous évite de ne vous souvenir que des gains.

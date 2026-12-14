@@ -15,6 +15,8 @@ Richard Thaler, premio Nobel nel 2017, ha sviluppato la teoria della **contabili
 
 I conti mentali non sono sempre negativi. Salvadanai separati per obiettivi separati possono aiutare la pianificazione (categoria M). Il problema nasce quando le caselle ti impediscono di vedere il **quadro d'insieme**: il rischio, il costo e il rendimento complessivi di tutto ciò che possiedi.
 
+![Conti mentali separati, un solo portafoglio: soldi per giocare, un bonus speso in scommesse rischiose; risparmi sicuri, tenuti su un conto a basso interesse; denaro gratis, un dividendo, anche se toglie valore all'azione; non ancora persa, un'azione in perdita che rifiuti di vendere. Quello che conta è il quadro d'insieme: rischio, costi e rendimento complessivi di tutto ciò che possiedi. Salvadanai separati per obiettivi separati possono aiutare la pianificazione, purché tu veda ancora l'insieme](../../../../lessons/O/img/mental-accounts.svg)
+
 ## L'home bias
 
 La FMA descrive l'**home bias** come la tendenza degli investitori a preferire gli investimenti del proprio mercato nazionale. Tra le ragioni citate ci sono gli alti costi di transazione internazionali, le lacune informative e il voler evitare il rischio di cambio restando nella stessa area valutaria. Ma, osserva la FMA, gli investitori trascurano che gli investimenti sul mercato nazionale sono **più correlati** tra loro rispetto a investimenti diversificati a livello internazionale. Suggerisce di valutare se una sufficiente diversificazione internazionale possa **ridurre il rischio** e **migliorare i rendimenti**.

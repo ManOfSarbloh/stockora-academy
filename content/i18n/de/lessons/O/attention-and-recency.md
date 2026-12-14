@@ -17,6 +17,8 @@ Menschen geben außerdem **jüngeren Informationen mehr Gewicht** als älteren. 
 
 Die FMA warnt auch, dass manche Berater das ausnutzen: Sie betonen die **Vorteile** einer Anlage am **Anfang und Ende** eines Gesprächs und erwähnen die **Risiken in der Mitte**, damit sie weniger auffallen. Ihr Rat: Betrachte alle verfügbaren Informationen objektiv und nebeneinander und achte besonders auf Risiken, die der Berater nicht betont.
 
+![Wo manche Verkaufsgespräche die Risiken platzieren: die Vorteile am Anfang und am Ende des Gesprächs, die Risiken in der Mitte, wo sie weniger auffallen, während die letzten Worte im Kopf bleiben. Frag direkt: Was sind die wichtigsten Risiken, und was kostet es? Dann sieh dir alle Informationen nebeneinander an und prüf das BIB](../../../../lessons/O/img/risks-in-the-middle.svg)
+
 ## Aktien, die Aufmerksamkeit erregen
 
 Brad Barber und Terrance Odean („All That Glitters“, 2008) prüften, wie Aufmerksamkeit das Kaufen beeinflusst. Sie stellten fest, dass **Privatanleger Nettokäufer von aufmerksamkeitsstarken Aktien** sind: Aktien in den Nachrichten, Aktien mit ungewöhnlich hohem Handelsvolumen und Aktien mit extremen Tagesrenditen.

@@ -24,6 +24,8 @@ Das österreichische Recht (§ 163 BörseG 2018) unterscheidet, wie die FMA erkl
 - **Primärinsider:** Personen, die als Mitglied eines Verwaltungs-, Leitungs- oder Aufsichtsorgans des Emittenten, durch ihren Beruf (zum Beispiel Abschlussprüfer oder Dolmetscher) oder durch ihre Beteiligung am Kapital des Emittenten Zugang zu Insiderinformationen haben.
 - **Sekundärinsider:** alle anderen, die über Insiderinformationen verfügen, zum Beispiel der Partner eines Vorstandsmitglieds oder eine Reinigungskraft.
 
+![Ein Tipp kann dich zum Insider machen: Ein Vorstandsmitglied weiß von einer Übernahme, die noch nicht angekündigt ist; die Partnerin hört es zu Hause mit und erzählt es einem Freund; wenn du als dieser Freund kaufst, begehst du vielleicht selbst ein Delikt. Primärinsider haben Zugang durch ihre Rolle: Vorstand, Aufsichtsrat, Abschlussprüfer, Dolmetscher, große Aktionäre. Sekundärinsider sind alle anderen mit Insiderinformationen, zum Beispiel die Partnerin eines Vorstandsmitglieds oder eine Reinigungskraft. Insiderinformationen sind präzise, nicht öffentlich und geeignet, den Kurs erheblich zu bewegen (MAR). In Österreich kann Insiderhandel 6 Monate bis 5 Jahre Freiheitsstrafe bedeuten](../../../../lessons/R/img/insider-tip-chain.svg)
+
 ## Strafen in Österreich
 
 Die FMA fasst die Strafen zusammen:

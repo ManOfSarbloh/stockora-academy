@@ -4164,4 +4164,145 @@ function write(topic, name, svg) {
   write('H', 'etf-documents.svg', doc(W, H, b, 'Where to find the facts about an ETF: the official documents from the fund provider are the KID, the key information document with objectives, risks and costs; the prospectus, the full legal description of the fund; the monthly factsheet with holdings, weights and performance; and the annual report with the audited figures. Marketing pages and social media are not a substitute. Two funds both called World can cover different markets: the factsheet shows which index a fund tracks, the name alone does not'));
 }
 
+// ---- R: a tip can make you an insider (lesson: insider-dealing) --------------------------------------------
+{
+  const W = 760;
+  const H = 338;
+  const defs = arrowDef('it', C.slate);
+  let b = T(40, 36, 'A tip can make you an insider', { size: 16, weight: 700 });
+  b += box(24, 60, 212, 92, ['A board member', 'knows of a takeover', 'not yet announced'], { fill: C.white });
+  b += box(274, 60, 212, 92, ['The partner', 'overhears it at home', 'and tells a friend'], { fill: C.white });
+  b += box(524, 60, 212, 92, ['You, the friend, buy', 'and may be committing', 'an offence yourself'], { fill: C.white, stroke: C.red, titleFill: C.redText });
+  b += L(238, 106, 268, 106, { stroke: C.slate, w: 2, arrow: 'it' });
+  b += L(488, 106, 518, 106, { stroke: C.slate, w: 2, arrow: 'it' });
+  const cards = [
+    ['Primary insiders', 'access through their role: board members,', 'auditors, interpreters, major shareholders'],
+    ['Secondary insiders', 'everyone else with inside information,', 'for example a board member’s partner or a cleaner'],
+  ];
+  cards.forEach(([h, a, c], i) => {
+    const x = 24 + i * 364;
+    b += R(x, 176, 348, 84, C.pale, { rx: 10 });
+    b += T(x + 16, 201, h, { size: 13.5, weight: 700 }) + T(x + 16, 222, a, { size: 12, fill: C.muted }) + T(x + 16, 240, c, { size: 12, fill: C.muted });
+  });
+  b += T(24, 294, 'Inside information: precise, not public and likely to move the price significantly (MAR).', { size: 12, fill: C.muted });
+  b += T(24, 316, 'In Austria, insider dealing can mean 6 months to 5 years in prison.', { size: 12, fill: C.muted });
+  write('R', 'insider-tip-chain.svg', doc(W, H, b, 'A tip can make you an insider: a board member knows of a takeover not yet announced; the partner overhears it at home and tells a friend; if you, the friend, buy, you may be committing an offence yourself. Primary insiders have access through their role: board members, auditors, interpreters, major shareholders. Secondary insiders are everyone else with inside information, for example a board member’s partner or a cleaner. Inside information is precise, not public and likely to move the price significantly (MAR). In Austria, insider dealing can mean 6 months to 5 years in prison', defs));
+}
+
+// ---- R: the forms of market manipulation (lesson: market-manipulation) ------------------------------------
+{
+  const W = 760;
+  const H = 322;
+  const forms = [
+    ['Misleading signals', 'trades or orders that mislead', 'about supply, demand or price'],
+    ['Artificial prices', 'trades or orders that hold', 'a price at an abnormal level'],
+    ['Deception', 'trades with fictitious', 'devices or other tricks'],
+    ['Misleading information', 'spreading false rumours', 'or news through the media'],
+    ['Benchmarks', 'false input data or', 'rigging the calculation'],
+  ];
+  let b = T(40, 36, 'What counts as market manipulation (MAR)', { size: 16, weight: 700 });
+  forms.forEach((lines, i) => {
+    const x = i < 3 ? 24 + i * 242 : 145 + (i - 3) * 242;
+    const y = i < 3 ? 58 : 154;
+    b += box(x, y, 228, 84, lines, { fill: C.pale });
+  });
+  b += T(24, 274, 'Giving an opinion in the media, then profiting from the price effect, is on the list too.', { size: 13, weight: 700, fill: C.redText });
+  b += T(24, 298, 'In Austria, criminal cases can mean 6 months to 5 years in prison.', { size: 12, fill: C.muted });
+  write('R', 'manipulation-forms.svg', doc(W, H, b, 'What counts as market manipulation under MAR: misleading signals, trades or orders that mislead about supply, demand or price; artificial prices, trades or orders that hold a price at an abnormal level; deception, trades with fictitious devices or other tricks; misleading information, spreading false rumours or news through the media; benchmarks, false input data or rigging the calculation. Giving an opinion in the media, then profiting from the price effect, is on the list too. In Austria, criminal cases can mean 6 months to 5 years in prison'));
+}
+
+// ---- N: your trading rules in numbers (lesson: protecting-yourself) ----------------------------------------
+{
+  const W = 760;
+  const H = 356;
+  let b = T(40, 36, 'Your trading rules in numbers (made-up)', { size: 16, weight: 700 });
+  b += R(24, 56, 296, 236, C.white, { rx: 12, stroke: C.light, sw: 1.5 });
+  b += T(40, 82, 'Trading budget', { size: 14, weight: 700 }) + T(40, 101, 'money you can afford to lose', { size: 12, fill: C.muted });
+  b += R(44, 118, 48, 160, C.light, { rx: 6 });
+  b += L(40, 198, 304, 198, { stroke: C.slate, w: 1.5, dash: '5 4' });
+  b += T(108, 132, '€2,000', { size: 14, weight: 700 });
+  b += T(108, 192, 'Stop at €1,000', { size: 13, weight: 700, fill: C.slate });
+  b += T(108, 216, 'if the budget halves,', { size: 12, fill: C.muted }) + T(108, 233, 'end the experiment', { size: 12, fill: C.muted });
+  const steps = [
+    ['1. Risk per trade', 'at most 1% of the budget: €20', false],
+    ['2. Exit', 'sell if the price falls 5% below your buying price', false],
+    ['3. Largest trade', '€20 ÷ 5% = €400', true],
+  ];
+  steps.forEach(([h, s, red], i) => {
+    const y = 56 + i * 82;
+    b += R(336, y, 400, 72, red ? C.white : C.pale, { rx: 10, stroke: red ? C.red : undefined, sw: 2 });
+    b += T(352, y + 29, h, { size: 14, weight: 700, fill: red ? C.redText : C.text }) + T(352, y + 51, s, { size: 12.5, fill: C.muted });
+  });
+  b += T(24, 320, 'Written down in advance, these numbers decide for you when emotions run high.', { size: 12, fill: C.muted });
+  b += T(24, 340, 'In fast markets an exit can be filled at a worse price, so the real loss can be larger.', { size: 12, fill: C.muted });
+  write('N', 'trading-rules-numbers.svg', doc(W, H, b, 'Your trading rules in numbers, made-up: a trading budget of €2,000, money you can afford to lose; stop the experiment if it halves to €1,000. Risk per trade at most 1% of the budget, €20; exit if the price falls 5% below your buying price; so the largest trade is €20 ÷ 5% = €400. Written down in advance, these numbers decide for you when emotions run high; in fast markets an exit can be filled at a worse price, so the real loss can be larger'));
+}
+
+// ---- S: growth is not the same as returns (lesson: emerging-market-risks) ----------------------------------
+{
+  const W = 760;
+  const H = 344;
+  const defs = arrowDef('gr', C.slate);
+  let b = T(40, 36, 'Growth is not the same as returns', { size: 16, weight: 700 });
+  b += R(24, 60, 232, 76, C.teal, { rx: 10 });
+  b += T(140, 93, 'A fast-growing', { anchor: 'middle', size: 14, weight: 700, fill: C.white }) + T(140, 113, 'economy', { anchor: 'middle', size: 14, weight: 700, fill: C.white });
+  b += R(504, 60, 232, 76, C.white, { rx: 10, stroke: C.light, sw: 1.5 });
+  b += T(620, 93, 'Your return', { anchor: 'middle', size: 14, weight: 700 }) + T(620, 113, 'as a shareholder', { anchor: 'middle', size: 14, weight: 700 });
+  b += L(258, 98, 498, 98, { stroke: C.slate, w: 2.5, arrow: 'gr' });
+  const leaks = [
+    ['Already in the price', 'share prices may already', 'reflect expected growth'],
+    ['Profits elsewhere', 'profits may go to', 'firms that are not listed'],
+    ['New shares', 'new share issues can dilute', 'existing shareholders'],
+  ];
+  const from = [300, 380, 460];
+  leaks.forEach((lines, i) => {
+    const x = 24 + i * 244;
+    const cx = x + 112;
+    b += P(`M${from[i]} 102 C ${from[i]} 150, ${cx} 140, ${cx} 186`, { stroke: C.slate, w: 1.6, dash: '5 4', arrow: 'gr' });
+    b += box(x, 192, 224, 84, lines, { fill: C.pale });
+  });
+  b += T(24, 306, 'A fast-growing economy does not guarantee good returns for shareholders.', { size: 13.5, weight: 700, fill: C.redText });
+  b += T(24, 328, 'Diversifying across many countries reduces dependence on any one of them.', { size: 12, fill: C.muted });
+  write('S', 'growth-not-returns.svg', doc(W, H, b, 'Growth is not the same as returns: between a fast-growing economy and your return as a shareholder, share prices may already reflect expected growth, profits may go to firms that are not listed, and new share issues can dilute existing shareholders. A fast-growing economy does not guarantee good returns for shareholders; diversifying across many countries reduces dependence on any one of them', defs));
+}
+
+// ---- O: where some sales talks put the risks (lesson: attention-and-recency) -------------------------------
+{
+  const W = 760;
+  const H = 264;
+  let b = T(40, 36, 'Where some sales talks put the risks', { size: 16, weight: 700 });
+  b += T(24, 76, 'The conversation, from start to finish', { size: 12.5, weight: 700, fill: C.slate });
+  b += R(24, 90, 262, 60, C.teal, { rx: 10 }) + T(155, 125, 'Beginning: advantages', { anchor: 'middle', size: 13.5, weight: 700, fill: C.white });
+  b += R(294, 90, 172, 60, C.pale, { rx: 10, stroke: C.light }) + T(380, 125, 'Middle: risks', { anchor: 'middle', size: 12.5, fill: C.muted });
+  b += R(474, 90, 262, 60, C.teal, { rx: 10 }) + T(605, 125, 'End: advantages', { anchor: 'middle', size: 13.5, weight: 700, fill: C.white });
+  b += T(380, 174, 'noticed less', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(605, 174, 'the latest words stay in mind', { anchor: 'middle', size: 12, fill: C.muted });
+  b += T(24, 214, 'Ask directly: “What are the main risks, and what does it cost?”', { size: 14, weight: 700, fill: C.redText });
+  b += T(24, 238, 'Then look at all the information side by side, and check the KID.', { size: 12, fill: C.muted });
+  write('O', 'risks-in-the-middle.svg', doc(W, H, b, 'Where some sales talks put the risks: the advantages at the beginning and at the end of the conversation, the risks in the middle, where they are noticed less, while the latest words stay in mind. Ask directly: what are the main risks, and what does it cost? Then look at all the information side by side, and check the KID'));
+}
+
+// ---- O: mental accounts and the whole picture (lesson: mental-accounting-home-bias-halo) -------------------
+{
+  const W = 760;
+  const H = 332;
+  const accounts = [
+    ['“Play money”', 'a bonus spent', 'on risky bets'],
+    ['“Safe savings”', 'kept in a', 'low-interest account'],
+    ['“Free money”', 'a dividend, although it', 'lowers the share’s value'],
+    ['“Not a loss yet”', 'a losing share', 'you refuse to sell'],
+  ];
+  let b = T(40, 36, 'Separate mental accounts, one portfolio', { size: 16, weight: 700 });
+  accounts.forEach((lines, i) => {
+    const x = 24 + i * 181;
+    b += box(x, 58, 169, 88, lines, { fill: C.pale });
+    b += L(x + 84.5, 148, x + 84.5, 178, { stroke: C.light, w: 2 });
+  });
+  b += L(108.5, 178, 651.5, 178, { stroke: C.light, w: 2 });
+  b += L(380, 178, 380, 204, { stroke: C.light, w: 2 });
+  b += box(160, 206, 440, 72, ['The whole picture', 'the overall risk, cost and return of everything you own'], { fill: C.white, stroke: C.red, titleFill: C.redText });
+  b += T(24, 312, 'Separate pots for separate goals can help planning, as long as you still see the whole.', { size: 12, fill: C.muted });
+  write('O', 'mental-accounts.svg', doc(W, H, b, 'Separate mental accounts, one portfolio: play money, a bonus spent on risky bets; safe savings, kept in a low-interest account; free money, a dividend, although it lowers the share’s value; not a loss yet, a losing share you refuse to sell. What counts is the whole picture: the overall risk, cost and return of everything you own. Separate pots for separate goals can help planning, as long as you still see the whole'));
+}
+
 console.log(`Wrote ${files.length} images:\n  ${files.join('\n  ')}`);

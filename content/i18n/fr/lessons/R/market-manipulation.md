@@ -19,6 +19,8 @@ Elle couvre aussi :
 - la **diffusion d'informations, de rumeurs ou de nouvelles** par les médias qui donnent des indications fausses ou trompeuses ;
 - la transmission d'informations ou de données fausses pour un **indice de référence**, ou toute autre manipulation de son calcul.
 
+![Ce qui constitue une manipulation de marché selon MAR : des indications trompeuses, opérations ou ordres qui trompent sur l’offre, la demande ou le cours ; des cours artificiels, opérations ou ordres qui fixent un cours à un niveau anormal ; la tromperie, opérations avec des procédés fictifs ou d’autres artifices ; l’information trompeuse, diffusion de fausses rumeurs ou nouvelles par les médias ; les indices de référence, données fausses ou calcul truqué. Donner un avis dans les médias puis profiter de l’effet sur le cours figure aussi sur la liste. En Autriche, une procédure pénale peut valoir de 6 mois à 5 ans de prison](../../../../lessons/R/img/manipulation-forms.svg)
+
 ## Les exemples cités par les règles
 
 La FMA renvoie aux pratiques énumérées à l'article 12 MAR, à l'annexe I de MAR et au règlement délégué (UE) 2016/522, notamment :

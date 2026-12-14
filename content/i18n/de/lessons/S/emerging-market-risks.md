@@ -43,6 +43,8 @@ Schwellenländer können stark schwanken, und jeder einzelne Markt kann lange en
 - **Globale „All-World“-Fonds** enthalten Schwellenländer mit ihrem Marktgewicht.
 - **Länderfonds oder Einzelaktien** konzentrieren das Risiko und erfordern mehr Recherche.
 
+![Wachstum ist nicht dasselbe wie Rendite: Zwischen einer schnell wachsenden Volkswirtschaft und deiner Rendite als Aktionär können die Kurse das erwartete Wachstum schon enthalten, Gewinne an nicht börsennotierte Firmen gehen und neue Aktienausgaben bestehende Aktionäre verwässern. Eine schnell wachsende Volkswirtschaft garantiert keine guten Renditen für Aktionäre; über viele Länder zu streuen verringert die Abhängigkeit von einem einzelnen](../../../../lessons/S/img/growth-not-returns.svg)
+
 > [!WARNING] Wachstum ist nicht dasselbe wie Rendite
 > Eine schnell wachsende Volkswirtschaft garantiert keine guten Renditen für Aktionäre. Kurse können das erwartete Wachstum schon enthalten, Gewinne können an nicht börsennotierte Firmen gehen, und neue Aktienausgaben können bestehende Aktionäre verwässern (Kategorie B).
 

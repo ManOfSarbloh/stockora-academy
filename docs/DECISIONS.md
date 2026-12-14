@@ -772,6 +772,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Decision | Numbers in translated figures always group thousands (scripts/lib/figure-text.mjs). 93 Spanish and Italian figures and animations were rebuilt; the only change in them is the thousands dot. German and French were already grouped and did not change. 70 lesson alt texts that differed from their picture only by that dot were updated; a test covers the rule |
 | Not changed | The calculators and other tools still format with Intl, so a 4-digit amount there reads "2500 €" in Spanish and Italian. That is a separate choice for the site's number formatting (src/lib/format.ts) |
 
+## Pictures for 6 more intermediate lessons (2026-12-14)
+
+| Topic | Decision |
+|---|---|
+| Lessons | insider-dealing (the lesson's chain from a board member through the partner to a friend who buys, with primary and secondary insiders), market-manipulation (the five forms MAR lists), protecting-yourself (the lesson's made-up €2,000 budget: 1% risk per trade, 5% exit, at most €400 per trade, stop at €1,000), emerging-market-risks (why a fast-growing economy does not guarantee shareholder returns), attention-and-recency (advantages at the beginning and end of a sales talk, risks in the middle), mental-accounting-home-bias-halo (four mental accounts versus the whole portfolio) |
+| Not drawn | A pump and dump (T already has one) and the lesson's currency example (L already shows the same effect); these lessons got other pictures from their own text |
+| Content | Only what each lesson says; the prison range is the lessons' 6 months to 5 years for criminal cases, and no fine amounts are drawn. Red marks the click: you as the friend who buys, profiting from your own media opinion, the largest trade, growth not guaranteeing returns, asking about risks and costs, the whole picture |
+| Translations | 94 new strings. Terms follow the lessons (Primär- und Sekundärinsider, iniciados, initiés, insider; Referenzwert, índice de referencia, indice de référence, indice di riferimento; BIB, KID, DIC; Gesamtbild, imagen completa, ensemble, quadro d'insieme). Every text was checked against its card edges in all five languages |
+| Still without pictures | 6 lessons: 5 intermediate (qualitative analysis, limits of patterns, reading routine, GameStop 2021, screeners and data quality) and 1 advanced (high-frequency trading) |
+
 ## Pictures for the last 3 beginner lessons and 3 intermediate lessons (2026-12-14)
 
 | Topic | Decision |

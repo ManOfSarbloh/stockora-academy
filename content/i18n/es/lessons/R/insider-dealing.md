@@ -24,6 +24,8 @@ La ley austriaca (§ 163 BörseG 2018), tal como la explica la FMA, distingue:
 - **Iniciados primarios:** las personas que tienen acceso a la información privilegiada como miembros de los órganos de dirección, administración o supervisión del emisor, por su profesión (por ejemplo, auditores o intérpretes) o por su participación en el capital del emisor.
 - **Iniciados secundarios:** todos los demás que tienen información privilegiada, por ejemplo la pareja de un consejero o una persona de la limpieza.
 
+![Un soplo puede convertirte en iniciado: un consejero sabe de una adquisición aún no anunciada; su pareja lo oye en casa y se lo cuenta a un amigo; si tú, el amigo, compras, puede que estés cometiendo un delito. Los iniciados primarios tienen acceso por su función: consejeros, auditores, intérpretes, grandes accionistas. Los iniciados secundarios son todos los demás que tienen información privilegiada, por ejemplo la pareja de un consejero o una persona de la limpieza. La información privilegiada es concreta, no pública y probablemente movería el precio de forma significativa (MAR). En Austria, operar con información privilegiada puede suponer de 6 meses a 5 años de prisión](../../../../lessons/R/img/insider-tip-chain.svg)
+
 ## Las sanciones en Austria
 
 La FMA resume las sanciones:

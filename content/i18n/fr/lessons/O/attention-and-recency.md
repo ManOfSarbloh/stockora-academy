@@ -17,6 +17,8 @@ Les gens accordent aussi **plus de poids aux informations récentes** qu'aux plu
 
 La FMA prévient aussi que certains conseillers en profitent : ils mettent en avant les **avantages** d'un placement au **début et à la fin** d'un entretien et mentionnent les **risques au milieu**, pour qu'on les remarque moins. Son conseil : examinez objectivement toutes les informations disponibles, côte à côte, et prêtez une attention particulière aux risques sur lesquels le conseiller n'insiste pas.
 
+![Où certains entretiens de vente placent les risques : les avantages au début et à la fin de l’entretien, les risques au milieu, où on les remarque moins, tandis que les derniers mots restent en tête. Demandez directement : quels sont les principaux risques, et combien cela coûte-t-il ? Puis examinez toutes les informations côte à côte et consultez le DIC](../../../../lessons/O/img/risks-in-the-middle.svg)
+
 ## Les actions qui attirent l'attention
 
 Brad Barber et Terrance Odean (« All That Glitters », 2008) ont testé l'effet de l'attention sur les achats. Ils ont constaté que **les investisseurs particuliers sont acheteurs nets des actions qui attirent l'attention** : les actions dont parlent les médias, celles dont le volume d'échanges est inhabituellement élevé et celles qui affichent des rendements extrêmes sur une journée.

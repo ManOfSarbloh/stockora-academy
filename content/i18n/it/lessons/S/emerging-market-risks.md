@@ -43,6 +43,8 @@ I mercati emergenti possono oscillare bruscamente, e qualsiasi singolo mercato p
 - I **fondi globali «all-world»** includono i mercati emergenti con il loro peso di mercato.
 - **Fondi o azioni di un solo Paese** concentrano il rischio e richiedono più ricerca.
 
+![Crescita non significa rendimenti: tra un'economia in rapida crescita e il tuo rendimento come azionista, i prezzi delle azioni possono già riflettere la crescita attesa, gli utili possono andare a imprese non quotate e le nuove emissioni di azioni possono diluire gli azionisti esistenti. Un'economia in rapida crescita non garantisce buoni rendimenti agli azionisti; diversificare su molti Paesi riduce la dipendenza da ciascuno di essi](../../../../lessons/S/img/growth-not-returns.svg)
+
 > [!WARNING] Crescita non significa rendimenti
 > Un'economia in rapida crescita non garantisce buoni rendimenti agli azionisti. I prezzi delle azioni possono già riflettere la crescita attesa, gli utili possono andare a imprese non quotate e le nuove emissioni di azioni possono diluire gli azionisti esistenti (categoria B).
 

@@ -25,6 +25,8 @@ Richard Thaler, Nobel laureate in 2017, developed the theory of **mental account
 
 Mental accounts are not always bad. Separate pots for separate goals can help planning (Category M). The problem arises when the boxes stop you from seeing the **whole picture**: the overall risk, cost and return of everything you own.
 
+![Separate mental accounts, one portfolio: play money, a bonus spent on risky bets; safe savings, kept in a low-interest account; free money, a dividend, although it lowers the share’s value; not a loss yet, a losing share you refuse to sell. What counts is the whole picture: the overall risk, cost and return of everything you own. Separate pots for separate goals can help planning, as long as you still see the whole](./img/mental-accounts.svg)
+
 ## Home bias
 
 The FMA describes **home bias** as investors' tendency to prefer investments from their home market. Reasons given include high international transaction costs, information gaps, and avoiding exchange rate risk by staying in the same currency area. But, the FMA notes, investors overlook that investments in the home market are **more correlated** with each other than internationally diversified investments. It suggests considering whether sufficient international diversification can **reduce risk** and **improve returns**.

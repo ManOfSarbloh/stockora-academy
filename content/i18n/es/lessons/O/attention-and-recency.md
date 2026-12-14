@@ -17,6 +17,8 @@ Las personas también dan **más peso a la información reciente** que a la anti
 
 La FMA advierte además de que algunos asesores lo aprovechan: destacan las **ventajas** de una inversión al **principio y al final** de una conversación y mencionan los **riesgos en medio**, para que se noten menos. Su consejo: mira toda la información disponible de forma objetiva y en paralelo, y presta especial atención a los riesgos que el asesor no destaca.
 
+![Dónde ponen los riesgos algunas conversaciones de venta: las ventajas al principio y al final de la conversación, los riesgos en medio, donde se notan menos, mientras las últimas palabras se quedan en la memoria. Pregunta directamente: ¿cuáles son los principales riesgos y cuánto cuesta? Luego mira toda la información en paralelo y revisa el KID](../../../../lessons/O/img/risks-in-the-middle.svg)
+
 ## Las acciones que llaman la atención
 
 Brad Barber y Terrance Odean («All That Glitters», 2008) pusieron a prueba cómo influye la atención en las compras. Hallaron que **los inversores particulares son compradores netos de las acciones que llaman la atención**: las que salen en las noticias, las que tienen un volumen de negociación inusualmente alto y las que tienen rentabilidades extremas en un día.

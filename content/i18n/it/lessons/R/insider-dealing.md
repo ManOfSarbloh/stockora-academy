@@ -24,6 +24,8 @@ Il diritto austriaco (§ 163 BörseG 2018), come spiegato dalla FMA, distingue:
 - **Insider primari:** persone che hanno accesso alle informazioni privilegiate in quanto membri degli organi di amministrazione, direzione o controllo dell'emittente, per la propria professione (per esempio revisori o interpreti) o per la propria partecipazione al capitale dell'emittente.
 - **Insider secondari:** chiunque altro disponga di informazioni privilegiate, per esempio il partner di un membro del consiglio o un addetto alle pulizie.
 
+![Una soffiata può renderti un insider: un membro del consiglio sa di un'acquisizione non ancora annunciata; il partner lo sente a casa e lo dice a un amico; se tu, l'amico, compri, potresti commettere tu stesso un illecito. Gli insider primari hanno accesso per il loro ruolo: membri del consiglio, revisori, interpreti, grandi azionisti. Gli insider secondari sono tutti gli altri che dispongono di informazioni privilegiate, per esempio il partner di un membro del consiglio o un addetto alle pulizie. Le informazioni privilegiate sono precise, non pubbliche e in grado di muovere il prezzo in modo significativo (MAR). In Austria l'abuso di informazioni privilegiate può costare da 6 mesi a 5 anni di reclusione](../../../../lessons/R/img/insider-tip-chain.svg)
+
 ## Le sanzioni in Austria
 
 La FMA riassume le sanzioni:

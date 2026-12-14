@@ -17,6 +17,8 @@ Le persone danno anche **più peso alle informazioni recenti** che a quelle più
 
 La FMA avverte anche che alcuni consulenti ne approfittano: sottolineano i **vantaggi** di un investimento all'**inizio e alla fine** di un colloquio e citano i **rischi a metà**, così che vengano notati meno. Il suo consiglio: esamina tutte le informazioni disponibili in modo oggettivo e una accanto all'altra, e presta particolare attenzione ai rischi che il consulente non mette in evidenza.
 
+![Dove alcuni colloqui di vendita mettono i rischi: i vantaggi all'inizio e alla fine del colloquio, i rischi a metà, dove vengono notati meno, mentre le ultime parole restano in mente. Chiedi direttamente: quali sono i rischi principali, e quanto costa? Poi guarda tutte le informazioni una accanto all'altra e controlla il KID](../../../../lessons/O/img/risks-in-the-middle.svg)
+
 ## Le azioni che catturano l'attenzione
 
 Brad Barber e Terrance Odean («All That Glitters», 2008) hanno verificato come l'attenzione incida sugli acquisti. Hanno rilevato che **i piccoli investitori sono acquirenti netti delle azioni che catturano l'attenzione**: azioni sulle notizie, azioni con volumi di scambio insolitamente alti e azioni con rendimenti giornalieri estremi.

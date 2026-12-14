@@ -24,6 +24,8 @@ Le droit autrichien (§ 163 BörseG 2018), tel qu'expliqué par la FMA, distingu
 - **Les initiés primaires :** les personnes qui ont accès à des informations privilégiées en tant que membres d'un organe de direction, d'administration ou de surveillance de l'émetteur, du fait de leur profession (par exemple commissaires aux comptes ou interprètes) ou de leur participation au capital de l'émetteur.
 - **Les initiés secondaires :** toutes les autres personnes qui détiennent une information privilégiée, par exemple le ou la partenaire d'un membre du conseil ou un agent d'entretien.
 
+![Un tuyau peut faire de vous un initié : un membre du conseil connaît une offre d’achat pas encore annoncée ; son ou sa partenaire l’entend à la maison et le répète à un ami ; si vous, l’ami, achetez, vous commettez peut-être vous-même une infraction. Les initiés primaires ont accès par leur fonction : membres du conseil, commissaires aux comptes, interprètes, grands actionnaires. Les initiés secondaires sont toutes les autres personnes qui détiennent une information privilégiée, par exemple le ou la partenaire d’un membre du conseil ou un agent d’entretien. Une information privilégiée est précise, non publique et susceptible de faire varier sensiblement le cours (MAR). En Autriche, une opération d’initié peut valoir de 6 mois à 5 ans de prison](../../../../lessons/R/img/insider-tip-chain.svg)
+
 ## Les sanctions en Autriche
 
 La FMA résume les sanctions :

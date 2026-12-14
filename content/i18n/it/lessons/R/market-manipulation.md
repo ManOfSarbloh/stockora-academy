@@ -19,6 +19,8 @@ Comprende anche:
 - la **diffusione di informazioni, voci o notizie** tramite i media che forniscono indicazioni false o fuorvianti;
 - la trasmissione di informazioni o dati falsi per un **indice di riferimento**, o qualsiasi altra manipolazione del suo calcolo.
 
+![Che cosa conta come manipolazione del mercato secondo il MAR: indicazioni fuorvianti, operazioni o ordini che ingannano su offerta, domanda o prezzo; prezzi artificiali, operazioni o ordini che fissano un prezzo a un livello anomalo; inganno, operazioni con artifici o altri espedienti; informazioni fuorvianti, diffondere voci o notizie false tramite i media; indici di riferimento, dati falsi o calcolo manipolato. Anche esprimere un parere nei media e poi trarre profitto dall'effetto sul prezzo è nell'elenco. In Austria i procedimenti penali possono comportare da 6 mesi a 5 anni di reclusione](../../../../lessons/R/img/manipulation-forms.svg)
+
 ## Esempi elencati nelle regole
 
 La FMA rimanda a pratiche elencate nell'articolo 12 del MAR, nell'allegato I del MAR e nel regolamento delegato (UE) 2016/522, tra cui:

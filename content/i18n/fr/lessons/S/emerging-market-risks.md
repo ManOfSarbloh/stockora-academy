@@ -43,6 +43,8 @@ Les marchés émergents peuvent osciller fortement, et n'importe quel marché pe
 - **Les fonds mondiaux « all-world »** incluent les marchés émergents à leur poids de marché.
 - **Les fonds ou actions d'un seul pays** concentrent le risque et exigent davantage de recherche.
 
+![La croissance n’est pas le rendement : entre une économie en forte croissance et votre rendement d’actionnaire, les cours peuvent déjà refléter la croissance attendue, les bénéfices peuvent revenir à des entreprises non cotées, et de nouvelles émissions d’actions peuvent diluer les actionnaires existants. Une économie en forte croissance ne garantit pas de bons rendements aux actionnaires ; diversifier sur de nombreux pays réduit la dépendance à l’égard de chacun](../../../../lessons/S/img/growth-not-returns.svg)
+
 > [!WARNING] La croissance n'est pas le rendement
 > Une économie en forte croissance ne garantit pas de bons rendements aux actionnaires. Les cours peuvent déjà refléter la croissance attendue, les bénéfices peuvent revenir à des entreprises non cotées, et de nouvelles émissions d'actions peuvent diluer les actionnaires existants (catégorie B).
 

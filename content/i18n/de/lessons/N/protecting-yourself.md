@@ -39,6 +39,8 @@ Viele Plattformen bieten **Demo- oder Papierhandelskonten** (Kategorie J). Sie k
 >
 > Vorher aufgeschrieben, entscheiden diese Zahlen für dich, wenn die Gefühle hochkochen. In schnellen Märkten kann ein Ausstieg zu einem schlechteren Kurs als geplant ausgeführt werden; der echte Verlust kann also größer sein.
 
+![Deine Trading-Regeln in Zahlen, erfunden: ein Trading-Budget von € 2.000, Geld, dessen Verlust du dir leisten kannst; das Experiment endet, wenn es sich auf € 1.000 halbiert. Risiko pro Trade höchstens 1 % des Budgets, also € 20; Ausstieg, wenn der Kurs 5 % unter deinen Kaufkurs fällt; der größte Trade ist also € 20 ÷ 5 % = € 400. Vorher aufgeschrieben, entscheiden diese Zahlen für dich, wenn die Gefühle hochkochen; in schnellen Märkten kann ein Ausstieg zu einem schlechteren Kurs ausgeführt werden, der echte Verlust kann also größer sein](../../../../lessons/N/img/trading-rules-numbers.svg)
+
 ## 6. Führe eine ehrliche Aufzeichnung
 
 Schreib jeden Trade mit seinen Kosten auf. Vergleiche nach ein paar Monaten dein Ergebnis damit, einfach einen breiten Indexfonds gekauft zu haben. Die AMF stellte fest, dass die Kunden, die am meisten handelten, **am meisten verloren** und dass es **keinen Lerneffekt über die Zeit** gab. Eine ehrliche Aufzeichnung schützt dich davor, dich nur an die Gewinne zu erinnern.

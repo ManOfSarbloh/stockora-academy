@@ -43,6 +43,8 @@ Los mercados emergentes pueden oscilar con fuerza, y cualquier mercado concreto 
 - Los **fondos globales «all-world»** incluyen los mercados emergentes con su peso de mercado.
 - Los **fondos de un solo país o las acciones individuales** concentran el riesgo y exigen más investigación.
 
+![El crecimiento no es lo mismo que la rentabilidad: entre una economía que crece deprisa y tu rentabilidad como accionista, puede que los precios de las acciones ya reflejen el crecimiento esperado, que los beneficios vayan a empresas no cotizadas y que las nuevas emisiones de acciones diluyan a los accionistas existentes. Una economía que crece deprisa no garantiza una buena rentabilidad a los accionistas; diversificar entre muchos países reduce la dependencia de cualquiera de ellos](../../../../lessons/S/img/growth-not-returns.svg)
+
 > [!WARNING] El crecimiento no es lo mismo que la rentabilidad
 > Una economía que crece deprisa no garantiza una buena rentabilidad a los accionistas. Puede que los precios de las acciones ya reflejen el crecimiento esperado, que los beneficios vayan a empresas no cotizadas y que las nuevas emisiones de acciones diluyan a los accionistas existentes (categoría B).
 

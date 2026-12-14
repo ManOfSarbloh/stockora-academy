@@ -15,6 +15,8 @@ Richard Thaler, premio Nobel en 2017, desarrolló la teoría de la **contabilida
 
 Las cuentas mentales no siempre son malas. Tener bolsas separadas para objetivos distintos puede ayudar a planificar (categoría M). El problema surge cuando las cajas te impiden ver **la imagen completa**: el riesgo, el coste y la rentabilidad globales de todo lo que tienes.
 
+![Cuentas mentales separadas, una sola cartera: dinero para jugar, una paga extra gastada en apuestas arriesgadas; ahorros seguros, en una cuenta con un interés bajo; dinero gratis, un dividendo, aunque resta valor a la acción; aún no es pérdida, una acción en pérdidas que no quieres vender. Lo que cuenta es la imagen completa: el riesgo, el coste y la rentabilidad globales de todo lo que tienes. Tener bolsas separadas para objetivos distintos puede ayudar a planificar, siempre que sigas viendo el conjunto](../../../../lessons/O/img/mental-accounts.svg)
+
 ## El sesgo local
 
 La FMA describe el **sesgo local** (home bias) como la tendencia de los inversores a preferir las inversiones de su mercado de origen. Entre los motivos cita los altos costes de las operaciones internacionales, las lagunas de información y el deseo de evitar el riesgo de tipo de cambio quedándose en la misma zona monetaria. Pero, señala la FMA, los inversores pasan por alto que las inversiones del mercado de origen están **más correlacionadas** entre sí que las inversiones diversificadas internacionalmente. Sugiere plantearse si una diversificación internacional suficiente puede **reducir el riesgo** y **mejorar la rentabilidad**.

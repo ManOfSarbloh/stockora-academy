@@ -19,6 +19,8 @@ También abarca:
 - **difundir información, rumores o noticias** a través de los medios que transmiten señales falsas o engañosas;
 - facilitar información o datos falsos para un **índice de referencia**, o manipular de otro modo su cálculo.
 
+![Qué se considera manipulación de mercado según el MAR: señales engañosas, operaciones u órdenes que engañan sobre la oferta, la demanda o el precio; precios artificiales, operaciones u órdenes que fijan un precio en un nivel anormal; engaño, operaciones con mecanismos ficticios u otros trucos; información engañosa, difundir rumores o noticias falsos a través de los medios; índices de referencia, datos falsos o un cálculo amañado. Dar una opinión en los medios y luego sacar provecho del efecto en el precio también está en la lista. En Austria, los procedimientos penales pueden suponer de 6 meses a 5 años de prisión](../../../../lessons/R/img/manipulation-forms.svg)
+
 ## Ejemplos que recogen las normas
 
 La FMA señala prácticas recogidas en el artículo 12 del MAR, en el anexo I del MAR y en el Reglamento Delegado (UE) 2016/522, entre ellas:

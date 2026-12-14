@@ -39,6 +39,8 @@ Molte piattaforme offrono conti **demo o di trading simulato** (categoria J). No
 >
 > Scritti in anticipo, questi numeri decidono per te quando le emozioni salgono. Nei mercati veloci un'uscita può essere eseguita a un prezzo peggiore del previsto, quindi la perdita reale può essere maggiore.
 
+![Le tue regole di trading in numeri, inventate: un budget di 2.000 €, denaro che puoi permetterti di perdere; l'esperimento finisce se si dimezza a 1.000 €. Rischio per operazione al massimo 1% del budget, cioè 20 €; uscita se il prezzo scende del 5% sotto il tuo prezzo di acquisto; quindi l'operazione più grande vale 20 € ÷ 5% = 400 €. Scritti in anticipo, questi numeri decidono per te quando le emozioni salgono; nei mercati veloci un'uscita può essere eseguita a un prezzo peggiore, quindi la perdita reale può essere maggiore](../../../../lessons/N/img/trading-rules-numbers.svg)
+
 ## 6. Tieni una registrazione onesta
 
 Annota ogni operazione con i costi. Dopo qualche mese, confronta il tuo risultato con quello che avresti ottenuto comprando semplicemente un fondo indicizzato ampio. L'AMF ha rilevato che i clienti che operavano di più **perdevano di più**, e che **non c'era alcun effetto di apprendimento nel tempo**. Una registrazione onesta ti protegge dal ricordare solo le vincite.

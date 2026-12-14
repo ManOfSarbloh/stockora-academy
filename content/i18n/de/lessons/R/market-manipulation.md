@@ -19,6 +19,8 @@ Außerdem umfasst sie:
 - die **Verbreitung von Informationen, Gerüchten oder Nachrichten** über die Medien, die falsche oder irreführende Signale geben;
 - die Übermittlung falscher Angaben oder Ausgangsdaten für einen **Referenzwert** (Benchmark) oder eine sonstige Manipulation seiner Berechnung.
 
+![Was nach der MAR als Marktmanipulation gilt: irreführende Signale, also Geschäfte und Aufträge, die über Angebot, Nachfrage oder Kurs täuschen; künstliche Kurse, also Geschäfte und Aufträge, die einen Kurs auf anormalem Niveau halten; Täuschung, also Geschäfte unter Vorspiegelung falscher Tatsachen oder mit anderen Kunstgriffen; irreführende Informationen, also falsche Gerüchte oder Nachrichten über die Medien verbreiten; Referenzwerte, also falsche Ausgangsdaten oder eine manipulierte Berechnung. Auch in den Medien eine Meinung abzugeben und dann von der Kurswirkung zu profitieren, steht auf der Liste. In Österreich kann ein Strafverfahren 6 Monate bis 5 Jahre Freiheitsstrafe bedeuten](../../../../lessons/R/img/manipulation-forms.svg)
+
 ## Beispiele aus den Regeln
 
 Die FMA verweist auf Praktiken, die in Artikel 12 MAR, Anhang I der MAR und der Delegierten Verordnung (EU) 2016/522 aufgezählt sind, darunter:

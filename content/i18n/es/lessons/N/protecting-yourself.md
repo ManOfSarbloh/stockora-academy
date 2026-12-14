@@ -39,6 +39,8 @@ Muchas plataformas ofrecen cuentas de **demostración o de operativa simulada** 
 >
 > Escritas de antemano, estas cifras deciden por ti cuando las emociones se disparan. En mercados rápidos una salida puede ejecutarse a un precio peor del previsto, así que la pérdida real puede ser mayor.
 
+![Tus reglas para operar en números, inventadas: un presupuesto de 2.000 €, dinero que puedes permitirte perder; el experimento termina si se reduce a la mitad, a 1.000 €. Riesgo por operación como máximo el 1 % del presupuesto, 20 €; salida si el precio cae un 5 % por debajo de tu precio de compra; así que la operación más grande es de 20 € ÷ 5 % = 400 €. Escritas de antemano, estas cifras deciden por ti cuando las emociones se disparan; en mercados rápidos una salida puede ejecutarse a un precio peor, así que la pérdida real puede ser mayor](../../../../lessons/N/img/trading-rules-numbers.svg)
+
 ## 6. Lleva un registro honesto
 
 Apunta cada operación con sus costes. Al cabo de unos meses, compara tu resultado con haber comprado simplemente un fondo indexado amplio. La AMF halló que los clientes que más operaban eran los que **más perdían**, y que **no había efecto de aprendizaje con el tiempo**. Un registro honesto te protege de recordar solo las ganancias.

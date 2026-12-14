@@ -57,6 +57,8 @@ Emerging markets can swing sharply, and any single market can disappoint for a l
 - **Global "all-world" funds** include emerging markets at their market weight.
 - **Single-country funds or shares** concentrate the risk and require more research.
 
+![Growth is not the same as returns: between a fast-growing economy and your return as a shareholder, share prices may already reflect expected growth, profits may go to firms that are not listed, and new share issues can dilute existing shareholders. A fast-growing economy does not guarantee good returns for shareholders; diversifying across many countries reduces dependence on any one of them](./img/growth-not-returns.svg)
+
 > [!WARNING] Growth is not the same as returns
 > A fast-growing economy does not guarantee good returns for shareholders. Share prices may already reflect expected growth, profits may go to non-listed firms, and new share issues can dilute existing shareholders (Category B).
 

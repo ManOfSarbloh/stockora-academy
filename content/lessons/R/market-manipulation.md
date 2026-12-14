@@ -29,6 +29,8 @@ It also covers:
 - **spreading information, rumours or news** through the media that gives false or misleading signals;
 - providing false information or input data for a **benchmark**, or otherwise manipulating its calculation.
 
+![What counts as market manipulation under MAR: misleading signals, trades or orders that mislead about supply, demand or price; artificial prices, trades or orders that hold a price at an abnormal level; deception, trades with fictitious devices or other tricks; misleading information, spreading false rumours or news through the media; benchmarks, false input data or rigging the calculation. Giving an opinion in the media, then profiting from the price effect, is on the list too. In Austria, criminal cases can mean 6 months to 5 years in prison](./img/manipulation-forms.svg)
+
 ## Examples listed in the rules
 
 The FMA points to practices listed in Article 12 MAR, Annex I of MAR and Delegated Regulation (EU) 2016/522, including:

@@ -15,6 +15,8 @@ Richard Thaler, Nobelpreisträger 2017, entwickelte die Theorie der **mentalen B
 
 Mentale Konten sind nicht immer schlecht. Getrennte Töpfe für getrennte Ziele können beim Planen helfen (Kategorie M). Das Problem entsteht, wenn die Schubladen dich daran hindern, das **Gesamtbild** zu sehen: das Gesamtrisiko, die Gesamtkosten und die Gesamtrendite von allem, was du besitzt.
 
+![Getrennte mentale Konten, ein Portfolio: Spielgeld, ein Bonus, der für riskante Wetten ausgegeben wird; sicheres Sparen auf einem niedrig verzinsten Konto; geschenktes Geld, eine Dividende, obwohl sie den Wert der Aktie senkt; noch kein Verlust, eine Verlustaktie, die du nicht verkaufst. Was zählt, ist das Gesamtbild: Gesamtrisiko, Kosten und Rendite von allem, was du besitzt. Getrennte Töpfe für getrennte Ziele können beim Planen helfen, solange du das Ganze im Blick behältst](../../../../lessons/O/img/mental-accounts.svg)
+
 ## Home Bias
 
 Die FMA beschreibt den **Home Bias** als Neigung von Anlegern, Anlagen aus ihrem Heimatmarkt zu bevorzugen. Als Gründe werden hohe internationale Transaktionskosten, Informationslücken und das Vermeiden von Wechselkursrisiken durch den Verbleib im selben Währungsraum genannt. Aber, so die FMA, Anleger übersehen, dass Anlagen im Heimatmarkt **stärker miteinander korreliert** sind als international gestreute Anlagen. Sie empfiehlt zu überlegen, ob ausreichende internationale Streuung das **Risiko verringern** und die **Rendite verbessern** kann.
