@@ -2446,5 +2446,123 @@
     "lessons": [
       "market-cycles-history/vienna-1873-and-japan-1989"
     ]
+  },
+  {
+    "id": "KdudO-CWpQM",
+    "title": "GDP Explained",
+    "channel": "Federal Reserve Bank of St. Louis",
+    "categories": [
+      "L",
+      "US"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 2.7,
+    "language": "en",
+    "whyGood": "The Federal Reserve Bank of St. Louis explains in under three minutes how GDP is made up of consumption, investment, government spending and trade.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "macroeconomics/economic-data-and-news"
+    ]
+  },
+  {
+    "id": "mc815rzChgM",
+    "title": "How to Rebalance Your Portfolio Before 2027",
+    "channel": "Morningstar, Inc.",
+    "categories": [
+      "M",
+      "US"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 10.7,
+    "language": "en",
+    "whyGood": "Morningstar's Christine Benz explains what rebalancing is, when to do it and how the approach can change as retirement nears. Her examples refer to US accounts.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "investing-strategies/rebalancing"
+    ]
+  },
+  {
+    "id": "4TuQ7YI-soQ",
+    "title": "CRITICAL THINKING - Cognitive Biases: Mental Accounting [HD]",
+    "channel": "Wireless Philosophy",
+    "categories": [
+      "O"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 3.6,
+    "language": "en",
+    "whyGood": "Yale psychologist Laurie Santos explains mental accounting: why we treat money differently depending on the mental account we put it in.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "psychology/mental-accounting-home-bias-halo"
+    ]
+  },
+  {
+    "id": "u-8-QbDpqqw",
+    "title": "Wirecard and the missing €1.9bn: my story | FT",
+    "channel": "Financial Times",
+    "categories": [
+      "I",
+      "DE"
+    ],
+    "level": "advanced",
+    "durationMinutes": 8.3,
+    "language": "en",
+    "whyGood": "Dan McCrum, the Financial Times journalist who investigated Wirecard for years, tells how the case unfolded until the missing €1.9 billion came to light.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "fundamental-analysis/red-flags-and-adjusted-figures"
+    ]
+  },
+  {
+    "id": "mk6hVSquTOs",
+    "title": "How stock market safeguards like trading halts, circuit-breakers and limit-down work",
+    "channel": "CNBC Television",
+    "categories": [
+      "D",
+      "US"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 3.0,
+    "language": "en",
+    "whyGood": "CNBC explains, during the turbulent days of March 2020, how US trading halts, market-wide circuit breakers and limit-down rules work.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "market-structure/circuit-breakers-and-halts"
+    ]
+  },
+  {
+    "id": "Iu_bpeh7tYc",
+    "title": "How Meme Stocks Beat Wall Street",
+    "channel": "CNBC",
+    "categories": [
+      "C",
+      "N"
+    ],
+    "level": "beginner",
+    "durationMinutes": 9.8,
+    "language": "en",
+    "whyGood": "CNBC on the GameStop frenzy of January 2021 and how online communities such as WallStreetBets turned shares into meme stocks.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "types-of-stocks/company-size-penny-meme"
+    ]
+  },
+  {
+    "id": "p3q5m0ILTfk",
+    "title": "How WeWork Went From $47B Startup to Bankrupt Penny Stock | WSJ What Went Wrong",
+    "channel": "The Wall Street Journal",
+    "categories": [
+      "V",
+      "US"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 5.0,
+    "language": "en",
+    "whyGood": "The Wall Street Journal on how WeWork went from a $47 billion start-up to a bankrupt penny stock that filed for Chapter 11 in November 2023.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "corporate-actions/delisting-and-insolvency"
+    ]
   }
 ]

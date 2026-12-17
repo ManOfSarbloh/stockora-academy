@@ -863,6 +863,15 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Not linked | Nareit's REIT basics, because its description promotes REITs as an "excellent portfolio diversifier"; the SEC's videos on tick sizes and proxy voting, which explain US rule proposals while the lessons cover EU and Austrian rules; a Nobel interview with Richard Thaler, which is about nudges rather than mental accounting. No official video on Austrian taxes on shares and funds was found, so the six tax lessons stay without one |
 | Total | 146 videos; 157 of 196 lessons suggest one. All passed scripts/check-videos.js (exists, embeddable, title and channel match) |
 
+## Seven more lessons suggest a video (2026-12-17)
+
+| Topic | Decision |
+|---|---|
+| Links | The St. Louis Fed's "GDP Explained" (2:40) in economic-data-and-news; Morningstar's Christine Benz on rebalancing (10:44, November 2026; its examples refer to US accounts, which the description says) in rebalancing; Yale psychologist Laurie Santos on mental accounting (Wireless Philosophy, 3:36) in mental-accounting-home-bias-halo; the Financial Times reporter Dan McCrum on the Wirecard case (8:20) in red-flags-and-adjusted-figures |
+| News | CNBC on US trading halts, circuit breakers and limit-down rules in March 2020 (circuit-breakers-and-halts); CNBC on the January 2021 meme-stock frenzy (company-size-penny-meme); the Wall Street Journal on WeWork's road to a Chapter 11 filing (delisting-and-insolvency) |
+| Not linked | The securities lending association's explainer, which presents lending from the industry's side while the lesson is about the risks to you; Morningstar's video on sequence risk, which cannot be embedded; a spin-off explainer that promises "massive new shareholder wealth", while the lesson explains that your total value does not change on the day; TradingView's multi-timeframe tutorial, which is about a platform feature; news clips on IPO lock-ups, a topic the life-after-ipo lesson does not cover; an EU video on a European deposit insurance scheme that was proposed but never adopted |
+| Total | 153 videos; 164 of 196 lessons suggest one |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |
