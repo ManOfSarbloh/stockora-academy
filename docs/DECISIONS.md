@@ -852,6 +852,17 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Not linked | The AMF's series on general-meeting resolutions: part 1 is about the AMF in general and the later parts are 15–20-minute talks |
 | Total | 132 videos; 143 of 196 lessons suggest one |
 
+## Fourteen more lessons suggest a video (2026-12-17)
+
+| Topic | Decision |
+|---|---|
+| Regulator | Three short "Office Hours" episodes from the US SEC: market plumbing and meme stocks (3:53) in gamestop-2021, dark pools and payment for order flow (2:53) in where-shares-trade, and Investor.gov's 21-second definition of fractional shares in fractional-shares |
+| Education | Khan Academy on the business cycle (business-cycle-and-markets), TED-Ed on what causes bubbles (bubbles-and-manias), Harvard Business Review's two-minute explainer of Porter's five forces (qualitative-analysis), Daniel Kahneman on confidence (Big Think, overconfidence), Investopedia on designated market makers (market-makers-and-liquidity) |
+| Independent educator | The Plain Bagel on the dot-com bubble, growth versus value, and REITs; the REIT video's tax details are Canadian, which its description says |
+| News | Fortune on dual-class shares (share-classes-and-voting); Bloomberg on triple witching in June 2024 (triple-witching-and-rebalancing) and on 22 February 2024, when the Nikkei 225 passed its 1989 record (vienna-1873-and-japan-1989) |
+| Not linked | Nareit's REIT basics, because its description promotes REITs as an "excellent portfolio diversifier"; the SEC's videos on tick sizes and proxy voting, which explain US rule proposals while the lessons cover EU and Austrian rules; a Nobel interview with Richard Thaler, which is about nudges rather than mental accounting. No official video on Austrian taxes on shares and funds was found, so the six tax lessons stay without one |
+| Total | 146 videos; 157 of 196 lessons suggest one. All passed scripts/check-videos.js (exists, embeddable, title and channel match) |
+
 ## Pictures readable on phones (2026-12-01)
 
 | Topic | Decision |

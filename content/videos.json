@@ -2217,5 +2217,234 @@
     "lessons": [
       "corporate-actions/capital-increases-and-rights-issues"
     ]
+  },
+  {
+    "id": "25_WjiZnvQk",
+    "title": "The Dot-Com Bubble - 5 Minute History Lesson",
+    "channel": "The Plain Bagel",
+    "categories": [
+      "K"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 7.0,
+    "language": "en",
+    "whyGood": "A short history of the dot-com bubble, from the internet hype of the late 1990s to the crash, from an independent finance educator.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "market-cycles-history/dot-com-bubble"
+    ]
+  },
+  {
+    "id": "TXrOpjG4dUs",
+    "title": "The business cycle | Aggregate demand and aggregate supply | Macroeconomics | Khan Academy",
+    "channel": "Khan Academy",
+    "categories": [
+      "K",
+      "L"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 11.3,
+    "language": "en",
+    "whyGood": "Khan Academy explains the business cycle: how an economy alternates between growth and recession.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "market-cycles-history/business-cycle-and-markets"
+    ]
+  },
+  {
+    "id": "7AjdCLtflHU",
+    "title": "What Does Market Plumbing Have to Do With Meme Stocks? | Office Hours with Gary Gensler",
+    "channel": "U.S. Securities and Exchange Commission",
+    "categories": [
+      "N",
+      "D"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 3.9,
+    "language": "en",
+    "whyGood": "The SEC chair at the time explains the “plumbing” behind every trade, clearing and settlement, and what it had to do with the meme-stock trading of early 2021.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "trading-leverage-derivatives/gamestop-2021"
+    ]
+  },
+  {
+    "id": "raCgnCHF1_I",
+    "title": "Designated Market Maker",
+    "channel": "Investopedia",
+    "categories": [
+      "D"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 2.2,
+    "language": "en",
+    "whyGood": "A short explanation of the designated market makers at the New York Stock Exchange, who keep trading fair and orderly in their assigned shares.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "market-structure/market-makers-and-liquidity"
+    ]
+  },
+  {
+    "id": "Egcv-WIOEPY",
+    "title": "Fortune Explains: Dual Class Shares I Fortune",
+    "channel": "Fortune Magazine",
+    "categories": [
+      "C"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 3.8,
+    "language": "en",
+    "whyGood": "Fortune explains dual-class shares, used by Facebook, Lyft and other tech companies, and asks who really benefits.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "types-of-stocks/share-classes-and-voting"
+    ]
+  },
+  {
+    "id": "XCWHSeDU-zk",
+    "title": "The Explainer: The 5 Forces That Make Companies Successful",
+    "channel": "Harvard Business Review",
+    "categories": [
+      "I"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 2.0,
+    "language": "en",
+    "whyGood": "Harvard Business Review sums up Michael Porter's five competitive forces in two minutes, the framework this lesson uses to look at an industry.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "fundamental-analysis/qualitative-analysis"
+    ]
+  },
+  {
+    "id": "6sUvcWpPvFE",
+    "title": "Growth Vs Value Investing",
+    "channel": "The Plain Bagel",
+    "categories": [
+      "C"
+    ],
+    "level": "beginner",
+    "durationMinutes": 13.3,
+    "language": "en",
+    "whyGood": "An independent finance educator explains the difference between growth and value investing.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "types-of-stocks/growth-value-dividend"
+    ]
+  },
+  {
+    "id": "GTfeV0l0taQ",
+    "title": "What are Fractional Shares?",
+    "channel": "U.S. Securities and Exchange Commission",
+    "categories": [
+      "C"
+    ],
+    "level": "beginner",
+    "durationMinutes": 0.4,
+    "language": "en",
+    "whyGood": "A 20-second definition of fractional shares from Investor.gov, the investor education site of the US Securities and Exchange Commission.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "types-of-stocks/fractional-shares"
+    ]
+  },
+  {
+    "id": "tyDQFmA1SpU",
+    "title": "Daniel Kahneman: The Trouble with Confidence",
+    "channel": "Big Think",
+    "categories": [
+      "O"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 3.0,
+    "language": "en",
+    "whyGood": "Nobel laureate Daniel Kahneman on why confidence is a feeling, not a reliable sign of being right.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "psychology/overconfidence"
+    ]
+  },
+  {
+    "id": "2HSWM3fKldY",
+    "title": "Dark Pools, Payment for Order Flow & Market Structure | Office Hours with Gary Gensler",
+    "channel": "U.S. Securities and Exchange Commission",
+    "categories": [
+      "D"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 2.9,
+    "language": "en",
+    "whyGood": "The SEC chair at the time explains dark pools and payment for order flow, and why they matter for how US share orders are executed.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "market-structure/where-shares-trade"
+    ]
+  },
+  {
+    "id": "mPC9mtcYmqk",
+    "title": "Investing in Real Estate Through REITs",
+    "channel": "The Plain Bagel",
+    "categories": [
+      "C",
+      "U"
+    ],
+    "level": "intermediate",
+    "durationMinutes": 13.0,
+    "language": "en",
+    "whyGood": "An independent finance educator explains how REITs let you invest in property through shares. The tax details in the video are Canadian; Austrian rules differ (Category Q).",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "types-of-stocks/reits"
+    ]
+  },
+  {
+    "id": "I5ZR0jMlxX0",
+    "title": "What causes economic bubbles? - Prateek Singh",
+    "channel": "TED-Ed",
+    "categories": [
+      "K"
+    ],
+    "level": "beginner",
+    "durationMinutes": 4.3,
+    "language": "en",
+    "whyGood": "A short animated lesson on how bubbles form and burst, starting with the tulip mania of the 1600s, from TED's education channel.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "market-cycles-history/bubbles-and-manias"
+    ]
+  },
+  {
+    "id": "jfL8l4WpoDg",
+    "title": "Why Triple-Witching Day Matters on Wall Street",
+    "channel": "Bloomberg Television",
+    "categories": [
+      "E",
+      "N"
+    ],
+    "level": "advanced",
+    "durationMinutes": 3.2,
+    "language": "en",
+    "whyGood": "Bloomberg explains triple-witching day in June 2024, when options on indexes, shares and ETFs expired together, and why such days matter for trading.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "trading-times/triple-witching-and-rebalancing"
+    ]
+  },
+  {
+    "id": "AmbcPCOCAgU",
+    "title": "Nikkei Reclaims All-Time Record Last Reached in 1989",
+    "channel": "Bloomberg Television",
+    "categories": [
+      "K",
+      "JP"
+    ],
+    "level": "beginner",
+    "durationMinutes": 1.7,
+    "language": "en",
+    "whyGood": "Bloomberg's report from 22 February 2024, the day Japan's Nikkei 225 passed its 1989 record, more than 34 years later.",
+    "lastChecked": "2026-12-17",
+    "lessons": [
+      "market-cycles-history/vienna-1873-and-japan-1989"
+    ]
   }
 ]
