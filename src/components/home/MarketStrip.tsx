@@ -28,12 +28,27 @@ export default function MarketStrip({ exchanges, href }: { exchanges: Exchange[]
               extra = ms < DAY ? t('home.strip.opensIn', { time: fmtDuration(ms) }) : t('home.strip.opensAt', { when: `${weekday(open)} ${zonedTime(open, zone)}` });
             }
           }
+          // On a narrow screen a long line wraps between its parts (never inside one), and the wrapped
+          // part lines up under the exchange name, so nothing runs past the edge of the bar.
           return (
-            <span key={ex.id} className="whitespace-nowrap">
-              <span aria-hidden="true">{STATE_STYLE[s.state].symbol}</span> <b className="font-semibold">{ex.shortName}</b>{' '}
+            <span key={ex.id} className="strip-item">
+              <span className="whitespace-nowrap">
+                <span aria-hidden="true" className="strip-symbol">
+                  {STATE_STYLE[s.state].symbol}
+                </span>
+                <b className="font-semibold">{ex.shortName}</b>
+              </span>{' '}
               <span className="strip-muted">
-                {t(`tt.state.${s.state}`)}
-                {extra ? ` · ${extra}` : ''}
+                <span className="whitespace-nowrap">
+                  {t(`tt.state.${s.state}`)}
+                  {extra ? ' ·' : ''}
+                </span>
+                {extra ? (
+                  <>
+                    {' '}
+                    <span className="whitespace-nowrap">{extra}</span>
+                  </>
+                ) : null}
               </span>
             </span>
           );

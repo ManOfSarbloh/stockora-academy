@@ -386,6 +386,17 @@ const stripExchanges = localizedExchanges(
   :global(.market-strip .strip-muted) {
     color: #cfe3f5;
   }
+  /* Hanging indent: a wrapped status starts under the exchange name, not under the symbol. */
+  :global(.market-strip .strip-item) {
+    max-width: 100%;
+    padding-left: 1.5em;
+    text-indent: -1.5em;
+  }
+  :global(.market-strip .strip-symbol) {
+    display: inline-block;
+    width: 1.5em;
+    text-indent: 0;
+  }
   .kicker {
     font-size: 0.8rem;
     font-weight: 700;
