@@ -20,9 +20,9 @@ import type { Exchange } from '@/lib/market-hours';
 import { localizedExchanges } from '@/lib/translations';
 
 /*
- * Home page. Colour rule (owner, 2026-11-28): blue and snow white (black in dark mode) carry the page;
- * red is the "breakthrough" and is kept for the moments that matter: the main buttons, the journey
- * timeline and your slice of the company. Blue bands melt into the page (band-hero, band-blend).
+ * Home page. Colours ("stone and sign", 2026-12-27): white pages with sign-black bands (band-hero,
+ * band-blend) and stone panels; sky blue for decorative accents; red is the "breakthrough" and is kept for
+ * the moments that matter: the main buttons, the journey timeline and your slice of the company.
  * Every count is taken from the content at build time.
  */
 const [categories, lessons, questions, countries, allExchanges] = await Promise.all([
@@ -329,7 +329,7 @@ const stripExchanges = localizedExchanges(
 <style>
   /* Candles are the brand's sky blue in both modes. */
   .band-hero {
-    --candle: #0096fa;
+    --candle: #63aef6;
   }
   .hero-badge {
     display: inline-block;
@@ -339,6 +339,7 @@ const stripExchanges = localizedExchanges(
     font-weight: 700;
     background: var(--c-surface);
     color: var(--c-text);
+    box-shadow: inset 0 0 0 1px var(--border);
   }
   .hero-candle {
     transform-box: fill-box;
@@ -373,18 +374,19 @@ const stripExchanges = localizedExchanges(
       transform: translateY(-6px);
     }
   }
-  /* Live markets: a navy bar inside the hero, so the blue still melts into the page below it. */
+  /* Live markets: a lighter panel inside the black hero. */
   :global(.market-strip) {
     border-radius: 0.875rem;
-    background: var(--navy);
-    color: #fff;
+    background: var(--band-tint);
+    box-shadow: inset 0 0 0 1px var(--band-border);
+    color: var(--band-text);
     padding: 0.6rem 1rem;
   }
   :global(.market-strip a) {
-    color: #fff;
+    color: var(--band-text);
   }
   :global(.market-strip .strip-muted) {
-    color: #cfe3f5;
+    color: var(--band-muted);
   }
   /* Hanging indent: a wrapped status starts under the exchange name, not under the symbol. */
   :global(.market-strip .strip-item) {
@@ -529,7 +531,7 @@ const stripExchanges = localizedExchanges(
     color: #fff;
   }
   .play-tile.is-deep .tile-body {
-    color: #cfe3f5;
+    color: var(--band-muted);
   }
   :global(.dark) .play-tile.is-deep {
     background: var(--sky);

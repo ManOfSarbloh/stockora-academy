@@ -901,6 +901,18 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Translations | The SGX note in all four languages; new holiday names Hari Raya Puasa, Vesak Day and Deepavali |
 | Still missing | China (the exchanges' 2027 notice came on 22 December last year) and NSE (only 2026 offered on 10 December) |
 
+## "Stone and sign" palette (2026-12-27)
+
+| Topic | Decision |
+|---|---|
+| Why | The owner wanted a new palette. Rejected first: two refined blues ("nah") and three themed palettes ("looks too much like AI"). The owner then sent three photos of the New York Stock Exchange and Wall Street, and named Oatly and Apple as reference sites |
+| Colours | Sampled from the photos: page white, stone panels #EDEBE8 and borders #D9D6D1 (the limestone), sign black #181A1B for text, header, footer and page heads (the street signs), muted #5E5E5B, the flag's deep red #AC070A, sky #63AEF6 for decorative accents and a deeper sky #1F5C9E for links. Dark mode: page #0E0F18, panels and bands #181A1B, text #F2F1EE, red #C4161C, links #8FB4DB |
+| Rule | As on the reference sites, the page is mostly white and black and colour is used sparingly. Red still marks only the one "click" moment (main button, the line under the header, progress); never losses. Sky is 2.4:1 on white, so never text on white |
+| Bands | The blue bands are now black with white text, and their edges are hard: a fade from black to white turned grey |
+| Pictures | All lesson pictures, animations and chart images rebuilt in the same colours, in all five languages (C in build-lesson-images.mjs and build-animations.mjs; COLORS in lib/chart/svg.ts). Mapping, chosen to keep the old contrast: dark blue → sign black, blue → #1F6AB8, slate → dark bronze #64544A, light blue → light limestone #D6CEC7, pale blue → stone, grey text → #575754 (4.7:1 on light limestone), red → #AC070A. Colours that carry meaning stay: up/down candles, the balance-sheet categories, the order book's buyers and sellers, trading-time states, the --series-* chart palette |
+| Also | Logo (sign black or white, red dot), favicon, app icons, social images, browser theme colour, world map regions (sky, deep sky, limestone, bronze), Chart Lab neutrals, print styles |
+| Contrast | Light / dark: text on page 17.5 / 16.9, muted on page 6.5 / 7.9, muted on stone 5.5 / 6.4, links 6.8 / 8.8, white on the main button 7.5 / 6.0, red text 7.5 / 5.6; on a black band: white 17.5, muted 8.5 / 7.3, links 13.3 / 8.1 |
+
 ## Open items
 
 - January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors) and NSE's 2027 Muhurat date (usually announced in October).

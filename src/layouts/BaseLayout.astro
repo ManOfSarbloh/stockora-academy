@@ -76,7 +76,7 @@ const ogImage = new URL(url(ogImagePath(locale)), Astro.site);
     <meta property="og:image:alt" content={t('site.ogImageAlt', { title: t('home.title') })} />
     {ogType === 'article' && modified && <meta property="article:modified_time" content={modified} />}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#0096fa" />
+    <meta name="theme-color" content="#181a1b" />
     <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
     <link rel="manifest" href={joinBase(import.meta.env.BASE_URL, '/manifest.webmanifest')} />
     <link rel="apple-touch-icon" href={joinBase(import.meta.env.BASE_URL, '/icons/apple-touch-icon.png')} />
@@ -89,7 +89,7 @@ const ogImage = new URL(url(ogImagePath(locale)), Astro.site);
         try { pref = localStorage.getItem('stockora-theme'); } catch (e) {}
         var dark = pref ? pref === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
         document.documentElement.classList.toggle('dark', dark);
-        if (dark) document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0a3560');
+        if (dark) document.querySelector('meta[name="theme-color"]').setAttribute('content', '#181a1b');
         // Returning learner (at least one lesson done): the home page shows the dashboard first.
         try {
           var pr = JSON.parse(localStorage.getItem('stockora-progress') || 'null');

@@ -44,8 +44,8 @@ const candleSvg = candles
   .map(([o, c, h, l], i) => {
     const x = 30 + i * 32;
     const up = c < o; // smaller y = higher price
-    return `<line x1="${x + 9}" y1="${h}" x2="${x + 9}" y2="${l}" stroke="#0096fa" stroke-width="3" stroke-linecap="round"/>
-      <rect x="${x}" y="${Math.min(o, c)}" width="18" height="${Math.max(Math.abs(o - c), 4)}" rx="3" fill="${up ? '#0096fa' : '#ffffff'}" stroke="#0096fa" stroke-width="3"/>`;
+    return `<line x1="${x + 9}" y1="${h}" x2="${x + 9}" y2="${l}" stroke="#63aef6" stroke-width="3" stroke-linecap="round"/>
+      <rect x="${x}" y="${Math.min(o, c)}" width="18" height="${Math.max(Math.abs(o - c), 4)}" rx="3" fill="${up ? '#63aef6' : '#ffffff'}" stroke="#63aef6" stroke-width="3"/>`;
   })
   .join('');
 
@@ -55,30 +55,30 @@ const page = (lang) => {
 @font-face { font-family: Inter; src: url(${inter}) format('woff2'); font-weight: 100 900; }
 @font-face { font-family: Bricolage; src: url(${bricolage}) format('woff2'); font-weight: 200 800; }
 html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
-/* Sky blue melting into snow white, like the bands on the site; the red line is the header's. */
-body { font-family: Inter, sans-serif; background: linear-gradient(to bottom, #0096fa 0, #0096fa 74%, #fdfdfe 100%); color: #04182b; position: relative; }
-.line { position: absolute; top: 0; left: 0; right: 0; height: 8px; background: #e0230a; }
+/* Sign black, like the header and page heads on the site; the red line is the header's. */
+body { font-family: Inter, sans-serif; background: #181a1b; color: #ffffff; position: relative; }
+.line { position: absolute; top: 0; left: 0; right: 0; height: 8px; background: #ac070a; }
 .brand { position: absolute; left: 80px; top: 64px; display: flex; align-items: center; gap: 18px; }
 .name { font-family: Bricolage, Inter, sans-serif; font-optical-sizing: auto; font-size: 44px; font-weight: 800; line-height: 1; color: #fff; }
-.name span { display: block; font-family: Inter, sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 0.3em; color: #04182b; margin-top: 6px; }
-.badge { position: absolute; left: 80px; top: 196px; background: #fff; color: #003a66; border-radius: 999px; padding: 8px 18px; font-size: 22px; font-weight: 700; }
+.name span { display: block; font-family: Inter, sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 0.3em; color: #cfe3f7; margin-top: 6px; }
+.badge { position: absolute; left: 80px; top: 196px; background: #fff; color: #181a1b; border-radius: 999px; padding: 8px 18px; font-size: 22px; font-weight: 700; }
 h1 { position: absolute; left: 80px; top: 252px; width: 620px; margin: 0; font-family: Bricolage, Inter, sans-serif; font-optical-sizing: auto;
   font-size: ${title.length > 34 ? 62 : 70}px; line-height: 1.05; font-weight: 800; color: #fff; letter-spacing: -0.005em; }
-.card { position: absolute; right: 70px; top: 112px; width: 380px; height: 340px; background: #fff; border-radius: 26px; box-shadow: 0 18px 40px rgba(0, 58, 102, 0.22); }
+.card { position: absolute; right: 70px; top: 112px; width: 380px; height: 340px; background: #fff; border-radius: 26px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35); }
 .card svg { position: absolute; left: 20px; top: 0; }
-.foot { position: absolute; left: 80px; bottom: 40px; font-size: 24px; font-weight: 600; color: #003a66; }
+.foot { position: absolute; left: 80px; bottom: 40px; font-size: 24px; font-weight: 600; color: #b4b5b8; }
 </style></head><body>
 <div class="line"></div>
 <div class="brand">
   <svg viewBox="0 0 48 48" width="92" height="92"><rect width="48" height="48" rx="11" fill="#fff"/>
-    <path d="M34 10 H22 A7 7 0 0 0 22 24 H26 A7 7 0 0 1 26 38 H14" fill="none" stroke="#04182b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="35" cy="10" r="5" fill="#fa2406"/></svg>
+    <path d="M34 10 H22 A7 7 0 0 0 22 24 H26 A7 7 0 0 1 26 38 H14" fill="none" stroke="#181a1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="35" cy="10" r="5" fill="#ac070a"/></svg>
   <div class="name">Stockora<span>ACADEMY</span></div>
 </div>
 <div class="badge">${esc(text(lang, 'home.badge'))}</div>
 <h1>${esc(title)}</h1>
 <div class="card"><svg width="360" height="340" viewBox="0 100 360 320" aria-hidden="true">
-  <g stroke="#d6e6f5" stroke-width="2"><line x1="10" y1="180" x2="350" y2="180"/><line x1="10" y1="260" x2="350" y2="260"/><line x1="10" y1="340" x2="350" y2="340"/></g>
+  <g stroke="#e4e2de" stroke-width="2"><line x1="10" y1="180" x2="350" y2="180"/><line x1="10" y1="260" x2="350" y2="260"/><line x1="10" y1="340" x2="350" y2="340"/></g>
   ${candleSvg}</svg></div>
 <div class="foot">${esc(text(lang, 'home.trust.education'))}</div>
 </body></html>`;

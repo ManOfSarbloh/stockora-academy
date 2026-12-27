@@ -8,7 +8,7 @@
 import { mkdirSync, readFileSync } from 'node:fs';
 import sharp from 'sharp';
 
-const BG = '#fdfdfe';
+const BG = '#ffffff';
 const mark = readFileSync('public/favicon.svg', 'utf8')
   // librsvg ignores the dark-mode media query anyway; drop it so the light colours are used for sure.
   .replace(/@media[^{]*\{[^}]*\{[^}]*\}[^}]*\{[^}]*\}\s*\}/, '');

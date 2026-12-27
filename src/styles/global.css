@@ -5,29 +5,31 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
- * Brand palette (November 2026): Sky Blue #0099FF, Cloudy White #FDFDFE and Amber Red #FA2406.
- * Two quiet colours carry the page: full Sky Blue sections (.band-sky, below) alternate with Cloudy White
- * ones and blend into each other. The loud colour (red in light mode, burgundy in dark) is kept for the
- * main call to action and the logo. Dark mode: near-black page (#070B11), deep blue sections (#0A3560),
- * burgundy buttons (#8C1C2E).
- * The variable names --navy and --teal are historical: --navy is the deep blue, --teal the Sky Blue accent.
+ * Brand palette "stone and sign" (December 2026), sampled from the owner's photos of the New York Stock
+ * Exchange and Wall Street: the black of the street signs, the limestone of the building, a bronze, the
+ * sky, and the deep red of the flag. Reference sites for how much colour to use: Oatly and Apple, so the
+ * page is mostly white and black, with colour used sparingly.
+ *   Page white, stone panels (#EDEBE8), sign-black text, header, footer and page heads (#181A1B).
+ *   Red (#AC070A) only for the one "click" moment: the main button, the line under the header, progress.
+ *   Sky (#63AEF6) for decorative accents (bars, chart lines, tiles); links use a deeper sky (#1F5C9E).
+ * Dark mode: near-black page (#0E0F18), sign-black panels and bands, a brighter red (#C4161C).
+ * The variable names --navy, --teal and --sky are historical: --navy is now sign black, --teal the sky
+ * accent, --sky the background of the black bands.
  * Contrast (WCAG AA: 4.5:1 for text, 3:1 for large text), light / dark:
- *   text on bg 16.4 / 19.4, muted on surface-2 6.2 / 7.9, link on bg 5.1 / 9.0,
- *   white on the main button 4.8 / 9.1.
- * On a blue section (#0096FA, a hair deeper than Sky Blue so white headings clear 3:1 with margin):
- *   white headings 3.1 (h1/h2 are large text, so only they are white) / 12.2, navy body text 5.4,
- *   muted 5.1, links 5.1 (underlined) / muted 8.2, links 8.5.
- * Sky Blue is 3.0:1 on white, so it is never used for small text on white; links there use #0070C0.
+ *   text on page 17.5 / 16.9, muted on page 6.5 / 7.9, muted on stone 5.5 / 6.4, link on page 6.8 / 8.8,
+ *   white on the main button 7.5 / 6.0, red text on page 7.5 / 5.6.
+ * On a black band (#181A1B): white text 17.5, muted 8.5 / 7.3, links 13.3 / 8.1.
+ * Sky is 2.4:1 on white, so it is never used for text on white.
  */
 :root {
-  --c-bg: #fdfdfe;
+  --c-bg: #ffffff;
   --c-surface: #ffffff;
-  --c-surface-2: #eaf5ff;
-  --c-text: #0a1f33;
-  --c-muted: #4a5c71;
-  --c-border: #d4e5f5;
-  --c-link: #0070c0;
-  --c-focus: #0077cc;
+  --c-surface-2: #edebe8;
+  --c-text: #181a1b;
+  --c-muted: #5e5e5b;
+  --c-border: #d9d6d1;
+  --c-link: #1f5c9e;
+  --c-focus: #1f5c9e;
   --bg: var(--c-bg);
   --surface: var(--c-surface);
   --surface-2: var(--c-surface-2);
@@ -36,41 +38,42 @@
   --border: var(--c-border);
   --link: var(--c-link);
   --focus: var(--c-focus);
-  --navy: #003a66;
-  --teal: #0099ff;
-  --sky-accent: #0099ff;
+  --navy: #181a1b;
+  --teal: #63aef6;
+  --sky-accent: #63aef6;
   --on-navy: #ffffff;
-  --red: #fa2406;
-  --cta: #e0230a;
+  --red: #ac070a;
+  --cta: #ac070a;
   --cta-ring: transparent;
   /* Red accents (the loud colour): text that must stay readable, and decorative bars. */
-  --accent-text: #d01f08;
-  --accent: #fa2406;
+  --accent-text: #ac070a;
+  --accent: #ac070a;
   --on-cta: #ffffff;
   --warn-bg: #fff7e6;
   --warn-border: #f0b44c;
-  /* Blue sections (.band-sky): background, and the tokens that change on it. */
-  --sky: #0096fa;
+  /* Black bands (.band-sky and friends): background, and the tokens that change on it. */
+  --sky: #181a1b;
+  --band-text: #ffffff;
   --band-heading: #ffffff;
-  --band-muted: #06243f;
-  --band-link: #00233f;
-  --band-border: rgb(255 255 255 / 0.45);
-  --band-tint: rgb(255 255 255 / 0.25);
-  --band-focus: #0a1f33;
-  --band-accent: #ffffff;
+  --band-muted: #b4b5b8;
+  --band-link: #cfe3f7;
+  --band-border: rgb(255 255 255 / 0.2);
+  --band-tint: rgb(255 255 255 / 0.08);
+  --band-focus: #63aef6;
+  --band-accent: #63aef6;
   /* Chart series (categorical, fixed order; validated with the dataviz palette checker on --surface). */
-  /* Topic illustrations (TopicArt): brand colours with one red detail each. */
-  --ill-blob: #e3f1fd;
-  --ill-sky: #0096fa;
-  --ill-ink: #003a66;
+  /* Topic illustrations (TopicArt): stone, sky and sign black, with one red detail each. */
+  --ill-blob: #edebe8;
+  --ill-sky: #63aef6;
+  --ill-ink: #181a1b;
   --ill-paper: #ffffff;
-  --ill-soft: #b9dcfa;
-  --ill-red: #e0230a;
-  /* World map regions: shades of the brand blue (the --series-* chart palette stays varied for data charts). */
-  --map-1: #0096fa;
-  --map-2: #003a66;
-  --map-3: #7cc4ff;
-  --map-4: #3f6f9e;
+  --ill-soft: #d6cec7;
+  --ill-red: #ac070a;
+  /* World map regions: sky, deep sky, limestone and bronze (the --series-* chart palette stays varied for data charts). */
+  --map-1: #63aef6;
+  --map-2: #1f5c9e;
+  --map-3: #c6bab2;
+  --map-4: #78675a;
   --series-1: #2a78d6;
   --series-2: #eb6834;
   --series-3: #1baf7a;
@@ -88,51 +91,53 @@
   --series-6-ink: #ffffff;
   --series-7-ink: #ffffff;
   --series-8-ink: #111111;
-  --chart-grid: #e1e9f2;
+  --chart-grid: #e4e2de;
   color-scheme: light;
 }
 
 .dark {
-  --c-bg: #070b11;
-  --c-surface: #0d141d;
-  --c-surface-2: #141e2b;
-  --c-text: #fdfdfe;
-  --c-muted: #a3b3c6;
-  --c-border: #1f2c3b;
-  --c-link: #4db8ff;
-  --c-focus: #4db8ff;
-  --navy: #021626;
-  --teal: #0099ff;
+  --c-bg: #0e0f18;
+  --c-surface: #181a1b;
+  --c-surface-2: #232527;
+  --c-text: #f2f1ee;
+  --c-muted: #a9a7a2;
+  --c-border: #2e3032;
+  --c-link: #8fb4db;
+  --c-focus: #8fb4db;
+  --navy: #0e0f18;
+  --teal: #63aef6;
+  --sky-accent: #63aef6;
   --on-navy: #ffffff;
-  --red: #fa2406;
-  /* Red is the same "breakthrough" red as in light mode (buttons, the header line, progress, the
-   * journey timeline); only small red text is a touch brighter so it stays readable on black (5.8:1). */
-  --cta: #e0230a;
+  --red: #c4161c;
+  /* Red is a touch brighter than in light mode so it holds up on black; small red text is brighter
+   * still so it stays readable (5.6:1). */
+  --cta: #c4161c;
   --cta-ring: transparent;
-  --accent-text: #ff4a33;
-  --accent: #fa2406;
+  --accent-text: #f0565b;
+  --accent: #c4161c;
   --on-cta: #ffffff;
   --warn-bg: #2b2210;
   --warn-border: #b7862e;
-  --sky: #0a3560;
-  --band-heading: #fdfdfe;
-  --band-muted: #c2d4e8;
-  --band-link: #a8dcff;
-  --band-border: rgb(255 255 255 / 0.18);
-  --band-tint: rgb(255 255 255 / 0.1);
-  --band-focus: #a8dcff;
-  --band-accent: #4db8ff;
+  --sky: #181a1b;
+  --band-text: #f2f1ee;
+  --band-heading: #f2f1ee;
+  --band-muted: #a9a7a2;
+  --band-link: #8fb4db;
+  --band-border: rgb(255 255 255 / 0.14);
+  --band-tint: rgb(255 255 255 / 0.06);
+  --band-focus: #8fb4db;
+  --band-accent: #63aef6;
   color-scheme: dark;
-  --ill-blob: #0f2a44;
-  --ill-sky: #0096fa;
-  --ill-ink: #cfe3f5;
-  --ill-paper: #16212d;
-  --ill-soft: #245a8c;
-  --ill-red: #e0230a;
-  --map-1: #0096fa;
-  --map-2: #a8dcff;
-  --map-3: #2f6aa3;
-  --map-4: #5f8fbf;
+  --ill-blob: #232527;
+  --ill-sky: #63aef6;
+  --ill-ink: #e4e2de;
+  --ill-paper: #181a1b;
+  --ill-soft: #3a3c3e;
+  --ill-red: #c4161c;
+  --map-1: #63aef6;
+  --map-2: #cfe3f7;
+  --map-3: #78675a;
+  --map-4: #a9a7a2;
   --series-1: #3987e5;
   --series-2: #d95926;
   --series-3: #199e70;
@@ -149,7 +154,7 @@
   --series-6-ink: #ffffff;
   --series-7-ink: #111111;
   --series-8-ink: #111111;
-  --chart-grid: #1f2c3b;
+  --chart-grid: #2e3032;
 }
 
 @theme inline {
@@ -239,14 +244,15 @@
       padding-inline: 1.5rem;
     }
   }
-  /* ---- Blue sections ----
-   * .on-sky swaps the tokens that change on a blue background; the band-* classes add the background:
-   *   band-sky   solid blue                         (header)
-   *   band-hero  solid blue fading into the page    (top of a page; keep ~5rem bottom padding)
-   *   band-blend page → blue → page                 (a section between white ones; keep ≥4rem padding)
-   *   band-foot  page → blue                        (footer)
- * Inside a band, give any box with its own light background the class .on-surface (cards and callouts have it built in).
-   * Only h1/h2 turn white (large text); everything inside cards, callouts and form fields keeps the page tokens.
+  /* ---- Black bands ----
+   * .on-sky swaps the tokens that change on the black (sign-black) background; the band-* classes add it:
+   *   band-sky   solid black                        (header, mobile menu)
+   *   band-hero  solid black                        (top of a page)
+   *   band-blend solid black                        (a section between white ones)
+   *   band-foot  solid black                        (footer)
+   * The edges are hard, as on the reference sites: a fade from black to white would turn grey.
+   * Inside a band, give any box with its own light background the class .on-surface (cards and callouts have it built in).
+   * Text in a band turns white; everything inside cards, callouts and form fields keeps the page tokens.
    */
   .on-sky,
   .band-sky,
@@ -259,21 +265,18 @@
     --surface-2: var(--band-tint);
     --focus: var(--band-focus);
     --teal: var(--band-accent);
+    --text: var(--band-text);
+    --mark-body: var(--band-text);
+    --ghost-bg: transparent;
     color: var(--text);
   }
-  .band-sky {
+  .band-sky,
+  .band-hero,
+  .band-blend,
+  .band-foot {
     background: var(--sky);
   }
-  .band-hero {
-    background: linear-gradient(to bottom, var(--sky) 0, var(--sky) calc(100% - 5rem), var(--bg) 100%);
-  }
-  .band-blend {
-    background: linear-gradient(to bottom, var(--bg) 0, var(--sky) 4rem, var(--sky) calc(100% - 4rem), var(--bg) 100%);
-  }
-  .band-foot {
-    background: linear-gradient(to bottom, var(--bg) 0, var(--sky) 5rem, var(--sky) 100%);
-  }
-  /* Sticky header: the same blue, slightly see-through over the page when scrolled. */
+  /* Sticky header: the same black, slightly see-through over the page when scrolled. */
   .header-sky {
     background: color-mix(in srgb, var(--sky) 94%, transparent);
     backdrop-filter: blur(10px);
@@ -317,13 +320,16 @@
   :is(.on-sky, .band-sky, .band-hero, .band-blend, .band-foot) :is(h1, h2) {
     color: var(--band-heading);
   }
-  :is(.on-sky, .band-sky, .band-hero, .band-blend, .band-foot) :is(.card, .callout, .gloss-tip, .on-surface, input, select, textarea) {
+  :is(.on-sky, .band-sky, .band-hero, .band-blend, .band-foot) :is(.card, .callout, .gloss-tip, .on-surface, .bg-surface, input, select, textarea) {
     --muted: var(--c-muted);
     --link: var(--c-link);
     --border: var(--c-border);
     --surface-2: var(--c-surface-2);
     --focus: var(--c-focus);
     --teal: var(--sky-accent);
+    --text: var(--c-text);
+    --mark-body: var(--c-text);
+    --ghost-bg: var(--surface);
     color: var(--text);
   }
   :is(.on-sky, .band-sky, .band-hero, .band-blend, .band-foot) :is(.card, .on-surface) :is(h1, h2) {
@@ -362,10 +368,11 @@
   .btn-primary:hover {
     filter: brightness(1.08);
   }
+  /* On a black band the ghost button is an outline (transparent); inside a card it is white again. */
   .btn-ghost {
     border: 1px solid var(--border);
     color: var(--text);
-    background: var(--surface);
+    background: var(--ghost-bg, var(--surface));
   }
   .btn-ghost:hover {
     border-color: var(--accent);
@@ -404,21 +411,21 @@
   .cl-root {
     --cl-up: #16834a;
     --cl-down: #c8352f;
-    --cl-grid: #e8edf2;
-    --cl-axis: #4a5c71;
-    --cl-cross: #7a8899;
-    --cl-draw: #0070c0;
-    --cl-vol: #c9d3de;
+    --cl-grid: #e4e2de;
+    --cl-axis: #5e5e5b;
+    --cl-cross: #8a8884;
+    --cl-draw: #1f5c9e;
+    --cl-vol: #d9d6d1;
     --cl-ha-note: #7a4f00;
   }
   .dark .cl-root {
     --cl-up: #34b36f;
     --cl-down: #ef6a5f;
-    --cl-grid: #102a47;
-    --cl-axis: #a6bdd6;
-    --cl-cross: #7f93ab;
-    --cl-draw: #4db8ff;
-    --cl-vol: #1d3a5a;
+    --cl-grid: #2e3032;
+    --cl-axis: #a9a7a2;
+    --cl-cross: #85837e;
+    --cl-draw: #63aef6;
+    --cl-vol: #3a3c3e;
     --cl-ha-note: #f5c76e;
   }
 
@@ -922,12 +929,13 @@ html.theme-switching #theme-toggle svg {
     --c-muted: #444 !important;
     --c-link: #0b4f8a !important;
     --c-border: #ccc !important;
+    --band-text: #111 !important;
     --band-heading: #111 !important;
     --band-muted: #333 !important;
     --band-link: #0b4f8a !important;
     --band-border: #ccc !important;
     --band-tint: #f1f3f5 !important;
-    --teal: #0077cc !important;
+    --teal: #1f6ab8 !important;
     color-scheme: light;
   }
   header,
