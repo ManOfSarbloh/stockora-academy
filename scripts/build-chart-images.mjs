@@ -208,7 +208,7 @@ const daily = (scenario, seed, days = 120) => aggregate(simulate(scenario, { day
   const s = makeScale(d.length, lo, hi, box);
   let body = text(50, 24, 'Price with SMA 20, SMA 50 and Bollinger Bands (20, 2)', { weight: 600 });
   const series = (vals, yOf, o) => poly(vals.map((v, i) => [s.x(i), yOf(v)]).filter(([, y]) => Number.isFinite(y)), o);
-  body += series(sl(bb.upper), s.y, { stroke: '#9aa3ad', width: 1.2 }) + series(sl(bb.lower), s.y, { stroke: '#9aa3ad', width: 1.2 });
+  body += series(sl(bb.upper), s.y, { stroke: '#a9a7a2', width: 1.2 }) + series(sl(bb.lower), s.y, { stroke: '#a9a7a2', width: 1.2 });
   body += candleElements(d, s);
   body += series(sl(m20), s.y, { stroke: COLORS.blue, width: 2 }) + series(sl(m50), s.y, { stroke: COLORS.orange, width: 2 });
   // RSI pane
@@ -238,22 +238,22 @@ const daily = (scenario, seed, days = 120) => aggregate(simulate(scenario, { day
   const W = 800;
   const H = 470;
   const box = (x, y, w, h, label, sub = '') =>
-    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="#f4f7fa" stroke="#c9d3de"/>` + text(x + w / 2, y + h / 2 - (sub ? 4 : -4), label, { anchor: 'middle', weight: 600, size: 13 }) + (sub ? text(x + w / 2, y + h / 2 + 14, sub, { anchor: 'middle', size: 11, fill: COLORS.muted }) : '');
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="#f5f4f2" stroke="#d9d6d1"/>` + text(x + w / 2, y + h / 2 - (sub ? 4 : -4), label, { anchor: 'middle', weight: 600, size: 13 }) + (sub ? text(x + w / 2, y + h / 2 + 14, sub, { anchor: 'middle', size: 11, fill: COLORS.muted }) : '');
   let body = '';
   body += box(16, 16, 768, 44, 'Top toolbar', 'symbol search · timeframe · chart type · indicators · alerts · replay · layouts');
   body += box(16, 70, 56, 300, 'Draw', '');
   body += text(44, 300, 'tools', { anchor: 'middle', size: 11, fill: COLORS.muted });
-  body += `<rect x="82" y="70" width="508" height="300" rx="8" fill="#ffffff" stroke="#c9d3de"/>`;
+  body += `<rect x="82" y="70" width="508" height="300" rx="8" fill="#ffffff" stroke="#d9d6d1"/>`;
   const d = daily('uptrend', 31, 60).slice(10, 50);
   const s = makeScale(d.length, Math.min(...d.map((c) => c.l)), Math.max(...d.map((c) => c.h)), { x: 92, y: 84, w: 440, h: 200 });
   body += candleElements(d, s);
   const vmax = Math.max(...d.map((c) => c.v));
   d.forEach((c, i) => {
     const h = (c.v / vmax) * 50;
-    body += `<rect x="${f(s.x(i) - s.slot * 0.3)}" y="${f(352 - h)}" width="${f(s.slot * 0.6)}" height="${f(h)}" fill="#c9d3de"/>`;
+    body += `<rect x="${f(s.x(i) - s.slot * 0.3)}" y="${f(352 - h)}" width="${f(s.slot * 0.6)}" height="${f(h)}" fill="#d9d6d1"/>`;
   });
-  body += line(82, 298, 590, 298, { stroke: '#c9d3de', width: 1 });
-  body += line(540, 70, 540, 370, { stroke: '#c9d3de', width: 1 });
+  body += line(82, 298, 590, 298, { stroke: '#d9d6d1', width: 1 });
+  body += line(540, 70, 540, 370, { stroke: '#d9d6d1', width: 1 });
   body += text(565, 90, 'Price', { anchor: 'middle', size: 11, fill: COLORS.muted }) + text(565, 104, 'scale', { anchor: 'middle', size: 11, fill: COLORS.muted });
   body += text(565, 330, 'Volume', { anchor: 'middle', size: 11, fill: COLORS.muted });
   body += line(300, 84, 300, 284, { stroke: COLORS.blue, width: 1, dash: '3 3' }) + line(92, 180, 530, 180, { stroke: COLORS.blue, width: 1, dash: '3 3' }) + text(306, 176, 'crosshair', { size: 11, fill: COLORS.blue });

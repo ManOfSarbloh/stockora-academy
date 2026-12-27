@@ -10,21 +10,23 @@ import { join } from 'node:path';
 
 // ---- Style ------------------------------------------------------------------------------------
 const C = {
-  navy: '#0A1F33',
-  teal: '#0077CC',
-  slate: '#3A506B',
-  light: '#99D6FF',
-  pale: '#EAF5FF',
+  // "Stone and sign" palette (December 2026), sampled from the owner's photos of the New York Stock Exchange:
+  // sign black, bronze, limestone and a sky blue deepened so it stays readable as text (5.5:1 on white).
+  navy: '#181A1B',
+  teal: '#1F6AB8',
+  slate: '#64544A',
+  light: '#D6CEC7',
+  pale: '#EDEBE8',
   up: '#16834a',
   down: '#c8352f',
   amber: '#c98500',
-  text: '#0A1F33',
-  muted: '#4A5C71',
-  grid: '#e3e8ee',
+  text: '#181A1B',
+  muted: '#575754',
+  grid: '#E4E2DE',
   white: '#ffffff',
   // Brand red: only for the one "breakthrough" in a drawing (the moment it clicks), never for losses.
-  red: '#e0230a',
-  redText: '#d01f08',
+  red: '#AC070A',
+  redText: '#AC070A',
 };
 const FONT = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif";
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
