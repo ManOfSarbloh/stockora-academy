@@ -87,7 +87,7 @@ const widgetExchanges = localizedExchanges(
   })}
 >
   <section class="band-hero">
-    <div class="container-page py-12 sm:py-16">
+    <div class="container-page pt-12 pb-2 sm:pt-16 sm:pb-4">
       <div class="grid items-center gap-12 lg:grid-cols-2">
         <div>
           <p class="hero-badge">{t('home.badge')}</p>
@@ -147,7 +147,7 @@ const widgetExchanges = localizedExchanges(
 
   <ShareStory />
 
-  <section class="band-soft py-14" aria-labelledby="journey-title">
+  <section class="band-soft" aria-labelledby="journey-title">
     <div class="container-page">
       <p class="kicker">{t('home.journey.kicker')}</p>
       <h2 id="journey-title" class="mt-1 text-2xl font-bold tracking-tight">{t('home.journey.title')}</h2>
@@ -203,7 +203,7 @@ const widgetExchanges = localizedExchanges(
     </p>
   </section>
 
-  <section id="home-widgets" class="band-blend py-20" aria-labelledby="widgets-title">
+  <section id="home-widgets" class="band-blend" aria-labelledby="widgets-title">
     <div class="container-page">
       <h2 id="widgets-title" class="text-2xl font-bold tracking-tight">{t('home.widgets.title')}</h2>
       <ul class="mt-5 grid gap-4 sm:grid-cols-3">
@@ -345,10 +345,6 @@ const widgetExchanges = localizedExchanges(
   .feedback[data-state='right'] {
     color: var(--link);
     font-weight: 600;
-  }
-  /* A soft blue section that melts into the page at both ends (light: faint blue, dark: lifted black). */
-  .band-soft {
-    background: linear-gradient(to bottom, var(--bg) 0, var(--surface-2) 3rem, var(--surface-2) calc(100% - 3rem), var(--bg) 100%);
   }
   /* The journey: the red "breakthrough" line, vertical on phones and horizontal from 640px. */
   .journey {

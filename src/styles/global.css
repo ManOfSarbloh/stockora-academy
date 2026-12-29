@@ -247,10 +247,12 @@
   /* ---- Black bands ----
    * .on-sky swaps the tokens that change on the black (sign-black) background; the band-* classes add it:
    *   band-sky   solid black                        (header, mobile menu)
-   *   band-hero  solid black                        (top of a page)
-   *   band-blend solid black                        (a section between white ones)
-   *   band-foot  solid black                        (footer)
-   * The edges are hard, as on the reference sites: a fade from black to white would turn grey.
+   *   band-hero  black fading into the page         (top of a page)
+   *   band-blend page → black → page                (a section between white ones)
+   *   band-foot  page → black                       (footer)
+   * band-soft is the same as band-blend with the stone colour, and keeps the page's own text colours.
+   * The edges are soft (owner, 2026-12-29): colours never change with a hard line. Each fade is eased and
+   * takes --fade of padding that belongs to the band itself, so text never sits on the transition.
    * Inside a band, give any box with its own light background the class .on-surface (cards and callouts have it built in).
    * Text in a band turns white; everything inside cards, callouts and form fields keeps the page tokens.
    */
@@ -270,11 +272,58 @@
     --ghost-bg: transparent;
     color: var(--text);
   }
-  .band-sky,
+  .band-sky {
+    background: var(--sky);
+  }
   .band-hero,
   .band-blend,
+  .band-foot,
+  .band-soft {
+    --fade: 7rem;
+    --band-bg: var(--sky);
+    --fade-in:
+      var(--bg) 0,
+      color-mix(in oklab, var(--bg) 93.1%, var(--band-bg)) calc(var(--fade) * 0.16),
+      color-mix(in oklab, var(--bg) 80.9%, var(--band-bg)) calc(var(--fade) * 0.28),
+      color-mix(in oklab, var(--bg) 64.8%, var(--band-bg)) calc(var(--fade) * 0.4),
+      color-mix(in oklab, var(--bg) 47%, var(--band-bg)) calc(var(--fade) * 0.52),
+      color-mix(in oklab, var(--bg) 29.5%, var(--band-bg)) calc(var(--fade) * 0.64),
+      color-mix(in oklab, var(--bg) 14.5%, var(--band-bg)) calc(var(--fade) * 0.76),
+      color-mix(in oklab, var(--bg) 4%, var(--band-bg)) calc(var(--fade) * 0.88),
+      var(--band-bg) var(--fade);
+    --fade-out:
+      var(--band-bg) calc(100% - var(--fade)),
+      color-mix(in oklab, var(--bg) 4%, var(--band-bg)) calc(100% - var(--fade) * 0.88),
+      color-mix(in oklab, var(--bg) 14.5%, var(--band-bg)) calc(100% - var(--fade) * 0.76),
+      color-mix(in oklab, var(--bg) 29.5%, var(--band-bg)) calc(100% - var(--fade) * 0.64),
+      color-mix(in oklab, var(--bg) 47%, var(--band-bg)) calc(100% - var(--fade) * 0.52),
+      color-mix(in oklab, var(--bg) 64.8%, var(--band-bg)) calc(100% - var(--fade) * 0.4),
+      color-mix(in oklab, var(--bg) 80.9%, var(--band-bg)) calc(100% - var(--fade) * 0.28),
+      color-mix(in oklab, var(--bg) 93.1%, var(--band-bg)) calc(100% - var(--fade) * 0.16),
+      var(--bg) 100%;
+  }
+  @media (min-width: 640px) {
+    .band-hero,
+    .band-blend,
+    .band-foot {
+      --fade: 12rem;
+    }
+  }
+  .band-hero {
+    padding-bottom: var(--fade);
+    background: linear-gradient(to bottom, var(--fade-out));
+  }
+  .band-blend,
+  .band-soft {
+    padding-block: var(--fade);
+    background: linear-gradient(to bottom, var(--fade-in), var(--fade-out));
+  }
   .band-foot {
-    background: var(--sky);
+    padding-top: var(--fade);
+    background: linear-gradient(to bottom, var(--fade-in));
+  }
+  .band-soft {
+    --band-bg: var(--c-surface-2);
   }
   /* Sticky header: the same black, slightly see-through over the page when scrolled. */
   .header-sky {
@@ -956,7 +1005,9 @@ html.theme-switching #theme-toggle svg {
   .band-hero,
   .band-blend,
   .band-foot,
+  .band-soft,
   .band-sky {
+    padding-block: 0 !important;
     background: none !important;
   }
   .band-hero > .container-page {
