@@ -22,11 +22,11 @@
       "tradingTimesId": "nse",
       "city": "Mumbai",
       "founded": "Began operations in 1994 as India's first screen-based exchange",
-      "website": "https://www.nseindia.com/",
+      "website": "https://www.nseindia.in/",
       "hours": "Pre-open session 09:00–09:15, continuous trading 09:15–15:30, closing auction matching 15:30–15:35, and a closing session 15:50–16:00.",
       "timeZone": "Asia/Kolkata",
-      "hoursSource": "https://www.nseindia.com/resources/exchange-communication-holidays",
-      "holidaysSource": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "hoursSource": "https://www.nseindia.in/resources/exchange-communication-holidays",
+      "holidaysSource": "https://www.nseindia.in/resources/exchange-communication-holidays",
       "note": "India Standard Time is UTC+5:30, a half-hour offset, and India does not use daylight saving time."
     },
     {
@@ -95,7 +95,7 @@
       "text": "Delivery-based purchases and sales of shares on an Indian exchange each pay 0.1% STT (the buyer on purchases, the seller on sales). Intraday trades pay a lower rate on the sell side.",
       "source": {
         "title": "SEBI turnover fees, STT and other levies (NSE)",
-        "url": "https://www.nseindia.com/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies"
+        "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies"
       }
     },
     {
@@ -155,7 +155,7 @@
       },
       {
         "title": "SEBI turnover fees, STT and other levies (NSE)",
-        "url": "https://www.nseindia.com/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies"
+        "url": "https://www.nseindia.in/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies"
       }
     ]
   },
@@ -203,7 +203,7 @@
     }
   ],
   "funFacts": [
-    "Every year NSE holds a special 'Muhurat' trading session for Diwali, the festival of lights; in 2026 it was held on Sunday 8 November.",
+    "Every year NSE holds a special 'Muhurat' trading session for Diwali, the festival of lights; in 2026 it was held on Sunday 8 November, and in 2027 it is planned for Friday 29 October.",
     "India's clock runs 5½ hours ahead of UTC, so Vienna is 3½ hours behind Mumbai in summer and 4½ hours in winter."
   ],
   "lessons": [
@@ -219,11 +219,11 @@
     },
     {
       "title": "About NSE (NSE)",
-      "url": "https://www.nseindia.com/national-stock-exchange/about-nse-company"
+      "url": "https://www.nseindia.in/static/national-stock-exchange/about-nse-company"
     },
     {
       "title": "T+0 settlement cycle (NSE)",
-      "url": "https://www.nseindia.com/static/products-services/t0-settlement-cycle"
+      "url": "https://www.nseindia.in/static/products-services/t0-settlement-cycle"
     },
     {
       "title": "A guide to deposit insurance (DICGC)",

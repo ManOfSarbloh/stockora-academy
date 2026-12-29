@@ -922,13 +922,24 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Ways to use it | Drag the "You" handle, arrow keys (role="slider") or two buttons; every change is announced. Only the handle blocks scrolling, so phones can scroll past. Buyers and sellers are icons, because the words did not fit in every language |
 | Red | Only at the trade: white on red for the price, the matched seller and the ring around "You" (red text on black would be 2.3:1) |
 | Scroll story | "From an idea to a line in your account": a fixed picture and steps 1, 5, 6 and 7 of How Stocks Are Made, whose titles and summaries it reuses, so texts, sources and translations live in one place. It comes after "Try it", so returning learners still get their dashboard right under the hero |
-| Kept | The title, the buttons, the counts (now a plain line instead of floating chips) and the market strip |
+| Kept | The title, the buttons and the counts (now a plain line instead of floating chips) |
+| Removed (2026-12-29) | The "Markets right now" strip under the hero, at the owner's request. The dashboard further down still shows which markets are open |
+
+## China's and India's 2027 trading holidays (2026-12-29)
+
+| Topic | Decision |
+|---|---|
+| China | 18 closed weekdays from the Shanghai exchange's 2027 notice (published 23 December 2026), checked day by day against the Shenzhen exchange's trading calendar: identical |
+| India | Ten weekday holidays from NSE circular 173/2026 (NSE/CMTR/78111, 22 December 2026). NSE's holiday page still showed 2026 only, so the circular is linked as an extra source |
+| Diwali | 29 October 2027 is a holiday with a special Muhurat session whose times follow by circular; the note says so, and no session is shown until the times are known |
+| NSE's address | NSE moved from nseindia.com to nseindia.in (the old address redirects there); all links updated |
+| Complete | Every exchange on Trading Times now has its 2027 holidays |
 
 ## Open items
 
-- January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors) and NSE's 2027 Muhurat date (usually announced in October).
+- January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors); and the times of NSE's 2027 Muhurat session on 29 October (by circular, usually in October).
 - Owner to check domains, handles and trademarks (brief §0.1).
 - Russian: translate the glossary (551 terms) to content/i18n/ru/glossary.json, review the existing Russian files, then register `ru` in src/i18n/dictionaries.ts.
 - When English text changes, update the four translations (README, "UI text and translations").
-- Trading Times: add 2027 holidays for NSE and China when published (checked 2026-12-10: the Shenzhen exchange's English calendar still shows 2026 only, and NSE's holiday page offers only 2026. Done 2026-12-10: SGX 2027, see "Singapore's 2027 trading holidays"). Earlier check 2026-11-21: SSE/SZSE had not yet issued their 2027 closure notice, which last year came on 22 December, after the State Council's 2027 holiday notice of 5 November 2026; NSE had no 2027 circular, last year's came in December; SGX had no official 2027 list). Done 2026-11-21: B3 2027 holidays and Ash Wednesday late open (Ofício Circular 057/2026-VNC of 17 November 2026). Earlier note: add 2027 holidays for B3, NSE and China when published (checked 2026-11-11: B3 lists calendars up to 2026, NSE offers only 2026; China's exchanges usually publish in late December after the State Council notice). Done 2026-11-11: Euronext Paris, TSX and KRX 2027 holidays (KRX also 2026, from its market-closing list), B3 hours after US daylight saving time ended (valid until 12 March 2027). Euronext's 2026 year-end half-day hours were still "to be announced". SGX 2026 holidays and half days added on 2026-11-11 (SGX trading page, which now loads without accepting cookies, plus the Ministry of Manpower list it refers to); SGX's 2027 half days were not yet published. Still open: verify JSE, Saudi Exchange and Borsa Istanbul hours; re-check B3 hours when US daylight saving time starts (14 March 2027).
+- Trading Times: from November 2027, add the 2028 holidays (in 2026, NSE's circular and the SSE/SZSE notice came on 22 and 23 December).
 - World Markets: refresh content/world/market-size.json when the World Bank publishes 2026 figures; re-check country tax pages yearly (lastReviewed 2026-10-16); consider MSCI classification if a readable official source is found.

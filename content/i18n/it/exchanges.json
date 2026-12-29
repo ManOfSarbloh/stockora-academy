@@ -57,7 +57,7 @@
     "name": "Borse di Shanghai e Shenzhen",
     "shortName": "Shanghai / Shenzhen",
     "city": "Shanghai",
-    "notes": "Azioni del mercato principale: asta di apertura dalle 9:15 alle 9:25, negoziazione continua dalle 9:30 alle 11:30 e dalle 13:00 alle 14:57, asta di chiusura dalle 14:57 alle 15:00 (uguale nelle due Borse). Le date delle festività sono quelle del calendario 2026 pubblicato dalla Borsa di Shenzhen; la pagina in inglese della Borsa di Shanghai non riportava ancora il 2026. La Cina non adotta l’ora legale."
+    "notes": "Azioni del mercato principale: asta di apertura dalle 9:15 alle 9:25, negoziazione continua dalle 9:30 alle 11:30 e dalle 13:00 alle 14:57, asta di chiusura dalle 14:57 alle 15:00 (uguale nelle due Borse). Le date delle festività vengono dal calendario della Borsa di Shenzhen; l’avviso della Borsa di Shanghai per il 2027 riporta gli stessi giorni. La Cina non adotta l’ora legale."
   },
   "hkex": {
     "name": "Hong Kong Exchanges and Clearing (HKEX)",
@@ -81,7 +81,7 @@
     "name": "National Stock Exchange of India (NSE)",
     "shortName": "Mumbai (NSE)",
     "city": "Mumbai",
-    "notes": "Azioni: sessione di pre-apertura dalle 9:00 alle 9:15 (inserimento degli ordini, poi abbinamento), negoziazione continua dalle 9:15 alle 15:30, abbinamento dell’asta di chiusura dalle 15:30 alle 15:35 (ordini dalle 15:20) e una sessione di chiusura dalle 15:50 alle 16:00. Per Diwali si è tenuta una speciale sessione di negoziazione «Muhurat» domenica 8 novembre 2026; la NSE ne annuncia l’orario ogni anno con una circolare. L’India non adotta l’ora legale. La NSE non aveva ancora pubblicato le festività del 2027."
+    "notes": "Azioni: sessione di pre-apertura dalle 9:00 alle 9:15 (inserimento degli ordini, poi abbinamento), negoziazione continua dalle 9:15 alle 15:30, abbinamento dell’asta di chiusura dalle 15:30 alle 15:35 (ordini dalle 15:20) e una sessione di chiusura dalle 15:50 alle 16:00. Per Diwali la NSE tiene una speciale sessione di negoziazione «Muhurat»: nel 2026 domenica 8 novembre, nel 2027 venerdì 29 ottobre, per il resto giorno festivo. Ne annuncia l’orario con una circolare. L’India non adotta l’ora legale."
   },
   "asx": {
     "name": "Australian Securities Exchange (ASX)",

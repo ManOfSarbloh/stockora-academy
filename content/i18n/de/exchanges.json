@@ -57,7 +57,7 @@
     "name": "Börsen Shanghai und Shenzhen",
     "shortName": "Shanghai / Shenzhen",
     "city": "Shanghai",
-    "notes": "Aktien im Hauptsegment: Eröffnungsauktion 9:15–9:25, fortlaufender Handel 9:30–11:30 und 13:00–14:57, Schlussauktion 14:57–15:00 (an beiden Börsen gleich). Die Feiertage stammen aus dem veröffentlichten Plan 2026 der Börse Shenzhen; die englische Seite der Börse Shanghai nannte 2026 noch nicht. China hat keine Sommerzeit."
+    "notes": "Aktien im Hauptsegment: Eröffnungsauktion 9:15–9:25, fortlaufender Handel 9:30–11:30 und 13:00–14:57, Schlussauktion 14:57–15:00 (an beiden Börsen gleich). Die Feiertage stammen aus dem Kalender der Börse Shenzhen; die Mitteilung der Börse Shanghai für 2027 nennt dieselben Tage. China hat keine Sommerzeit."
   },
   "hkex": {
     "name": "Hong Kong Exchanges and Clearing (HKEX)",
@@ -81,7 +81,7 @@
     "name": "National Stock Exchange of India (NSE)",
     "shortName": "Mumbai (NSE)",
     "city": "Mumbai",
-    "notes": "Aktien: vorbörsliche Sitzung 9:00–9:15 (Ordereingabe, dann Zusammenführung), fortlaufender Handel 9:15–15:30, Schlussauktion 15:30–15:35 (Orders ab 15:20) und eine Schlusssession 15:50–16:00. Zu Diwali fand am Sonntag, 8. November 2026, eine besondere „Muhurat“-Handelssitzung statt; die NSE gibt ihre Zeit jedes Jahr per Rundschreiben bekannt. Indien hat keine Sommerzeit. Die NSE hatte ihre Feiertage für 2027 noch nicht veröffentlicht."
+    "notes": "Aktien: vorbörsliche Sitzung 9:00–9:15 (Ordereingabe, dann Zusammenführung), fortlaufender Handel 9:15–15:30, Schlussauktion 15:30–15:35 (Orders ab 15:20) und eine Schlusssession 15:50–16:00. Zu Diwali hält die NSE eine besondere „Muhurat“-Handelssitzung ab: 2026 am Sonntag, 8. November, 2027 am Freitag, 29. Oktober, sonst ein Feiertag. Die Zeiten gibt sie per Rundschreiben bekannt. Indien hat keine Sommerzeit."
   },
   "asx": {
     "name": "Australian Securities Exchange (ASX)",

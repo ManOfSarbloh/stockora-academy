@@ -57,7 +57,7 @@
     "name": "Bolsas de Shanghái y Shenzhen",
     "shortName": "Shanghái / Shenzhen",
     "city": "Shanghái",
-    "notes": "Acciones del mercado principal: subasta de apertura de 9:15 a 9:25, negociación continua de 9:30 a 11:30 y de 13:00 a 14:57, y subasta de cierre de 14:57 a 15:00 (igual en las dos bolsas). Las fechas de los festivos son el calendario de 2026 publicado por la Bolsa de Shenzhen; la página en inglés de la Bolsa de Shanghái aún no incluía 2026. China no tiene horario de verano."
+    "notes": "Acciones del mercado principal: subasta de apertura de 9:15 a 9:25, negociación continua de 9:30 a 11:30 y de 13:00 a 14:57, y subasta de cierre de 14:57 a 15:00 (igual en las dos bolsas). Las fechas de los festivos proceden del calendario de la Bolsa de Shenzhen; el aviso de la Bolsa de Shanghái para 2027 recoge los mismos días. China no tiene horario de verano."
   },
   "hkex": {
     "name": "Hong Kong Exchanges and Clearing (HKEX)",
@@ -81,7 +81,7 @@
     "name": "National Stock Exchange of India (NSE)",
     "shortName": "Bombay (NSE)",
     "city": "Bombay",
-    "notes": "Renta variable: sesión de preapertura de 9:00 a 9:15 (introducción de órdenes y después casación), negociación continua de 9:15 a 15:30, casación de la subasta de cierre de 15:30 a 15:35 (órdenes desde las 15:20) y una sesión de cierre de 15:50 a 16:00. Por Diwali hubo una sesión especial de negociación «Muhurat» el domingo 8 de noviembre de 2026; la NSE anuncia su horario cada año mediante circular. La India no tiene horario de verano. La NSE aún no había publicado sus festivos de 2027."
+    "notes": "Renta variable: sesión de preapertura de 9:00 a 9:15 (introducción de órdenes y después casación), negociación continua de 9:15 a 15:30, casación de la subasta de cierre de 15:30 a 15:35 (órdenes desde las 15:20) y una sesión de cierre de 15:50 a 16:00. Por Diwali, la NSE celebra una sesión especial de negociación «Muhurat»: en 2026, el domingo 8 de noviembre; en 2027, el viernes 29 de octubre, por lo demás festivo. Anuncia el horario mediante circular. La India no tiene horario de verano."
   },
   "asx": {
     "name": "Australian Securities Exchange (ASX)",

@@ -1209,20 +1209,97 @@
       {
         "date": "2026-10-07",
         "name": "National Day"
+      },
+      {
+        "date": "2027-01-01",
+        "name": "New Year"
+      },
+      {
+        "date": "2027-02-05",
+        "name": "Spring Festival"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "Spring Festival"
+      },
+      {
+        "date": "2027-02-09",
+        "name": "Spring Festival"
+      },
+      {
+        "date": "2027-02-10",
+        "name": "Spring Festival"
+      },
+      {
+        "date": "2027-02-11",
+        "name": "Spring Festival"
+      },
+      {
+        "date": "2027-02-12",
+        "name": "Spring Festival"
+      },
+      {
+        "date": "2027-04-05",
+        "name": "Qingming Festival"
+      },
+      {
+        "date": "2027-05-03",
+        "name": "Labour Day"
+      },
+      {
+        "date": "2027-05-04",
+        "name": "Labour Day"
+      },
+      {
+        "date": "2027-05-05",
+        "name": "Labour Day"
+      },
+      {
+        "date": "2027-06-09",
+        "name": "Dragon Boat Festival"
+      },
+      {
+        "date": "2027-09-15",
+        "name": "Mid-Autumn Festival"
+      },
+      {
+        "date": "2027-10-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-10-04",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-10-05",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-10-06",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-10-07",
+        "name": "National Day"
       }
     ],
     "holidaysSource": "https://www.szse.cn/English/services/trading/calendar/index.html",
     "holidayYears": [
-      2026
+      2026,
+      2027
     ],
     "extraSources": [
       {
         "title": "Trading overview and hours (Shenzhen Stock Exchange)",
         "url": "https://www.szse.cn/English/services/trading/tradOverview/index.html"
+      },
+      {
+        "title": "Closing days 2027 (Shanghai Stock Exchange, in Chinese)",
+        "url": "https://www.sse.com.cn/disclosure/dealinstruc/closed/"
       }
     ],
-    "notes": "Main-board shares: opening call auction 9:15–9:25, continuous trading 9:30–11:30 and 13:00–14:57, closing call auction 14:57–15:00 (the same on both exchanges). Holiday dates are the Shenzhen Stock Exchange's published 2026 schedule; the Shanghai exchange's English page had not yet listed 2026. China does not use daylight saving time.",
-    "asOf": "2026-10-11"
+    "notes": "Main-board shares: opening call auction 9:15–9:25, continuous trading 9:30–11:30 and 13:00–14:57, closing call auction 14:57–15:00 (the same on both exchanges). Holiday dates come from the Shenzhen Stock Exchange's calendar; the Shanghai exchange's notice for 2027 lists the same days. China does not use daylight saving time.",
+    "asOf": "2026-12-29"
   },
   {
     "id": "hkex",
@@ -1740,8 +1817,8 @@
     "country": "IN",
     "region": "asia-pacific",
     "timeZone": "Asia/Kolkata",
-    "website": "https://www.nseindia.com/",
-    "hoursSource": "https://www.nseindia.com/resources/exchange-communication-holidays",
+    "website": "https://www.nseindia.in/",
+    "hoursSource": "https://www.nseindia.in/resources/exchange-communication-holidays",
     "sessions": [
       {
         "type": "auction-open",
@@ -1830,14 +1907,61 @@
       {
         "date": "2026-12-25",
         "name": "Christmas"
+      },
+      {
+        "date": "2027-01-26",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Id-Ul-Fitr (Ramadan Eid)"
+      },
+      {
+        "date": "2027-03-22",
+        "name": "Holi"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-04-14",
+        "name": "Dr. Baba Saheb Ambedkar Jayanti"
+      },
+      {
+        "date": "2027-04-15",
+        "name": "Shri Ram Navami"
+      },
+      {
+        "date": "2027-04-19",
+        "name": "Shri Mahavir Jayanti"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Bakri Id"
+      },
+      {
+        "date": "2027-06-16",
+        "name": "Muharram"
+      },
+      {
+        "date": "2027-10-29",
+        "name": "Diwali Laxmi Pujan"
       }
     ],
-    "holidaysSource": "https://www.nseindia.com/resources/exchange-communication-holidays",
+    "holidaysSource": "https://www.nseindia.in/resources/exchange-communication-holidays",
     "holidayYears": [
-      2026
+      2026,
+      2027
     ],
-    "notes": "Equities: pre-open session 9:00–9:15 (order entry, then matching), continuous trading 9:15–15:30, closing auction matching 15:30–15:35 (orders from 15:20), and a closing session 15:50–16:00. A special 'Muhurat' trading session was held for Diwali on Sunday 8 November 2026; NSE announces its timing by circular each year. India does not use daylight saving time. NSE had not yet published its 2027 holidays.",
-    "asOf": "2026-10-11"
+    "notes": "Equities: pre-open session 9:00–9:15 (order entry, then matching), continuous trading 9:15–15:30, closing auction matching 15:30–15:35 (orders from 15:20), and a closing session 15:50–16:00. NSE holds a special 'Muhurat' trading session for Diwali: in 2026 on Sunday 8 November, in 2027 on Friday 29 October, otherwise a holiday. It announces the times by circular. India does not use daylight saving time.",
+    "asOf": "2026-12-29",
+    "extraSources": [
+      {
+        "title": "Trading holidays 2027 (NSE circular 173/2026, PDF)",
+        "url": "https://nsearchives.nseindia.in/content/circulars/CMTR78111.pdf"
+      }
+    ]
   },
   {
     "id": "asx",
