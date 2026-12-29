@@ -251,8 +251,11 @@
    *   band-blend page → black → page                (a section between white ones)
    *   band-foot  page → black                       (footer)
    * band-soft is the same as band-blend with the stone colour, and keeps the page's own text colours.
-   * The edges are soft (owner, 2026-12-29): colours never change with a hard line. Each fade is eased and
-   * takes --fade of padding that belongs to the band itself, so text never sits on the transition.
+   * The edges are soft (owner, 2026-12-29): colours never change with a hard line. Each fade is --fade long
+   * and eased. Content may reach into its ends, where the colour has hardly changed: the band's own content
+   * into the darkest 15%, the page's content into the lightest 20% below and 15% above the band. Whatever
+   * stands above a band-blend or band-soft therefore needs that much bottom padding, or its last card would be
+   * cut. The footer follows every kind of page, so it does not overlap.
    * Inside a band, give any box with its own light background the class .on-surface (cards and callouts have it built in).
    * Text in a band turns white; everything inside cards, callouts and form fields keeps the page tokens.
    */
@@ -279,7 +282,7 @@
   .band-blend,
   .band-foot,
   .band-soft {
-    --fade: 7rem;
+    --fade: 11rem;
     --band-bg: var(--sky);
     --fade-in:
       var(--bg) 0,
@@ -306,21 +309,34 @@
     .band-hero,
     .band-blend,
     .band-foot {
-      --fade: 12rem;
+      --fade: 20rem;
     }
   }
   .band-hero {
-    padding-bottom: var(--fade);
+    margin-bottom: calc(var(--fade) * -0.2);
+    padding-bottom: calc(var(--fade) * 0.85);
     background: linear-gradient(to bottom, var(--fade-out));
   }
   .band-blend,
   .band-soft {
-    padding-block: var(--fade);
+    margin-block: calc(var(--fade) * -0.15) calc(var(--fade) * -0.2);
+    padding-block: calc(var(--fade) * 0.85);
     background: linear-gradient(to bottom, var(--fade-in), var(--fade-out));
   }
   .band-foot {
-    padding-top: var(--fade);
+    padding-top: calc(var(--fade) * 0.85);
     background: linear-gradient(to bottom, var(--fade-in));
+  }
+  /* Returning learners see the dashboard right under the hero: the two black bands join without a fade. */
+  .band-hero:has(+ .band-blend) {
+    margin-bottom: 0;
+    padding-bottom: 3rem;
+    background: var(--sky);
+  }
+  .band-hero + .band-blend {
+    margin-top: 0;
+    padding-top: 0;
+    background: linear-gradient(to bottom, var(--fade-out));
   }
   .band-soft {
     --band-bg: var(--c-surface-2);
@@ -1007,6 +1023,7 @@ html.theme-switching #theme-toggle svg {
   .band-foot,
   .band-soft,
   .band-sky {
+    margin-block: 0 !important;
     padding-block: 0 !important;
     background: none !important;
   }
