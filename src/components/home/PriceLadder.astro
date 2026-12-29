@@ -1,0 +1,338 @@
+---
+/**
+ * Home page: how a share price comes about, as something to try. The visitor raises a buy offer up a price
+ * ladder; when it reaches the cheapest seller, a trade prints and becomes the last price.
+ * Same made-up numbers as the lesson picture price-is-an-agreement (sellers €42, €41, €41; buyers €40, €39, €38).
+ * Works by dragging, with the arrow keys (role="slider") and with two buttons. Red appears only at the trade.
+ */
+import { t } from '@/i18n';
+import { eur } from '@/lib/format';
+
+interface Props {
+  /** Lesson that explains it, offered after the trade. */
+  lesson: { title: string; href: string };
+}
+const { lesson } = Astro.props;
+
+const prices = [42, 41, 40, 39, 38];
+const sellers: Record<number, number> = { 42: 1, 41: 2 };
+const buyers: Record<number, number> = { 40: 1, 39: 1, 38: 1 };
+const ASK = 41;
+const people = (n = 0) => Array.from({ length: n });
+/** Texts the script needs, in the page's language; {offer} and {ask} are filled in the browser. */
+const text = {
+  none: t('home.ladder.none'),
+  value: t('home.ladder.value'),
+  start: t('home.ladder.status.start'),
+  wait: t('home.ladder.status.wait'),
+  match: t('home.ladder.status.match'),
+  trade: t('home.ladder.status.trade'),
+  higher: t('home.ladder.status.higher'),
+};
+const labels = Object.fromEntries(prices.map((p) => [p, eur(p)]));
+---
+
+<div class="ladder" data-ladder data-text={JSON.stringify(text)} data-prices={JSON.stringify(labels)} role="group" aria-labelledby="ladder-title">
+  <h2 id="ladder-title" class="text-xl font-bold tracking-tight text-balance">{t('home.ladder.title')}</h2>
+  <p class="mt-1 text-muted">{t('home.ladder.lead')}</p>
+
+  <div class="book">
+    <p class="last"><span class="text-muted">{t('home.ladder.last')}</span> <span class="last-price" data-last>{t('home.ladder.none')}</span></p>
+    <div class="lanes text-muted" aria-hidden="true">
+      <span>{t('home.ladder.buyers')}</span><span>{t('home.ladder.price')}</span><span>{t('home.ladder.sellers')}</span>
+    </div>
+    <div class="rows" data-rows>
+      {
+        prices.map((p) => (
+          <div class="row" aria-hidden="true">
+            <span class="side buy">
+              {people(buyers[p]).map(() => (
+                <svg class="person is-buyer" viewBox="0 0 32 32"><circle cx="16" cy="12.5" r="4.5" /><path d="M7.5 25c0-4.6 3.8-7 8.5-7s8.5 2.4 8.5 7z" /></svg>
+              ))}
+            </span>
+            <span class="price">{eur(p)}</span>
+            <span class="side">
+              {people(sellers[p]).map((_, i) => (
+                <svg class="person is-seller" data-match={p === ASK && i === 0 ? '' : undefined} viewBox="0 0 32 32"><circle cx="16" cy="12.5" r="4.5" /><path d="M7.5 25c0-4.6 3.8-7 8.5-7s8.5 2.4 8.5 7z" /></svg>
+              ))}
+            </span>
+          </div>
+        ))
+      }
+      <span class="gap" aria-hidden="true"></span>
+      <div
+        class="you"
+        data-you
+        role="slider"
+        tabindex="0"
+        aria-orientation="vertical"
+        aria-label={t('home.ladder.offer')}
+        aria-valuemin="38"
+        aria-valuemax="42"
+        aria-valuenow="38"
+        aria-valuetext={t('home.ladder.value', { offer: eur(38) })}
+      >
+        <svg width="10" height="16" viewBox="0 0 10 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 5 5 1.5 8.5 5M1.5 11 5 14.5 8.5 11" /></svg>
+        {t('hsm.scene.you')}
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-4 flex flex-wrap gap-2">
+    <button type="button" class="btn btn-ghost" data-step="1">{t('home.ladder.more', { amount: eur(1) })}</button>
+    <button type="button" class="btn btn-ghost" data-step="-1">{t('home.ladder.less', { amount: eur(1) })}</button>
+    <button type="button" class="btn btn-ghost" data-again hidden>{t('quiz.restart')}</button>
+  </div>
+  <div class="status">
+    <p data-status aria-live="polite">{t('home.ladder.status.start', { ask: eur(ASK) })}</p>
+    <a href={lesson.href} class="tap mt-1 font-semibold" data-more hidden>{lesson.title} →</a>
+  </div>
+</div>
+
+<script>
+  const MIN = 38;
+  const MAX = 42;
+  const BID = 40;
+  const ASK = 41;
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-ladder]')) {
+    const $ = <T extends Element = HTMLElement>(sel: string) => root.querySelector<T>(sel)!;
+    const text = JSON.parse(root.dataset.text!) as Record<string, string>;
+    const prices = JSON.parse(root.dataset.prices!) as Record<string, string>;
+    const you = $('[data-you]');
+    const rows = $('[data-rows]');
+    const last = $('[data-last]');
+    const again = $<HTMLButtonElement>('[data-again]');
+    const steps = [...root.querySelectorAll<HTMLButtonElement>('[data-step]')];
+    let offer = MIN;
+    let traded = false;
+
+    const fill = (s: string) => s.replaceAll('{offer}', prices[offer]).replaceAll('{ask}', prices[ASK]);
+    const say = (key: string) => ($('[data-status]').textContent = fill(text[key]));
+    const show = () => {
+      // Row 0 is the highest price. After a trade the visitor stands at the price they pay.
+      you.style.setProperty('--row-index', String(MAX - (traded ? ASK : offer)));
+      you.setAttribute('aria-valuenow', String(offer));
+      you.setAttribute('aria-valuetext', fill(text.value));
+      you.setAttribute('aria-disabled', String(traded));
+      root.toggleAttribute('data-traded', traded);
+      last.textContent = traded ? prices[ASK] : text.none;
+      const focusLost = traded && steps.includes(document.activeElement as HTMLButtonElement);
+      for (const b of steps) b.hidden = traded;
+      again.hidden = !traded;
+      $('[data-more]').hidden = !traded;
+      if (focusLost) again.focus({ preventScroll: true });
+    };
+    const set = (next: number) => {
+      if (traded) return;
+      offer = Math.max(MIN, Math.min(MAX, next));
+      traded = offer >= ASK;
+      show();
+      say(offer > ASK ? 'higher' : traded ? 'trade' : offer === BID ? 'match' : 'wait');
+    };
+
+    for (const b of steps) b.addEventListener('click', () => set(offer + Number(b.dataset.step)));
+    again.addEventListener('click', () => {
+      offer = MIN;
+      traded = false;
+      show();
+      say('start');
+      you.focus({ preventScroll: true });
+    });
+    you.addEventListener('keydown', (e) => {
+      const to = { ArrowUp: offer + 1, ArrowRight: offer + 1, PageUp: offer + 1, ArrowDown: offer - 1, ArrowLeft: offer - 1, PageDown: offer - 1, Home: MIN, End: MAX }[e.key];
+      if (to === undefined) return;
+      e.preventDefault();
+      set(to);
+    });
+
+    // Drag: the row under the pointer becomes the offer.
+    you.addEventListener('pointerdown', (e) => {
+      if (traded) return;
+      you.setPointerCapture(e.pointerId);
+      root.toggleAttribute('data-dragging', true);
+    });
+    you.addEventListener('pointermove', (e) => {
+      if (!root.hasAttribute('data-dragging')) return;
+      const box = rows.getBoundingClientRect();
+      const row = Math.floor(((e.clientY - box.top) / box.height) * (MAX - MIN + 1));
+      const next = Math.max(MIN, Math.min(MAX, MAX - row));
+      if (next !== offer) set(next);
+    });
+    const stop = () => root.removeAttribute('data-dragging');
+    you.addEventListener('pointerup', stop);
+    you.addEventListener('pointercancel', stop);
+    you.addEventListener('lostpointercapture', stop);
+  }
+</script>
+
+<style>
+  .ladder {
+    --row: 3rem;
+    width: 100%;
+    max-width: 32rem;
+    margin-inline: auto;
+  }
+  .book {
+    margin-top: 1.25rem;
+    border-radius: 1.25rem;
+    background: var(--band-tint);
+    box-shadow: inset 0 0 0 1px var(--band-border);
+    padding: 0.75rem 1rem;
+  }
+  .last {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 3rem;
+  }
+  .last-price {
+    border-radius: 0.625rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  /* The one red moment: the trade prints. */
+  [data-traded] .last-price {
+    background: var(--cta);
+    color: var(--on-cta);
+    padding: 0.15rem 0.8rem;
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.35;
+    animation: print 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  @keyframes print {
+    from {
+      transform: scale(1.2);
+    }
+  }
+  .lanes,
+  .row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 5rem minmax(0, 1fr);
+  }
+  .lanes {
+    border-top: 1px solid var(--band-border);
+    padding: 0.6rem 0 0.25rem;
+    font-size: 0.875rem;
+    text-align: center;
+  }
+  .lanes :first-child {
+    text-align: right;
+  }
+  .lanes :last-child {
+    text-align: left;
+  }
+  .rows {
+    position: relative;
+  }
+  .row {
+    height: var(--row);
+    align-items: center;
+  }
+  .side {
+    display: flex;
+    gap: 0.4rem;
+  }
+  .buy {
+    justify-content: flex-end;
+  }
+  .price {
+    text-align: center;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+  .person {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 999px;
+  }
+  .is-buyer {
+    background: var(--sky-accent);
+    fill: #181a1b;
+  }
+  .is-seller {
+    box-shadow: inset 0 0 0 1.5px var(--band-text);
+    fill: var(--band-text);
+    transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  [data-traded] [data-match] {
+    background: var(--cta);
+    box-shadow: none;
+    fill: var(--on-cta);
+    transform: translateX(-0.75rem) scale(1.15);
+  }
+  /* Between the best buyer (€40) and the cheapest seller (€41) nobody agrees. */
+  .gap {
+    position: absolute;
+    top: calc(2 * var(--row));
+    right: 0;
+    left: 0;
+    border-top: 1.5px dashed var(--band-muted);
+    opacity: 0.6;
+    pointer-events: none;
+  }
+  .you {
+    --row-index: 4;
+    position: absolute;
+    top: 0.25rem;
+    left: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: 2.5rem;
+    padding: 0 0.9rem 0 0.75rem;
+    border-radius: 999px;
+    background: var(--band-text);
+    color: #181a1b;
+    font-weight: 700;
+    cursor: grab;
+    /* Only the handle stops the page from scrolling, so a phone can still scroll past the ladder. */
+    touch-action: none;
+    user-select: none;
+    transform: translateY(calc(var(--row-index) * var(--row)));
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  [data-dragging] .you {
+    cursor: grabbing;
+    transition-duration: 0.1s;
+  }
+  [data-traded] .you {
+    cursor: default;
+    box-shadow: 0 0 0 3px var(--cta);
+  }
+  .status {
+    min-height: 6.25rem;
+    margin-top: 0.9rem;
+  }
+  @media (max-width: 400px) {
+    .lanes,
+    .row {
+      grid-template-columns: minmax(0, 1fr) 4rem minmax(0, 1fr);
+    }
+    .person {
+      width: 1.75rem;
+      height: 1.75rem;
+    }
+  }
+  /* Very narrow phones: no arrows on the handle, so it stays clear of the buyers. */
+  @media (max-width: 360px) {
+    .you {
+      padding-inline: 0.75rem;
+    }
+    .you svg {
+      display: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .you,
+    .is-seller {
+      transition: none;
+    }
+    [data-traded] .last-price {
+      animation: none;
+    }
+  }
+</style>

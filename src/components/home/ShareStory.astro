@@ -1,0 +1,291 @@
+---
+/**
+ * Home page: "From an idea to a line in your account", told by scrolling. The picture stays in place and
+ * changes as each step scrolls past (IntersectionObserver sets data-step). Titles and texts are those of
+ * steps 1, 5, 6 and 7 of How Stocks Are Made, so they are sourced and translated there.
+ */
+import { getCollection } from 'astro:content';
+import { getLocale, t } from '@/i18n';
+import { eur } from '@/lib/format';
+import { journeyTranslation } from '@/lib/journey-translations';
+import { url } from '@/lib/url';
+
+const locale = getLocale();
+const all = (await getCollection('journeySteps')).sort((a, b) => a.data.step - b.data.step);
+const steps = await Promise.all(
+  [1, 5, 6, 7].map(async (n) => {
+    const s = all.find((x) => x.data.step === n)!;
+    const tr = await journeyTranslation('steps', s.id, locale);
+    return { n, title: tr?.data.title ?? s.data.title, summary: tr?.data.summary ?? s.data.summary };
+  }),
+);
+const captions = [t('home.story.cap1'), t('home.story.cap2'), t('home.story.cap3'), t('home.story.cap4')];
+const chain = [t('home.story.csd'), t('home.story.broker'), t('home.story.account')];
+
+// Eight slices of share capital; in the second picture each one moves out towards an investor.
+const slices = Array.from({ length: 8 }, (_, i) => {
+  const at = (r: number, k: number): [string, string] => {
+    const a = (k / 8) * Math.PI * 2 - Math.PI / 2;
+    return [(r * Math.cos(a)).toFixed(1), (r * Math.sin(a)).toFixed(1)];
+  };
+  return { from: at(96, i).join(' '), to: at(96, i + 1).join(' '), move: at(30, i + 0.5), investor: at(152, i + 0.5) };
+});
+---
+
+<section class="story" data-story data-step="1" aria-labelledby="story-title">
+  <div class="container-page">
+    <h2 id="story-title" class="text-3xl font-bold tracking-tight text-balance sm:text-4xl">{t('home.story.title')}</h2>
+    <p class="mt-2 text-lg text-muted">{t('home.story.lead')}</p>
+    <div class="story-grid">
+      <div class="pin" aria-hidden="true">
+        <div class="picture">
+        <svg viewBox="-180 -170 360 340" focusable="false">
+          <g class="layer l1 l2">
+            {
+              slices.map((s, i) => (
+                <>
+                  <path class:list={['slice', i === 0 && 'is-yours']} d={`M0 0 L${s.from} A96 96 0 0 1 ${s.to}Z`} style={`--dx:${s.move[0]}px;--dy:${s.move[1]}px`} />
+                  <circle class:list={['investor', i === 0 && 'is-yours']} cx={s.investor[0]} cy={s.investor[1]} r="11" />
+                </>
+              ))
+            }
+          </g>
+          <g class="layer l3">
+            {
+              chain.map((label, i) => (
+                <>
+                  {i > 0 && <path class="arrow" d={`M0 ${-62 + (i - 1) * 96} v30 m-6 -7 l6 7 l6 -7`} />}
+                  <rect class:list={['box', i === 2 && 'is-yours']} x="-165" y={-126 + i * 96} width="330" height="60" rx="16" />
+                  <text class:list={['box-text', i === 2 && 'is-yours']} x="0" y={-90 + i * 96} text-anchor="middle">{label}</text>
+                </>
+              ))
+            }
+          </g>
+          <g class="layer l4">
+            <text class="lane" x="-150" y="-84">{t('home.ladder.buyers')}</text>
+            <text class="lane" x="150" y="-84" text-anchor="end">{t('home.ladder.sellers')}</text>
+            {
+              [42, 41, 40, 39].map((p, i) => (
+                <>
+                  <rect class="box" x="-165" y={-68 + i * 48} width="330" height="40" rx="12" />
+                  <text class="box-text" x="0" y={-42 + i * 48} text-anchor="middle">{eur(p)}</text>
+                  <circle class={p > 40 ? 'seller' : 'buyer'} cx={p > 40 ? 138 : -138} cy={-48 + i * 48} r="11" />
+                </>
+              ))
+            }
+          </g>
+        </svg>
+        <p class="captions">{captions.map((c, i) => <span class={`caption c${i + 1}`}>{c}</span>)}</p>
+        </div>
+      </div>
+      <ol>
+        {
+          steps.map((s, i) => (
+            <li class="step" data-step-item={i + 1}>
+              <p class="text-sm text-muted">{t('hsm.stepN', { n: s.n, total: all.length })}</p>
+              <h3 class="step-title">{s.title}</h3>
+              <p class="step-body">{s.summary}</p>
+              <a class="tap mt-3 font-semibold" href={`${url('/how-stocks-are-made')}#step-${s.n}`}>{t('hsm.scroll.read', { n: s.n })} →</a>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+    <p class="story-end"><a class="btn btn-ghost" href={url('/how-stocks-are-made')}>{t('home.story.all')}</a></p>
+  </div>
+</section>
+
+<script>
+  for (const story of document.querySelectorAll<HTMLElement>('[data-story]')) {
+    // The step crossing this line is the current one: the middle of the screen, or lower on phones,
+    // where the picture covers the top half.
+    const phone = window.matchMedia('(max-width: 767px)');
+    let io: IntersectionObserver | undefined;
+    const watch = () => {
+      io?.disconnect();
+      io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) if (e.isIntersecting) story.dataset.step = (e.target as HTMLElement).dataset.stepItem;
+        },
+        { rootMargin: phone.matches ? '-70% 0px -29% 0px' : '-50% 0px -49% 0px' },
+      );
+      for (const item of story.querySelectorAll('[data-step-item]')) io.observe(item);
+    };
+    phone.addEventListener('change', watch);
+    watch();
+  }
+</script>
+
+<style>
+  .story {
+    padding-block: 5rem 4rem;
+  }
+  .story-grid {
+    display: grid;
+    margin-top: 2rem;
+  }
+  /* On phones the text scrolls past behind the picture, so the page colour covers the space around it. */
+  .pin {
+    position: sticky;
+    z-index: 1;
+    top: 4rem;
+    height: calc(42vh + 1.25rem);
+    min-height: 18.25rem;
+    background: var(--bg);
+    padding-block: 0.5rem 0.75rem;
+  }
+  .picture {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    border-radius: 1.5rem;
+    background: var(--surface-2);
+    padding: 1rem;
+  }
+  .picture svg {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+  }
+  .captions {
+    display: grid;
+    margin-top: 0.5rem;
+    text-align: center;
+    font-weight: 600;
+  }
+  .caption {
+    grid-area: 1 / 1;
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  .step {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 55vh;
+  }
+  .step-title {
+    margin-top: 0.35rem;
+    font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+    font-weight: 700;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  .step-body {
+    margin-top: 0.75rem;
+    max-width: 38ch;
+    font-size: 1.125rem;
+    color: var(--muted);
+  }
+  .story-end {
+    margin-top: 1rem;
+  }
+  @media (min-width: 768px) {
+    .story-grid {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 4rem;
+    }
+    .pin {
+      top: calc(4rem + 9vh);
+      height: min(68vh, 34rem);
+      padding: 0;
+    }
+    .picture {
+      padding: 2rem;
+    }
+    .step {
+      min-height: 68vh;
+    }
+    /* The step being shown is black, the others grey (still readable). */
+    .step-title {
+      color: var(--muted);
+      transition: color 0.3s;
+    }
+    .story[data-step='1'] [data-step-item='1'] .step-title,
+    .story[data-step='2'] [data-step-item='2'] .step-title,
+    .story[data-step='3'] [data-step-item='3'] .step-title,
+    .story[data-step='4'] [data-step-item='4'] .step-title {
+      color: var(--text);
+    }
+  }
+  /* One picture per step, cross-faded. */
+  .layer {
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  .story[data-step='1'] :is(.l1, .c1),
+  .story[data-step='2'] :is(.l2, .c2),
+  .story[data-step='3'] :is(.l3, .c3),
+  .story[data-step='4'] :is(.l4, .c4) {
+    opacity: 1;
+  }
+  .slice {
+    fill: var(--sky-accent);
+    stroke: var(--surface-2);
+    stroke-width: 3;
+    transition: transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .investor {
+    fill: var(--sky-accent);
+    opacity: 0;
+    transition: opacity 0.4s 0.2s;
+  }
+  .slice.is-yours,
+  .investor.is-yours {
+    fill: var(--text);
+  }
+  .story:not([data-step='1']) .slice {
+    transform: translate(var(--dx), var(--dy));
+  }
+  .story:not([data-step='1']) .investor {
+    opacity: 1;
+  }
+  .box {
+    fill: var(--surface);
+    stroke: var(--border);
+    stroke-width: 1.5;
+  }
+  .box-text {
+    fill: var(--text);
+    font-size: 17px;
+    font-weight: 600;
+  }
+  .box.is-yours {
+    fill: var(--text);
+    stroke: none;
+  }
+  .box-text.is-yours {
+    fill: var(--bg);
+  }
+  .arrow {
+    fill: none;
+    stroke: var(--muted);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .lane {
+    fill: var(--muted);
+    font-size: 16px;
+  }
+  .buyer {
+    fill: var(--sky-accent);
+  }
+  .seller {
+    fill: none;
+    stroke: var(--text);
+    stroke-width: 2;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .layer,
+    .caption,
+    .slice,
+    .investor,
+    .step-title {
+      transition: none;
+    }
+  }
+</style>

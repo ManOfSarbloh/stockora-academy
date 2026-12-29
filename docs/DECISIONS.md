@@ -913,6 +913,17 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Also | Logo (sign black or white, red dot), favicon, app icons, social images, browser theme colour, world map regions (sky, deep sky, limestone, bronze), Chart Lab neutrals, print styles |
 | Contrast | Light / dark: text on page 17.5 / 16.9, muted on page 6.5 / 7.9, muted on stone 5.5 / 6.4, links 6.8 / 8.8, white on the main button 7.5 / 6.0, red text 7.5 / 5.6; on a black band: white 17.5, muted 8.5 / 7.3, links 13.3 / 8.1 |
 
+## Interactive home page (2026-12-29)
+
+| Topic | Decision |
+|---|---|
+| Why | The owner asked for a more interactive design with Apple as inspiration, and after seeing the prototype asked for its two main parts on the real home page |
+| Price ladder (hero) | Replaces the decorative candle chart. The visitor raises a buy offer from €38; at €41 it meets the cheapest seller and the trade becomes the last price. Same made-up numbers as the lesson picture price-is-an-agreement. Offering €42 still trades at €41, because a seller was already asking that. After the trade it links to "Why share prices exist and move" |
+| Ways to use it | Drag the "You" handle, arrow keys (role="slider") or two buttons; every change is announced. Only the handle blocks scrolling, so phones can scroll past. Buyers and sellers are icons, because the words did not fit in every language |
+| Red | Only at the trade: white on red for the price, the matched seller and the ring around "You" (red text on black would be 2.3:1) |
+| Scroll story | "From an idea to a line in your account": a fixed picture and steps 1, 5, 6 and 7 of How Stocks Are Made, whose titles and summaries it reuses, so texts, sources and translations live in one place. It comes after "Try it", so returning learners still get their dashboard right under the hero |
+| Kept | The title, the buttons, the counts (now a plain line instead of floating chips) and the market strip |
+
 ## Open items
 
 - January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors) and NSE's 2027 Muhurat date (usually announced in October).

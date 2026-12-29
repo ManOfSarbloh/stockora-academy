@@ -8,6 +8,8 @@ import Icon from '@/components/art/Icon.astro';
 import type { IconName } from '@/components/art/icons';
 import HomeProgress from '@/components/HomeProgress.astro';
 import MarketStrip from '@/components/home/MarketStrip';
+import PriceLadder from '@/components/home/PriceLadder.astro';
+import ShareStory from '@/components/home/ShareStory.astro';
 import { getLessonSequence } from '@/lib/lessons';
 import { getCategories, STAGES, STAGE_ICONS } from '@/lib/categories';
 import { getLocale, numberLocale, t } from '@/i18n';
@@ -22,7 +24,7 @@ import { localizedExchanges } from '@/lib/translations';
 /*
  * Home page. Colours ("stone and sign", 2026-12-27): white pages with sign-black bands (band-hero,
  * band-blend) and stone panels; sky blue for decorative accents; red is the "breakthrough" and is kept for
- * the moments that matter: the main buttons, the journey timeline and your slice of the company.
+ * the moments that matter: the main buttons, the trade on the price ladder, the journey timeline and your slice of the company.
  * Every count is taken from the content at build time.
  */
 const [categories, lessons, questions, countries, allExchanges] = await Promise.all([
@@ -36,6 +38,12 @@ const locale = getLocale();
 const nf = new Intl.NumberFormat(numberLocale[locale]);
 const pct = (x: number) => new Intl.NumberFormat(numberLocale[locale], { style: 'percent' }).format(x);
 const firstLesson = lessons[0];
+const priceLesson = lessons.find((l) => l.key.endsWith('/why-prices-move')) ?? firstLesson;
+const counts = [
+  t('learn.lessonCount', { n: nf.format(lessons.length) }),
+  t('home.chip.questions', { n: nf.format(questions.length) }),
+  t('home.chip.countries', { n: nf.format(countries.length) }),
+];
 
 const stages = STAGES.map((s) => ({ id: s, icon: STAGE_ICONS[s], topics: categories.filter((c) => c.pathStage === s).length }));
 
@@ -62,19 +70,6 @@ const trust: string[] = [
   t('home.trust.education'),
 ];
 
-// Hero chart: a made-up rising price path (decorative). Filled candles closed higher, hollow ones lower.
-const moves = [10, -6, 14, -4, 16, -8, 12, 18, -6, 14, 10, -5, 12];
-const candles: { x: number; top: number; h: number; wickTop: number; wickBottom: number; up: boolean }[] = [];
-let price = 140;
-moves.forEach((m, i) => {
-  const open = price;
-  const close = price - m;
-  const top = Math.min(open, close);
-  candles.push({ x: 22 + i * 21, top, h: Math.max(3, Math.abs(m)), wickTop: top - 7, wickBottom: top + Math.abs(m) + 7, up: close < open });
-  price = close;
-});
-const trend = candles.map((c) => `${c.x},${c.up ? c.top : c.top + c.h}`).join(' ');
-
 const stripIds = ['wiener-boerse', 'xetra', 'lse', 'nyse', 'jpx'];
 const stripExchanges = localizedExchanges(
   allExchanges
@@ -93,8 +88,8 @@ const stripExchanges = localizedExchanges(
   })}
 >
   <section class="band-hero">
-    <div class="container-page pt-12 pb-24 sm:pt-16 sm:pb-28">
-      <div class="grid items-center gap-10 lg:grid-cols-[1.2fr_1fr]">
+    <div class="container-page py-12 sm:py-16">
+      <div class="grid items-center gap-12 lg:grid-cols-2">
         <div>
           <p class="hero-badge">{t('home.badge')}</p>
           <h1 class="mt-4 max-w-2xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">{t('home.title')}</h1>
@@ -103,33 +98,12 @@ const stripExchanges = localizedExchanges(
             <a href={url(firstLesson.href)} class="btn btn-primary">{t('home.start')}</a>
             <a href="#home-try" class="btn btn-ghost">{t('home.tryIt')} <span aria-hidden="true">↓</span></a>
           </div>
-        </div>
-
-        <div class="relative mx-auto w-full max-w-md px-2 pt-4 pb-6">
-          <div class="card on-surface p-3">
-            <svg viewBox="0 0 300 190" class="block h-auto w-full" aria-hidden="true" focusable="false">
-              <g stroke="var(--border)" stroke-width="1">
-                <line x1="10" y1="50" x2="290" y2="50"></line>
-                <line x1="10" y1="100" x2="290" y2="100"></line>
-                <line x1="10" y1="150" x2="290" y2="150"></line>
-              </g>
-              <polyline points={trend} fill="none" stroke="var(--candle)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".35"></polyline>
-              {
-                candles.map((c, i) => (
-                  <g class="hero-candle" style={`animation-delay:${i * 0.09}s`}>
-                    <line x1={c.x} y1={c.wickTop} x2={c.x} y2={c.wickBottom} stroke="var(--candle)" stroke-width="1.5" />
-                    <rect x={c.x - 6} y={c.top} width="12" height={c.h} rx="2" fill={c.up ? 'var(--candle)' : 'var(--surface)'} stroke="var(--candle)" stroke-width="1.5" />
-                  </g>
-                ))
-              }
-            </svg>
-          </div>
-          <ul class="hero-chips">
-            <li class="card on-surface hero-chip" style="left:-0.25rem;bottom:0">📚 {t('learn.lessonCount', { n: nf.format(lessons.length) })}</li>
-            <li class="card on-surface hero-chip" style="right:-0.25rem;top:0;animation-delay:.8s">🧠 {t('home.chip.questions', { n: nf.format(questions.length) })}</li>
-            <li class="card on-surface hero-chip max-sm:hidden" style="right:1.5rem;bottom:-0.5rem;animation-delay:1.6s">🌍 {t('home.chip.countries', { n: nf.format(countries.length) })}</li>
+          <ul class="mt-7 flex flex-wrap gap-x-6 gap-y-1 text-muted">
+            {counts.map((c) => <li>{c}</li>)}
           </ul>
         </div>
+
+        <PriceLadder lesson={{ title: priceLesson.title, href: url(priceLesson.href) }} />
       </div>
 
       <div class="mt-10">
@@ -175,6 +149,8 @@ const stripExchanges = localizedExchanges(
       </div>
     </div>
   </section>
+
+  <ShareStory />
 
   <section class="band-soft py-14" aria-labelledby="journey-title">
     <div class="container-page">
@@ -327,10 +303,6 @@ const stripExchanges = localizedExchanges(
 </script>
 
 <style>
-  /* Candles are the brand's sky blue in both modes. */
-  .band-hero {
-    --candle: #63aef6;
-  }
   .hero-badge {
     display: inline-block;
     border-radius: 999px;
@@ -340,39 +312,6 @@ const stripExchanges = localizedExchanges(
     background: var(--c-surface);
     color: var(--c-text);
     box-shadow: inset 0 0 0 1px var(--border);
-  }
-  .hero-candle {
-    transform-box: fill-box;
-    transform-origin: bottom;
-    animation: candle-rise 0.5s ease-out both;
-  }
-  @keyframes candle-rise {
-    from {
-      transform: scaleY(0);
-      opacity: 0;
-    }
-    to {
-      transform: scaleY(1);
-      opacity: 1;
-    }
-  }
-  .hero-chips {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-  }
-  .hero-chip {
-    position: absolute;
-    padding: 0.35rem 0.7rem;
-    font-size: 0.85rem;
-    font-weight: 600;
-    white-space: nowrap;
-    animation: chip-float 3.2s ease-in-out infinite;
-  }
-  @keyframes chip-float {
-    50% {
-      transform: translateY(-6px);
-    }
   }
   /* Live markets: a lighter panel inside the black hero. */
   :global(.market-strip) {
