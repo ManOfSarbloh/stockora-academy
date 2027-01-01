@@ -62,7 +62,7 @@ Las cifras de un informe dependen de las normas contables utilizadas:
 
 Las normas se parecen en el fondo pero difieren en los detalles, así que el mismo negocio puede mostrar cifras algo distintas con normas distintas. Cuando compares dos empresas, comprueba qué normas usan.
 
-> [!NOTE] Un cambio que llega en 2027
+> [!NOTE] Un cambio desde 2027
 > La nueva norma del IASB, la **NIIF 18**, sustituye a la NIC 1 para los ejercicios anuales que empiecen el **1 de enero de 2027** o después. Añade dos subtotales definidos a la cuenta de resultados, el **resultado de explotación** y el **resultado antes de financiación e impuestos sobre las ganancias**, y obliga a las empresas a explicar las «medidas del rendimiento definidas por la dirección» que usan en su comunicación pública. En la UE, una norma se aplica una vez que la UE la ha adoptado, así que consulta en las notas de la empresa qué versión aplica.
 
 ## ¿Cuentas consolidadas o individuales?

@@ -955,6 +955,14 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Next lesson | One large black panel with the title and summary; the red circle is the page's one red call to action. The previous lesson is a plain link below it |
 | Kept | "In 30 seconds", "Check yourself" (already five questions per lesson), notes, videos, sources, print view, the red reading line |
 
+## Own icons instead of emojis (2027-01-01)
+
+| Topic | Decision |
+|---|---|
+| Why | Emojis look different on every device and generic next to the site's own line icons |
+| Changed | Every emoji in the interface (23 tools, 9 quiz badges, headings, hints, streaks) is now an icon from our own set; 14 new ones were drawn for it. Icon.tsx renders the set in React islands. Tool icons sit on limestone tiles |
+| Also | Page titles match the larger lesson titles; the glossary's filter bar starts below the page head's fade; "(earned)" on badges is now translated for screen readers; the IFRS 18 note no longer says "coming in 2027" |
+
 ## Open items
 
 - January 2027: confirm in the published French budget and social security laws that the 31.4% levy and the 0.4% share tax are unchanged (see "New-year tax check").

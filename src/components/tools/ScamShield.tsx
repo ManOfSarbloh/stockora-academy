@@ -2,6 +2,7 @@
  * Interactive parts of /scams: the red-flag checklist (explanatory warning level, not a prediction)
  * and the "Spot the scam" scenarios (fictional messages, answer then explanation).
  */
+import Icon from '@/components/art/Icon';
 import { useId, useState } from 'react';
 import { t } from '@/i18n';
 
@@ -100,7 +101,8 @@ export function SpotTheScam({ scenarios }: { scenarios: Scenario[] }) {
               {!answered ? (
                 <div className="mt-4 flex flex-wrap gap-2">
                   <button type="button" className="btn btn-primary" onClick={() => setAnswers({ ...answers, [s.id]: true })}>
-                    🚩 {t('ss.isScam')}
+                    <Icon name="flag" size={20} />
+                    {t('ss.isScam')}
                   </button>
                   <button type="button" className="btn btn-ghost" onClick={() => setAnswers({ ...answers, [s.id]: false })}>
                     ✓ {t('ss.looksLegit')}

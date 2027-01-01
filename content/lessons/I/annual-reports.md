@@ -86,7 +86,7 @@ The numbers in a report depend on the accounting rules used:
 
 The rules are similar in spirit but differ in details, so the same business can show slightly different numbers under different standards. When you compare two companies, check which standards they use.
 
-> [!NOTE] A change coming in 2027
+> [!NOTE] A change since 2027
 > The IASB's new standard **IFRS 18** replaces IAS 1 for annual reporting periods beginning on or after **1 January 2027**. It adds two defined subtotals to the income statement, **operating profit** and **profit before financing and income taxes**, and requires companies to explain "management-defined performance measures" they use in public communication. In the EU, a standard applies once it has been adopted by the EU, so check the company's notes for which version it applies.
 
 ## Consolidated or individual accounts?

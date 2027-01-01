@@ -1034,6 +1034,8 @@ export const en = {
   'qh.questions': '{n} questions',
   'qh.badges.title': 'Your badges',
   'qh.badges.lead': 'Badges are saved in this browser only.',
+  'qh.badges.earned': "earned",
+  'qh.badges.notEarned': "not earned yet",
   'qh.badges.progress': '{done} of {total}',
   'qh.flashcards.title': 'Flashcards',
   'qh.flashcards.lead': 'Flip through glossary terms and key facts.',

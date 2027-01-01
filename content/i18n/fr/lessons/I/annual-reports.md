@@ -62,7 +62,7 @@ Les chiffres d'un rapport dépendent des règles comptables utilisées :
 
 Les règles se ressemblent dans l'esprit mais diffèrent dans les détails ; la même activité peut donc afficher des chiffres légèrement différents selon les normes. Quand vous comparez deux entreprises, vérifiez quelles normes elles utilisent.
 
-> [!NOTE] Un changement en 2027
+> [!NOTE] Un changement depuis 2027
 > La nouvelle norme **IFRS 18** de l'IASB remplace IAS 1 pour les périodes annuelles commençant le **1er janvier 2027** ou après. Elle ajoute au compte de résultat deux sous-totaux définis, le **résultat opérationnel** et le **résultat avant financement et impôts sur le résultat**, et impose aux sociétés d'expliquer les « indicateurs de performance définis par la direction » qu'elles utilisent dans leur communication publique. Dans l'UE, une norme s'applique une fois adoptée par l'UE ; vérifiez donc dans les notes annexes quelle version la société applique.
 
 ## Comptes consolidés ou individuels ?

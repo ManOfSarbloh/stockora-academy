@@ -3,6 +3,7 @@
  * country on the map (or pick it from the list, for keyboard and screen reader users).
  * All facts come from the country pages (content/countries).
  */
+import Icon from '@/components/art/Icon';
 import { useEffect, useId, useState } from 'react';
 import { t } from '@/i18n';
 import { url } from '@/lib/url';
@@ -167,8 +168,9 @@ export default function WorldGame({ countries, map }: Props) {
               {badges.length > 0 && (
                 <ul className="mt-3 flex flex-wrap gap-2">
                   {badges.map((b) => (
-                    <li key={b} className="rounded-full border-2 border-link px-3 py-1 text-sm font-semibold">
-                      🏅 {t('quiz.newBadge', { name: t(`badge.${b}.name` as UiKey) })}
+                    <li key={b} className="inline-flex items-center gap-1.5 rounded-full border-2 border-link px-3 py-1 text-sm font-semibold">
+                      <Icon name="medal" size={20} />
+                      {t('quiz.newBadge', { name: t(`badge.${b}.name` as UiKey) })}
                     </li>
                   ))}
                 </ul>

@@ -1,4 +1,5 @@
 ---
+import Icon from '@/components/art/Icon.astro';
 import { localeParams } from '@/i18n/pages';
 
 export const getStaticPaths = () => localeParams();
@@ -43,14 +44,14 @@ const data = tr
 
   <div class="container-page max-w-5xl space-y-14 py-10">
     <section aria-labelledby="checklist">
-      <h2 id="checklist" class="text-2xl font-bold tracking-tight">🚩 {t('ss.checklist')}</h2>
+      <h2 id="checklist" class="flex items-center gap-3 text-2xl font-bold tracking-tight"><Icon name="flag" size={30} />{t('ss.checklist')}</h2>
       <div class="mt-4" data-pagefind-ignore>
         <RedFlagChecklist client:load flags={data.flags} />
       </div>
     </section>
 
     <section aria-labelledby="checks">
-      <h2 id="checks" class="text-2xl font-bold tracking-tight">🔎 {t('ss.checks')}</h2>
+      <h2 id="checks" class="flex items-center gap-3 text-2xl font-bold tracking-tight"><Icon name="search" size={30} />{t('ss.checks')}</h2>
       <p class="mt-1 text-muted">{t('ss.checksLead')}</p>
       <ol class="mt-4 space-y-3">
         {
@@ -71,7 +72,7 @@ const data = tr
     </section>
 
     <section aria-labelledby="spot">
-      <h2 id="spot" class="text-2xl font-bold tracking-tight">🕵️ {t('ss.spot')}</h2>
+      <h2 id="spot" class="flex items-center gap-3 text-2xl font-bold tracking-tight"><Icon name="target" size={30} />{t('ss.spot')}</h2>
       <p class="mt-1 text-muted">{t('ss.spotLead')}</p>
       <div class="mt-4" data-pagefind-ignore>
         <SpotTheScam client:load scenarios={data.scenarios} />
@@ -96,7 +97,7 @@ const data = tr
     </section>
 
     <section aria-labelledby="links">
-      <h2 id="links" class="text-2xl font-bold tracking-tight">🔗 {t('ss.links')}</h2>
+      <h2 id="links" class="flex items-center gap-3 text-2xl font-bold tracking-tight"><Icon name="link" size={30} />{t('ss.links')}</h2>
       <ul class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {
           data.links.map((l) => (

@@ -4,6 +4,7 @@
  *  - Exam mode: no feedback until the end, free navigation, optional timer.
  * Results: score, time, score by topic, topics to revise, wrong answers with explanations, new badges.
  */
+import Icon from '@/components/art/Icon';
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react';
 import { getLocale, numberLocale, t, type UiKey } from '@/i18n';
 import { url } from '@/lib/url';
@@ -254,8 +255,9 @@ export default function QuizRunner({
         {gained.length > 0 && (
           <ul className="mt-4 flex flex-wrap gap-2" aria-live="polite">
             {gained.map((b) => (
-              <li key={b} className="rounded-full border-2 border-link px-3 py-1 text-sm font-semibold">
-                🏅 {t('quiz.newBadge', { name: t(`badge.${b}.name` as UiKey) })}
+              <li key={b} className="inline-flex items-center gap-1.5 rounded-full border-2 border-link px-3 py-1 text-sm font-semibold">
+                <Icon name="medal" size={20} />
+                {t('quiz.newBadge', { name: t(`badge.${b}.name` as UiKey) })}
               </li>
             ))}
           </ul>
@@ -635,7 +637,8 @@ export default function QuizRunner({
             </button>
             {hint === undefined && q.type !== 'true_false' && (
               <button type="button" className="btn btn-ghost" onClick={takeHint}>
-                💡 {t('quiz.hint')}
+                <Icon name="bulb" size={20} />
+                {t('quiz.hint')}
               </button>
             )}
           </>

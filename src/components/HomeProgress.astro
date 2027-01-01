@@ -1,5 +1,6 @@
 ---
 /** Home-page card: overall progress and a link to the next unfinished lesson. */
+import Icon from '@/components/art/Icon.astro';
 import { getLessonSequence } from '@/lib/lessons';
 import { t } from '@/i18n';
 import { url } from '@/lib/url';
@@ -29,7 +30,7 @@ const lessons = seq.map((l) => ({ key: l.key, title: l.title, href: url(l.href) 
           data-many={t('qh.review.due', { n: '{n}' })}
           hidden
         >
-          🔁 <span></span> →
+          <Icon name="repeat" size={18} strokeWidth={3.5} class="mr-1.5" /> <span></span>&nbsp;→
         </a>
       </>
     )

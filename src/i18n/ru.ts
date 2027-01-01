@@ -1006,6 +1006,8 @@ export const ru: Dictionary = {
   'qh.questions': "Вопросов: {n}",
   'qh.badges.title': "Ваши значки",
   'qh.badges.lead': "Значки сохраняются только в этом браузере.",
+  'qh.badges.earned': "получен",
+  'qh.badges.notEarned': "ещё не получен",
   'qh.badges.progress': "{done} из {total}",
   'qh.flashcards.title': "Карточки",
   'qh.flashcards.lead': "Листайте термины глоссария и ключевые факты.",

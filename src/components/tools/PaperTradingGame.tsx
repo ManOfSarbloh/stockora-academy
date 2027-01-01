@@ -3,6 +3,7 @@
  * All rules live in src/lib/paper-game.ts; this file is the interface. The game is saved in
  * localStorage ("stockora-paper-game") and the market is rebuilt from its seed.
  */
+import Icon from '@/components/art/Icon';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { t, type UiKey } from '@/i18n';
 import { eur, eurCents, int, pct } from '@/lib/format';
@@ -809,8 +810,9 @@ function Result({
         {s.drawdown < -0.05 && <li>{t('pg.end.ddNote', { pct: pct(-s.drawdown) })}</li>}
       </ul>
       {badges.map((b) => (
-        <p key={b} className="font-semibold">
-          🏅 {t('quiz.newBadge', { name: t(`badge.${b}.name` as UiKey) })}
+        <p key={b} className="flex items-center gap-1.5 font-semibold">
+          <Icon name="medal" />
+          {t('quiz.newBadge', { name: t(`badge.${b}.name` as UiKey) })}
         </p>
       ))}
       <p className="text-xs text-muted">{t('pg.end.taxNote')}</p>

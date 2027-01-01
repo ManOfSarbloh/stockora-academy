@@ -218,6 +218,75 @@ export const ICONS = {
     <path d="m6 12 12-5 12 5 12-5v29l-12 5-12-5-12 5Z"/>
     <path d="M18 7v29M30 12v29"/>
     <circle cx="24" cy="22" r="3" ${tealFill}/>`,
+
+  // ---- Small jobs: tools, quizzes, badges, hints ----
+  euro: `
+    <circle cx="24" cy="24" r="17" ${soft}/>
+    <circle cx="24" cy="24" r="17"/>
+    <path d="M31 17a9 9 0 1 0 0 14" ${tealStroke}/>
+    <path d="M12 21.5h13M12 26.5h12"/>`,
+  swap: `
+    <circle cx="15" cy="17" r="9" ${soft}/>
+    <circle cx="15" cy="17" r="9"/>
+    <circle cx="33" cy="31" r="9"/>
+    <path d="M29 8h5a6 6 0 0 1 6 6v3M36.5 13.5 40 17l3.5-3.5" ${tealStroke}/>
+    <path d="M19 40h-5a6 6 0 0 1-6-6v-3M11.5 34.5 8 31l-3.5 3.5" ${tealStroke}/>`,
+  flame: `
+    <path d="M24 5c1 8 12 12 12 24a12 12 0 0 1-24 0c0-6 4-8 5-13 3 1 4 3 4 6 3-3 4-9 3-17Z" ${soft}/>
+    <path d="M24 5c1 8 12 12 12 24a12 12 0 0 1-24 0c0-6 4-8 5-13 3 1 4 3 4 6 3-3 4-9 3-17Z"/>
+    <path d="M24 41a6 6 0 0 1-6-6c0-4 4-5 6-9 2 4 6 5 6 9a6 6 0 0 1-6 6Z" ${tealStroke}/>`,
+  medal: `
+    <path d="m17 25-6-19h9l4 12M31 25l6-19h-9l-4 12"/>
+    <circle cx="24" cy="32" r="10" ${soft}/>
+    <circle cx="24" cy="32" r="10"/>
+    <path d="m24 26.5 1.7 3.5 3.8.5-2.8 2.7.7 3.8-3.4-1.8-3.4 1.8.7-3.8-2.8-2.7 3.8-.5Z" ${tealFill}/>`,
+  repeat: `
+    <circle cx="24" cy="24" r="15" ${soft}/>
+    <path d="M9 24a15 15 0 0 1 26-10l4 4M39 9v9h-9"/>
+    <path d="M39 24a15 15 0 0 1-26 10l-4-4M9 39v-9h9" ${tealStroke}/>`,
+  target: `
+    <circle cx="22" cy="26" r="16" ${soft}/>
+    <circle cx="22" cy="26" r="16"/>
+    <circle cx="22" cy="26" r="8"/>
+    <path d="m22 26 13-13M35 13V7l7-1-1 7Z" ${tealStroke}/>`,
+  compass: `
+    <circle cx="24" cy="24" r="17" ${soft}/>
+    <circle cx="24" cy="24" r="17"/>
+    <path d="m32 16-5 11-11 5 5-11Z" ${tealStroke}/>
+    <circle cx="24" cy="24" r="1.6" ${tealFill}/>`,
+  bulb: `
+    <path d="M18 34c0-4-6-7-6-15a12 12 0 0 1 24 0c0 8-6 11-6 15Z" ${soft}/>
+    <path d="M18 34c0-4-6-7-6-15a12 12 0 0 1 24 0c0 8-6 11-6 15Z"/>
+    <path d="M19 39h10M21 43h6"/>
+    <path d="M24 33v-9l-4-4M24 24l4-4" ${tealStroke}/>`,
+  flag: `
+    <path d="M12 43V6"/>
+    <path d="M12 8c8-5 14 4 26 0v18c-12 4-18-5-26 0Z" ${soft}/>
+    <path d="M12 8c8-5 14 4 26 0v18c-12 4-18-5-26 0Z" ${tealStroke}/>`,
+  link: `
+    <path d="m21 15 5-5a8.5 8.5 0 0 1 12 12l-6 6a8.5 8.5 0 0 1-12 0"/>
+    <path d="m27 33-5 5a8.5 8.5 0 0 1-12-12l6-6a8.5 8.5 0 0 1 12 0" ${tealStroke}/>`,
+  sliders: `
+    <path d="M7 13h13M28 13h13M7 24h21M36 24h5M7 35h7M22 35h19"/>
+    <circle cx="24" cy="13" r="4" ${soft}/>
+    <circle cx="24" cy="13" r="4" ${tealStroke}/>
+    <circle cx="32" cy="24" r="4" ${soft}/>
+    <circle cx="32" cy="24" r="4" ${tealStroke}/>
+    <circle cx="18" cy="35" r="4" ${soft}/>
+    <circle cx="18" cy="35" r="4" ${tealStroke}/>`,
+  flask: `
+    <path d="M13.5 30h21l4 8a3 3 0 0 1-3 4h-23a3 3 0 0 1-3-4Z" ${soft}/>
+    <path d="M19 6v13L9.5 38a3 3 0 0 0 3 4h23a3 3 0 0 0 3-4L29 19V6M16 6h16"/>
+    <path d="m15 33 5-4 5 4 8-7" ${tealStroke}/>`,
+  ruler: `
+    <rect x="4" y="17" width="40" height="14" rx="3" transform="rotate(-35 24 24)" ${soft}/>
+    <rect x="4" y="17" width="40" height="14" rx="3" transform="rotate(-35 24 24)"/>
+    <path d="M12 17v6M19 17v4M26 17v6M33 17v4" transform="rotate(-35 24 24)" ${tealStroke}/>`,
+  stopwatch: `
+    <circle cx="24" cy="27" r="15" ${soft}/>
+    <circle cx="24" cy="27" r="15"/>
+    <path d="M20 5h8M24 5v7M36 13l3 3"/>
+    <path d="M24 19v8l5 3" ${tealStroke}/>`,
 } as const;
 
 export type IconName = keyof typeof ICONS;

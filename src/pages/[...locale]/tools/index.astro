@@ -1,4 +1,5 @@
 ---
+import Icon from '@/components/art/Icon.astro';
 import { localeParams } from '@/i18n/pages';
 
 export const getStaticPaths = () => localeParams();
@@ -24,9 +25,7 @@ import { url } from '@/lib/url';
             {TOOLS.filter((tool) => tool.group === g).map((tool) => (
               <li>
                 <a href={url(tool.href ?? `/tools/${tool.slug}`)} class="card flex h-full gap-4 p-5 no-underline transition-colors hover:border-accent-bar">
-                  <span class="icon-tile text-3xl" aria-hidden="true">
-                    {tool.icon}
-                  </span>
+                  <span class="icon-tile"><Icon name={tool.icon} size={30} /></span>
                   <span>
                     <span class="block font-semibold text-text">{t(`tools.t.${tool.slug}` as UiKey)}</span>
                     <span class="mt-1 block text-sm text-muted">{t(`tools.d.${tool.slug}` as UiKey)}</span>

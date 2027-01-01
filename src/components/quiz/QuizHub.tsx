@@ -3,6 +3,8 @@
  * review and weak-spot modes, the custom quiz builder and badges. State comes from localStorage
  * after hydration; the server render shows the empty state.
  */
+import Icon from '@/components/art/Icon';
+import type { IconName } from '@/components/art/icons';
 import { useEffect, useId, useState } from 'react';
 import { t, type UiKey } from '@/i18n';
 import { url } from '@/lib/url';
@@ -31,16 +33,16 @@ interface Props {
   countries: string[];
 }
 
-const BADGE_ICONS: Record<string, string> = {
-  'first-quiz': '🎯',
-  perfect: '💯',
-  'category-master': '🎓',
-  'world-traveler': '🌍',
-  'scam-spotter': '🛡️',
-  founder: '🏗️',
-  'paper-trader': '📈',
-  'streak-7': '🔥',
-  'exam-passed': '🏆',
+const BADGE_ICONS: Record<string, IconName> = {
+  'first-quiz': 'target',
+  perfect: 'medal',
+  'category-master': 'learn',
+  'world-traveler': 'globe',
+  'scam-spotter': 'shield',
+  founder: 'sprout',
+  'paper-trader': 'coins',
+  'streak-7': 'flame',
+  'exam-passed': 'trophy',
 };
 
 const play = (c: Parameters<typeof playQuery>[0]) => `${url('/quizzes/play')}${playQuery(c)}`;
@@ -162,12 +164,14 @@ export default function QuizHub({ names, topics, countries }: Props) {
       <div className="grid gap-4 lg:grid-cols-3">
         {/* Daily quiz */}
         <section className="card flex flex-col p-5" aria-labelledby={`${uid}-daily`}>
-          <h2 id={`${uid}-daily`} className="text-lg font-bold">
-            📅 {t('qh.daily.title')}
+          <h2 id={`${uid}-daily`} className="flex items-center gap-2 text-lg font-bold">
+            <Icon name="calendar" size={26} />
+            {t('qh.daily.title')}
           </h2>
           <p className="mt-1 text-sm text-muted">{t('qh.daily.lead')}</p>
-          <p className="mt-3 font-semibold" aria-live="polite">
-            🔥 {streak === 1 ? t('qh.daily.streakOne') : t('qh.daily.streak', { n: streak })}
+          <p className="mt-3 flex flex-wrap items-center gap-x-1.5 font-semibold" aria-live="polite">
+            <Icon name="flame" />
+            {streak === 1 ? t('qh.daily.streakOne') : t('qh.daily.streak', { n: streak })}
             {daily.best > 0 && <span className="ml-2 text-sm font-normal text-muted">{t('qh.daily.best', { n: daily.best })}</span>}
           </p>
           {doneToday && <p className="mt-1 text-sm text-muted">{t('qh.daily.done', { score: daily.lastScore ?? 0 })}</p>}
@@ -180,8 +184,9 @@ export default function QuizHub({ names, topics, countries }: Props) {
 
         {/* Final Exam */}
         <section className="card flex flex-col p-5" aria-labelledby={`${uid}-exam`}>
-          <h2 id={`${uid}-exam`} className="text-lg font-bold">
-            🏆 {t('qh.exam.title')}
+          <h2 id={`${uid}-exam`} className="flex items-center gap-2 text-lg font-bold">
+            <Icon name="trophy" size={26} />
+            {t('qh.exam.title')}
           </h2>
           <p className="mt-1 text-sm text-muted">{t('qh.exam.lead', { n: EXAM.questions, min: EXAM.minutes, pass: EXAM.passPercent })}</p>
           <p className="mt-1 text-xs text-muted">{t('qh.exam.note')}</p>
@@ -205,8 +210,9 @@ export default function QuizHub({ names, topics, countries }: Props) {
         {/* Review + weak spot */}
         <section className="card flex flex-col gap-4 p-5" aria-labelledby={`${uid}-review`}>
           <div>
-            <h2 id={`${uid}-review`} className="text-lg font-bold">
-              🔁 {t('qh.review.title')}
+            <h2 id={`${uid}-review`} className="flex items-center gap-2 text-lg font-bold">
+              <Icon name="repeat" size={26} />
+              {t('qh.review.title')}
             </h2>
             <p className="mt-1 text-sm text-muted">{t('qh.review.lead')}</p>
             <p className="mt-2 text-sm font-semibold">{due === 1 ? t('qh.review.dueOne') : due > 0 ? t('qh.review.due', { n: due }) : t('qh.review.none')}</p>
@@ -217,7 +223,10 @@ export default function QuizHub({ names, topics, countries }: Props) {
             )}
           </div>
           <div className="border-t border-border pt-4">
-            <h2 className="text-lg font-bold">🎯 {t('qh.weak.title')}</h2>
+            <h2 className="flex items-center gap-2 text-lg font-bold">
+              <Icon name="target" size={26} />
+              {t('qh.weak.title')}
+            </h2>
             <p className="mt-1 text-sm text-muted">{weak.length ? t('qh.weak.lead') : t('qh.weak.empty')}</p>
             {weak.length > 0 && (
               <>
@@ -236,8 +245,9 @@ export default function QuizHub({ names, topics, countries }: Props) {
       <div className="grid gap-4 lg:grid-cols-2">
         {/* Mega Quiz */}
         <section className="card p-5" aria-labelledby={`${uid}-mega`}>
-          <h2 id={`${uid}-mega`} className="text-lg font-bold">
-            🌐 {t('qh.mega.title')}
+          <h2 id={`${uid}-mega`} className="flex items-center gap-2 text-lg font-bold">
+            <Icon name="globe" size={26} />
+            {t('qh.mega.title')}
           </h2>
           <p className="mt-1 text-sm text-muted">{t('qh.mega.lead')}</p>
           {radioGroup('mega-n', t('qh.length'), megaN, setMegaN, [20, 50, 100].map((v) => ({ v, label: t('qh.questions', { n: v }) })))}
@@ -254,8 +264,9 @@ export default function QuizHub({ names, topics, countries }: Props) {
 
         {/* Custom builder */}
         <section className="card p-5" aria-labelledby={`${uid}-custom`}>
-          <h2 id={`${uid}-custom`} className="text-lg font-bold">
-            🛠️ {t('qh.custom.title')}
+          <h2 id={`${uid}-custom`} className="flex items-center gap-2 text-lg font-bold">
+            <Icon name="sliders" size={26} />
+            {t('qh.custom.title')}
           </h2>
           <p className="mt-1 text-sm text-muted">{t('qh.custom.lead')}</p>
           <fieldset className="mt-3">
@@ -322,12 +333,12 @@ export default function QuizHub({ names, topics, countries }: Props) {
             return (
               <li key={id} className={`flex items-start gap-3 rounded-lg border-2 p-3 ${earned ? 'border-link' : 'border-dashed border-border'}`}>
                 <span className={`text-2xl ${earned ? '' : 'opacity-30 grayscale'}`} aria-hidden="true">
-                  {BADGE_ICONS[id]}
+                  <Icon name={BADGE_ICONS[id] ?? 'medal'} size={30} strokeWidth={2.5} />
                 </span>
                 <span className="text-sm">
                   <span className="block font-semibold">
                     {t(`badge.${id}.name` as UiKey)}
-                    <span className="sr-only">{earned ? ' (earned)' : ' (not earned yet)'}</span>
+                    <span className="sr-only">{` (${t(earned ? 'qh.badges.earned' : 'qh.badges.notEarned')})`}</span>
                   </span>
                   <span className="block text-muted">{t(`badge.${id}.desc` as UiKey)}</span>
                   {b?.progress && !earned && (

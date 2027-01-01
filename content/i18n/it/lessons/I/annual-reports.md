@@ -62,7 +62,7 @@ I numeri di un rendiconto dipendono dai principi contabili usati:
 
 Le regole sono simili nello spirito ma differiscono nei dettagli, quindi la stessa azienda può mostrare numeri leggermente diversi secondo principi diversi. Quando confronti due società, verifica quali principi usano.
 
-> [!NOTE] Un cambiamento in arrivo nel 2027
+> [!NOTE] Un cambiamento dal 2027
 > Il nuovo principio dello IASB, l'**IFRS 18**, sostituisce lo IAS 1 per gli esercizi che iniziano il **1° gennaio 2027** o dopo. Aggiunge al conto economico due subtotali definiti, il **risultato operativo** e il **risultato prima degli oneri finanziari e delle imposte**, e impone alle società di spiegare gli «indicatori di performance definiti dal management» che usano nella comunicazione pubblica. Nell'UE un principio si applica una volta adottato dall'UE, quindi verifica nelle note quale versione applica la società.
 
 ## Bilancio consolidato o d'esercizio?

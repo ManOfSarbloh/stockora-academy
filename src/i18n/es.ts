@@ -1006,6 +1006,8 @@ export const es: Dictionary = {
   'qh.questions': "Preguntas: {n}",
   'qh.badges.title': "Tus insignias",
   'qh.badges.lead': "Las insignias se guardan solo en este navegador.",
+  'qh.badges.earned': "conseguida",
+  'qh.badges.notEarned': "aún no conseguida",
   'qh.badges.progress': "{done} de {total}",
   'qh.flashcards.title': "Tarjetas",
   'qh.flashcards.lead': "Repasa términos del glosario y datos clave.",

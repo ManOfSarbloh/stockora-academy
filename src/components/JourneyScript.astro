@@ -34,7 +34,7 @@
         here.classList.add('is-here');
         const label = here.querySelector<HTMLElement>('.here-label');
         if (label) {
-          label.textContent = `📍 ${(anyDone ? root.dataset.labelHere : root.dataset.labelStart) ?? ''}`;
+          label.textContent = (anyDone ? root.dataset.labelHere : root.dataset.labelStart) ?? '';
           label.hidden = false;
         }
       }

@@ -2,6 +2,7 @@
  * /quizzes/play: reads the quiz kind from the URL (?kind=mega&n=50 …), loads the question bank,
  * picks the questions and runs them in QuizRunner. Daily quiz and Final Exam save their extra state here.
  */
+import Icon from '@/components/art/Icon';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { t, type UiKey } from '@/i18n';
 import { url } from '@/lib/url';
@@ -111,8 +112,9 @@ export default function QuizPlayer({ names, hrefs, topics, countries, reportBase
             const d = completeDaily(loadDaily(), today, r.percent);
             saveDaily(d);
             return (
-              <p className="font-semibold">
-                🔥 {d.streak === 1 ? t('qh.daily.streakOne') : t('qh.daily.streak', { n: d.streak })} · {t('qh.daily.best', { n: d.best })}
+              <p className="flex flex-wrap items-center gap-x-1.5 font-semibold">
+                <Icon name="flame" />
+                {d.streak === 1 ? t('qh.daily.streakOne') : t('qh.daily.streak', { n: d.streak })} · {t('qh.daily.best', { n: d.best })}
               </p>
             );
           },
