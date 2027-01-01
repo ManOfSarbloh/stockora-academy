@@ -945,6 +945,16 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | Korea | No change found to the transaction tax: the National Assembly Budget Office's summary of the laws passed on 2 December 2026 does not mention it |
 | France | Text left as is. The 2027 budget and social security laws were passed on 18 December and the Constitutional Council ruled on both on 30 December (2026-919 DC, 2026-918 DC); neither decision mentions the flat tax on investment income or the share tax. The final text could not be read on an official site yet |
 
+## Interactive lesson page (2027-01-01)
+
+| Topic | Decision |
+|---|---|
+| Why | The second half of the design prototype the owner approved, for all 196 lessons in every language |
+| Chapter bar | Replaces the "On this page" list beside the text (desktop) and above it (phones). One segment per chapter under the header: it fills while the chapter is read, the current one opens to show its full name, a click jumps there. It stays in view, so the lesson no longer needs a second column |
+| Text | One centred column of 48rem, larger title, pictures up to 8rem wider than the text on large screens |
+| Next lesson | One large black panel with the title and summary; the red circle is the page's one red call to action. The previous lesson is a plain link below it |
+| Kept | "In 30 seconds", "Check yourself" (already five questions per lesson), notes, videos, sources, print view, the red reading line |
+
 ## Open items
 
 - January 2027: confirm in the published French budget and social security laws that the 31.4% levy and the 0.4% share tax are unchanged (see "New-year tax check").

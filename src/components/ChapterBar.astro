@@ -1,0 +1,139 @@
+---
+/**
+ * The lesson's chapters as a bar under the header: each segment fills while its chapter is read, the current
+ * one opens up to show its full name, and a click jumps to it. Replaces the "On this page" lists.
+ */
+import { t } from '@/i18n';
+
+interface Props {
+  chapters: { slug: string; text: string }[];
+}
+const { chapters } = Astro.props;
+---
+
+<nav class="chapters print-hide" aria-label={t('lesson.onThisPage')} data-chapters data-pagefind-ignore>
+  <ol class="container-page">
+    {
+      chapters.map((c) => (
+        <li>
+          <a href={`#${c.slug}`} data-chapter={c.slug} title={c.text}>
+            <span class="name">{c.text}</span>
+            <span class="fill" aria-hidden="true" />
+          </a>
+        </li>
+      ))
+    }
+  </ol>
+</nav>
+
+<script>
+  for (const bar of document.querySelectorAll<HTMLElement>('[data-chapters]')) {
+    const list = bar.querySelector('ol')!;
+    const links = [...bar.querySelectorAll<HTMLAnchorElement>('[data-chapter]')];
+    const heads = links.map((l) => document.getElementById(l.dataset.chapter!)!);
+    const article = document.querySelector<HTMLElement>('article.prose-stockora');
+    if (!article || heads.some((h) => !h)) continue;
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let current = -1;
+    let queued = false;
+    const update = () => {
+      queued = false;
+      // A chapter is being read while it crosses this line; the last one ends with the lesson text.
+      const line = 220;
+      const tops = heads.map((h) => h.getBoundingClientRect().top);
+      const ends = [...tops.slice(1), article.getBoundingClientRect().bottom];
+      let now = -1;
+      tops.forEach((top, i) => {
+        links[i].style.setProperty('--p', String(Math.max(0, Math.min(1, (line - top) / Math.max(1, ends[i] - top)))));
+        if (top <= line) now = i;
+      });
+      if (now === current) return;
+      current = now;
+      links.forEach((l, i) => (i === now ? l.setAttribute('aria-current', 'location') : l.removeAttribute('aria-current')));
+      // Only the bar itself scrolls sideways, never the page.
+      if (now >= 0) list.scrollTo({ left: links[now].parentElement!.offsetLeft - 16, behavior: smooth ? 'smooth' : 'auto' });
+    };
+    const queue = () => {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(update);
+    };
+    addEventListener('scroll', queue, { passive: true });
+    addEventListener('resize', queue);
+    update();
+  }
+</script>
+
+<style>
+  .chapters {
+    position: sticky;
+    top: 4rem;
+    z-index: 30;
+    /* The page head's fade reaches 20% into what follows (see band-hero); the bar starts below it, on plain page colour. */
+    margin-top: 2.2rem;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: saturate(1.6) blur(16px);
+    -webkit-backdrop-filter: saturate(1.6) blur(16px);
+  }
+  ol {
+    position: relative;
+    display: flex;
+    gap: 0.25rem;
+    padding-block: 0.5rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  li {
+    flex: 1 1 0;
+    min-width: 6.5rem;
+    transition: flex-grow 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  li:has([aria-current]) {
+    flex: 1.6 0 auto;
+  }
+  a {
+    display: block;
+    border-radius: 0.5rem;
+    padding: 0.35rem 0.5rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  a:hover,
+  a[aria-current] {
+    color: var(--text);
+  }
+  a:focus-visible {
+    outline-offset: -2px;
+  }
+  .name {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .fill {
+    display: block;
+    height: 3px;
+    margin-top: 0.35rem;
+    border-radius: 2px;
+    background: linear-gradient(var(--sky-accent), var(--sky-accent)) 0 0 / calc(var(--p, 0) * 100%) 100% no-repeat, var(--border);
+  }
+  @media (min-width: 640px) {
+    .chapters {
+      margin-top: 4rem;
+    }
+  }
+  /* On phones the current chapter takes the width it needs, and the next ones peek in from the right. */
+  @media (max-width: 639px) {
+    li:has([aria-current]) {
+      max-width: 75vw;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    li {
+      transition: none;
+    }
+  }
+</style>

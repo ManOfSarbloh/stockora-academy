@@ -667,11 +667,9 @@ html[data-read-width='narrow'] .prose {
 }
 /* Lessons: "In 30 seconds" box at the top (the lesson's key takeaways). */
 .lesson-brief {
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--teal);
-  border-radius: 0.875rem;
+  border-radius: 1.5rem;
   background: var(--surface-2);
-  padding: 1rem 1.25rem;
+  padding: 1.5rem 1.75rem;
 }
 .lesson-brief li {
   position: relative;
