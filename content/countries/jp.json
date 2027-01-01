@@ -67,17 +67,19 @@
     }
   ],
   "taxes": {
-    "asOf": "2026-10-16",
+    "asOf": "2026-12-31",
     "glance": "Residents: 20.315% on listed-share dividends and gains (15.315% national + 5% local); NISA accounts tax-free. Non-residents: 15.315% withholding on listed-share dividends (20.42% for 3%+ holders), reducible by treaty.",
     "items": [
       { "title": "Residents", "text": "Dividends on listed shares are taxed at 15.315% (income tax incl. reconstruction surtax) plus 5% local tax; gains on listed shares likewise." },
-      { "title": "NISA", "text": "Residents aged 18 or over can invest up to ¥1.2 million a year (tsumitate) and ¥2.4 million (growth) tax-free, with a lifetime limit of ¥18 million." },
+      { "title": "NISA", "text": "Adults resident in Japan can invest up to ¥1.2 million a year (tsumitate) and ¥2.4 million (growth) tax-free, with a lifetime limit of ¥18 million. Since January 2027 there is no minimum age: under-18s can have an account too, for tsumitate investments only, up to ¥600,000 a year and ¥6 million in total." },
       { "title": "Non-residents", "text": "Listed-share dividends paid to non-residents are generally subject to 15.315% withholding; 20.42% applies to holders of 3% or more. A tax treaty may reduce this." },
       { "title": "For an Austrian investor", "text": "An Austrian bank can credit foreign withholding tax up to 15% of the dividend against Austrian KESt (Category Q)." }
     ],
     "sources": [
       { "title": "No.1330 配当金を受け取ったとき (National Tax Agency, in Japanese)", "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1330.htm" },
       { "title": "No.1535 NISA制度 (National Tax Agency, in Japanese)", "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1535.htm" },
+      { "title": "Opening NISA accounts from January 2027: no minimum age (National Tax Agency, December 2026, PDF, in Japanese)", "url": "https://www.nta.go.jp/users/gensen/nisa/pdf/0026011-147-01.pdf" },
+      { "title": "NISA guideline with the limits for under-18s (Japan Securities Dealers Association, 17 June 2026, PDF, in Japanese)", "url": "https://www.jsda.or.jp/shijyo/seido/tax/files/nisaguideline_20260617.pdf" },
       { "title": "No.12006 Tax on the income of an individual non-resident (National Tax Agency)", "url": "https://www.nta.go.jp/english/taxes/individual/12006.htm" }
     ]
   },

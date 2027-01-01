@@ -50,11 +50,11 @@
     }
   ],
   "taxes": {
-    "glance": "Résidents : revenus de l'épargne (dividendes, plus-values) imposés de 19 % à 30 % (parts nationale et régionale de 9,5 % à 15 % chacune, barème 2025). Non-résidents sans établissement stable : 19 % sur les dividendes espagnols (ou le taux conventionnel). Taxe sur les transactions de 0,2 % sur les grandes actions espagnoles.",
+    "glance": "Résidents : revenus de l'épargne (dividendes, plus-values) imposés de 19 % à 30 % (parts nationale et régionale de 9,5 % à 15 % chacune, barème en vigueur depuis 2025). Non-résidents sans établissement stable : 19 % sur les dividendes espagnols (ou le taux conventionnel). Taxe sur les transactions de 0,2 % sur les grandes actions espagnoles.",
     "items": [
       {
         "title": "Résidents : revenus de l'épargne",
-        "text": "Les dividendes et les plus-values forment la base imposable de l'épargne, imposée de manière progressive. En 2025, la part nationale va de 9,5 % à 15 % et la part régionale aussi de 9,5 % à 15 %, soit 19 % à 30 % au total."
+        "text": "Les dividendes et les plus-values forment la base imposable de l'épargne, imposée de manière progressive. Depuis 2025, la part nationale va de 9,5 % à 15 % et la part régionale aussi de 9,5 % à 15 %, soit 19 % à 30 % au total."
       },
       {
         "title": "Dividendes des non-résidents",

@@ -50,9 +50,9 @@
     }
   ],
   "taxes": {
-    "glance": "Ansässige: Spareinkünfte (Dividenden, Gewinne) mit 19 % bis 30 % besteuert (staatlicher und regionaler Teil von je 9,5 %–15 %, Tarif 2025). Nicht Ansässige ohne Betriebsstätte: 19 % auf spanische Dividenden (oder der Satz laut Abkommen). 0,2 % Transaktionssteuer auf große spanische Aktien.",
+    "glance": "Ansässige: Spareinkünfte (Dividenden, Gewinne) mit 19 % bis 30 % besteuert (staatlicher und regionaler Teil von je 9,5 %–15 %, Tarif seit 2025). Nicht Ansässige ohne Betriebsstätte: 19 % auf spanische Dividenden (oder der Satz laut Abkommen). 0,2 % Transaktionssteuer auf große spanische Aktien.",
     "items": [
-      { "title": "Ansässige: Spareinkünfte", "text": "Dividenden und Kursgewinne bilden die Bemessungsgrundlage für Spareinkünfte und werden progressiv besteuert. 2025 reicht der staatliche Teil von 9,5 % bis 15 % und der regionale Teil ebenfalls von 9,5 % bis 15 %, insgesamt also 19 % bis 30 %." },
+      { "title": "Ansässige: Spareinkünfte", "text": "Dividenden und Kursgewinne bilden die Bemessungsgrundlage für Spareinkünfte und werden progressiv besteuert. Seit 2025 reicht der staatliche Teil von 9,5 % bis 15 % und der regionale Teil ebenfalls von 9,5 % bis 15 %, insgesamt also 19 % bis 30 %." },
       { "title": "Dividenden für nicht Ansässige", "text": "Nicht Ansässige ohne Betriebsstätte in Spanien zahlen 19 % auf spanische Dividenden; ein Doppelbesteuerungsabkommen kann eine niedrigere Grenze festlegen." },
       { "title": "Für österreichische Anleger", "text": "Eine österreichische Bank kann ausländische Quellensteuer bis zu 15 % der Dividende auf die österreichische KESt anrechnen (Kategorie Q); eine höhere spanische Quellensteuer musst du in Spanien zurückfordern." },
       { "title": "Transaktionssteuer", "text": "0,2 % auf den Kauf von Aktien großer spanischer Unternehmen (siehe Marktregeln oben)." }

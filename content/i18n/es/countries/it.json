@@ -42,7 +42,7 @@
   "rules": [
     {
       "title": "Impuesto sobre transacciones financieras",
-      "text": "Las transmisiones de acciones de sociedades italianas tributan al 0,4 % del valor desde el 1 de enero de 2026 (0,2 % hasta finales de 2025). El tipo se reduce a la mitad en las operaciones en mercados regulados o sistemas multilaterales de negociación, así que las compras en bolsa cuestan un 0,2 %. Están exentas las acciones de sociedades con un valor de mercado medio inferior a 500 millones de euros (en el noviembre anterior)."
+      "text": "Las transmisiones de acciones de sociedades italianas tributan al 0,8 % del valor desde el 1 de enero de 2027 (0,4 % en 2026, 0,2 % hasta finales de 2025); el Parlamento aprobó la subida con la ley de presupuestos de 2027 el 29 de diciembre de 2026. El tipo se reduce a la mitad en las operaciones en mercados regulados o sistemas multilaterales de negociación, así que las compras en bolsa cuestan un 0,4 % desde 2027 (0,2 % en 2026). Están exentas las acciones de sociedades con un valor de mercado medio inferior a 500 millones de euros (en el noviembre anterior)."
     },
     {
       "title": "Ventas en corto (normas de la UE)",
@@ -50,7 +50,7 @@
     }
   ],
   "taxes": {
-    "glance": "Residentes: impuesto sustitutivo del 26 % sobre la mayoría de las ganancias con instrumentos financieros. No residentes: Italia retiene impuesto sobre los dividendos; el pagador puede aplicar directamente el tipo del convenio, o se puede pedir la devolución en un plazo de 48 meses. Impuesto sobre transacciones del 0,2 % en las compras en bolsa de las sociedades italianas más grandes (2026).",
+    "glance": "Residentes: impuesto sustitutivo del 26 % sobre la mayoría de las ganancias con instrumentos financieros. No residentes: Italia retiene impuesto sobre los dividendos; el pagador puede aplicar directamente el tipo del convenio, o se puede pedir la devolución en un plazo de 48 meses. Impuesto sobre transacciones del 0,4 % en las compras en bolsa de las sociedades italianas más grandes desde 2027 (0,2 % en 2026).",
     "items": [
       {
         "title": "Ganancias de capital (residentes)",
@@ -66,7 +66,7 @@
       },
       {
         "title": "Impuesto sobre transacciones",
-        "text": "Ver las normas del mercado más arriba: 0,4 %, o 0,2 % en las operaciones en mercados regulados, desde 2026."
+        "text": "Ver las normas del mercado más arriba: desde 2027, 0,8 %, o 0,4 % en las operaciones en mercados regulados (en 2026, 0,4 % y 0,2 %)."
       }
     ]
   },
@@ -80,6 +80,9 @@
     },
     {
       "text": "Italia duplica su impuesto sobre transacciones financieras con acciones, al 0,4 % (0,2 % en mercados regulados), desde el 1 de enero."
+    },
+    {
+      "text": "El impuesto sobre transacciones se duplica otra vez, al 0,8 % (0,4 % en mercados regulados), desde el 1 de enero."
     }
   ],
   "funFacts": [

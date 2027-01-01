@@ -42,7 +42,7 @@
   "rules": [
     {
       "title": "Taxe sur les transactions financières",
-      "text": "Les transferts d'actions de sociétés italiennes sont taxés à 0,4 % de leur valeur depuis le 1er janvier 2026 (0,2 % jusqu'à fin 2025). Le taux est réduit de moitié pour les transactions sur les marchés réglementés ou les systèmes multilatéraux de négociation : un achat en bourse coûte donc 0,2 %. Les actions des sociétés dont la valeur de marché moyenne (en novembre de l'année précédente) est inférieure à 500 millions d'euros en sont exonérées."
+      "text": "Les transferts d'actions de sociétés italiennes sont taxés à 0,8 % de leur valeur à partir du 1er janvier 2027 (0,4 % en 2026, 0,2 % jusqu'à fin 2025) ; le Parlement a voté la hausse avec la loi de budget 2027 le 29 décembre 2026. Le taux est réduit de moitié pour les transactions sur les marchés réglementés ou les systèmes multilatéraux de négociation : un achat en bourse coûte donc 0,4 % à partir de 2027 (0,2 % en 2026). Les actions des sociétés dont la valeur de marché moyenne (en novembre de l'année précédente) est inférieure à 500 millions d'euros en sont exonérées."
     },
     {
       "title": "Vente à découvert (règles de l'UE)",
@@ -50,7 +50,7 @@
     }
   ],
   "taxes": {
-    "glance": "Résidents : impôt de substitution de 26 % sur la plupart des plus-values sur instruments financiers. Non-résidents : impôt italien retenu sur les dividendes ; le taux conventionnel peut être appliqué directement par le payeur, ou un remboursement demandé dans les 48 mois. Taxe sur les transactions de 0,2 % sur les achats en bourse d'actions de grandes sociétés italiennes (2026).",
+    "glance": "Résidents : impôt de substitution de 26 % sur la plupart des plus-values sur instruments financiers. Non-résidents : impôt italien retenu sur les dividendes ; le taux conventionnel peut être appliqué directement par le payeur, ou un remboursement demandé dans les 48 mois. Taxe sur les transactions de 0,4 % sur les achats en bourse d'actions de grandes sociétés italiennes à partir de 2027 (0,2 % en 2026).",
     "items": [
       {
         "title": "Plus-values (résidents)",
@@ -66,7 +66,7 @@
       },
       {
         "title": "Taxe sur les transactions",
-        "text": "Voir les règles de marché ci-dessus : 0,4 %, ou 0,2 % pour les transactions sur les marchés réglementés, depuis 2026."
+        "text": "Voir les règles de marché ci-dessus : à partir de 2027, 0,8 %, ou 0,4 % pour les transactions sur les marchés réglementés (en 2026, 0,4 % et 0,2 %)."
       }
     ]
   },
@@ -80,6 +80,9 @@
     },
     {
       "text": "L'Italie double sa taxe sur les transactions financières sur actions, à 0,4 % (0,2 % sur les marchés réglementés), à partir du 1er janvier."
+    },
+    {
+      "text": "La taxe sur les transactions double à nouveau, à 0,8 % (0,4 % sur les marchés réglementés), à partir du 1er janvier."
     }
   ],
   "funFacts": [

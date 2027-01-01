@@ -103,7 +103,7 @@
     }
   ],
   "taxes": {
-    "asOf": "2026-10-16",
+    "asOf": "2026-12-31",
     "glance": "Securities transaction tax on share sales from January 2026: KOSPI 0.05% plus 0.15% special rural development tax (0.20% in total); KOSDAQ 0.20%. Dividends paid to non-residents have Korean tax withheld; a reduced treaty rate requires an application.",
     "items": [
       {

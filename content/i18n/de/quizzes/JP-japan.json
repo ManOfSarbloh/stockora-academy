@@ -6,7 +6,7 @@
   "JP-005": {"question": "Welchen Basiswert und welches Datum verwendet der TOPIX?", "explanation": "Nach streubesitzbereinigter Marktkapitalisierung gewichtet, Basis 100 am 4. Jänner 1968.", "options": ["100 Punkte am 4. Jänner 1968", "1.000 Punkte am 4. Jänner 1968", "100 Punkte im Jahr 1989", "10.000 Punkte im Jahr 2000"]},
   "JP-006": {"question": "Welcher Abwicklungszyklus gilt für japanische Aktien?", "explanation": "Zwei Geschäftstage nach dem Handelstag."},
   "JP-007": {"question": "Wie hoch ist der gesamte Steuersatz für in Japan Ansässige auf Dividenden börsennotierter Aktien (national plus lokal), in Prozent?", "explanation": "15,315 % + 5 % lokale Steuer."},
-  "JP-008": {"question": "Wie hoch ist die lebenslange steuerfreie Bestandsgrenze im aktuellen NISA, in Millionen Yen?", "explanation": "18 Mio. ¥ (davon bis zu 12 Mio. ¥ im Wachstumsteil)."},
+  "JP-008": {"question": "Wie hoch ist die lebenslange steuerfreie Bestandsgrenze für Erwachsene im japanischen NISA, in Millionen Yen?", "explanation": "18 Mio. ¥ (davon bis zu 12 Mio. ¥ im Wachstumsteil). Für unter 18-Jährige, die seit Jänner 2027 ein Konto haben können, sind es 6 Mio. ¥."},
   "JP-009": {"question": "Mit welchem Satz wird auf Dividenden börsennotierter Aktien an nicht Ansässige (mit unter 3 %) in der Regel Quellensteuer einbehalten?", "explanation": "15,315 %; 20,42 % für Inhaber von 3 % oder mehr; Abkommen können das senken."},
   "JP-010": {"question": "In welchem Jahr schloss der Nikkei 225 erstmals wieder über seinem Rekordhoch von 1989?", "explanation": "Am 22. Februar 2024."}
 }

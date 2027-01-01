@@ -61,7 +61,7 @@
     "glance": "Ansässige: 20,315 % auf Dividenden und Gewinne aus börsennotierten Aktien (15,315 % national + 5 % lokal); NISA-Konten steuerfrei. Nicht Ansässige: 15,315 % Quellensteuer auf Dividenden börsennotierter Aktien (20,42 % ab 3 % Beteiligung), nach Abkommen reduzierbar.",
     "items": [
       { "title": "Ansässige", "text": "Dividenden aus börsennotierten Aktien werden mit 15,315 % (Einkommensteuer einschließlich Wiederaufbauzuschlag) plus 5 % lokaler Steuer besteuert; Gewinne aus börsennotierten Aktien ebenso." },
-      { "title": "NISA", "text": "Ansässige ab 18 Jahren können steuerfrei bis 1,2 Mio. ¥ im Jahr (tsumitate) und 2,4 Mio. ¥ (Wachstum) anlegen, mit einer Lebensgrenze von 18 Mio. ¥." },
+      { "title": "NISA", "text": "Ansässige Erwachsene können steuerfrei bis 1,2 Mio. ¥ im Jahr (tsumitate) und 2,4 Mio. ¥ (Wachstum) anlegen, mit einer Lebensgrenze von 18 Mio. ¥. Seit Jänner 2027 gibt es kein Mindestalter mehr: Auch unter 18-Jährige können ein Konto haben, nur für tsumitate-Anlagen, bis 600.000 ¥ im Jahr und insgesamt 6 Mio. ¥." },
       { "title": "Nicht Ansässige", "text": "Dividenden aus börsennotierten Aktien an nicht Ansässige unterliegen in der Regel 15,315 % Quellensteuer; für Inhaber von 3 % oder mehr gelten 20,42 %. Ein Doppelbesteuerungsabkommen kann das reduzieren." },
       { "title": "Für österreichische Anleger", "text": "Eine österreichische Bank kann ausländische Quellensteuer bis zu 15 % der Dividende auf die österreichische KESt anrechnen (Kategorie Q)." }
     ]

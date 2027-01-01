@@ -67,9 +67,9 @@
   "rules": [
     {
       "title": "Financial transaction tax",
-      "text": "Transfers of shares of Italian companies are taxed at 0.4% of the value since 1 January 2026 (0.2% until the end of 2025). The rate is halved for trades on regulated markets or multilateral trading facilities, so exchange purchases cost 0.2%. Shares of companies with an average market value below €500 million (in the previous November) are exempt.",
+      "text": "Transfers of shares of Italian companies are taxed at 0.8% of the value from 1 January 2027 (0.4% in 2026, 0.2% until the end of 2025); parliament passed the increase with the 2027 budget law on 29 December 2026. The rate is halved for trades on regulated markets or multilateral trading facilities, so exchange purchases cost 0.4% from 2027 (0.2% in 2026). Shares of companies with an average market value below €500 million (in the previous November) are exempt.",
       "source": {
-        "title": "Imposta sulle transazioni finanziarie: che cos'è (Agenzia delle Entrate, updated 17 March 2026, in Italian)",
+        "title": "Imposta sulle transazioni finanziarie: che cos'è (Agenzia delle Entrate, updated 17 December 2026, in Italian)",
         "url": "https://www.agenziaentrate.gov.it/portale/schede/pagamenti/imposta-sulle-transazioni-finanziarie/infogen-imposta-transazioni-finanziarie"
       }
     },
@@ -83,8 +83,8 @@
     }
   ],
   "taxes": {
-    "asOf": "2026-10-16",
-    "glance": "Residents: 26% substitute tax on most capital gains on financial instruments. Non-residents: Italian tax withheld on dividends; treaty rate can be applied directly by the payer or refunds claimed within 48 months. FTT 0.2% on exchange purchases of larger Italian companies (2026).",
+    "asOf": "2026-12-31",
+    "glance": "Residents: 26% substitute tax on most capital gains on financial instruments. Non-residents: Italian tax withheld on dividends; treaty rate can be applied directly by the payer or refunds claimed within 48 months. FTT 0.4% on exchange purchases of larger Italian companies from 2027 (0.2% in 2026).",
     "items": [
       {
         "title": "Capital gains (residents)",
@@ -100,10 +100,14 @@
       },
       {
         "title": "Transaction tax",
-        "text": "See market rules above: 0.4%, or 0.2% for trades on regulated markets, since 2026."
+        "text": "See market rules above: from 2027 0.8%, or 0.4% for trades on regulated markets (in 2026 0.4% and 0.2%)."
       }
     ],
     "sources": [
+      {
+        "title": "Legge di bilancio 2027, dossier of 23 December 2026, Article 1(68): FTT rates (Camera dei deputati, PDF, in Italian)",
+        "url": "https://documenti.camera.it/leg19/dossier/pdf/ID0016hvol1.pdf"
+      },
       {
         "title": "Plusvalenze di natura finanziaria (Agenzia delle Entrate, dichiarazione precompilata, in Italian)",
         "url": "https://infoprecompilata.agenziaentrate.gov.it/portale/semplificata-mod-plusvalenze-natura-finanziaria"
@@ -142,6 +146,10 @@
     {
       "year": "2026",
       "text": "Italy doubles its financial transaction tax on shares, to 0.4% (0.2% on regulated markets), from 1 January."
+    },
+    {
+      "year": "2027",
+      "text": "The transaction tax doubles again, to 0.8% (0.4% on regulated markets), from 1 January."
     }
   ],
   "funFacts": [

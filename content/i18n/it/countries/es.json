@@ -50,11 +50,11 @@
     }
   ],
   "taxes": {
-    "glance": "Residenti: redditi da risparmio (dividendi, plusvalenze) tassati dal 19% al 30% (quota statale e regionale dal 9,5% al 15% ciascuna, scaglioni 2025). Non residenti senza stabile organizzazione: 19% sui dividendi spagnoli (o l'aliquota della convenzione). Imposta sulle transazioni dello 0,2% sulle grandi azioni spagnole.",
+    "glance": "Residenti: redditi da risparmio (dividendi, plusvalenze) tassati dal 19% al 30% (quota statale e regionale dal 9,5% al 15% ciascuna, scaglioni in vigore dal 2025). Non residenti senza stabile organizzazione: 19% sui dividendi spagnoli (o l'aliquota della convenzione). Imposta sulle transazioni dello 0,2% sulle grandi azioni spagnole.",
     "items": [
       {
         "title": "Residenti: redditi da risparmio",
-        "text": "Dividendi e plusvalenze formano la base imponibile del risparmio, tassata in modo progressivo. Nel 2025 la quota statale va dal 9,5% al 15% e anche quella regionale dal 9,5% al 15%, quindi dal 19% al 30% in totale."
+        "text": "Dividendi e plusvalenze formano la base imponibile del risparmio, tassata in modo progressivo. Dal 2025 la quota statale va dal 9,5% al 15% e anche quella regionale dal 9,5% al 15%, quindi dal 19% al 30% in totale."
       },
       {
         "title": "Dividendi per i non residenti",

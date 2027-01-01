@@ -82,12 +82,12 @@
     }
   ],
   "taxes": {
-    "asOf": "2026-10-16",
-    "glance": "Residents: savings income (dividends, gains) taxed at 19% to 30% (state and regional parts of 9.5%–15% each, 2025 scale). Non-residents without a permanent establishment: 19% on Spanish dividends (or the treaty rate). 0.2% transaction tax on large Spanish shares.",
+    "asOf": "2026-12-31",
+    "glance": "Residents: savings income (dividends, gains) taxed at 19% to 30% (state and regional parts of 9.5%–15% each, scale in force since 2025). Non-residents without a permanent establishment: 19% on Spanish dividends (or the treaty rate). 0.2% transaction tax on large Spanish shares.",
     "items": [
       {
         "title": "Residents: savings income",
-        "text": "Dividends and capital gains form the savings tax base, taxed progressively. In 2025 the state part ranges from 9.5% to 15% and the regional part also from 9.5% to 15%, so 19% to 30% in total."
+        "text": "Dividends and capital gains form the savings tax base, taxed progressively. Since 2025 the state part ranges from 9.5% to 15% and the regional part also from 9.5% to 15%, so 19% to 30% in total."
       },
       {
         "title": "Dividends for non-residents",
@@ -103,6 +103,10 @@
       }
     ],
     "sources": [
+      {
+        "title": "Ley 35/2006 del IRPF, artículos 66 y 76, consolidated text (BOE, in Spanish)",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
+      },
       {
         "title": "Gravamen estatal de la base liquidable del ahorro, Renta 2025 (Agencia Tributaria, in Spanish)",
         "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c15-calculo-impuesto-determinacion-cuotas-integras/gravamen-base-liquidable-ahorro/gravamen-estatal.html"

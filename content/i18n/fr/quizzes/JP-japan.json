@@ -6,7 +6,7 @@
   "JP-005": {"question":"Quelle valeur et quelle date de base le TOPIX utilise-t-il ?","explanation":"Pondéré selon la capitalisation boursière du flottant, base de 100 au 4 janvier 1968.","options":["100 points au 4 janvier 1968","1 000 points au 4 janvier 1968","100 points en 1989","10 000 points en 2000"]},
   "JP-006": {"question":"Quel est le cycle de règlement des actions japonaises ?","explanation":"Deux jours ouvrables après la date de transaction."},
   "JP-007": {"question":"Quel est le taux d'imposition total des résidents japonais sur les dividendes d'actions cotées (national plus local), en pourcentage ?","explanation":"15,315 % + 5 % d'impôt local."},
-  "JP-008": {"question":"Quel est le plafond de détention exonérée à vie dans le NISA actuel, en millions de yens ?","explanation":"18 millions de yens (dont jusqu'à 12 millions dans la partie croissance)."},
+  "JP-008": {"question":"Quel est le plafond de détention exonérée à vie pour les adultes dans le NISA japonais, en millions de yens ?","explanation":"18 millions de yens (dont jusqu'à 12 millions dans la partie croissance). Pour les moins de 18 ans, qui peuvent avoir un compte depuis janvier 2027, il est de 6 millions de yens."},
   "JP-009": {"question":"À quel taux sont généralement retenus les dividendes d'actions cotées versés aux non-résidents (détenant moins de 3 %) ?","explanation":"15,315 % ; 20,42 % pour les détenteurs de 3 % ou plus ; les conventions peuvent le réduire."},
   "JP-010": {"question":"En quelle année le Nikkei 225 a-t-il de nouveau clôturé pour la première fois au-dessus de son record de 1989 ?","explanation":"Le 22 février 2024."}
 }

@@ -140,16 +140,16 @@
     "topic": "country",
     "difficulty": "intermediate",
     "type": "number",
-    "question": "What is the lifetime tax-free holding limit in the current NISA, in million yen?",
+    "question": "What is the lifetime tax-free holding limit for adults in Japan's NISA, in million yen?",
     "answerNumber": 18,
     "tolerance": 0,
     "unit": "¥ million",
-    "explanation": "¥18 million (of which up to ¥12 million in the growth part).",
+    "explanation": "¥18 million (of which up to ¥12 million in the growth part). For under-18s, who can have an account since January 2027, it is ¥6 million.",
     "lessonLink": "/world/jp",
     "sources": [
       "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1535.htm"
     ],
-    "lastReviewed": "2026-10"
+    "lastReviewed": "2026-12"
   },
   {
     "id": "JP-009",

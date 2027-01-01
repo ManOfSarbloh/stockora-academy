@@ -42,7 +42,7 @@
   "rules": [
     {
       "title": "Imposta sulle transazioni finanziarie",
-      "text": "I trasferimenti di azioni di società italiane sono tassati allo 0,4% del valore dal 1° gennaio 2026 (0,2% fino alla fine del 2025). L'aliquota è dimezzata per le operazioni su mercati regolamentati o sistemi multilaterali di negoziazione, quindi gli acquisti in Borsa costano lo 0,2%. Sono esenti le azioni di società con una capitalizzazione media inferiore a 500 milioni di euro (nel novembre precedente)."
+      "text": "I trasferimenti di azioni di società italiane sono tassati allo 0,8% del valore dal 1° gennaio 2027 (0,4% nel 2026, 0,2% fino alla fine del 2025); il Parlamento ha approvato l'aumento con la legge di bilancio 2027 il 29 dicembre 2026. L'aliquota è dimezzata per le operazioni su mercati regolamentati o sistemi multilaterali di negoziazione, quindi gli acquisti in Borsa costano lo 0,4% dal 2027 (0,2% nel 2026). Sono esenti le azioni di società con una capitalizzazione media inferiore a 500 milioni di euro (nel novembre precedente)."
     },
     {
       "title": "Vendite allo scoperto (regole UE)",
@@ -50,7 +50,7 @@
     }
   ],
   "taxes": {
-    "glance": "Residenti: imposta sostitutiva del 26% sulla maggior parte delle plusvalenze su strumenti finanziari. Non residenti: imposta italiana trattenuta sui dividendi; l'aliquota della convenzione può essere applicata direttamente dal sostituto d'imposta, oppure si chiede il rimborso entro 48 mesi. Imposta sulle transazioni dello 0,2% sugli acquisti in Borsa di società italiane più grandi (2026).",
+    "glance": "Residenti: imposta sostitutiva del 26% sulla maggior parte delle plusvalenze su strumenti finanziari. Non residenti: imposta italiana trattenuta sui dividendi; l'aliquota della convenzione può essere applicata direttamente dal sostituto d'imposta, oppure si chiede il rimborso entro 48 mesi. Imposta sulle transazioni dello 0,4% sugli acquisti in Borsa di società italiane più grandi dal 2027 (0,2% nel 2026).",
     "items": [
       {
         "title": "Plusvalenze (residenti)",
@@ -66,7 +66,7 @@
       },
       {
         "title": "Imposta sulle transazioni",
-        "text": "Vedi le regole di mercato sopra: 0,4%, o 0,2% per le operazioni su mercati regolamentati, dal 2026."
+        "text": "Vedi le regole di mercato sopra: dal 2027 0,8%, o 0,4% per le operazioni su mercati regolamentati (nel 2026 0,4% e 0,2%)."
       }
     ]
   },
@@ -80,6 +80,9 @@
     },
     {
       "text": "Dal 1° gennaio l'Italia raddoppia l'imposta sulle transazioni finanziarie sulle azioni, portandola allo 0,4% (0,2% sui mercati regolamentati)."
+    },
+    {
+      "text": "Dal 1° gennaio l'imposta sulle transazioni raddoppia di nuovo, allo 0,8% (0,4% sui mercati regolamentati)."
     }
   ],
   "funFacts": [

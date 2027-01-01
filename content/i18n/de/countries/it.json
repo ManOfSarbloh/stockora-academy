@@ -42,7 +42,7 @@
   "rules": [
     {
       "title": "Finanztransaktionssteuer",
-      "text": "Übertragungen von Aktien italienischer Unternehmen werden seit 1. Jänner 2026 mit 0,4 % des Werts besteuert (bis Ende 2025 0,2 %). Für Geschäfte an geregelten Märkten oder multilateralen Handelssystemen halbiert sich der Satz, Käufe an der Börse kosten also 0,2 %. Aktien von Unternehmen mit einem durchschnittlichen Marktwert unter 500 Mio. € (im vorangegangenen November) sind ausgenommen."
+      "text": "Übertragungen von Aktien italienischer Unternehmen werden ab 1. Jänner 2027 mit 0,8 % des Werts besteuert (2026 0,4 %, bis Ende 2025 0,2 %); das Parlament beschloss die Erhöhung mit dem Budgetgesetz 2027 am 29. Dezember 2026. Für Geschäfte an geregelten Märkten oder multilateralen Handelssystemen halbiert sich der Satz, Käufe an der Börse kosten also ab 2027 0,4 % (2026 0,2 %). Aktien von Unternehmen mit einem durchschnittlichen Marktwert unter 500 Mio. € (im vorangegangenen November) sind ausgenommen."
     },
     {
       "title": "Leerverkäufe (EU-Regeln)",
@@ -50,12 +50,12 @@
     }
   ],
   "taxes": {
-    "glance": "Ansässige: 26 % Ersatzsteuer auf die meisten Kursgewinne aus Finanzinstrumenten. Nicht Ansässige: Italien behält Steuer auf Dividenden ein; der Satz laut Abkommen kann direkt von der Zahlstelle angewendet oder innerhalb von 48 Monaten zurückgefordert werden. FTT 0,2 % auf Börsenkäufe größerer italienischer Unternehmen (2026).",
+    "glance": "Ansässige: 26 % Ersatzsteuer auf die meisten Kursgewinne aus Finanzinstrumenten. Nicht Ansässige: Italien behält Steuer auf Dividenden ein; der Satz laut Abkommen kann direkt von der Zahlstelle angewendet oder innerhalb von 48 Monaten zurückgefordert werden. FTT ab 2027 0,4 % auf Börsenkäufe größerer italienischer Unternehmen (2026 0,2 %).",
     "items": [
       { "title": "Kursgewinne (Ansässige)", "text": "Gewinne aus Finanzinstrumenten unterliegen in der Regel einer Ersatzsteuer von 26 %; für manche Kategorien gilt ein Satz von 20 %." },
       { "title": "Dividenden für ausländische Anleger", "text": "Italien behält auf Dividenden an nicht Ansässige Steuer ein. Ein nicht Ansässiger kann die italienische Abzugsstelle bitten, den Satz des Doppelbesteuerungsabkommens direkt anzuwenden, oder den Überschuss innerhalb von 48 Monaten bei der Agenzia delle Entrate (Centro Operativo di Pescara) zurückfordern." },
       { "title": "Für österreichische Anleger", "text": "Eine österreichische Bank kann ausländische Quellensteuer bis zu 15 % der Dividende auf die österreichische KESt anrechnen (Kategorie Q); eine höhere italienische Quellensteuer musst du in Italien zurückfordern." },
-      { "title": "Transaktionssteuer", "text": "Siehe Marktregeln oben: seit 2026 0,4 %, oder 0,2 % für Geschäfte an geregelten Märkten." }
+      { "title": "Transaktionssteuer", "text": "Siehe Marktregeln oben: ab 2027 0,8 %, oder 0,4 % für Geschäfte an geregelten Märkten (2026 0,4 % und 0,2 %)." }
     ]
   },
   "access": [
@@ -64,7 +64,8 @@
   ],
   "history": [
     { "text": "Ein Dekret des Vizekönigs Eugène Napoléon vom 16. Jänner gründet die Mailänder Warenbörse; ein zweites Dekret vom 6. Februar legt ihre ersten Regeln fest." },
-    { "text": "Italien verdoppelt ab 1. Jänner seine Finanztransaktionssteuer auf Aktien auf 0,4 % (0,2 % an geregelten Märkten)." }
+    { "text": "Italien verdoppelt ab 1. Jänner seine Finanztransaktionssteuer auf Aktien auf 0,4 % (0,2 % an geregelten Märkten)." },
+    { "text": "Die Transaktionssteuer verdoppelt sich ab 1. Jänner erneut, auf 0,8 % (0,4 % an geregelten Märkten)." }
   ],
   "funFacts": [
     "Laut Borsa Italiana wollten die französischen Behörden die Mailänder Börse unter anderem als organisierten Markt für den Verkauf von Staatsschulden, in Konkurrenz zu London."

@@ -6,7 +6,7 @@
   "JP-005": {"question": "¿Qué valor y fecha base usa TOPIX?", "explanation": "Ponderado por capitalización del capital flotante, base de 100 el 4 de enero de 1968.", "options": ["100 puntos el 4 de enero de 1968", "1.000 puntos el 4 de enero de 1968", "100 puntos en 1989", "10.000 puntos en 2000"]},
   "JP-006": {"question": "¿Cuál es el ciclo de liquidación de las acciones japonesas?", "explanation": "Dos días hábiles después de la fecha de la operación."},
   "JP-007": {"question": "¿Cuál es el tipo total para los residentes en Japón sobre los dividendos de acciones cotizadas (nacional más local), en porcentaje?", "explanation": "15,315 % + 5 % de impuesto local."},
-  "JP-008": {"question": "¿Cuál es el límite de por vida exento de la NISA actual, en millones de yenes?", "explanation": "18 millones de ¥ (de ellos, hasta 12 millones de ¥ en la parte de crecimiento)."},
+  "JP-008": {"question": "¿Cuál es el límite de por vida exento para adultos en la NISA de Japón, en millones de yenes?", "explanation": "18 millones de ¥ (de ellos, hasta 12 millones de ¥ en la parte de crecimiento). Para los menores de 18 años, que pueden tener una cuenta desde enero de 2027, son 6 millones de ¥."},
   "JP-009": {"question": "¿A qué tipo se retienen en general los dividendos de acciones cotizadas pagados a no residentes (con menos del 3 %)?", "explanation": "15,315 %; 20,42 % para quien tenga el 3 % o más; los convenios pueden reducirlo."},
   "JP-010": {"question": "¿En qué año volvió a cerrar por primera vez el Nikkei 225 por encima de su récord de 1989?", "explanation": "El 22 de febrero de 2024."}
 }

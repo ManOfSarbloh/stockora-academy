@@ -935,9 +935,20 @@ A review of the site against Austrian and EU law found no clear violations; thes
 | NSE's address | NSE moved from nseindia.com to nseindia.in (the old address redirects there); all links updated |
 | Complete | Every exchange on Trading Times now has its 2027 holidays |
 
+## New-year tax check (2026-12-31)
+
+| Topic | Decision |
+|---|---|
+| Italy | The transaction tax doubles again from 1 January 2027: 0.8%, or 0.4% on regulated markets (Article 1(68) of the 2027 budget law, passed by the Senate on 29 December 2026). Read in the parliament's dossier of 23 December on the text that was passed unchanged, which also confirms that the rate is still halved on exchanges. Country page, quizzes IT-005/006 and all translations |
+| Japan | Correction to the check of 22 November, which called the NISA for under-18s only planned: the law was already passed (fiscal 2026 tax reform). The National Tax Agency confirms that the minimum age is gone from January 2027; the limits (¥600,000 a year, ¥6 million in total, tsumitate part only) are from the JSDA guideline of 17 June 2026. Country page, quiz JP-008, account-types lesson |
+| Spain | No change: the savings scale of 9.5%–15% (state and regional) is in the law without an end date (Ley 35/2006, Articles 66 and 76, consolidated text); "2025" became "since 2025" |
+| Korea | No change found to the transaction tax: the National Assembly Budget Office's summary of the laws passed on 2 December 2026 does not mention it |
+| France | Text left as is. The 2027 budget and social security laws were passed on 18 December and the Constitutional Council ruled on both on 30 December (2026-919 DC, 2026-918 DC); neither decision mentions the flat tax on investment income or the share tax. The final text could not be read on an official site yet |
+
 ## Open items
 
-- January 2027: re-check budget-law changes that were not final on 2026-11-22 (France, Italy, Spain, Korea 2027 tax rules; Japan's NISA for minors); and the times of NSE's 2027 Muhurat session on 29 October (by circular, usually in October).
+- January 2027: confirm in the published French budget and social security laws that the 31.4% levy and the 0.4% share tax are unchanged (see "New-year tax check").
+- October 2027: times of NSE's Muhurat session on 29 October (by circular).
 - Owner to check domains, handles and trademarks (brief §0.1).
 - Russian: translate the glossary (551 terms) to content/i18n/ru/glossary.json, review the existing Russian files, then register `ru` in src/i18n/dictionaries.ts.
 - When English text changes, update the four translations (README, "UI text and translations").

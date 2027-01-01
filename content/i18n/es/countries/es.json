@@ -50,11 +50,11 @@
     }
   ],
   "taxes": {
-    "glance": "Residentes: los rendimientos del ahorro (dividendos, ganancias) tributan del 19 % al 30 % (partes estatal y autonómica del 9,5 % al 15 % cada una, escala de 2025). No residentes sin establecimiento permanente: 19 % sobre los dividendos españoles (o el tipo del convenio). Impuesto del 0,2 % sobre las transacciones con acciones españolas grandes.",
+    "glance": "Residentes: los rendimientos del ahorro (dividendos, ganancias) tributan del 19 % al 30 % (partes estatal y autonómica del 9,5 % al 15 % cada una, escala vigente desde 2025). No residentes sin establecimiento permanente: 19 % sobre los dividendos españoles (o el tipo del convenio). Impuesto del 0,2 % sobre las transacciones con acciones españolas grandes.",
     "items": [
       {
         "title": "Residentes: rendimientos del ahorro",
-        "text": "Los dividendos y las ganancias de capital forman la base imponible del ahorro, que tributa de forma progresiva. En 2025, la parte estatal va del 9,5 % al 15 % y la autonómica también del 9,5 % al 15 %, es decir, del 19 % al 30 % en total."
+        "text": "Los dividendos y las ganancias de capital forman la base imponible del ahorro, que tributa de forma progresiva. Desde 2025, la parte estatal va del 9,5 % al 15 % y la autonómica también del 9,5 % al 15 %, es decir, del 19 % al 30 % en total."
       },
       {
         "title": "Dividendos de no residentes",
